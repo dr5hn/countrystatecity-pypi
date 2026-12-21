@@ -183,25 +183,25 @@
     "type": "locality",
     "native": "Ávila",
     "timezone": "Europe/Madrid",
-    "population": 58111,
-    "population_year": null
+    "population": 58766,
+    "population_year": 2025
   },
   {
-    "id": 32669,
-    "name": "Barraco",
+    "id": 203110,
+    "name": "Ávila",
     "state_id": 1189,
     "state_code": "AV",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "40.47647000",
-    "longitude": "-4.64346000",
+    "latitude": "40.65434700",
+    "longitude": "-4.69622200",
     "county_id": null,
-    "wikiDataId": "Q24003173",
-    "type": "locality",
-    "native": "Choza",
+    "wikiDataId": "Q15688",
+    "type": "municipality",
+    "native": "Ávila",
     "timezone": "Europe/Madrid",
-    "population": 2111,
-    "population_year": null
+    "population": 59107,
+    "population_year": 2025
   },
   {
     "id": 32680,
@@ -283,7 +283,7 @@
     "county_id": null,
     "wikiDataId": "Q1606710",
     "type": "municipality",
-    "native": "Bernuy-zapardiel",
+    "native": "Bernuy-Zapardiel",
     "timezone": "Europe/Madrid",
     "population": 79,
     "population_year": 2025
@@ -595,6 +595,23 @@
     "population_year": null
   },
   {
+    "id": 203114,
+    "name": "Casas del Puerto",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.52499000",
+    "longitude": "-5.16808000",
+    "county_id": null,
+    "wikiDataId": "Q658732",
+    "type": "municipality",
+    "native": "Casas del Puerto",
+    "timezone": "Europe/Madrid",
+    "population": 80,
+    "population_year": 2025
+  },
+  {
     "id": 152712,
     "name": "Casasola",
     "state_id": 1189,
@@ -604,12 +621,12 @@
     "latitude": "40.66869760",
     "longitude": "-4.82776210",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1757653",
+    "type": "municipality",
     "native": "Casasola",
     "timezone": "Europe/Madrid",
-    "population": 63,
-    "population_year": null
+    "population": 67,
+    "population_year": 2025
   },
   {
     "id": 33382,
@@ -918,6 +935,23 @@
     "population_year": 2025
   },
   {
+    "id": 32669,
+    "name": "El Barraco",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.47647000",
+    "longitude": "-4.64346000",
+    "county_id": null,
+    "wikiDataId": "Q24003173",
+    "type": "locality",
+    "native": "El Barraco",
+    "timezone": "Europe/Madrid",
+    "population": 2111,
+    "population_year": null
+  },
+  {
     "id": 152704,
     "name": "El Barraco",
     "state_id": 1189,
@@ -935,6 +969,23 @@
     "population_year": null
   },
   {
+    "id": 203111,
+    "name": "El Barraco",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.47527800",
+    "longitude": "-4.64194400",
+    "county_id": null,
+    "wikiDataId": "Q1618246",
+    "type": "municipality",
+    "native": "El Barraco",
+    "timezone": "Europe/Madrid",
+    "population": 2086,
+    "population_year": 2025
+  },
+  {
     "id": 152708,
     "name": "El Bohodón",
     "state_id": 1189,
@@ -948,8 +999,25 @@
     "type": "locality",
     "native": "El Bohodón",
     "timezone": "Europe/Madrid",
-    "population": 110,
-    "population_year": null
+    "population": 104,
+    "population_year": 2025
+  },
+  {
+    "id": 203113,
+    "name": "El Bohodón",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.91606100",
+    "longitude": "-4.72863900",
+    "county_id": null,
+    "wikiDataId": "Q1606791",
+    "type": "municipality",
+    "native": "El Bohodón",
+    "timezone": "Europe/Madrid",
+    "population": 104,
+    "population_year": 2025
   },
   {
     "id": 152715,
@@ -982,8 +1050,25 @@
     "type": "locality",
     "native": "El Hornillo",
     "timezone": "Europe/Madrid",
-    "population": 280,
-    "population_year": null
+    "population": 262,
+    "population_year": 2025
+  },
+  {
+    "id": 203118,
+    "name": "El Hornillo",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.24972200",
+    "longitude": "-5.10416700",
+    "county_id": null,
+    "wikiDataId": "Q1632606",
+    "type": "municipality",
+    "native": "El Hornillo",
+    "timezone": "Europe/Madrid",
+    "population": 263,
+    "population_year": 2025
   },
   {
     "id": 152725,
@@ -999,8 +1084,8 @@
     "type": "locality",
     "native": "El Hoyo de Pinares",
     "timezone": "Europe/Madrid",
-    "population": 2183,
-    "population_year": null
+    "population": 2185,
+    "population_year": 2025
   },
   {
     "id": 34000,
@@ -1037,6 +1122,23 @@
     "population_year": null
   },
   {
+    "id": 203119,
+    "name": "El Losar del Barco",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.40255000",
+    "longitude": "-5.53094000",
+    "county_id": null,
+    "wikiDataId": "Q508195",
+    "type": "municipality",
+    "native": "El Losar del Barco",
+    "timezone": "Europe/Madrid",
+    "population": 99,
+    "population_year": 2025
+  },
+  {
     "id": 152730,
     "name": "El Mirón",
     "state_id": 1189,
@@ -1050,8 +1152,25 @@
     "type": "locality",
     "native": "El Mirón",
     "timezone": "Europe/Madrid",
-    "population": 98,
-    "population_year": null
+    "population": 85,
+    "population_year": 2025
+  },
+  {
+    "id": 203121,
+    "name": "El Mirón",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.55893000",
+    "longitude": "-5.39626000",
+    "county_id": null,
+    "wikiDataId": "Q520376",
+    "type": "municipality",
+    "native": "El Mirón",
+    "timezone": "Europe/Madrid",
+    "population": 93,
+    "population_year": 2025
   },
   {
     "id": 152734,
@@ -1067,8 +1186,25 @@
     "type": "locality",
     "native": "El Oso",
     "timezone": "Europe/Madrid",
-    "population": 129,
-    "population_year": null
+    "population": 125,
+    "population_year": 2025
+  },
+  {
+    "id": 203124,
+    "name": "El Oso",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.84166700",
+    "longitude": "-4.77055600",
+    "county_id": null,
+    "wikiDataId": "Q1450476",
+    "type": "municipality",
+    "native": "El Oso",
+    "timezone": "Europe/Madrid",
+    "population": 125,
+    "population_year": 2025
   },
   {
     "id": 152735,
@@ -1101,8 +1237,8 @@
     "type": "locality",
     "native": "El Tiemblo",
     "timezone": "Europe/Madrid",
-    "population": 4526,
-    "population_year": null
+    "population": 4202,
+    "population_year": 2025
   },
   {
     "id": 34020,
@@ -1643,7 +1779,7 @@
     "county_id": null,
     "wikiDataId": "Q1606366",
     "type": "municipality",
-    "native": "A Adrada",
+    "native": "La Adrada",
     "timezone": "Europe/Madrid",
     "population": 2853,
     "population_year": 2025
@@ -1662,8 +1798,8 @@
     "type": "locality",
     "native": "La Adrada",
     "timezone": "Europe/Madrid",
-    "population": 2796,
-    "population_year": null
+    "population": 2861,
+    "population_year": 2025
   },
   {
     "id": 152700,
@@ -1713,8 +1849,25 @@
     "type": "locality",
     "native": "La Colilla",
     "timezone": "Europe/Madrid",
+    "population": 376,
+    "population_year": 2025
+  },
+  {
+    "id": 203115,
+    "name": "La Colilla",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.64611100",
+    "longitude": "-4.76583300",
+    "county_id": null,
+    "wikiDataId": "Q1632389",
+    "type": "municipality",
+    "native": "La Colilla",
+    "timezone": "Europe/Madrid",
     "population": 375,
-    "population_year": null
+    "population_year": 2025
   },
   {
     "id": 152722,
@@ -1730,8 +1883,25 @@
     "type": "locality",
     "native": "La Hija de Dios",
     "timezone": "Europe/Madrid",
-    "population": 75,
-    "population_year": null
+    "population": 79,
+    "population_year": 2025
+  },
+  {
+    "id": 203116,
+    "name": "La Hija de Dios",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.52990000",
+    "longitude": "-4.96760000",
+    "county_id": null,
+    "wikiDataId": "Q1610974",
+    "type": "municipality",
+    "native": "La Hija de Dios",
+    "timezone": "Europe/Madrid",
+    "population": 79,
+    "population_year": 2025
   },
   {
     "id": 152723,
@@ -1747,8 +1917,25 @@
     "type": "locality",
     "native": "La Horcajada",
     "timezone": "Europe/Madrid",
-    "population": 678,
-    "population_year": null
+    "population": 393,
+    "population_year": 2025
+  },
+  {
+    "id": 203117,
+    "name": "La Horcajada",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.43650000",
+    "longitude": "-5.46630000",
+    "county_id": null,
+    "wikiDataId": "Q1632783",
+    "type": "municipality",
+    "native": "La Horcajada",
+    "timezone": "Europe/Madrid",
+    "population": 434,
+    "population_year": 2025
   },
   {
     "id": 152746,
@@ -1764,8 +1951,25 @@
     "type": "locality",
     "native": "La Serrada",
     "timezone": "Europe/Madrid",
-    "population": 135,
-    "population_year": null
+    "population": 133,
+    "population_year": 2025
+  },
+  {
+    "id": 203126,
+    "name": "La Serrada",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.63181000",
+    "longitude": "-4.78684000",
+    "county_id": null,
+    "wikiDataId": "Q1645664",
+    "type": "municipality",
+    "native": "La Serrada",
+    "timezone": "Europe/Madrid",
+    "population": 132,
+    "population_year": 2025
   },
   {
     "id": 152750,
@@ -1832,8 +2036,25 @@
     "type": "locality",
     "native": "Las Berlanas",
     "timezone": "Europe/Madrid",
+    "population": 322,
+    "population_year": 2025
+  },
+  {
+    "id": 203112,
+    "name": "Las Berlanas",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.80305500",
+    "longitude": "-4.76055600",
+    "county_id": null,
+    "wikiDataId": "Q1632805",
+    "type": "municipality",
+    "native": "Las Berlanas",
+    "timezone": "Europe/Madrid",
     "population": 323,
-    "population_year": null
+    "population_year": 2025
   },
   {
     "id": 152733,
@@ -1849,8 +2070,8 @@
     "type": "locality",
     "native": "Las Navas del Marqués",
     "timezone": "Europe/Madrid",
-    "population": 5590,
-    "population_year": null
+    "population": 5585,
+    "population_year": 2025
   },
   {
     "id": 34987,
@@ -1871,7 +2092,7 @@
   },
   {
     "id": 152728,
-    "name": "Llanos de Tormes Los",
+    "name": "Los Llanos de Tormes",
     "state_id": 1189,
     "state_code": "AV",
     "country_id": 207,
@@ -1881,10 +2102,27 @@
     "county_id": null,
     "wikiDataId": "Q120171546",
     "type": "locality",
-    "native": "Llanos de Tormes Los",
+    "native": "Los Llanos de Tormes",
     "timezone": "Europe/Madrid",
     "population": null,
     "population_year": null
+  },
+  {
+    "id": 203120,
+    "name": "Los Llanos de Tormes",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.33213000",
+    "longitude": "-5.47368000",
+    "county_id": null,
+    "wikiDataId": "Q926033",
+    "type": "municipality",
+    "native": "Los Llanos de Tormes",
+    "timezone": "Europe/Madrid",
+    "population": 57,
+    "population_year": 2025
   },
   {
     "id": 35190,
@@ -1983,7 +2221,7 @@
     "county_id": null,
     "wikiDataId": "Q1611043",
     "type": "municipality",
-    "native": "Manjabálago",
+    "native": "Manjabálago y Ortigosa de Rioalmar",
     "timezone": "Europe/Madrid",
     "population": 22,
     "population_year": 2025
@@ -2156,7 +2394,24 @@
     "native": "Mironcillo",
     "timezone": "Europe/Madrid",
     "population": 112,
-    "population_year": null
+    "population_year": 2025
+  },
+  {
+    "id": 203122,
+    "name": "Mironcillo",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.55500000",
+    "longitude": "-4.82555600",
+    "county_id": null,
+    "wikiDataId": "Q1632344",
+    "type": "municipality",
+    "native": "Mironcillo",
+    "timezone": "Europe/Madrid",
+    "population": 110,
+    "population_year": 2025
   },
   {
     "id": 152731,
@@ -2308,8 +2563,25 @@
     "type": "locality",
     "native": "Muñomer del Peco",
     "timezone": "Europe/Madrid",
-    "population": 112,
-    "population_year": null
+    "population": 113,
+    "population_year": 2025
+  },
+  {
+    "id": 203123,
+    "name": "Muñomer del Peco",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.85861100",
+    "longitude": "-4.88027800",
+    "county_id": null,
+    "wikiDataId": "Q628661",
+    "type": "municipality",
+    "native": "Muñomer del Peco",
+    "timezone": "Europe/Madrid",
+    "population": 113,
+    "population_year": 2025
   },
   {
     "id": 35698,
@@ -2833,7 +3105,7 @@
     "county_id": null,
     "wikiDataId": "Q585929",
     "type": "municipality",
-    "native": "Órbita",
+    "native": "Orbita",
     "timezone": "Europe/Madrid",
     "population": 70,
     "population_year": 2025
@@ -3107,8 +3379,25 @@
     "type": "locality",
     "native": "Puerto Castilla",
     "timezone": "Europe/Madrid",
-    "population": 145,
-    "population_year": null
+    "population": 75,
+    "population_year": 2025
+  },
+  {
+    "id": 203125,
+    "name": "Puerto Castilla",
+    "state_id": 1189,
+    "state_code": "AV",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.28944400",
+    "longitude": "-5.62972200",
+    "county_id": null,
+    "wikiDataId": "Q1449893",
+    "type": "municipality",
+    "native": "Puerto Castilla",
+    "timezone": "Europe/Madrid",
+    "population": 99,
+    "population_year": 2025
   },
   {
     "id": 36550,
@@ -3154,12 +3443,12 @@
     "latitude": "40.54856370",
     "longitude": "-4.77759500",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1630420",
+    "type": "municipality",
     "native": "Riofrío",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 188,
+    "population_year": 2025
   },
   {
     "id": 36640,
@@ -4261,7 +4550,7 @@
     "county_id": null,
     "wikiDataId": "Q1751989",
     "type": "municipality",
-    "native": "Vitae",
+    "native": "Vita",
     "timezone": "Europe/Madrid",
     "population": 81,
     "population_year": 2025

@@ -663,6 +663,23 @@
     "population_year": 2025
   },
   {
+    "id": 203803,
+    "name": "Castell de Ferro",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.72257668",
+    "longitude": "-3.36069792",
+    "county_id": null,
+    "wikiDataId": "Q8342100",
+    "type": "locality",
+    "native": "Castell de Ferro",
+    "timezone": "Europe/Madrid",
+    "population": 2990,
+    "population_year": 2025
+  },
+  {
     "id": 33468,
     "name": "Castilléjar",
     "state_id": 5098,
@@ -952,6 +969,23 @@
     "population_year": 2025
   },
   {
+    "id": 203261,
+    "name": "Dehesas Viejas",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.47361100",
+    "longitude": "-3.55194400",
+    "county_id": null,
+    "wikiDataId": "Q5801472",
+    "type": "municipality",
+    "native": "Dehesas Viejas",
+    "timezone": "Europe/Madrid",
+    "population": 635,
+    "population_year": 2025
+  },
+  {
     "id": 33921,
     "name": "Deifontes",
     "state_id": 5098,
@@ -1020,6 +1054,23 @@
     "population_year": 2025
   },
   {
+    "id": 203271,
+    "name": "Domingo Pérez de Granada",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.49722200",
+    "longitude": "-3.50833300",
+    "county_id": null,
+    "wikiDataId": "Q2740305",
+    "type": "municipality",
+    "native": "Domingo Pérez de Granada",
+    "timezone": "Europe/Madrid",
+    "population": 822,
+    "population_year": 2025
+  },
+  {
     "id": 33966,
     "name": "Dúdar",
     "state_id": 5098,
@@ -1031,7 +1082,7 @@
     "county_id": null,
     "wikiDataId": "Q559119",
     "type": "municipality",
-    "native": "Dudar",
+    "native": "Dúdar",
     "timezone": "Europe/Madrid",
     "population": 382,
     "population_year": 2025
@@ -1088,6 +1139,23 @@
     "population_year": 2025
   },
   {
+    "id": 203796,
+    "name": "El Varadero",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.72502728",
+    "longitude": "-3.53496838",
+    "county_id": null,
+    "wikiDataId": "Q5823657",
+    "type": "locality",
+    "native": "El Varadero",
+    "timezone": "Europe/Madrid",
+    "population": 4479,
+    "population_year": 2025
+  },
+  {
     "id": 34094,
     "name": "Escúzar",
     "state_id": 5098,
@@ -1136,6 +1204,23 @@
     "native": "Fonelas",
     "timezone": "Europe/Madrid",
     "population": 965,
+    "population_year": 2025
+  },
+  {
+    "id": 203262,
+    "name": "Fornes",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.95444400",
+    "longitude": "-3.85527800",
+    "county_id": null,
+    "wikiDataId": "Q5864049",
+    "type": "municipality",
+    "native": "Fornes",
+    "timezone": "Europe/Madrid",
+    "population": 526,
     "population_year": 2025
   },
   {
@@ -1267,12 +1352,29 @@
     "latitude": "37.18817000",
     "longitude": "-3.60667000",
     "county_id": null,
-    "wikiDataId": "Q31916723",
+    "wikiDataId": "Q136692597",
     "type": "locality",
     "native": "Granada",
     "timezone": "Europe/Madrid",
-    "population": 232717,
-    "population_year": null
+    "population": 230536,
+    "population_year": 2025
+  },
+  {
+    "id": 203263,
+    "name": "Granada",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.17500000",
+    "longitude": "-3.60000000",
+    "county_id": null,
+    "wikiDataId": "Q8810",
+    "type": "municipality",
+    "native": "Granada",
+    "timezone": "Europe/Madrid",
+    "population": 233975,
+    "population_year": 2025
   },
   {
     "id": 34519,
@@ -1344,7 +1446,7 @@
   },
   {
     "id": 151388,
-    "name": "Güejar Sierra",
+    "name": "Güéjar Sierra",
     "state_id": 5098,
     "state_code": "GR",
     "country_id": 207,
@@ -1354,7 +1456,7 @@
     "county_id": null,
     "wikiDataId": "Q575649",
     "type": "municipality",
-    "native": "Güejar Sierra",
+    "native": "Güéjar Sierra",
     "timezone": "Europe/Madrid",
     "population": 2915,
     "population_year": 2025
@@ -1480,7 +1582,7 @@
   },
   {
     "id": 34749,
-    "name": "Illora",
+    "name": "Íllora",
     "state_id": 5098,
     "state_code": "GR",
     "country_id": 207,
@@ -1490,7 +1592,7 @@
     "county_id": null,
     "wikiDataId": "Q291752",
     "type": "municipality",
-    "native": "Illora",
+    "native": "Íllora",
     "timezone": "Europe/Madrid",
     "population": 9923,
     "population_year": 2025
@@ -1527,6 +1629,23 @@
     "native": "Iznalloz",
     "timezone": "Europe/Madrid",
     "population": 5179,
+    "population_year": 2025
+  },
+  {
+    "id": 203264,
+    "name": "Játar",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.93472200",
+    "longitude": "-3.91000000",
+    "county_id": null,
+    "wikiDataId": "Q5957289",
+    "type": "municipality",
+    "native": "Játar",
+    "timezone": "Europe/Madrid",
+    "population": 631,
     "population_year": 2025
   },
   {
@@ -1573,12 +1692,12 @@
     "latitude": "36.79758460",
     "longitude": "-3.66802800",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q531740",
+    "type": "municipality",
     "native": "Jete",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 990,
+    "population_year": 2025
   },
   {
     "id": 34829,
@@ -1628,8 +1747,59 @@
     "type": "locality",
     "native": "La Calahorra",
     "timezone": "Europe/Madrid",
-    "population": 681,
-    "population_year": null
+    "population": 685,
+    "population_year": 2025
+  },
+  {
+    "id": 203265,
+    "name": "La Calahorra",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.17944400",
+    "longitude": "-3.06222200",
+    "county_id": null,
+    "wikiDataId": "Q558147",
+    "type": "municipality",
+    "native": "La Calahorra",
+    "timezone": "Europe/Madrid",
+    "population": 680,
+    "population_year": 2025
+  },
+  {
+    "id": 203789,
+    "name": "La Herradura",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.73490428",
+    "longitude": "-3.73938773",
+    "county_id": null,
+    "wikiDataId": "Q1397796",
+    "type": "locality",
+    "native": "La Herradura",
+    "timezone": "Europe/Madrid",
+    "population": 4934,
+    "population_year": 2025
+  },
+  {
+    "id": 203266,
+    "name": "La Malahá",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.10138900",
+    "longitude": "-3.72305500",
+    "county_id": null,
+    "wikiDataId": "Q583023",
+    "type": "municipality",
+    "native": "La Malahá",
+    "timezone": "Europe/Madrid",
+    "population": 1928,
+    "population_year": 2025
   },
   {
     "id": 151394,
@@ -1645,8 +1815,8 @@
     "type": "locality",
     "native": "La Malahá",
     "timezone": "Europe/Madrid",
-    "population": 1872,
-    "population_year": null
+    "population": 1929,
+    "population_year": 2025
   },
   {
     "id": 151395,
@@ -1662,8 +1832,42 @@
     "type": "locality",
     "native": "La Peza",
     "timezone": "Europe/Madrid",
-    "population": 1107,
-    "population_year": null
+    "population": 1031,
+    "population_year": 2025
+  },
+  {
+    "id": 203267,
+    "name": "La Peza",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.27527800",
+    "longitude": "-3.28500000",
+    "county_id": null,
+    "wikiDataId": "Q611223",
+    "type": "municipality",
+    "native": "La Peza",
+    "timezone": "Europe/Madrid",
+    "population": 1104,
+    "population_year": 2025
+  },
+  {
+    "id": 203269,
+    "name": "La Taha",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.93611100",
+    "longitude": "-3.32555500",
+    "county_id": null,
+    "wikiDataId": "Q618383",
+    "type": "municipality",
+    "native": "La Taha",
+    "timezone": "Europe/Madrid",
+    "population": 777,
+    "population_year": 2025
   },
   {
     "id": 151402,
@@ -1679,7 +1883,7 @@
     "type": "city",
     "native": "La Taha",
     "timezone": "Europe/Madrid",
-    "population": 759,
+    "population": null,
     "population_year": null
   },
   {
@@ -1696,8 +1900,25 @@
     "type": "locality",
     "native": "La Zubia",
     "timezone": "Europe/Madrid",
-    "population": 1566,
-    "population_year": null
+    "population": 20179,
+    "population_year": 2025
+  },
+  {
+    "id": 203268,
+    "name": "La Zubia",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.12055500",
+    "longitude": "-3.58500000",
+    "county_id": null,
+    "wikiDataId": "Q619692",
+    "type": "municipality",
+    "native": "La Zubia",
+    "timezone": "Europe/Madrid",
+    "population": 20389,
+    "population_year": 2025
   },
   {
     "id": 35174,
@@ -1973,7 +2194,7 @@
   },
   {
     "id": 35551,
-    "name": "Montejicar",
+    "name": "Montejícar",
     "state_id": 5098,
     "state_code": "GR",
     "country_id": 207,
@@ -1983,7 +2204,7 @@
     "county_id": null,
     "wikiDataId": "Q593505",
     "type": "municipality",
-    "native": "Montejicar",
+    "native": "Montejícar",
     "timezone": "Europe/Madrid",
     "population": 1989,
     "population_year": 2025
@@ -2193,23 +2414,6 @@
     "population_year": 2025
   },
   {
-    "id": 35981,
-    "name": "Otura",
-    "state_id": 5098,
-    "state_code": "GR",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "37.08846000",
-    "longitude": "-3.63321000",
-    "county_id": null,
-    "wikiDataId": "Q605381",
-    "type": "municipality",
-    "native": "Otura",
-    "timezone": "Europe/Madrid",
-    "population": 7696,
-    "population_year": 2025
-  },
-  {
     "id": 35996,
     "name": "Padul",
     "state_id": 5098,
@@ -2279,7 +2483,7 @@
   },
   {
     "id": 36229,
-    "name": "Piñar",
+    "name": "Píñar",
     "state_id": 5098,
     "state_code": "GR",
     "country_id": 207,
@@ -2289,7 +2493,7 @@
     "county_id": null,
     "wikiDataId": "Q611308",
     "type": "municipality",
-    "native": "Piñar",
+    "native": "Píñar",
     "timezone": "Europe/Madrid",
     "population": 1040,
     "population_year": 2025
@@ -2340,7 +2544,7 @@
     "county_id": null,
     "wikiDataId": "Q611290",
     "type": "municipality",
-    "native": "Policar",
+    "native": "Polícar",
     "timezone": "Europe/Madrid",
     "population": 252,
     "population_year": 2025
@@ -2374,7 +2578,7 @@
     "county_id": null,
     "wikiDataId": "Q609921",
     "type": "municipality",
-    "native": "Portugos",
+    "native": "Pórtugos",
     "timezone": "Europe/Madrid",
     "population": 372,
     "population_year": 2025
@@ -2525,12 +2729,12 @@
     "latitude": "37.18787850",
     "longitude": "-3.72023910",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q615722",
+    "type": "municipality",
     "native": "Santa Fe",
     "timezone": "Europe/Madrid",
-    "population": 15269,
-    "population_year": null
+    "population": 15494,
+    "population_year": 2025
   },
   {
     "id": 37296,
@@ -2581,6 +2785,23 @@
     "native": "Torre-Cardela",
     "timezone": "Europe/Madrid",
     "population": 700,
+    "population_year": 2025
+  },
+  {
+    "id": 203272,
+    "name": "Torrenueva Costa",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.70194400",
+    "longitude": "-3.48583300",
+    "county_id": null,
+    "wikiDataId": "Q6150800",
+    "type": "municipality",
+    "native": "Torrenueva Costa",
+    "timezone": "Europe/Madrid",
+    "population": 3207,
     "population_year": 2025
   },
   {
@@ -2649,6 +2870,23 @@
     "native": "Ugíjar",
     "timezone": "Europe/Madrid",
     "population": 2574,
+    "population_year": 2025
+  },
+  {
+    "id": 203270,
+    "name": "Valderrubio",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.23444400",
+    "longitude": "-3.82361100",
+    "county_id": null,
+    "wikiDataId": "Q619138",
+    "type": "municipality",
+    "native": "Valderrubio",
+    "timezone": "Europe/Madrid",
+    "population": 2069,
     "population_year": 2025
   },
   {
@@ -2737,6 +2975,23 @@
     "population_year": 2025
   },
   {
+    "id": 35981,
+    "name": "Villa de Otura",
+    "state_id": 5098,
+    "state_code": "GR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.08846000",
+    "longitude": "-3.63321000",
+    "county_id": null,
+    "wikiDataId": "Q605381",
+    "type": "municipality",
+    "native": "Villa de Otura",
+    "timezone": "Europe/Madrid",
+    "population": 7696,
+    "population_year": 2025
+  },
+  {
     "id": 151409,
     "name": "Villamena",
     "state_id": 5098,
@@ -2782,7 +3037,7 @@
     "county_id": null,
     "wikiDataId": "Q619685",
     "type": "municipality",
-    "native": "Villanueva Mesia",
+    "native": "Villanueva Mesía",
     "timezone": "Europe/Madrid",
     "population": 1965,
     "population_year": 2025

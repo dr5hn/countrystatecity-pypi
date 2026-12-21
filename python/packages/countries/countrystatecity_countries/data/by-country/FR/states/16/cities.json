@@ -230,7 +230,7 @@
     "latitude": "45.81667000",
     "longitude": "0.45000000",
     "county_id": 3134,
-    "wikiDataId": "Q34792116",
+    "wikiDataId": "Q741542",
     "type": "municipality",
     "native": "Chasseneuil-sur-Bonnieure",
     "timezone": "Europe/Paris",
@@ -247,7 +247,7 @@
     "latitude": "45.70000000",
     "longitude": "-0.21667000",
     "county_id": 3133,
-    "wikiDataId": "Q34792129",
+    "wikiDataId": "Q939911",
     "type": "municipality",
     "native": "Chassors",
     "timezone": "Europe/Paris",
@@ -264,7 +264,7 @@
     "latitude": "45.66667000",
     "longitude": "-0.33333000",
     "county_id": 3133,
-    "wikiDataId": "Q34794413",
+    "wikiDataId": "Q748701",
     "type": "municipality",
     "native": "Châteaubernard",
     "timezone": "Europe/Paris",
@@ -314,13 +314,13 @@
     "country_code": "FR",
     "latitude": "45.74345000",
     "longitude": "-0.35096000",
-    "county_id": null,
+    "county_id": 3133,
     "wikiDataId": "Q661000",
     "type": "section",
     "native": "Cherves-Richemont",
     "timezone": "Europe/Paris",
-    "population": 2411,
-    "population_year": null
+    "population": 2294,
+    "population_year": 2023
   },
   {
     "id": 41079,
@@ -348,13 +348,13 @@
     "country_code": "FR",
     "latitude": "46.01363000",
     "longitude": "0.67231000",
-    "county_id": null,
+    "county_id": 3134,
     "wikiDataId": "Q217155",
     "type": "section",
     "native": "Confolens",
     "timezone": "Europe/Paris",
-    "population": 2726,
-    "population_year": null
+    "population": 2657,
+    "population_year": 2023
   },
   {
     "id": 41477,
@@ -544,6 +544,23 @@
     "population_year": 2023
   },
   {
+    "id": 202783,
+    "name": "La Boixe",
+    "state_id": 4983,
+    "state_code": "16",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.76269984",
+    "longitude": "0.12385210",
+    "county_id": 3134,
+    "wikiDataId": "Q131296708",
+    "type": "municipality",
+    "native": "La Boixe",
+    "timezone": "Europe/Paris",
+    "population": 2841,
+    "population_year": 2023
+  },
+  {
     "id": 42717,
     "name": "La Couronne",
     "state_id": 4983,
@@ -569,13 +586,13 @@
     "country_code": "FR",
     "latitude": "45.74048000",
     "longitude": "0.38564000",
-    "county_id": null,
+    "county_id": 3132,
     "wikiDataId": "Q693992",
     "type": "section",
     "native": "La Rochefoucauld",
     "timezone": "Europe/Paris",
-    "population": 3426,
-    "population_year": null
+    "population": 2937,
+    "population_year": 2023
   },
   {
     "id": 161826,
@@ -622,7 +639,7 @@
     "longitude": "0.58617000",
     "county_id": null,
     "wikiDataId": "Q35719522",
-    "type": "city",
+    "type": "locality",
     "native": "Loubert",
     "timezone": "Europe/Paris",
     "population": 2870,
@@ -654,13 +671,13 @@
     "country_code": "FR",
     "latitude": "45.87526000",
     "longitude": "0.17914000",
-    "county_id": null,
+    "county_id": 3134,
     "wikiDataId": "Q1614859",
     "type": "section",
     "native": "Mansle",
     "timezone": "Europe/Paris",
-    "population": 1656,
-    "population_year": null
+    "population": 1657,
+    "population_year": 2023
   },
   {
     "id": 161878,
@@ -909,13 +926,13 @@
     "country_code": "FR",
     "latitude": "45.88690000",
     "longitude": "0.58125000",
-    "county_id": null,
+    "county_id": 3134,
     "wikiDataId": "Q958857",
     "type": "section",
     "native": "Roumazières-Loubert",
     "timezone": "Europe/Paris",
-    "population": 2453,
-    "population_year": null
+    "population": 2361,
+    "population_year": 2023
   },
   {
     "id": 45662,
@@ -1028,13 +1045,13 @@
     "country_code": "FR",
     "latitude": "45.72802000",
     "longitude": "0.33851000",
-    "county_id": null,
+    "county_id": 3132,
     "wikiDataId": "Q961542",
     "type": "section",
     "native": "Saint-Projet-Saint-Constant",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 1088,
+    "population_year": 2023
   },
   {
     "id": 46560,
@@ -1045,13 +1062,13 @@
     "country_code": "FR",
     "latitude": "45.75978000",
     "longitude": "-0.38093000",
-    "county_id": null,
+    "county_id": 3133,
     "wikiDataId": "Q45992",
     "type": "section",
     "native": "Saint-Sulpice-de-Cognac",
     "timezone": "Europe/Paris",
-    "population": 1226,
-    "population_year": null
+    "population": 1177,
+    "population_year": 2023
   },
   {
     "id": 46631,
@@ -1200,7 +1217,7 @@
     "longitude": "0.12478000",
     "county_id": null,
     "wikiDataId": "Q1625085",
-    "type": "city",
+    "type": "section",
     "native": "Vars",
     "timezone": "Europe/Paris",
     "population": 1634,

@@ -51,6 +51,23 @@
     "population_year": 2025
   },
   {
+    "id": 203855,
+    "name": "Arce",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.41004250",
+    "longitude": "-3.94246868",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Arce",
+    "timezone": "Europe/Madrid",
+    "population": 2887,
+    "population_year": 2025
+  },
+  {
     "id": 32445,
     "name": "Arenas de Iguña",
     "state_id": 1170,
@@ -167,6 +184,23 @@
     "native": "Bareyo",
     "timezone": "Europe/Madrid",
     "population": 2124,
+    "population_year": 2025
+  },
+  {
+    "id": 203851,
+    "name": "Boo",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.43101193",
+    "longitude": "-3.94600623",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Boo",
+    "timezone": "Europe/Madrid",
+    "population": 3574,
     "population_year": 2025
   },
   {
@@ -315,12 +349,12 @@
     "latitude": "43.31016110",
     "longitude": "-3.93684390",
     "county_id": null,
-    "wikiDataId": "Q15715634",
+    "wikiDataId": "Q608641",
     "type": "municipality",
     "native": "Castañeda",
     "timezone": "Europe/Madrid",
-    "population": 3247,
-    "population_year": null
+    "population": 3290,
+    "population_year": 2025
   },
   {
     "id": 33492,
@@ -337,6 +371,23 @@
     "native": "Castro-Urdiales",
     "timezone": "Europe/Madrid",
     "population": 33450,
+    "population_year": 2025
+  },
+  {
+    "id": 203497,
+    "name": "Cieza",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.22222200",
+    "longitude": "-4.08750000",
+    "county_id": null,
+    "wikiDataId": "Q1635750",
+    "type": "municipality",
+    "native": "Cieza",
+    "timezone": "Europe/Madrid",
+    "population": 528,
     "population_year": 2025
   },
   {
@@ -387,8 +438,25 @@
     "type": "locality",
     "native": "Comillas",
     "timezone": "Europe/Madrid",
-    "population": 2141,
-    "population_year": null
+    "population": 1692,
+    "population_year": 2025
+  },
+  {
+    "id": 203498,
+    "name": "Comillas",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.38694400",
+    "longitude": "-4.28944400",
+    "county_id": null,
+    "wikiDataId": "Q847329",
+    "type": "municipality",
+    "native": "Comillas",
+    "timezone": "Europe/Madrid",
+    "population": 2075,
+    "population_year": 2025
   },
   {
     "id": 152851,
@@ -578,6 +646,23 @@
     "population_year": 2025
   },
   {
+    "id": 203835,
+    "name": "Liencres",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.46070097",
+    "longitude": "-3.92718455",
+    "county_id": null,
+    "wikiDataId": "Q1131775",
+    "type": "locality",
+    "native": "Liencres",
+    "timezone": "Europe/Madrid",
+    "population": 3640,
+    "population_year": 2025
+  },
+  {
     "id": 152858,
     "name": "Liendo",
     "state_id": 1170,
@@ -646,6 +731,23 @@
     "population_year": 2025
   },
   {
+    "id": 152880,
+    "name": "Los Tojos",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.15422300",
+    "longitude": "-4.25416570",
+    "county_id": null,
+    "wikiDataId": "Q1641160",
+    "type": "municipality",
+    "native": "Los Tojos",
+    "timezone": "Europe/Madrid",
+    "population": 369,
+    "population_year": 2025
+  },
+  {
     "id": 152860,
     "name": "Luena",
     "state_id": 1170,
@@ -659,12 +761,12 @@
     "type": "municipality",
     "native": "Luena",
     "timezone": "Europe/Madrid",
-    "population": 607,
-    "population_year": null
+    "population": 600,
+    "population_year": 2025
   },
   {
     "id": 35172,
-    "name": "Luzmela",
+    "name": "Luzmela-Mazcuerras",
     "state_id": 1170,
     "state_code": "S",
     "country_id": 207,
@@ -674,7 +776,7 @@
     "county_id": null,
     "wikiDataId": "Q23995373",
     "type": "locality",
-    "native": "Luzzela",
+    "native": "Luzmela-Mazcuerras",
     "timezone": "Europe/Madrid",
     "population": 1982,
     "population_year": null
@@ -710,8 +812,8 @@
     "type": "locality",
     "native": "Mataporquera",
     "timezone": "Europe/Madrid",
-    "population": 1323,
-    "population_year": null
+    "population": 624,
+    "population_year": 2025
   },
   {
     "id": 152862,
@@ -795,8 +897,8 @@
     "type": "municipality",
     "native": "Miera",
     "timezone": "Europe/Madrid",
-    "population": 400,
-    "population_year": null
+    "population": 397,
+    "population_year": 2025
   },
   {
     "id": 35485,
@@ -863,8 +965,8 @@
     "type": "municipality",
     "native": "Peñarrubia",
     "timezone": "Europe/Madrid",
-    "population": 331,
-    "population_year": null
+    "population": 301,
+    "population_year": 2025
   },
   {
     "id": 152867,
@@ -1037,6 +1139,23 @@
     "population_year": 2025
   },
   {
+    "id": 203819,
+    "name": "Renedo",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.35605556",
+    "longitude": "-3.95658333",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Renedo",
+    "timezone": "Europe/Madrid",
+    "population": 5359,
+    "population_year": 2025
+  },
+  {
     "id": 36580,
     "name": "Reocín",
     "state_id": 1170,
@@ -1139,6 +1258,23 @@
     "population_year": 2025
   },
   {
+    "id": 203499,
+    "name": "Ruesga",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.28250000",
+    "longitude": "-3.56000000",
+    "county_id": null,
+    "wikiDataId": "Q1637416",
+    "type": "municipality",
+    "native": "Ruesga",
+    "timezone": "Europe/Madrid",
+    "population": 810,
+    "population_year": 2025
+  },
+  {
     "id": 152875,
     "name": "Ruiloba",
     "state_id": 1170,
@@ -1186,8 +1322,8 @@
     "type": "locality",
     "native": "San Martín de Elines",
     "timezone": "Europe/Madrid",
-    "population": 1258,
-    "population_year": null
+    "population": 46,
+    "population_year": 2025
   },
   {
     "id": 36880,
@@ -1220,8 +1356,8 @@
     "type": "locality",
     "native": "San Miguel de Meruelo",
     "timezone": "Europe/Madrid",
-    "population": 1225,
-    "population_year": null
+    "population": 1426,
+    "population_year": 2025
   },
   {
     "id": 36911,
@@ -1322,8 +1458,25 @@
     "type": "locality",
     "native": "Santander",
     "timezone": "Europe/Madrid",
-    "population": 173635,
-    "population_year": null
+    "population": 127392,
+    "population_year": 2025
+  },
+  {
+    "id": 203500,
+    "name": "Santander",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.46666700",
+    "longitude": "-3.80000000",
+    "county_id": null,
+    "wikiDataId": "Q12233",
+    "type": "municipality",
+    "native": "Santander",
+    "timezone": "Europe/Madrid",
+    "population": 175425,
+    "population_year": 2025
   },
   {
     "id": 37130,
@@ -1339,8 +1492,8 @@
     "type": "locality",
     "native": "Santillana",
     "timezone": "Europe/Madrid",
-    "population": 4042,
-    "population_year": null
+    "population": 863,
+    "population_year": 2025
   },
   {
     "id": 152878,
@@ -1496,23 +1649,6 @@
     "population_year": 2025
   },
   {
-    "id": 152880,
-    "name": "Tojos Los",
-    "state_id": 1170,
-    "state_code": "S",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.15422300",
-    "longitude": "-4.25416570",
-    "county_id": null,
-    "wikiDataId": "Q1641160",
-    "type": "municipality",
-    "native": "Tojos Los",
-    "timezone": "Europe/Madrid",
-    "population": 369,
-    "population_year": 2025
-  },
-  {
     "id": 37546,
     "name": "Torrelavega",
     "state_id": 1170,
@@ -1526,8 +1662,25 @@
     "type": "locality",
     "native": "Torrelavega",
     "timezone": "Europe/Madrid",
-    "population": 51466,
-    "population_year": null
+    "population": 24995,
+    "population_year": 2025
+  },
+  {
+    "id": 203501,
+    "name": "Torrelavega",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.35055600",
+    "longitude": "-4.04916700",
+    "county_id": null,
+    "wikiDataId": "Q494693",
+    "type": "municipality",
+    "native": "Torrelavega",
+    "timezone": "Europe/Madrid",
+    "population": 51796,
+    "population_year": 2025
   },
   {
     "id": 152881,
@@ -1734,6 +1887,23 @@
     "population_year": 2025
   },
   {
+    "id": 203815,
+    "name": "Villaescusa",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.96279801",
+    "longitude": "-4.16674741",
+    "county_id": null,
+    "wikiDataId": "Q5658831",
+    "type": "locality",
+    "native": "Villaescusa",
+    "timezone": "Europe/Madrid",
+    "population": 61,
+    "population_year": 2025
+  },
+  {
     "id": 38068,
     "name": "Villafufre",
     "state_id": 1170,
@@ -1751,6 +1921,23 @@
     "population_year": 2025
   },
   {
+    "id": 203813,
+    "name": "Vioño",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.35747521",
+    "longitude": "-3.96386842",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Vioño",
+    "timezone": "Europe/Madrid",
+    "population": 2154,
+    "population_year": 2025
+  },
+  {
     "id": 152891,
     "name": "Voto",
     "state_id": 1170,
@@ -1764,7 +1951,24 @@
     "type": "municipality",
     "native": "Voto",
     "timezone": "Europe/Madrid",
-    "population": 2947,
-    "population_year": null
+    "population": 2971,
+    "population_year": 2025
+  },
+  {
+    "id": 203812,
+    "name": "Zurita",
+    "state_id": 1170,
+    "state_code": "S",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.34670933",
+    "longitude": "-3.99084266",
+    "county_id": null,
+    "wikiDataId": "Q2690291",
+    "type": "locality",
+    "native": "Zurita",
+    "timezone": "Europe/Madrid",
+    "population": 1045,
+    "population_year": 2025
   }
 ]

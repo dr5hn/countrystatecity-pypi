@@ -137,7 +137,7 @@
   },
   {
     "id": 33059,
-    "name": "Bélmez",
+    "name": "Belmez",
     "state_id": 5097,
     "state_code": "CO",
     "country_id": 207,
@@ -147,7 +147,7 @@
     "county_id": null,
     "wikiDataId": "Q970766",
     "type": "municipality",
-    "native": "Bélmez",
+    "native": "Belmez",
     "timezone": "Europe/Madrid",
     "population": 2833,
     "population_year": 2025
@@ -168,23 +168,6 @@
     "timezone": "Europe/Madrid",
     "population": 4895,
     "population_year": 2025
-  },
-  {
-    "id": 151368,
-    "name": "Blázquez Los",
-    "state_id": 5097,
-    "state_code": "CO",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "38.40706540",
-    "longitude": "-5.43781770",
-    "county_id": null,
-    "wikiDataId": "Q120172024",
-    "type": "locality",
-    "native": "Blázquez Los",
-    "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
   },
   {
     "id": 33014,
@@ -336,8 +319,25 @@
     "type": "locality",
     "native": "Doña Mencía",
     "timezone": "Europe/Madrid",
-    "population": 4478,
-    "population_year": null
+    "population": 4462,
+    "population_year": 2025
+  },
+  {
+    "id": 203206,
+    "name": "Doña Mencía",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.55222200",
+    "longitude": "-4.35555600",
+    "county_id": null,
+    "wikiDataId": "Q1406756",
+    "type": "municipality",
+    "native": "Doña Mencía",
+    "timezone": "Europe/Madrid",
+    "population": 4465,
+    "population_year": 2025
   },
   {
     "id": 33950,
@@ -374,6 +374,23 @@
     "population_year": 2025
   },
   {
+    "id": 203208,
+    "name": "El Guijo",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.49597700",
+    "longitude": "-4.78310100",
+    "county_id": null,
+    "wikiDataId": "Q1451119",
+    "type": "municipality",
+    "native": "El Guijo",
+    "timezone": "Europe/Madrid",
+    "population": 342,
+    "population_year": 2025
+  },
+  {
     "id": 151372,
     "name": "El Guijo",
     "state_id": 5097,
@@ -387,8 +404,8 @@
     "type": "locality",
     "native": "El Guijo",
     "timezone": "Europe/Madrid",
-    "population": 346,
-    "population_year": null
+    "population": 341,
+    "population_year": 2025
   },
   {
     "id": 151379,
@@ -476,14 +493,31 @@
     "population_year": 2025
   },
   {
+    "id": 203212,
+    "name": "Fuente Carreteros",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.67000000",
+    "longitude": "-5.15500000",
+    "county_id": null,
+    "wikiDataId": "Q576030",
+    "type": "municipality",
+    "native": "Fuente Carreteros",
+    "timezone": "Europe/Madrid",
+    "population": 1073,
+    "population_year": 2025
+  },
+  {
     "id": 34304,
     "name": "Fuente la Lancha",
     "state_id": 5097,
     "state_code": "CO",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "38.41667000",
-    "longitude": "-5.03333000",
+    "latitude": "38.42211410",
+    "longitude": "-5.04889850",
     "county_id": null,
     "wikiDataId": "Q1447648",
     "type": "municipality",
@@ -643,7 +677,41 @@
     "native": "La Granjuela",
     "timezone": "Europe/Madrid",
     "population": 414,
-    "population_year": null
+    "population_year": 2025
+  },
+  {
+    "id": 203207,
+    "name": "La Granjuela",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.37061500",
+    "longitude": "-5.35164900",
+    "county_id": null,
+    "wikiDataId": "Q1443651",
+    "type": "municipality",
+    "native": "La Granjuela",
+    "timezone": "Europe/Madrid",
+    "population": 412,
+    "population_year": 2025
+  },
+  {
+    "id": 203213,
+    "name": "La Guijarrosa",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.63791700",
+    "longitude": "-4.86447200",
+    "county_id": null,
+    "wikiDataId": "Q5963722",
+    "type": "municipality",
+    "native": "La Guijarrosa",
+    "timezone": "Europe/Madrid",
+    "population": 1358,
+    "population_year": 2025
   },
   {
     "id": 151375,
@@ -677,6 +745,40 @@
     "native": "La Victoria",
     "timezone": "Europe/Madrid",
     "population": 2320,
+    "population_year": 2025
+  },
+  {
+    "id": 151368,
+    "name": "Los Blázquez",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.40706540",
+    "longitude": "-5.43781770",
+    "county_id": null,
+    "wikiDataId": "Q120172024",
+    "type": "locality",
+    "native": "Los Blázquez",
+    "timezone": "Europe/Madrid",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 203205,
+    "name": "Los Blázquez",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.40665100",
+    "longitude": "-5.43809800",
+    "county_id": null,
+    "wikiDataId": "Q967365",
+    "type": "municipality",
+    "native": "Los Blázquez",
+    "timezone": "Europe/Madrid",
+    "population": 619,
     "population_year": 2025
   },
   {
@@ -935,6 +1037,23 @@
     "population_year": 2025
   },
   {
+    "id": 203209,
+    "name": "Posadas",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.80042500",
+    "longitude": "-5.10717500",
+    "county_id": null,
+    "wikiDataId": "Q818312",
+    "type": "municipality",
+    "native": "Posadas",
+    "timezone": "Europe/Madrid",
+    "population": 7273,
+    "population_year": 2025
+  },
+  {
     "id": 36303,
     "name": "Posadas",
     "state_id": 5097,
@@ -948,8 +1067,8 @@
     "type": "locality",
     "native": "Posadas",
     "timezone": "Europe/Madrid",
-    "population": 7224,
-    "population_year": null
+    "population": 7032,
+    "population_year": 2025
   },
   {
     "id": 36323,
@@ -969,6 +1088,23 @@
     "population_year": 2025
   },
   {
+    "id": 203210,
+    "name": "Priego de Córdoba",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.43842900",
+    "longitude": "-4.19804200",
+    "county_id": null,
+    "wikiDataId": "Q301437",
+    "type": "municipality",
+    "native": "Priego de Córdoba",
+    "timezone": "Europe/Madrid",
+    "population": 21764,
+    "population_year": 2025
+  },
+  {
     "id": 36354,
     "name": "Priego de Córdoba",
     "state_id": 5097,
@@ -982,8 +1118,8 @@
     "type": "locality",
     "native": "Priego de Córdoba",
     "timezone": "Europe/Madrid",
-    "population": 21826,
-    "population_year": null
+    "population": 18141,
+    "population_year": 2025
   },
   {
     "id": 151374,
@@ -1114,12 +1250,12 @@
     "latitude": "38.46709140",
     "longitude": "-5.37301760",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q975678",
+    "type": "municipality",
     "native": "Valsequillo",
     "timezone": "Europe/Madrid",
-    "population": 362,
-    "population_year": null
+    "population": 351,
+    "population_year": 2025
   },
   {
     "id": 38014,
@@ -1241,6 +1377,40 @@
     "population_year": 2025
   },
   {
+    "id": 203773,
+    "name": "Villarrubia",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.84733745",
+    "longitude": "-4.91063227",
+    "county_id": null,
+    "wikiDataId": "Q6162933",
+    "type": "locality",
+    "native": "Villarrubia",
+    "timezone": "Europe/Madrid",
+    "population": 6121,
+    "population_year": 2025
+  },
+  {
+    "id": 203211,
+    "name": "Villaviciosa de Córdoba",
+    "state_id": 5097,
+    "state_code": "CO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.07578900",
+    "longitude": "-5.01440500",
+    "county_id": null,
+    "wikiDataId": "Q878655",
+    "type": "municipality",
+    "native": "Villaviciosa de Córdoba",
+    "timezone": "Europe/Madrid",
+    "population": 3043,
+    "population_year": 2025
+  },
+  {
     "id": 38356,
     "name": "Villaviciosa de Córdoba",
     "state_id": 5097,
@@ -1254,8 +1424,8 @@
     "type": "locality",
     "native": "Villaviciosa de Córdoba",
     "timezone": "Europe/Madrid",
-    "population": 3064,
-    "population_year": null
+    "population": 2994,
+    "population_year": 2025
   },
   {
     "id": 38507,

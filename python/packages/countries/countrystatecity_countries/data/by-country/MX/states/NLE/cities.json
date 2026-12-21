@@ -183,8 +183,25 @@
     "type": "municipality",
     "native": "Anáhuac",
     "timezone": "America/Matamoros",
-    "population": 9952,
-    "population_year": null
+    "population": 18030,
+    "population_year": 2020
+  },
+  {
+    "id": 194230,
+    "name": "Apodaca",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "25.79002000",
+    "longitude": "-100.18639000",
+    "county_id": null,
+    "wikiDataId": "Q27797574",
+    "type": "municipality",
+    "native": "Apodaca",
+    "timezone": "America/Monterrey",
+    "population": 656464,
+    "population_year": 2020
   },
   {
     "id": 149678,
@@ -795,8 +812,8 @@
     "type": "locality",
     "native": "Ciudad de Villaldama",
     "timezone": "America/Monterrey",
-    "population": 2912,
-    "population_year": null
+    "population": 2578,
+    "population_year": 2020
   },
   {
     "id": 69156,
@@ -846,8 +863,8 @@
     "type": "locality",
     "native": "Ciudad Sabinas Hidalgo",
     "timezone": "America/Monterrey",
-    "population": 33068,
-    "population_year": null
+    "population": 33522,
+    "population_year": 2020
   },
   {
     "id": 69180,
@@ -897,8 +914,8 @@
     "type": "locality",
     "native": "Colinas del Río Juárez",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 17,
+    "population_year": 2020
   },
   {
     "id": 149694,
@@ -1424,8 +1441,8 @@
     "type": "locality",
     "native": "El Mosquito Linares",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 8,
+    "population_year": 2020
   },
   {
     "id": 149719,
@@ -1509,8 +1526,8 @@
     "type": "locality",
     "native": "El Realito",
     "timezone": "America/Monterrey",
-    "population": 179,
-    "population_year": null
+    "population": 175,
+    "population_year": 2020
   },
   {
     "id": 149724,
@@ -1526,8 +1543,8 @@
     "type": "locality",
     "native": "El Refugio",
     "timezone": "America/Monterrey",
-    "population": 555,
-    "population_year": null
+    "population": 493,
+    "population_year": 2020
   },
   {
     "id": 149725,
@@ -1798,8 +1815,8 @@
     "type": "municipality",
     "native": "García",
     "timezone": "America/Monterrey",
-    "population": 93641,
-    "population_year": null
+    "population": 397205,
+    "population_year": 2020
   },
   {
     "id": 149733,
@@ -1864,7 +1881,7 @@
     "county_id": null,
     "wikiDataId": "Q20234147",
     "type": "locality",
-    "native": "Bravo general",
+    "native": "General Bravo",
     "timezone": "America/Monterrey",
     "population": 4036,
     "population_year": 2020
@@ -2051,7 +2068,7 @@
     "county_id": null,
     "wikiDataId": "Q938835",
     "type": "locality",
-    "native": "Guadalupo",
+    "native": "Guadalupe",
     "timezone": "America/Monterrey",
     "population": 635862,
     "population_year": 2020
@@ -2204,7 +2221,7 @@
     "county_id": null,
     "wikiDataId": "Q3844525",
     "type": "locality",
-    "native": "Hualhuises",
+    "native": "Hualahuises",
     "timezone": "America/Monterrey",
     "population": 5854,
     "population_year": 2020
@@ -2342,8 +2359,8 @@
     "type": "locality",
     "native": "Jesús María Aguirre Galeana",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 61,
+    "population_year": 2020
   },
   {
     "id": 149750,
@@ -2682,8 +2699,8 @@
     "type": "locality",
     "native": "La Esperanza",
     "timezone": "America/Monterrey",
-    "population": 163,
-    "population_year": null
+    "population": 132,
+    "population_year": 2020
   },
   {
     "id": 149770,
@@ -2865,12 +2882,12 @@
     "latitude": "25.92952500",
     "longitude": "-99.30310278",
     "county_id": null,
-    "wikiDataId": "Q6464258",
-    "type": "city",
+    "wikiDataId": "Q61261605",
+    "type": "locality",
     "native": "La Palmita Nuevo Leon",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 24,
+    "population_year": 2020
   },
   {
     "id": 149781,
@@ -3311,8 +3328,8 @@
     "type": "locality",
     "native": "Los Ángeles Nuevo León",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 33,
+    "population_year": 2020
   },
   {
     "id": 149798,
@@ -3346,6 +3363,23 @@
     "native": "Los Herreras",
     "timezone": "America/Monterrey",
     "population": 1454,
+    "population_year": 2020
+  },
+  {
+    "id": 194231,
+    "name": "Los Herreras",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "25.91014000",
+    "longitude": "-99.42046000",
+    "county_id": null,
+    "wikiDataId": "Q27797552",
+    "type": "municipality",
+    "native": "Los Herreras",
+    "timezone": "America/Monterrey",
+    "population": 1959,
     "population_year": 2020
   },
   {
@@ -3451,6 +3485,23 @@
     "population_year": 2020
   },
   {
+    "id": 194232,
+    "name": "Marín",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "25.86051000",
+    "longitude": "-100.01387000",
+    "county_id": null,
+    "wikiDataId": "Q20263680",
+    "type": "municipality",
+    "native": "Marín",
+    "timezone": "America/Monterrey",
+    "population": 5119,
+    "population_year": 2020
+  },
+  {
     "id": 72007,
     "name": "Marín",
     "state_id": 3452,
@@ -3462,7 +3513,7 @@
     "county_id": null,
     "wikiDataId": "Q3311727",
     "type": "locality",
-    "native": "Marino",
+    "native": "Marín",
     "timezone": "America/Monterrey",
     "population": 2791,
     "population_year": 2020
@@ -3481,8 +3532,8 @@
     "type": "city",
     "native": "Mazatlán",
     "timezone": "America/Monterrey",
-    "population": 501441,
-    "population_year": null
+    "population": 54467,
+    "population_year": 2020
   },
   {
     "id": 149805,
@@ -3549,8 +3600,8 @@
     "type": "municipality",
     "native": "Mina",
     "timezone": "America/Monterrey",
-    "population": 4309,
-    "population_year": null
+    "population": 6048,
+    "population_year": 2020
   },
   {
     "id": 72159,
@@ -3906,8 +3957,8 @@
     "type": "locality",
     "native": "Puerto Genovevo Santiago",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 8,
+    "population_year": 2020
   },
   {
     "id": 169429,
@@ -4093,8 +4144,8 @@
     "type": "locality",
     "native": "San Bernardo Nuevo León",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 3,
+    "population_year": 2020
   },
   {
     "id": 149817,
@@ -4158,11 +4209,11 @@
     "longitude": "-99.69665000",
     "county_id": null,
     "wikiDataId": "Q20143219",
-    "type": "city",
+    "type": "locality",
     "native": "San José Linares",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 123,
+    "population_year": 2020
   },
   {
     "id": 73858,
@@ -4195,8 +4246,8 @@
     "type": "locality",
     "native": "San Mateo Doctor Arroyo",
     "timezone": "America/Monterrey",
-    "population": null,
-    "population_year": null
+    "population": 28,
+    "population_year": 2020
   },
   {
     "id": 169432,

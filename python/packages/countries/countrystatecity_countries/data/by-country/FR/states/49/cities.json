@@ -9,7 +9,7 @@
     "latitude": "47.29338000",
     "longitude": "0.02458000",
     "county_id": 3244,
-    "wikiDataId": "Q34796671",
+    "wikiDataId": "Q1104137",
     "type": "municipality",
     "native": "Allonnes",
     "timezone": "Europe/Paris",
@@ -25,13 +25,13 @@
     "country_code": "FR",
     "latitude": "47.45659000",
     "longitude": "-0.39752000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1104168",
     "type": "section",
     "native": "Andard",
     "timezone": "Europe/Paris",
-    "population": 2302,
-    "population_year": null
+    "population": 3038,
+    "population_year": 2023
   },
   {
     "id": 39389,
@@ -42,13 +42,13 @@
     "country_code": "FR",
     "latitude": "47.17155000",
     "longitude": "-0.95239000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q509912",
     "type": "section",
     "native": "Andrezé",
     "timezone": "Europe/Paris",
-    "population": 1905,
-    "population_year": null
+    "population": 2050,
+    "population_year": 2023
   },
   {
     "id": 39396,
@@ -110,13 +110,13 @@
     "country_code": "FR",
     "latitude": "47.49954000",
     "longitude": "-0.31906000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q511501",
     "type": "section",
     "native": "Bauné",
     "timezone": "Europe/Paris",
-    "population": 1384,
-    "population_year": null
+    "population": 1845,
+    "population_year": 2023
   },
   {
     "id": 39842,
@@ -161,13 +161,13 @@
     "country_code": "FR",
     "latitude": "47.43965000",
     "longitude": "-0.21890000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q813372",
     "type": "section",
     "native": "Beaufort-en-Vallée",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 6456,
+    "population_year": 2023
   },
   {
     "id": 39854,
@@ -195,13 +195,13 @@
     "country_code": "FR",
     "latitude": "47.20464000",
     "longitude": "-0.98703000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q752918",
     "type": "section",
     "native": "Beaupréau",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 7746,
+    "population_year": 2023
   },
   {
     "id": 161683,
@@ -230,7 +230,7 @@
     "latitude": "47.50134000",
     "longitude": "-0.80000000",
     "county_id": 3245,
-    "wikiDataId": "Q34788481",
+    "wikiDataId": "Q1163582",
     "type": "municipality",
     "native": "Bécon-les-Granits",
     "timezone": "Europe/Paris",
@@ -297,13 +297,30 @@
     "country_code": "FR",
     "latitude": "47.39951000",
     "longitude": "-0.37723000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q660234",
     "type": "section",
     "native": "Blaison-Gohier",
     "timezone": "Europe/Paris",
-    "population": 1014,
-    "population_year": null
+    "population": 1143,
+    "population_year": 2023
+  },
+  {
+    "id": 202809,
+    "name": "Blaison-Saint-Sulpice",
+    "state_id": 5017,
+    "state_code": "49",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.39955414",
+    "longitude": "-0.37013930",
+    "county_id": 3242,
+    "wikiDataId": "Q21619032",
+    "type": "municipality",
+    "native": "Blaison-Saint-Sulpice",
+    "timezone": "Europe/Paris",
+    "population": 1337,
+    "population_year": 2023
   },
   {
     "id": 40152,
@@ -331,7 +348,7 @@
     "country_code": "FR",
     "latitude": "47.33750000",
     "longitude": "-1.11143000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q26770",
     "type": "section",
     "native": "Bouzillé",
@@ -365,13 +382,13 @@
     "country_code": "FR",
     "latitude": "47.17357000",
     "longitude": "-0.06059000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q1104114",
     "type": "section",
     "native": "Brézé",
     "timezone": "Europe/Paris",
-    "population": 1382,
-    "population_year": null
+    "population": 1169,
+    "population_year": 2023
   },
   {
     "id": 40318,
@@ -416,13 +433,13 @@
     "country_code": "FR",
     "latitude": "47.35575000",
     "longitude": "-0.44924000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q815712",
     "type": "section",
     "native": "Brissac-Quincé",
     "timezone": "Europe/Paris",
-    "population": 2531,
-    "population_year": null
+    "population": 3084,
+    "population_year": 2023
   },
   {
     "id": 40507,
@@ -451,7 +468,7 @@
     "latitude": "47.53503000",
     "longitude": "-0.56899000",
     "county_id": 3242,
-    "wikiDataId": "Q34789780",
+    "wikiDataId": "Q1104174",
     "type": "municipality",
     "native": "Cantenay-Épinard",
     "timezone": "Europe/Paris",
@@ -467,13 +484,13 @@
     "country_code": "FR",
     "latitude": "47.21435000",
     "longitude": "-0.07179000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q660285",
     "type": "section",
     "native": "Chacé",
     "timezone": "Europe/Paris",
-    "population": 1301,
-    "population_year": null
+    "population": 1433,
+    "population_year": 2023
   },
   {
     "id": 40699,
@@ -519,7 +536,7 @@
     "latitude": "47.41239000",
     "longitude": "-0.86452000",
     "county_id": 3242,
-    "wikiDataId": "Q34791682",
+    "wikiDataId": "Q674700",
     "type": "municipality",
     "native": "Champtocé-sur-Loire",
     "timezone": "Europe/Paris",
@@ -537,7 +554,7 @@
     "longitude": "-1.26131000",
     "county_id": null,
     "wikiDataId": "Q34791674",
-    "type": "city",
+    "type": "locality",
     "native": "Champtoceaux",
     "timezone": "Europe/Paris",
     "population": 1840,
@@ -552,13 +569,13 @@
     "country_code": "FR",
     "latitude": "47.68145000",
     "longitude": "-0.48652000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1104352",
     "type": "section",
     "native": "Châteauneuf-sur-Sarthe",
     "timezone": "Europe/Paris",
-    "population": 2651,
-    "population_year": null
+    "population": 3084,
+    "population_year": 2023
   },
   {
     "id": 40838,
@@ -654,13 +671,13 @@
     "country_code": "FR",
     "latitude": "47.70446000",
     "longitude": "-1.03003000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1103445",
     "type": "section",
     "native": "Combrée",
     "timezone": "Europe/Paris",
-    "population": 2685,
-    "population_year": null
+    "population": 2734,
+    "population_year": 2023
   },
   {
     "id": 41197,
@@ -706,7 +723,7 @@
     "latitude": "47.55956000",
     "longitude": "-0.39062000",
     "county_id": 3242,
-    "wikiDataId": "Q34796761",
+    "wikiDataId": "Q1163348",
     "type": "municipality",
     "native": "Corzé",
     "timezone": "Europe/Paris",
@@ -740,7 +757,7 @@
     "latitude": "47.37885000",
     "longitude": "-0.60816000",
     "county_id": 3242,
-    "wikiDataId": "Q34801384",
+    "wikiDataId": "Q509375",
     "type": "municipality",
     "native": "Denée",
     "timezone": "Europe/Paris",
@@ -757,7 +774,7 @@
     "latitude": "47.22281000",
     "longitude": "-0.11071000",
     "county_id": 3244,
-    "wikiDataId": "Q34801963",
+    "wikiDataId": "Q1164126",
     "type": "municipality",
     "native": "Distré",
     "timezone": "Europe/Paris",
@@ -790,13 +807,13 @@
     "country_code": "FR",
     "latitude": "47.19372000",
     "longitude": "-0.27492000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q1103419",
     "type": "section",
     "native": "Doué-la-Fontaine",
     "timezone": "Europe/Paris",
-    "population": 8089,
-    "population_year": null
+    "population": 7744,
+    "population_year": 2023
   },
   {
     "id": 41567,
@@ -807,13 +824,13 @@
     "country_code": "FR",
     "latitude": "47.33655000",
     "longitude": "-1.20773000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q587651",
     "type": "section",
     "native": "Drain",
     "timezone": "Europe/Paris",
-    "population": 1757,
-    "population_year": null
+    "population": 2189,
+    "population_year": 2023
   },
   {
     "id": 41596,
@@ -926,13 +943,13 @@
     "country_code": "FR",
     "latitude": "47.34010000",
     "longitude": "-0.23149000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q832402",
     "type": "section",
     "native": "Gennes",
     "timezone": "Europe/Paris",
-    "population": 2138,
-    "population_year": null
+    "population": 2344,
+    "population_year": 2023
   },
   {
     "id": 161771,
@@ -960,13 +977,13 @@
     "country_code": "FR",
     "latitude": "47.18179000",
     "longitude": "-1.10917000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q589809",
     "type": "section",
     "native": "Gesté",
     "timezone": "Europe/Paris",
-    "population": 2471,
-    "population_year": null
+    "population": 2736,
+    "population_year": 2023
   },
   {
     "id": 42203,
@@ -996,7 +1013,7 @@
     "longitude": "-0.92336000",
     "county_id": null,
     "wikiDataId": "Q1163264",
-    "type": "city",
+    "type": "locality",
     "native": "Ingrandes",
     "timezone": "Europe/Paris",
     "population": 1503,
@@ -1028,13 +1045,13 @@
     "country_code": "FR",
     "latitude": "47.19691000",
     "longitude": "-0.86738000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1388597",
     "type": "section",
     "native": "Jallais",
     "timezone": "Europe/Paris",
-    "population": 3130,
-    "population_year": null
+    "population": 3596,
+    "population_year": 2023
   },
   {
     "id": 42537,
@@ -1045,13 +1062,13 @@
     "country_code": "FR",
     "latitude": "47.55563000",
     "longitude": "-0.23183000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q819372",
     "type": "section",
     "native": "Jarzé",
     "timezone": "Europe/Paris",
-    "population": 1468,
-    "population_year": null
+    "population": 1887,
+    "population_year": 2023
   },
   {
     "id": 161789,
@@ -1081,7 +1098,7 @@
     "longitude": "-0.39405000",
     "county_id": null,
     "wikiDataId": "Q49355605",
-    "type": "city",
+    "type": "locality",
     "native": "Juigné",
     "timezone": "Europe/Paris",
     "population": 7007,
@@ -1096,13 +1113,13 @@
     "country_code": "FR",
     "latitude": "47.40741000",
     "longitude": "-0.47682000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1163310",
     "type": "section",
     "native": "Juigné-sur-Loire",
     "timezone": "Europe/Paris",
-    "population": 2412,
-    "population_year": null
+    "population": 2799,
+    "population_year": 2023
   },
   {
     "id": 42590,
@@ -1113,13 +1130,13 @@
     "country_code": "FR",
     "latitude": "47.43511000",
     "longitude": "-0.10370000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q75518365",
     "type": "section",
     "native": "Jumelles",
     "timezone": "Europe/Paris",
-    "population": 7328,
-    "population_year": null
+    "population": 1061,
+    "population_year": 2023
   },
   {
     "id": 42644,
@@ -1147,13 +1164,13 @@
     "country_code": "FR",
     "latitude": "47.18203000",
     "longitude": "-1.01857000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q818580",
     "type": "section",
     "native": "La Chapelle-du-Genêt",
     "timezone": "Europe/Paris",
-    "population": 1165,
-    "population_year": null
+    "population": 1219,
+    "population_year": 2023
   },
   {
     "id": 42685,
@@ -1181,13 +1198,13 @@
     "country_code": "FR",
     "latitude": "47.41934000",
     "longitude": "-0.43128000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1103390",
     "type": "section",
     "native": "La Daguenière",
     "timezone": "Europe/Paris",
-    "population": 1310,
-    "population_year": null
+    "population": 1295,
+    "population_year": 2023
   },
   {
     "id": 42787,
@@ -1215,13 +1232,13 @@
     "country_code": "FR",
     "latitude": "47.27976000",
     "longitude": "-0.72952000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1163250",
     "type": "section",
     "native": "La Jumellière",
     "timezone": "Europe/Paris",
-    "population": 1122,
-    "population_year": null
+    "population": 1460,
+    "population_year": 2023
   },
   {
     "id": 42801,
@@ -1232,13 +1249,13 @@
     "country_code": "FR",
     "latitude": "47.51700000",
     "longitude": "-0.66861000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1464522",
     "type": "section",
     "native": "La Meignanne",
     "timezone": "Europe/Paris",
-    "population": 2147,
-    "population_year": null
+    "population": 2346,
+    "population_year": 2023
   },
   {
     "id": 42805,
@@ -1249,13 +1266,13 @@
     "country_code": "FR",
     "latitude": "47.55991000",
     "longitude": "-0.67236000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1384163",
     "type": "section",
     "native": "La Membrolle-sur-Longuenée",
     "timezone": "Europe/Paris",
-    "population": 1548,
-    "population_year": null
+    "population": 2271,
+    "population_year": 2023
   },
   {
     "id": 42822,
@@ -1301,7 +1318,7 @@
     "latitude": "47.37485000",
     "longitude": "-0.68539000",
     "county_id": 3242,
-    "wikiDataId": "Q35709332",
+    "wikiDataId": "Q1384646",
     "type": "municipality",
     "native": "La Possonnière",
     "timezone": "Europe/Paris",
@@ -1317,13 +1334,13 @@
     "country_code": "FR",
     "latitude": "47.55357000",
     "longitude": "-0.80928000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1384881",
     "type": "section",
     "native": "La Pouëze",
     "timezone": "Europe/Paris",
-    "population": 1499,
-    "population_year": null
+    "population": 1922,
+    "population_year": 2023
   },
   {
     "id": 42864,
@@ -1335,7 +1352,7 @@
     "latitude": "47.06119000",
     "longitude": "-1.02000000",
     "county_id": 3243,
-    "wikiDataId": "Q35709481",
+    "wikiDataId": "Q835513",
     "type": "municipality",
     "native": "La Romagne",
     "timezone": "Europe/Paris",
@@ -1351,13 +1368,13 @@
     "country_code": "FR",
     "latitude": "47.25013000",
     "longitude": "-0.97512000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1386923",
     "type": "section",
     "native": "La Salle-et-Chapelle-Aubry",
     "timezone": "Europe/Paris",
-    "population": 1091,
-    "population_year": null
+    "population": 1278,
+    "population_year": 2023
   },
   {
     "id": 42882,
@@ -1386,7 +1403,7 @@
     "latitude": "47.00476000",
     "longitude": "-0.85119000",
     "county_id": 3243,
-    "wikiDataId": "Q35709672",
+    "wikiDataId": "Q1383260",
     "type": "municipality",
     "native": "La Tessoualle",
     "timezone": "Europe/Paris",
@@ -1421,7 +1438,7 @@
     "longitude": "-1.31976000",
     "county_id": null,
     "wikiDataId": "Q35709791",
-    "type": "city",
+    "type": "locality",
     "native": "La Varenne",
     "timezone": "Europe/Paris",
     "population": 1451,
@@ -1438,7 +1455,7 @@
     "longitude": "-1.23989000",
     "county_id": null,
     "wikiDataId": "Q35711206",
-    "type": "city",
+    "type": "locality",
     "native": "Landemont",
     "timezone": "Europe/Paris",
     "population": 1568,
@@ -1521,13 +1538,13 @@
     "country_code": "FR",
     "latitude": "47.52211000",
     "longitude": "-0.88663000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1163353",
     "type": "section",
     "native": "Le Louroux-Béconnais",
     "timezone": "Europe/Paris",
-    "population": 2225,
-    "population_year": null
+    "population": 3319,
+    "population_year": 2023
   },
   {
     "id": 43223,
@@ -1555,13 +1572,13 @@
     "country_code": "FR",
     "latitude": "47.36551000",
     "longitude": "-0.93485000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1384665",
     "type": "section",
     "native": "Le Mesnil-en-Vallée",
     "timezone": "Europe/Paris",
-    "population": 1364,
-    "population_year": null
+    "population": 1505,
+    "population_year": 2023
   },
   {
     "id": 43260,
@@ -1590,7 +1607,7 @@
     "latitude": "47.49884000",
     "longitude": "-0.43021000",
     "county_id": 3242,
-    "wikiDataId": "Q35714163",
+    "wikiDataId": "Q1384761",
     "type": "municipality",
     "native": "Le Plessis-Grammoire",
     "timezone": "Europe/Paris",
@@ -1606,13 +1623,13 @@
     "country_code": "FR",
     "latitude": "47.54304000",
     "longitude": "-0.67436000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1418743",
     "type": "section",
     "native": "Le Plessis-Macé",
     "timezone": "Europe/Paris",
-    "population": 1001,
-    "population_year": null
+    "population": 1197,
+    "population_year": 2023
   },
   {
     "id": 43285,
@@ -1624,7 +1641,7 @@
     "latitude": "47.12551000",
     "longitude": "-0.23572000",
     "county_id": 3244,
-    "wikiDataId": "Q35714232",
+    "wikiDataId": "Q829808",
     "type": "municipality",
     "native": "Le Puy-Notre-Dame",
     "timezone": "Europe/Paris",
@@ -1725,13 +1742,13 @@
     "country_code": "FR",
     "latitude": "47.35000000",
     "longitude": "-0.21667000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q1384149",
     "type": "section",
     "native": "Les Rosiers-sur-Loire",
     "timezone": "Europe/Paris",
-    "population": 2365,
-    "population_year": null
+    "population": 2322,
+    "population_year": 2023
   },
   {
     "id": 43507,
@@ -1744,7 +1761,7 @@
     "longitude": "-1.16536000",
     "county_id": null,
     "wikiDataId": "Q35717995",
-    "type": "city",
+    "type": "locality",
     "native": "Liré",
     "timezone": "Europe/Paris",
     "population": 2365,
@@ -1862,7 +1879,7 @@
     "latitude": "47.00929000",
     "longitude": "-0.74239000",
     "county_id": 3243,
-    "wikiDataId": "Q35726296",
+    "wikiDataId": "Q729457",
     "type": "municipality",
     "native": "Maulévrier",
     "timezone": "Europe/Paris",
@@ -1963,13 +1980,13 @@
     "country_code": "FR",
     "latitude": "47.10000000",
     "longitude": "-1.11667000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1386887",
     "type": "section",
     "native": "Montfaucon-Montigné",
     "timezone": "Europe/Paris",
-    "population": 1756,
-    "population_year": null
+    "population": 2394,
+    "population_year": 2023
   },
   {
     "id": 44266,
@@ -1980,13 +1997,13 @@
     "country_code": "FR",
     "latitude": "47.38842000",
     "longitude": "-0.85873000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1385384",
     "type": "section",
     "native": "Montjean-sur-Loire",
     "timezone": "Europe/Paris",
-    "population": 2796,
-    "population_year": null
+    "population": 3360,
+    "population_year": 2023
   },
   {
     "id": 44309,
@@ -2031,13 +2048,13 @@
     "country_code": "FR",
     "latitude": "47.25965000",
     "longitude": "-1.04679000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q832408",
     "type": "section",
     "native": "Montrevault",
     "timezone": "Europe/Paris",
-    "population": 1267,
-    "population_year": null
+    "population": 1165,
+    "population_year": 2023
   },
   {
     "id": 161902,
@@ -2063,9 +2080,9 @@
     "state_code": "49",
     "country_id": 75,
     "country_code": "FR",
-    "latitude": "47.74364000",
-    "longitude": "-0.41604000",
-    "county_id": null,
+    "latitude": "47.74555556",
+    "longitude": "-0.41666667",
+    "county_id": 3242,
     "wikiDataId": "Q1384675",
     "type": "section",
     "native": "Morannes",
@@ -2100,7 +2117,7 @@
     "latitude": "47.35856000",
     "longitude": "-0.55295000",
     "county_id": 3242,
-    "wikiDataId": "Q35735096",
+    "wikiDataId": "Q1384767",
     "type": "municipality",
     "native": "Mozé-sur-Louet",
     "timezone": "Europe/Paris",
@@ -2133,13 +2150,13 @@
     "country_code": "FR",
     "latitude": "47.51048000",
     "longitude": "0.11771000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q845638",
     "type": "section",
     "native": "Noyant",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 1740,
+    "population_year": 2023
   },
   {
     "id": 44673,
@@ -2150,13 +2167,13 @@
     "country_code": "FR",
     "latitude": "47.70348000",
     "longitude": "-0.95730000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1385371",
     "type": "section",
     "native": "Noyant-la-Gravoyère",
     "timezone": "Europe/Paris",
-    "population": 1771,
-    "population_year": null
+    "population": 1939,
+    "population_year": 2023
   },
   {
     "id": 161921,
@@ -2201,13 +2218,13 @@
     "country_code": "FR",
     "latitude": "47.11811000",
     "longitude": "-0.36573000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q650510",
     "type": "section",
     "native": "Nueil-sur-Layon",
     "timezone": "Europe/Paris",
-    "population": 1395,
-    "population_year": null
+    "population": 1312,
+    "population_year": 2023
   },
   {
     "id": 44689,
@@ -2218,13 +2235,13 @@
     "country_code": "FR",
     "latitude": "47.71667000",
     "longitude": "-0.91667000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1418750",
     "type": "section",
     "native": "Nyoiseau",
     "timezone": "Europe/Paris",
-    "population": 1588,
-    "population_year": null
+    "population": 1186,
+    "population_year": 2023
   },
   {
     "id": 161923,
@@ -2244,6 +2261,23 @@
     "population_year": 2023
   },
   {
+    "id": 202810,
+    "name": "Orée d'Anjou",
+    "state_id": 5017,
+    "state_code": "49",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.33446452",
+    "longitude": "-1.20683342",
+    "county_id": 3243,
+    "wikiDataId": "Q21099800",
+    "type": "municipality",
+    "native": "Orée d'Anjou",
+    "timezone": "Europe/Paris",
+    "population": 17162,
+    "population_year": 2023
+  },
+  {
     "id": 44861,
     "name": "Parçay-les-Pins",
     "state_id": 5017,
@@ -2252,13 +2286,13 @@
     "country_code": "FR",
     "latitude": "47.43668000",
     "longitude": "0.16312000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q1384808",
     "type": "section",
     "native": "Parçay-les-Pins",
     "timezone": "Europe/Paris",
-    "population": 1069,
-    "population_year": null
+    "population": 788,
+    "population_year": 2023
   },
   {
     "id": 44887,
@@ -2269,13 +2303,13 @@
     "country_code": "FR",
     "latitude": "47.52172000",
     "longitude": "-0.43954000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q377594",
     "type": "section",
     "native": "Pellouailles-les-Vignes",
     "timezone": "Europe/Paris",
-    "population": 2333,
-    "population_year": null
+    "population": 2642,
+    "population_year": 2023
   },
   {
     "id": 45249,
@@ -2286,13 +2320,13 @@
     "country_code": "FR",
     "latitude": "47.74167000",
     "longitude": "-1.17366000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q639582",
     "type": "section",
     "native": "Pouancé",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 3136,
+    "population_year": 2023
   },
   {
     "id": 161964,
@@ -2337,13 +2371,13 @@
     "country_code": "FR",
     "latitude": "47.09011000",
     "longitude": "-1.06417000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q547598",
     "type": "section",
     "native": "Roussay",
     "timezone": "Europe/Paris",
-    "population": 1060,
-    "population_year": null
+    "population": 1220,
+    "population_year": 2023
   },
   {
     "id": 45760,
@@ -2354,13 +2388,13 @@
     "country_code": "FR",
     "latitude": "47.09952000",
     "longitude": "-0.99441000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q836545",
     "type": "section",
     "native": "Saint-André-de-la-Marche",
     "timezone": "Europe/Paris",
-    "population": 2701,
-    "population_year": null
+    "population": 2891,
+    "population_year": 2023
   },
   {
     "id": 161977,
@@ -2439,13 +2473,13 @@
     "country_code": "FR",
     "latitude": "47.09968000",
     "longitude": "-1.18651000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q932918",
     "type": "section",
     "native": "Saint-Crespin-sur-Moine",
     "timezone": "Europe/Paris",
-    "population": 1474,
-    "population_year": null
+    "population": 1626,
+    "population_year": 2023
   },
   {
     "id": 45883,
@@ -2456,13 +2490,13 @@
     "country_code": "FR",
     "latitude": "47.19520000",
     "longitude": "-0.06085000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q1383991",
     "type": "section",
     "native": "Saint-Cyr-en-Bourg",
     "timezone": "Europe/Paris",
-    "population": 1140,
-    "population_year": null
+    "population": 833,
+    "population_year": 2023
   },
   {
     "id": 45934,
@@ -2473,13 +2507,13 @@
     "country_code": "FR",
     "latitude": "47.36069000",
     "longitude": "-1.01515000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q120161",
     "type": "section",
     "native": "Saint-Florent-le-Vieil",
     "timezone": "Europe/Paris",
-    "population": 2793,
-    "population_year": null
+    "population": 2929,
+    "population_year": 2023
   },
   {
     "id": 45991,
@@ -2507,13 +2541,13 @@
     "country_code": "FR",
     "latitude": "47.11746000",
     "longitude": "-1.12223000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q919429",
     "type": "section",
     "native": "Saint-Germain-sur-Moine",
     "timezone": "Europe/Paris",
-    "population": 2611,
-    "population_year": null
+    "population": 3001,
+    "population_year": 2023
   },
   {
     "id": 46108,
@@ -2524,13 +2558,13 @@
     "country_code": "FR",
     "latitude": "47.39857000",
     "longitude": "-0.44929000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1384026",
     "type": "section",
     "native": "Saint-Jean-des-Mauvrets",
     "timezone": "Europe/Paris",
-    "population": 1529,
-    "population_year": null
+    "population": 1864,
+    "population_year": 2023
   },
   {
     "id": 46168,
@@ -2541,13 +2575,13 @@
     "country_code": "FR",
     "latitude": "47.30250000",
     "longitude": "-0.63321000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1385428",
     "type": "section",
     "native": "Saint-Lambert-du-Lattay",
     "timezone": "Europe/Paris",
-    "population": 1550,
-    "population_year": null
+    "population": 2262,
+    "population_year": 2023
   },
   {
     "id": 46169,
@@ -2575,13 +2609,13 @@
     "country_code": "FR",
     "latitude": "47.31738000",
     "longitude": "-0.80333000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1382934",
     "type": "section",
     "native": "Saint-Laurent-de-la-Plaine",
     "timezone": "Europe/Paris",
-    "population": 1633,
-    "population_year": null
+    "population": 1571,
+    "population_year": 2023
   },
   {
     "id": 46182,
@@ -2592,7 +2626,7 @@
     "country_code": "FR",
     "latitude": "47.28524000",
     "longitude": "-1.18881000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1382533",
     "type": "section",
     "native": "Saint-Laurent-des-Autels",
@@ -2626,13 +2660,13 @@
     "country_code": "FR",
     "latitude": "47.46238000",
     "longitude": "-0.70953000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1382994",
     "type": "section",
     "native": "Saint-Léger-des-Bois",
     "timezone": "Europe/Paris",
-    "population": 1474,
-    "population_year": null
+    "population": 2029,
+    "population_year": 2023
   },
   {
     "id": 46217,
@@ -2660,13 +2694,13 @@
     "country_code": "FR",
     "latitude": "47.12357000",
     "longitude": "-0.99120000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q752503",
     "type": "section",
     "native": "Saint-Macaire-en-Mauges",
     "timezone": "Europe/Paris",
-    "population": 6033,
-    "population_year": null
+    "population": 7406,
+    "population_year": 2023
   },
   {
     "id": 46281,
@@ -2677,13 +2711,13 @@
     "country_code": "FR",
     "latitude": "47.31747000",
     "longitude": "-0.14849000",
-    "county_id": null,
+    "county_id": 3244,
     "wikiDataId": "Q942889",
     "type": "section",
     "native": "Saint-Martin-de-la-Place",
     "timezone": "Europe/Paris",
-    "population": 1135,
-    "population_year": null
+    "population": 1119,
+    "population_year": 2023
   },
   {
     "id": 46286,
@@ -2711,13 +2745,13 @@
     "country_code": "FR",
     "latitude": "47.41667000",
     "longitude": "-0.31667000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1384834",
     "type": "section",
     "native": "Saint-Mathurin-sur-Loire",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 2563,
+    "population_year": 2023
   },
   {
     "id": 46327,
@@ -2762,13 +2796,13 @@
     "country_code": "FR",
     "latitude": "47.26976000",
     "longitude": "-1.02738000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1386657",
     "type": "section",
     "native": "Saint-Pierre-Montlimart",
     "timezone": "Europe/Paris",
-    "population": 3238,
-    "population_year": null
+    "population": 3454,
+    "population_year": 2023
   },
   {
     "id": 46488,
@@ -2779,13 +2813,13 @@
     "country_code": "FR",
     "latitude": "47.29130000",
     "longitude": "-0.91191000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1386742",
     "type": "section",
     "native": "Saint-Quentin-en-Mauges",
     "timezone": "Europe/Paris",
-    "population": 1047,
-    "population_year": null
+    "population": 1067,
+    "population_year": 2023
   },
   {
     "id": 46512,
@@ -2796,13 +2830,13 @@
     "country_code": "FR",
     "latitude": "47.27202000",
     "longitude": "-1.07499000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q829941",
     "type": "section",
     "native": "Saint-Rémy-en-Mauges",
     "timezone": "Europe/Paris",
-    "population": 1298,
-    "population_year": null
+    "population": 1413,
+    "population_year": 2023
   },
   {
     "id": 46524,
@@ -2813,13 +2847,13 @@
     "country_code": "FR",
     "latitude": "47.39438000",
     "longitude": "-0.43565000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1386635",
     "type": "section",
     "native": "Saint-Saturnin-sur-Loire",
     "timezone": "Europe/Paris",
-    "population": 1273,
-    "population_year": null
+    "population": 1335,
+    "population_year": 2023
   },
   {
     "id": 46690,
@@ -2881,7 +2915,7 @@
     "country_code": "FR",
     "latitude": "47.68646000",
     "longitude": "-0.87237000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q549330",
     "type": "section",
     "native": "Segré",
@@ -2949,13 +2983,13 @@
     "country_code": "FR",
     "latitude": "47.56848000",
     "longitude": "-0.41819000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q765008",
     "type": "section",
     "native": "Soucelles",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 2611,
+    "population_year": 2023
   },
   {
     "id": 47069,
@@ -3017,13 +3051,13 @@
     "country_code": "FR",
     "latitude": "47.26734000",
     "longitude": "-0.50186000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q577088",
     "type": "section",
     "native": "Thouarcé",
     "timezone": "Europe/Paris",
-    "population": 1780,
-    "population_year": null
+    "population": 2010,
+    "population_year": 2023
   },
   {
     "id": 47276,
@@ -3051,13 +3085,13 @@
     "country_code": "FR",
     "latitude": "47.14397000",
     "longitude": "-1.16334000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q836535",
     "type": "section",
     "native": "Tillières",
     "timezone": "Europe/Paris",
-    "population": 1343,
-    "population_year": null
+    "population": 1929,
+    "population_year": 2023
   },
   {
     "id": 47302,
@@ -3068,13 +3102,13 @@
     "country_code": "FR",
     "latitude": "47.03682000",
     "longitude": "-1.11635000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q569131",
     "type": "section",
     "native": "Torfou",
     "timezone": "Europe/Paris",
-    "population": 2023,
-    "population_year": null
+    "population": 2128,
+    "population_year": 2023
   },
   {
     "id": 47342,
@@ -3204,13 +3238,13 @@
     "country_code": "FR",
     "latitude": "47.33234000",
     "longitude": "-0.47678000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1383901",
     "type": "section",
     "native": "Vauchrétien",
     "timezone": "Europe/Paris",
-    "population": 1534,
-    "population_year": null
+    "population": 1582,
+    "population_year": 2023
   },
   {
     "id": 47531,
@@ -3238,13 +3272,13 @@
     "country_code": "FR",
     "latitude": "47.60119000",
     "longitude": "-0.83357000",
-    "county_id": null,
+    "county_id": 3245,
     "wikiDataId": "Q1383493",
     "type": "section",
     "native": "Vern-d’Anjou",
     "timezone": "Europe/Paris",
-    "population": 2071,
-    "population_year": null
+    "population": 2363,
+    "population_year": 2023
   },
   {
     "id": 47609,
@@ -3323,13 +3357,13 @@
     "country_code": "FR",
     "latitude": "47.14631000",
     "longitude": "-0.53238000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q749015",
     "type": "section",
     "native": "Vihiers",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 2311,
+    "population_year": 2023
   },
   {
     "id": 47722,
@@ -3357,13 +3391,13 @@
     "country_code": "FR",
     "latitude": "47.14738000",
     "longitude": "-1.06286000",
-    "county_id": null,
+    "county_id": 3243,
     "wikiDataId": "Q1383182",
     "type": "section",
     "native": "Villedieu-la-Blouère",
     "timezone": "Europe/Paris",
-    "population": 2236,
-    "population_year": null
+    "population": 2511,
+    "population_year": 2023
   },
   {
     "id": 47823,
@@ -3374,13 +3408,13 @@
     "country_code": "FR",
     "latitude": "47.56095000",
     "longitude": "-0.42383000",
-    "county_id": null,
+    "county_id": 3242,
     "wikiDataId": "Q1383504",
     "type": "section",
     "native": "Villevêque",
     "timezone": "Europe/Paris",
-    "population": 2751,
-    "population_year": null
+    "population": 3033,
+    "population_year": 2023
   },
   {
     "id": 47887,

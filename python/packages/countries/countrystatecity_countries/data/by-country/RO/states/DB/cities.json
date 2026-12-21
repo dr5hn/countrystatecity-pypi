@@ -68,6 +68,23 @@
     "population_year": 2021
   },
   {
+    "id": 202210,
+    "name": "Bădulești",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.76098000",
+    "longitude": "25.27070200",
+    "county_id": null,
+    "wikiDataId": "Q12081480",
+    "type": "village",
+    "native": "Bădulești",
+    "timezone": "Europe/Bucharest",
+    "population": 536,
+    "population_year": 2021
+  },
+  {
     "id": 90440,
     "name": "Bâldana",
     "state_id": 4745,
@@ -102,6 +119,23 @@
     "population_year": 2021
   },
   {
+    "id": 202208,
+    "name": "Băleni-Români",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.81928000",
+    "longitude": "25.65368700",
+    "county_id": null,
+    "wikiDataId": "Q12081743",
+    "type": "village",
+    "native": "Băleni-Români",
+    "timezone": "Europe/Bucharest",
+    "population": 3522,
+    "population_year": 2021
+  },
+  {
     "id": 90516,
     "name": "Bălteni",
     "state_id": 4745,
@@ -116,6 +150,23 @@
     "native": "Bălteni",
     "timezone": "Europe/Bucharest",
     "population": 1613,
+    "population_year": 2021
+  },
+  {
+    "id": 202211,
+    "name": "Bănești",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.73519300",
+    "longitude": "25.57447000",
+    "county_id": null,
+    "wikiDataId": "Q12081894",
+    "type": "village",
+    "native": "Bănești",
+    "timezone": "Europe/Bucharest",
+    "population": 237,
     "population_year": 2021
   },
   {
@@ -708,7 +759,7 @@
     "county_id": null,
     "wikiDataId": "Q2717200",
     "type": "municipality",
-    "native": "Comună cobia a lui",
+    "native": "Cobia",
     "timezone": "Europe/Bucharest",
     "population": 3083,
     "population_year": 2021
@@ -1479,6 +1530,23 @@
     "population_year": 2021
   },
   {
+    "id": 202209,
+    "name": "Gherghițești",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.78871900",
+    "longitude": "25.33987400",
+    "county_id": null,
+    "wikiDataId": "Q12095792",
+    "type": "village",
+    "native": "Gherghițești",
+    "timezone": "Europe/Bucharest",
+    "population": 385,
+    "population_year": 2021
+  },
+  {
     "id": 94330,
     "name": "Ghinești",
     "state_id": 4745,
@@ -1867,6 +1935,23 @@
     "native": "Ibrianu",
     "timezone": "Europe/Bucharest",
     "population": 711,
+    "population_year": 2021
+  },
+  {
+    "id": 175033,
+    "name": "Iedera",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "45.03333333",
+    "longitude": "25.61666667",
+    "county_id": null,
+    "wikiDataId": "Q2473449",
+    "type": "municipality",
+    "native": "Iedera",
+    "timezone": "Europe/Bucharest",
+    "population": 3625,
     "population_year": 2021
   },
   {
@@ -2581,6 +2666,23 @@
     "native": "Odobești",
     "timezone": "Europe/Bucharest",
     "population": 4946,
+    "population_year": 2021
+  },
+  {
+    "id": 175205,
+    "name": "Perșinari",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.80194444",
+    "longitude": "25.49888889",
+    "county_id": null,
+    "wikiDataId": "Q2538229",
+    "type": "municipality",
+    "native": "Perșinari",
+    "timezone": "Europe/Bucharest",
+    "population": 2519,
     "population_year": 2021
   },
   {
@@ -3587,23 +3689,6 @@
     "population_year": 2021
   },
   {
-    "id": 106110,
-    "name": "Titu",
-    "state_id": 4745,
-    "state_code": "DB",
-    "country_id": 181,
-    "country_code": "RO",
-    "latitude": "44.65000000",
-    "longitude": "25.53333000",
-    "county_id": null,
-    "wikiDataId": "Q16898246",
-    "type": "locality",
-    "native": "Titu",
-    "timezone": "Europe/Bucharest",
-    "population": 6950,
-    "population_year": 2021
-  },
-  {
     "id": 95604,
     "name": "Titu",
     "state_id": 4745,
@@ -3619,6 +3704,23 @@
     "timezone": "Europe/Bucharest",
     "population": null,
     "population_year": null
+  },
+  {
+    "id": 106110,
+    "name": "Titu",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.65000000",
+    "longitude": "25.53333000",
+    "county_id": null,
+    "wikiDataId": "Q16898246",
+    "type": "locality",
+    "native": "Titu",
+    "timezone": "Europe/Bucharest",
+    "population": 6950,
+    "population_year": 2021
   },
   {
     "id": 96643,
@@ -4060,6 +4162,23 @@
     "native": "Vizurești",
     "timezone": "Europe/Bucharest",
     "population": 1122,
+    "population_year": 2021
+  },
+  {
+    "id": 175194,
+    "name": "Vlădeni",
+    "state_id": 4745,
+    "state_code": "DB",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "44.85485400",
+    "longitude": "25.77628300",
+    "county_id": null,
+    "wikiDataId": "Q1159701",
+    "type": "municipality",
+    "native": "Vlădeni",
+    "timezone": "Europe/Bucharest",
+    "population": 2699,
     "population_year": 2021
   },
   {

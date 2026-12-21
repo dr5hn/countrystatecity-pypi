@@ -187,6 +187,23 @@
     "population_year": 2023
   },
   {
+    "id": 202821,
+    "name": "Brousse",
+    "state_id": 5031,
+    "state_code": "63",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.60182875",
+    "longitude": "3.45834200",
+    "county_id": 3299,
+    "wikiDataId": "Q685207",
+    "type": "municipality",
+    "native": "Brousse",
+    "timezone": "Europe/Paris",
+    "population": 372,
+    "population_year": 2023
+  },
+  {
     "id": 41389,
     "name": "Cébazat",
     "state_id": 5031,
@@ -518,13 +535,13 @@
     "country_code": "FR",
     "latitude": "45.77047000",
     "longitude": "3.23875000",
-    "county_id": null,
+    "county_id": 3300,
     "wikiDataId": "Q646289",
     "type": "section",
     "native": "Dallet",
     "timezone": "Europe/Paris",
-    "population": 1229,
-    "population_year": null
+    "population": 1164,
+    "population_year": 2023
   },
   {
     "id": 41597,
@@ -783,7 +800,7 @@
   },
   {
     "id": 43361,
-    "name": "Les Ancizes",
+    "name": "Les Ancizes-Comps",
     "state_id": 5031,
     "state_code": "63",
     "country_id": 75,
@@ -792,8 +809,8 @@
     "longitude": "2.81265000",
     "county_id": null,
     "wikiDataId": "Q1047803",
-    "type": "city",
-    "native": "Les Ancizes",
+    "type": "municipality",
+    "native": "Les Ancizes-Comps",
     "timezone": "Europe/Paris",
     "population": 1819,
     "population_year": null
@@ -977,13 +994,13 @@
     "country_code": "FR",
     "latitude": "45.75508000",
     "longitude": "3.24225000",
-    "county_id": null,
+    "county_id": 3300,
     "wikiDataId": "Q608101",
     "type": "section",
     "native": "Mezel",
     "timezone": "Europe/Paris",
-    "population": 1560,
-    "population_year": null
+    "population": 1947,
+    "population_year": 2023
   },
   {
     "id": 44095,
@@ -1030,7 +1047,7 @@
     "longitude": "3.44896000",
     "county_id": null,
     "wikiDataId": "Q35732482",
-    "type": "city",
+    "type": "locality",
     "native": "Montaigut",
     "timezone": "Europe/Paris",
     "population": 1203,
@@ -1256,23 +1273,6 @@
     "timezone": "Europe/Paris",
     "population": 12412,
     "population_year": 2023
-  },
-  {
-    "id": 45275,
-    "name": "Pragoulin",
-    "state_id": 5031,
-    "state_code": "63",
-    "country_id": 75,
-    "country_code": "FR",
-    "latitude": "46.05425000",
-    "longitude": "3.39346000",
-    "county_id": null,
-    "wikiDataId": "Q744225",
-    "type": "city",
-    "native": "Pragoulin",
-    "timezone": "Europe/Paris",
-    "population": 1131,
-    "population_year": null
   },
   {
     "id": 45335,
@@ -1562,6 +1562,23 @@
     "timezone": "Europe/Paris",
     "population": 1127,
     "population_year": 2023
+  },
+  {
+    "id": 45275,
+    "name": "Saint-Sylvestre-Pragoulin",
+    "state_id": 5031,
+    "state_code": "63",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.05425000",
+    "longitude": "3.39346000",
+    "county_id": null,
+    "wikiDataId": "Q744225",
+    "type": "municipality",
+    "native": "Saint-Sylvestre-Pragoulin",
+    "timezone": "Europe/Paris",
+    "population": 1131,
+    "population_year": null
   },
   {
     "id": 46867,

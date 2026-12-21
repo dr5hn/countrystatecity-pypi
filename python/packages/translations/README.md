@@ -114,7 +114,7 @@ ODbL-1.0 — see [LICENSE](LICENSE).
 | Package | Description |
 |---|---|
 | [countrystatecity-api](https://pypi.org/project/countrystatecity-api/) | **Official API client** — live data, sync + async, typed |
-| [countrystatecity-countries](https://pypi.org/project/countrystatecity-countries/) | 250 countries, 5,327 states, 156,169 cities |
+| [countrystatecity-countries](https://pypi.org/project/countrystatecity-countries/) | Offline country, state, city and county data |
 | [countrystatecity-timezones](https://pypi.org/project/countrystatecity-timezones/) | 432 country/timezone associations with country associations and time conversion |
 | [countrystatecity-currencies](https://pypi.org/project/countrystatecity-currencies/) | 249 country/currency associations |
 | [countrystatecity-phonecodes](https://pypi.org/project/countrystatecity-phonecodes/) | International phone/dialing codes for 250 countries |

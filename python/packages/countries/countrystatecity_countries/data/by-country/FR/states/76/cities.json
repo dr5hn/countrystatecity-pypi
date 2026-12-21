@@ -76,13 +76,13 @@
     "country_code": "FR",
     "latitude": "49.71881000",
     "longitude": "1.09911000",
-    "county_id": null,
+    "county_id": 3342,
     "wikiDataId": "Q586273",
     "type": "section",
     "native": "Auffay",
     "timezone": "Europe/Paris",
-    "population": 1826,
-    "population_year": null
+    "population": 1846,
+    "population_year": 2023
   },
   {
     "id": 39615,
@@ -178,13 +178,13 @@
     "country_code": "FR",
     "latitude": "49.95328000",
     "longitude": "1.18755000",
-    "county_id": null,
+    "county_id": 3342,
     "wikiDataId": "Q476813",
     "type": "section",
     "native": "Berneval-le-Grand",
     "timezone": "Europe/Paris",
-    "population": 1089,
-    "population_year": null
+    "population": 1462,
+    "population_year": 2023
   },
   {
     "id": 39996,
@@ -433,13 +433,13 @@
     "country_code": "FR",
     "latitude": "49.52577000",
     "longitude": "0.72561000",
-    "county_id": null,
+    "county_id": 3344,
     "wikiDataId": "Q640089",
     "type": "section",
     "native": "Caudebec-en-Caux",
     "timezone": "Europe/Paris",
-    "population": 2408,
-    "population_year": null
+    "population": 2217,
+    "population_year": 2023
   },
   {
     "id": 40603,
@@ -773,13 +773,13 @@
     "country_code": "FR",
     "latitude": "49.65257000",
     "longitude": "0.59197000",
-    "county_id": null,
+    "county_id": 3343,
     "wikiDataId": "Q1174188",
     "type": "section",
     "native": "Fauville-en-Caux",
     "timezone": "Europe/Paris",
-    "population": 2072,
-    "population_year": null
+    "population": 2395,
+    "population_year": 2023
   },
   {
     "id": 41999,
@@ -875,13 +875,13 @@
     "country_code": "FR",
     "latitude": "49.61391000",
     "longitude": "1.54449000",
-    "county_id": null,
+    "county_id": 3342,
     "wikiDataId": "Q382746",
     "type": "section",
     "native": "Forges-les-Eaux",
     "timezone": "Europe/Paris",
-    "population": 3653,
-    "population_year": null
+    "population": 3160,
+    "population_year": 2023
   },
   {
     "id": 41921,
@@ -1266,13 +1266,13 @@
     "country_code": "FR",
     "latitude": "49.48308000",
     "longitude": "0.77030000",
-    "county_id": null,
+    "county_id": 3344,
     "wikiDataId": "Q1378535",
     "type": "section",
     "native": "La Mailleraye-sur-Seine",
     "timezone": "Europe/Paris",
-    "population": 1916,
-    "population_year": null
+    "population": 1937,
+    "population_year": 2023
   },
   {
     "id": 161823,
@@ -1810,13 +1810,13 @@
     "country_code": "FR",
     "latitude": "49.48940000",
     "longitude": "0.57188000",
-    "county_id": null,
+    "county_id": 3343,
     "wikiDataId": "Q1172767",
     "type": "section",
     "native": "Notre-Dame-de-Gravenchon",
     "timezone": "Europe/Paris",
-    "population": 8839,
-    "population_year": null
+    "population": 9078,
+    "population_year": 2023
   },
   {
     "id": 44713,
@@ -1880,7 +1880,7 @@
     "longitude": "1.20512000",
     "county_id": null,
     "wikiDataId": "Q49359172",
-    "type": "city",
+    "type": "locality",
     "native": "Orival",
     "timezone": "Europe/Paris",
     "population": 1088,
@@ -2278,6 +2278,23 @@
     "population_year": 2023
   },
   {
+    "id": 202836,
+    "name": "Saint-Hellier",
+    "state_id": 5044,
+    "state_code": "76",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "49.73115025",
+    "longitude": "1.19028256",
+    "county_id": 3342,
+    "wikiDataId": "Q1164338",
+    "type": "municipality",
+    "native": "Saint-Hellier",
+    "timezone": "Europe/Paris",
+    "population": 521,
+    "population_year": 2023
+  },
+  {
     "id": 46076,
     "name": "Saint-Jacques-sur-Darnétal",
     "state_id": 5044,
@@ -2422,13 +2439,13 @@
     "country_code": "FR",
     "latitude": "49.95648000",
     "longitude": "1.22233000",
-    "county_id": null,
+    "county_id": 3342,
     "wikiDataId": "Q1165377",
     "type": "section",
     "native": "Saint-Martin-en-Campagne",
     "timezone": "Europe/Paris",
-    "population": 1029,
-    "population_year": null
+    "population": 1171,
+    "population_year": 2023
   },
   {
     "id": 46265,
@@ -2609,13 +2626,13 @@
     "country_code": "FR",
     "latitude": "49.52658000",
     "longitude": "0.76497000",
-    "county_id": null,
+    "county_id": 3344,
     "wikiDataId": "Q1111029",
     "type": "section",
     "native": "Saint-Wandrille-Rançon",
     "timezone": "Europe/Paris",
-    "population": 1194,
-    "population_year": null
+    "population": 1131,
+    "population_year": 2023
   },
   {
     "id": 46660,

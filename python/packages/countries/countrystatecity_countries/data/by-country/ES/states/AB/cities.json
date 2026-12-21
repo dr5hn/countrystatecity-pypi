@@ -179,12 +179,12 @@
     "latitude": "38.55373390",
     "longitude": "-2.07172870",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1606086",
+    "type": "municipality",
     "native": "Ayna",
     "timezone": "Europe/Madrid",
-    "population": 608,
-    "population_year": null
+    "population": 577,
+    "population_year": 2025
   },
   {
     "id": 152213,
@@ -210,8 +210,8 @@
     "state_code": "AB",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "39.26454430",
-    "longitude": "-1.19615710",
+    "latitude": "39.26667000",
+    "longitude": "-1.20000000",
     "county_id": null,
     "wikiDataId": "Q1606095",
     "type": "municipality",
@@ -459,6 +459,23 @@
     "population_year": 2025
   },
   {
+    "id": 203087,
+    "name": "El Ballestero",
+    "state_id": 5109,
+    "state_code": "AB",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.84170700",
+    "longitude": "-2.45534000",
+    "county_id": null,
+    "wikiDataId": "Q575814",
+    "type": "municipality",
+    "native": "El Ballestero",
+    "timezone": "Europe/Madrid",
+    "population": 411,
+    "population_year": 2025
+  },
+  {
     "id": 152215,
     "name": "El Ballestero",
     "state_id": 5109,
@@ -472,8 +489,8 @@
     "type": "locality",
     "native": "El Ballestero",
     "timezone": "Europe/Madrid",
-    "population": 413,
-    "population_year": null
+    "population": 411,
+    "population_year": 2025
   },
   {
     "id": 152220,
@@ -487,7 +504,7 @@
     "county_id": null,
     "wikiDataId": "Q54883",
     "type": "municipality",
-    "native": "Bonillo",
+    "native": "El Bonillo",
     "timezone": "Europe/Madrid",
     "population": 2645,
     "population_year": 2025
@@ -499,8 +516,8 @@
     "state_code": "AB",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "38.45007430",
-    "longitude": "-2.04814010",
+    "latitude": "38.45123000",
+    "longitude": "-2.04760000",
     "county_id": null,
     "wikiDataId": "Q575812",
     "type": "municipality",
@@ -536,12 +553,12 @@
     "latitude": "39.24515550",
     "longitude": "-2.06902250",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1635176",
+    "type": "municipality",
     "native": "Fuensanta",
     "timezone": "Europe/Madrid",
-    "population": 188,
-    "population_year": null
+    "population": 282,
+    "population_year": 2025
   },
   {
     "id": 152234,
@@ -663,6 +680,23 @@
     "population_year": 2025
   },
   {
+    "id": 203088,
+    "name": "La Gineta",
+    "state_id": 5109,
+    "state_code": "AB",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "39.11522600",
+    "longitude": "-1.99620600",
+    "county_id": null,
+    "wikiDataId": "Q1614683",
+    "type": "municipality",
+    "native": "La Gineta",
+    "timezone": "Europe/Madrid",
+    "population": 2656,
+    "population_year": 2025
+  },
+  {
     "id": 152236,
     "name": "La Gineta",
     "state_id": 5109,
@@ -672,7 +706,7 @@
     "latitude": "39.11327810",
     "longitude": "-1.99610560",
     "county_id": null,
-    "wikiDataId": "Q120172269",
+    "wikiDataId": "Q24008480",
     "type": "locality",
     "native": "La Gineta",
     "timezone": "Europe/Madrid",
@@ -693,8 +727,42 @@
     "type": "locality",
     "native": "La Herrera",
     "timezone": "Europe/Madrid",
-    "population": 303,
-    "population_year": null
+    "population": 272,
+    "population_year": 2025
+  },
+  {
+    "id": 203089,
+    "name": "La Herrera",
+    "state_id": 5109,
+    "state_code": "AB",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.96285200",
+    "longitude": "-2.12671100",
+    "county_id": null,
+    "wikiDataId": "Q582784",
+    "type": "municipality",
+    "native": "La Herrera",
+    "timezone": "Europe/Madrid",
+    "population": 308,
+    "population_year": 2025
+  },
+  {
+    "id": 203090,
+    "name": "La Recueja",
+    "state_id": 5109,
+    "state_code": "AB",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "39.17527800",
+    "longitude": "-1.49083300",
+    "county_id": null,
+    "wikiDataId": "Q582911",
+    "type": "municipality",
+    "native": "La Recueja",
+    "timezone": "Europe/Madrid",
+    "population": 215,
+    "population_year": 2025
   },
   {
     "id": 152267,
@@ -710,8 +778,8 @@
     "type": "locality",
     "native": "La Recueja",
     "timezone": "Europe/Madrid",
-    "population": 221,
-    "population_year": null
+    "population": 215,
+    "population_year": 2025
   },
   {
     "id": 152270,
@@ -808,12 +876,12 @@
     "latitude": "39.21312430",
     "longitude": "-1.72590180",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q54878",
+    "type": "municipality",
     "native": "Mahora",
     "timezone": "Europe/Madrid",
     "population": 1465,
-    "population_year": null
+    "population_year": 2025
   },
   {
     "id": 152248,
@@ -822,8 +890,8 @@
     "state_code": "AB",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "38.71821490",
-    "longitude": "-2.31630810",
+    "latitude": "38.71833000",
+    "longitude": "-2.31610000",
     "county_id": null,
     "wikiDataId": "Q384843",
     "type": "municipality",
@@ -1148,12 +1216,12 @@
     "latitude": "38.80890930",
     "longitude": "-2.10146190",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q605218",
+    "type": "municipality",
     "native": "Pozuelo",
     "timezone": "Europe/Madrid",
-    "population": 673,
-    "population_year": null
+    "population": 455,
+    "population_year": 2025
   },
   {
     "id": 152268,
@@ -1182,12 +1250,12 @@
     "latitude": "38.75801480",
     "longitude": "-2.45021650",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1615209",
+    "type": "municipality",
     "native": "Robledo",
     "timezone": "Europe/Madrid",
-    "population": 393,
-    "population_year": null
+    "population": 382,
+    "population_year": 2025
   },
   {
     "id": 152271,
@@ -1207,6 +1275,23 @@
     "population_year": 2025
   },
   {
+    "id": 203778,
+    "name": "San Pedro",
+    "state_id": 5109,
+    "state_code": "AB",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.82564488",
+    "longitude": "-2.18787881",
+    "county_id": null,
+    "wikiDataId": "Q23980394",
+    "type": "locality",
+    "native": "San Pedro",
+    "timezone": "Europe/Madrid",
+    "population": 1064,
+    "population_year": 2025
+  },
+  {
     "id": 152272,
     "name": "San Pedro",
     "state_id": 5109,
@@ -1216,12 +1301,12 @@
     "latitude": "38.77965200",
     "longitude": "-2.16467220",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1647551",
+    "type": "municipality",
     "native": "San Pedro",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 1155,
+    "population_year": 2025
   },
   {
     "id": 152273,
@@ -1471,11 +1556,11 @@
     "latitude": "38.36543760",
     "longitude": "-2.32154600",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q618586",
+    "type": "municipality",
     "native": "Yeste",
     "timezone": "Europe/Madrid",
-    "population": 2509,
-    "population_year": null
+    "population": 2471,
+    "population_year": 2025
   }
 ]

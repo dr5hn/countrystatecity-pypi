@@ -161,13 +161,13 @@
     "country_code": "FR",
     "latitude": "46.23543000",
     "longitude": "0.90530000",
-    "county_id": null,
+    "county_id": 3377,
     "wikiDataId": "Q1020028",
     "type": "section",
     "native": "Bussière-Poitevine",
     "timezone": "Europe/Paris",
-    "population": 1007,
-    "population_year": null
+    "population": 866,
+    "population_year": 2023
   },
   {
     "id": 40935,
@@ -332,7 +332,7 @@
     "latitude": "45.70666000",
     "longitude": "0.85124000",
     "county_id": 3379,
-    "wikiDataId": "Q34798060",
+    "wikiDataId": "Q1020140",
     "type": "municipality",
     "native": "Cussac",
     "timezone": "Europe/Paris",
@@ -1051,6 +1051,23 @@
     "native": "Solignac",
     "timezone": "Europe/Paris",
     "population": 1552,
+    "population_year": 2023
+  },
+  {
+    "id": 202844,
+    "name": "Val-d'Oire-et-Gartempe",
+    "state_id": 5055,
+    "state_code": "87",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.23409503",
+    "longitude": "0.90614568",
+    "county_id": 3377,
+    "wikiDataId": "Q59100438",
+    "type": "municipality",
+    "native": "Val-d'Oire-et-Gartempe",
+    "timezone": "Europe/Paris",
+    "population": 1711,
     "population_year": 2023
   },
   {

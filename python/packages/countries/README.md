@@ -33,13 +33,21 @@ csc = CountryStateCity()          # reads CSC_API_KEY
 Keep API keys in server-side environment variables, never in client-side code or
 source control.
 
-## Current snapshot
+## Snapshot provenance
+
+The installed package includes `data/release.json` with its pinned upstream release, commit, checksums and record counts. Use that file to identify your snapshot; package data changes independently of the hosted API.
+
+### Version 3.1.1
+
+Pinned [`v6.4.0-export.1`](https://github.com/dr5hn/countries-states-cities-database/releases/tag/v6.4.0-export.1): 250 countries, 5,327 states, 172,355 cities and 14,120 county equivalents. Compared with 3.1.0, it adds 16,186 city IDs; no city IDs were retired. Cities 143005 (Boquerón Cabo Rojo) and 143190 (Río Piedras) move from US/PR to PR/023 and PR/SJ respectively, retaining their IDs. Update stored country/state relationships using the [upstream migration bundle](https://github.com/dr5hn/countries-states-cities-database/releases/download/v6.4.0-export.1/migrations-from-v5.2.0.tar.gz).
+
+### Version 3.1.0
 
 Version 3.1.0 uses pinned [`v5.2.0-export.1`](https://github.com/dr5hn/countries-states-cities-database/releases/tag/v5.2.0-export.1): 250 countries, 5,327 states and 156,169 cities. Compared with 3.0.0, it adds 3,791 city IDs and corrects supported values in 31,466 existing cities; no city IDs were retired. County data is now available; city/state hierarchy remains planned.
 
 ## County lookups
 
-The package includes 14,058 county equivalents across 26 countries, not universal worldwide county coverage. Records include country/state references, administrative type and level, parent county, native name, population, timezone, translations and Wikidata ID where supplied.
+County coverage varies by country and snapshot; it is not universal worldwide coverage. Records include country/state references, administrative type and level, parent county, native name, population, timezone, translations and Wikidata ID where supplied.
 
 ```python
 from countrystatecity_countries import (
@@ -117,9 +125,9 @@ To defer migration, constrain the installed version to
 
 - ✅ **Type-safe** with Pydantic models and mypy support
 - ✅ **Lazy loading** for minimal memory footprint
-- ✅ **250 countries** with metadata
-- ✅ **5,327 states/provinces**
-- ✅ **156,169 cities**
+- ✅ **Countries** with metadata
+- ✅ **States/provinces**
+- ✅ **Cities**
 - ✅ **4,724 translations** in 19 languages
 - ✅ **Timezone data** per location
 - ✅ **Zero external dependencies** (except Pydantic)

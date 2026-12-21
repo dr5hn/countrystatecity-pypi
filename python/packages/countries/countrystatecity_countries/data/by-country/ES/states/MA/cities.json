@@ -57,8 +57,8 @@
     "state_code": "MA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "36.99570000",
-    "longitude": "-4.26064000",
+    "latitude": "36.97905140",
+    "longitude": "-4.27264740",
     "county_id": null,
     "wikiDataId": "Q1623954",
     "type": "municipality",
@@ -115,8 +115,25 @@
     "type": "locality",
     "native": "Alhaurín de la Torre",
     "timezone": "Europe/Madrid",
-    "population": 35114,
-    "population_year": null
+    "population": 15103,
+    "population_year": 2025
+  },
+  {
+    "id": 203399,
+    "name": "Alhaurín de la Torre",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.66183800",
+    "longitude": "-4.56499400",
+    "county_id": null,
+    "wikiDataId": "Q976528",
+    "type": "municipality",
+    "native": "Alhaurín de la Torre",
+    "timezone": "Europe/Madrid",
+    "population": 45066,
+    "population_year": 2025
   },
   {
     "id": 32239,
@@ -188,7 +205,7 @@
   },
   {
     "id": 32320,
-    "name": "Alora",
+    "name": "Álora",
     "state_id": 5101,
     "state_code": "MA",
     "country_id": 207,
@@ -198,7 +215,7 @@
     "county_id": null,
     "wikiDataId": "Q250746",
     "type": "municipality",
-    "native": "Alora",
+    "native": "Álora",
     "timezone": "Europe/Madrid",
     "population": 13650,
     "population_year": 2025
@@ -317,7 +334,7 @@
     "county_id": null,
     "wikiDataId": "Q1641642",
     "type": "municipality",
-    "native": "Arena",
+    "native": "Arenas",
     "timezone": "Europe/Madrid",
     "population": 1291,
     "population_year": 2025
@@ -572,7 +589,7 @@
     "county_id": null,
     "wikiDataId": "Q1650447",
     "type": "municipality",
-    "native": "CARRATRACA",
+    "native": "Carratraca",
     "timezone": "Europe/Madrid",
     "population": 801,
     "population_year": 2025
@@ -829,8 +846,25 @@
     "type": "locality",
     "native": "El Borge",
     "timezone": "Europe/Madrid",
-    "population": 941,
-    "population_year": null
+    "population": 949,
+    "population_year": 2025
+  },
+  {
+    "id": 203400,
+    "name": "El Borge",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.81463600",
+    "longitude": "-4.23532200",
+    "county_id": null,
+    "wikiDataId": "Q1630208",
+    "type": "municipality",
+    "native": "El Borge",
+    "timezone": "Europe/Madrid",
+    "population": 958,
+    "population_year": 2025
   },
   {
     "id": 151447,
@@ -847,7 +881,24 @@
     "native": "El Burgo",
     "timezone": "Europe/Madrid",
     "population": 1758,
-    "population_year": null
+    "population_year": 2025
+  },
+  {
+    "id": 203401,
+    "name": "El Burgo",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.78965700",
+    "longitude": "-4.94779800",
+    "county_id": null,
+    "wikiDataId": "Q1623964",
+    "type": "municipality",
+    "native": "El Burgo",
+    "timezone": "Europe/Madrid",
+    "population": 1761,
+    "population_year": 2025
   },
   {
     "id": 34143,
@@ -1241,6 +1292,23 @@
     "population_year": 2025
   },
   {
+    "id": 203404,
+    "name": "Montecorto",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.81527800",
+    "longitude": "-5.29666700",
+    "county_id": null,
+    "wikiDataId": "Q3322606",
+    "type": "municipality",
+    "native": "Montecorto",
+    "timezone": "Europe/Madrid",
+    "population": 585,
+    "population_year": 2025
+  },
+  {
     "id": 35550,
     "name": "Montejaque",
     "state_id": 5101,
@@ -1378,7 +1446,7 @@
   },
   {
     "id": 36716,
-    "name": "Ríogordo",
+    "name": "Riogordo",
     "state_id": 5101,
     "state_code": "MA",
     "country_id": 207,
@@ -1388,7 +1456,7 @@
     "county_id": null,
     "wikiDataId": "Q1630306",
     "type": "municipality",
-    "native": "Ríogordo",
+    "native": "Riogordo",
     "timezone": "Europe/Madrid",
     "population": 2839,
     "population_year": 2025
@@ -1462,6 +1530,23 @@
     "population_year": 2025
   },
   {
+    "id": 203405,
+    "name": "Serrato",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.88611100",
+    "longitude": "-4.98111100",
+    "county_id": null,
+    "wikiDataId": "Q6125968",
+    "type": "municipality",
+    "native": "Serrato",
+    "timezone": "Europe/Madrid",
+    "population": 457,
+    "population_year": 2025
+  },
+  {
     "id": 37246,
     "name": "Sierra de Yeguas",
     "state_id": 5101,
@@ -1524,10 +1609,10 @@
     "county_id": null,
     "wikiDataId": "Q471963",
     "type": "locality",
-    "native": null,
+    "native": "Torre del Mar",
     "timezone": "Europe/Madrid",
-    "population": 21980,
-    "population_year": null
+    "population": 22073,
+    "population_year": 2025
   },
   {
     "id": 37561,
@@ -1577,8 +1662,42 @@
     "type": "locality",
     "native": "Totalán",
     "timezone": "Europe/Madrid",
-    "population": 776,
-    "population_year": null
+    "population": 798,
+    "population_year": 2025
+  },
+  {
+    "id": 203402,
+    "name": "Totalán",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.76561600",
+    "longitude": "-4.29698500",
+    "county_id": null,
+    "wikiDataId": "Q973594",
+    "type": "municipality",
+    "native": "Totalán",
+    "timezone": "Europe/Madrid",
+    "population": 797,
+    "population_year": 2025
+  },
+  {
+    "id": 203774,
+    "name": "Valdés",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.75830899",
+    "longitude": "-4.24220521",
+    "county_id": null,
+    "wikiDataId": "Q5823649",
+    "type": "locality",
+    "native": "Valdés",
+    "timezone": "Europe/Madrid",
+    "population": 489,
+    "population_year": 2025
   },
   {
     "id": 151449,
@@ -1714,6 +1833,23 @@
     "native": "Viñuela",
     "timezone": "Europe/Madrid",
     "population": 880,
+    "population_year": 2025
+  },
+  {
+    "id": 203403,
+    "name": "Viñuela",
+    "state_id": 5101,
+    "state_code": "MA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.86210700",
+    "longitude": "-4.14113600",
+    "county_id": null,
+    "wikiDataId": "Q1647744",
+    "type": "municipality",
+    "native": "Viñuela",
+    "timezone": "Europe/Madrid",
+    "population": 2044,
     "population_year": 2025
   },
   {

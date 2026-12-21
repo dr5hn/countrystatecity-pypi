@@ -64,8 +64,8 @@
     "type": "locality",
     "native": "Cerasolo",
     "timezone": "Europe/Rome",
-    "population": 1309,
-    "population_year": null
+    "population": 1330,
+    "population_year": 2021
   },
   {
     "id": 138011,
@@ -98,8 +98,8 @@
     "type": "locality",
     "native": "Corpolò",
     "timezone": "Europe/Rome",
-    "population": 1338,
-    "population_year": null
+    "population": 1718,
+    "population_year": 2021
   },
   {
     "id": 138892,
@@ -183,8 +183,8 @@
     "type": "locality",
     "native": "Montalbano",
     "timezone": "Europe/Rome",
-    "population": 1171,
-    "population_year": null
+    "population": 1190,
+    "population_year": 2021
   },
   {
     "id": 140356,
@@ -197,7 +197,7 @@
     "longitude": "12.55235000",
     "county_id": null,
     "wikiDataId": "Q111829",
-    "type": "adm3",
+    "type": "locality",
     "native": "Monte Colombo",
     "timezone": "Europe/Rome",
     "population": 73,
@@ -265,7 +265,7 @@
     "longitude": "12.54083000",
     "county_id": null,
     "wikiDataId": "Q30027947",
-    "type": "adm3",
+    "type": "locality",
     "native": "Montescudo",
     "timezone": "Europe/Rome",
     "population": 999,
@@ -435,7 +435,7 @@
     "longitude": "12.60894000",
     "county_id": null,
     "wikiDataId": "Q3433461",
-    "type": "city",
+    "type": "locality",
     "native": "Rivazzurra",
     "timezone": "Europe/Rome",
     "population": 710,
@@ -538,7 +538,7 @@
     "county_id": null,
     "wikiDataId": "Q18448015",
     "type": "locality",
-    "native": "Sant'andrea a Casale",
+    "native": "Sant'Andrea in Casale",
     "timezone": "Europe/Rome",
     "population": 3060,
     "population_year": 2021
@@ -574,8 +574,8 @@
     "type": "locality",
     "native": "Santa Monica-Cella",
     "timezone": "Europe/Rome",
-    "population": 2060,
-    "population_year": null
+    "population": 2722,
+    "population_year": 2021
   },
   {
     "id": 60503,
@@ -591,8 +591,25 @@
     "type": "locality",
     "native": "Santarcangelo",
     "timezone": "Europe/Rome",
-    "population": 10934,
-    "population_year": null
+    "population": 11979,
+    "population_year": 2021
+  },
+  {
+    "id": 60575,
+    "name": "Sassofeltrio",
+    "state_id": 1713,
+    "state_code": "RN",
+    "country_id": 107,
+    "country_code": "IT",
+    "latitude": "43.89212000",
+    "longitude": "12.50974000",
+    "county_id": null,
+    "wikiDataId": "Q207625",
+    "type": "municipality",
+    "native": "Sassofeltrio",
+    "timezone": "Europe/Rome",
+    "population": 1379,
+    "population_year": 2026
   },
   {
     "id": 60675,
@@ -608,8 +625,8 @@
     "type": "locality",
     "native": "Secchiano",
     "timezone": "Europe/Rome",
-    "population": 1129,
-    "population_year": null
+    "population": 1143,
+    "population_year": 2021
   },
   {
     "id": 60757,
@@ -625,8 +642,8 @@
     "type": "locality",
     "native": "Serra di Maiolo",
     "timezone": "Europe/Rome",
-    "population": 273,
-    "population_year": null
+    "population": 250,
+    "population_year": 2021
   },
   {
     "id": 61151,
@@ -659,8 +676,8 @@
     "type": "locality",
     "native": "Torriana",
     "timezone": "Europe/Rome",
-    "population": 499,
-    "population_year": null
+    "population": 542,
+    "population_year": 2021
   },
   {
     "id": 61443,

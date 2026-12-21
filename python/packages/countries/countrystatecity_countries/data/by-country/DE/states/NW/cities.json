@@ -94,7 +94,7 @@
     "latitude": "51.58333000",
     "longitude": "6.51667000",
     "county_id": 3510,
-    "wikiDataId": "Q31876183",
+    "wikiDataId": "Q162976",
     "type": "municipality",
     "native": "Alpen",
     "timezone": "Europe/Berlin",
@@ -145,7 +145,7 @@
     "latitude": "51.76455000",
     "longitude": "8.94201000",
     "county_id": 3536,
-    "wikiDataId": "Q28089142",
+    "wikiDataId": "Q183262",
     "type": "municipality",
     "native": "Altenbeken",
     "timezone": "Europe/Berlin",
@@ -200,8 +200,8 @@
     "type": "section",
     "native": "Altstadt Nord",
     "timezone": "Europe/Berlin",
-    "population": 17922,
-    "population_year": null
+    "population": 18000,
+    "population_year": 2025
   },
   {
     "id": 23637,
@@ -217,8 +217,8 @@
     "type": "section",
     "native": "Altstadt Sud",
     "timezone": "Europe/Berlin",
-    "population": 27515,
-    "population_year": null
+    "population": 27456,
+    "population_year": 2025
   },
   {
     "id": 23665,
@@ -230,7 +230,7 @@
     "latitude": "51.56667000",
     "longitude": "8.33333000",
     "county_id": 3547,
-    "wikiDataId": "Q49280982",
+    "wikiDataId": "Q11126",
     "type": "municipality",
     "native": "Anröchte",
     "timezone": "Europe/Berlin",
@@ -608,8 +608,8 @@
     "type": "section",
     "native": "Bayenthal",
     "timezone": "Europe/Berlin",
-    "population": 8714,
-    "population_year": null
+    "population": 10882,
+    "population_year": 2025
   },
   {
     "id": 23979,
@@ -795,8 +795,8 @@
     "type": "section",
     "native": "Bilderstoeckchen",
     "timezone": "Europe/Berlin",
-    "population": 15430,
-    "population_year": null
+    "population": 15215,
+    "population_year": 2025
   },
   {
     "id": 24117,
@@ -876,7 +876,7 @@
     "latitude": "51.83879000",
     "longitude": "6.61531000",
     "county_id": 3525,
-    "wikiDataId": "Q33425275",
+    "wikiDataId": "Q3917",
     "type": "city",
     "native": "Bocholt",
     "timezone": "Europe/Berlin",
@@ -1135,8 +1135,8 @@
     "type": "section",
     "native": "Buchforst",
     "timezone": "Europe/Berlin",
-    "population": 7177,
-    "population_year": null
+    "population": 7149,
+    "population_year": 2025
   },
   {
     "id": 24390,
@@ -1339,8 +1339,8 @@
     "type": "section",
     "native": "Deutz",
     "timezone": "Europe/Berlin",
-    "population": 15238,
-    "population_year": null
+    "population": 15296,
+    "population_year": 2025
   },
   {
     "id": 24698,
@@ -1594,8 +1594,8 @@
     "type": "section",
     "native": "EIL",
     "timezone": "Europe/Berlin",
-    "population": 8849,
-    "population_year": null
+    "population": 9605,
+    "population_year": 2025
   },
   {
     "id": 24937,
@@ -1675,7 +1675,7 @@
     "latitude": "50.98854000",
     "longitude": "7.41391000",
     "county_id": 3519,
-    "wikiDataId": "Q31995977",
+    "wikiDataId": "Q11046",
     "type": "municipality",
     "native": "Engelskirchen",
     "timezone": "Europe/Berlin",
@@ -1796,7 +1796,7 @@
     "county_id": 3546,
     "wikiDataId": "Q10956",
     "type": "municipality",
-    "native": "Erndtebruck",
+    "native": "Erndtebrück",
     "timezone": "Europe/Berlin",
     "population": 6804,
     "population_year": 2025
@@ -1844,9 +1844,9 @@
     "country_code": "DE",
     "latitude": "51.25369000",
     "longitude": "8.16949000",
-    "county_id": null,
+    "county_id": 3543,
     "wikiDataId": "Q10929",
-    "type": "city",
+    "type": "municipality",
     "native": "Eslohe",
     "timezone": "Europe/Berlin",
     "population": 8587,
@@ -1913,7 +1913,7 @@
     "latitude": "51.92595000",
     "longitude": "7.84690000",
     "county_id": 3529,
-    "wikiDataId": "Q32000368",
+    "wikiDataId": "Q2809",
     "type": "municipality",
     "native": "Everswinkel",
     "timezone": "Europe/Berlin",
@@ -1930,7 +1930,7 @@
     "latitude": "51.16800000",
     "longitude": "7.97300000",
     "county_id": 3545,
-    "wikiDataId": "Q8922776",
+    "wikiDataId": "Q10903",
     "type": "municipality",
     "native": "Finnentrop",
     "timezone": "Europe/Berlin",
@@ -1968,8 +1968,8 @@
     "type": "city",
     "native": "Freudenberg",
     "timezone": "Europe/Berlin",
-    "population": 18601,
-    "population_year": null
+    "population": 17192,
+    "population_year": 2025
   },
   {
     "id": 25311,
@@ -2153,7 +2153,7 @@
     "county_id": 3509,
     "wikiDataId": "Q163772",
     "type": "municipality",
-    "native": "GREFRATH",
+    "native": "Grefrath",
     "timezone": "Europe/Berlin",
     "population": 15050,
     "population_year": 2025
@@ -2440,7 +2440,7 @@
     "latitude": "51.98333000",
     "longitude": "7.41667000",
     "county_id": 3526,
-    "wikiDataId": "Q32054469",
+    "wikiDataId": "Q14943",
     "type": "municipality",
     "native": "Havixbeck",
     "timezone": "Europe/Berlin",
@@ -2797,7 +2797,7 @@
     "latitude": "51.50000000",
     "longitude": "7.63333000",
     "county_id": 3548,
-    "wikiDataId": "Q32060194",
+    "wikiDataId": "Q10941",
     "type": "municipality",
     "native": "Holzwickede",
     "timezone": "Europe/Berlin",
@@ -2984,7 +2984,7 @@
     "latitude": "51.63405000",
     "longitude": "6.69741000",
     "county_id": 3510,
-    "wikiDataId": "Q49284524",
+    "wikiDataId": "Q163017",
     "type": "municipality",
     "native": "Hünxe",
     "timezone": "Europe/Berlin",
@@ -3205,7 +3205,7 @@
     "latitude": "50.54223000",
     "longitude": "6.56297000",
     "county_id": 3517,
-    "wikiDataId": "Q32063745",
+    "wikiDataId": "Q240887",
     "type": "municipality",
     "native": "Kall",
     "timezone": "Europe/Berlin",
@@ -3359,7 +3359,7 @@
     "longitude": "7.04367000",
     "county_id": null,
     "wikiDataId": "Q29561600",
-    "type": "city",
+    "type": "section",
     "native": "Klein Reken",
     "timezone": "Europe/Berlin",
     "population": 2613,
@@ -3528,7 +3528,7 @@
     "latitude": "52.13333000",
     "longitude": "7.75000000",
     "county_id": 3528,
-    "wikiDataId": "Q32072623",
+    "wikiDataId": "Q181877",
     "type": "municipality",
     "native": "Ladbergen",
     "timezone": "Europe/Berlin",
@@ -3647,7 +3647,7 @@
     "latitude": "52.03333000",
     "longitude": "7.10000000",
     "county_id": 3525,
-    "wikiDataId": "Q32091276",
+    "wikiDataId": "Q200256",
     "type": "municipality",
     "native": "Legden",
     "timezone": "Europe/Berlin",
@@ -3783,7 +3783,7 @@
     "latitude": "52.15000000",
     "longitude": "7.98333000",
     "county_id": 3528,
-    "wikiDataId": "Q32095436",
+    "wikiDataId": "Q181981",
     "type": "municipality",
     "native": "Lienen",
     "timezone": "Europe/Berlin",
@@ -4225,7 +4225,7 @@
     "latitude": "52.31667000",
     "longitude": "7.78333000",
     "county_id": 3528,
-    "wikiDataId": "Q32133031",
+    "wikiDataId": "Q182174",
     "type": "municipality",
     "native": "Mettingen",
     "timezone": "Europe/Berlin",
@@ -4463,7 +4463,7 @@
     "latitude": "50.49372000",
     "longitude": "6.62896000",
     "county_id": 3517,
-    "wikiDataId": "Q32177947",
+    "wikiDataId": "Q6219",
     "type": "municipality",
     "native": "Nettersheim",
     "timezone": "Europe/Berlin",
@@ -4535,8 +4535,8 @@
     "type": "section",
     "native": "Neuehrenfeld",
     "timezone": "Europe/Berlin",
-    "population": 23621,
-    "population_year": null
+    "population": 24136,
+    "population_year": 2025
   },
   {
     "id": 27723,
@@ -4550,7 +4550,7 @@
     "county_id": 3528,
     "wikiDataId": "Q182208",
     "type": "municipality",
-    "native": "Neukirchen",
+    "native": "Neuenkirchen",
     "timezone": "Europe/Berlin",
     "population": 13770,
     "population_year": 2025
@@ -4620,8 +4620,8 @@
     "type": "section",
     "native": "Neustadt/Nord",
     "timezone": "Europe/Berlin",
-    "population": 28146,
-    "population_year": null
+    "population": 28498,
+    "population_year": 2025
   },
   {
     "id": 27809,
@@ -4637,8 +4637,8 @@
     "type": "section",
     "native": "Neustadt/Süd",
     "timezone": "Europe/Berlin",
-    "population": 37939,
-    "population_year": null
+    "population": 36827,
+    "population_year": 2025
   },
   {
     "id": 27823,
@@ -4820,7 +4820,7 @@
     "latitude": "51.93333000",
     "longitude": "7.35000000",
     "county_id": 3526,
-    "wikiDataId": "Q32195124",
+    "wikiDataId": "Q14939",
     "type": "municipality",
     "native": "Nottuln",
     "timezone": "Europe/Berlin",
@@ -4905,7 +4905,7 @@
     "latitude": "51.03333000",
     "longitude": "7.11667000",
     "county_id": 3520,
-    "wikiDataId": "Q32204526",
+    "wikiDataId": "Q245466",
     "type": "municipality",
     "native": "Odenthal",
     "timezone": "Europe/Berlin",
@@ -5045,8 +5045,8 @@
     "type": "section",
     "native": "Ossendorf",
     "timezone": "Europe/Berlin",
-    "population": 10596,
-    "population_year": null
+    "population": 12467,
+    "population_year": 2025
   },
   {
     "id": 28142,
@@ -5079,8 +5079,8 @@
     "type": "section",
     "native": "Osheim",
     "timezone": "Europe/Berlin",
-    "population": 11689,
-    "population_year": null
+    "population": 13991,
+    "population_year": 2025
   },
   {
     "id": 28200,
@@ -5164,8 +5164,8 @@
     "type": "section",
     "native": "Poll",
     "timezone": "Europe/Berlin",
-    "population": 11311,
-    "population_year": null
+    "population": 11331,
+    "population_year": 2025
   },
   {
     "id": 28356,
@@ -5198,8 +5198,8 @@
     "type": "section",
     "native": "Porz am Rhein",
     "timezone": "Europe/Berlin",
-    "population": 113415,
-    "population_year": null
+    "population": 116762,
+    "population_year": 2025
   },
   {
     "id": 28384,
@@ -5262,7 +5262,7 @@
     "latitude": "51.76667000",
     "longitude": "6.85000000",
     "county_id": 3525,
-    "wikiDataId": "Q32244566",
+    "wikiDataId": "Q200247",
     "type": "municipality",
     "native": "Raesfeld",
     "timezone": "Europe/Berlin",
@@ -5330,7 +5330,7 @@
     "latitude": "52.36885000",
     "longitude": "7.72116000",
     "county_id": 3528,
-    "wikiDataId": "Q32249024",
+    "wikiDataId": "Q182286",
     "type": "municipality",
     "native": "Recke",
     "timezone": "Europe/Berlin",
@@ -5619,7 +5619,7 @@
     "latitude": "50.65000000",
     "longitude": "6.20000000",
     "county_id": 3514,
-    "wikiDataId": "Q32262249",
+    "wikiDataId": "Q200743",
     "type": "municipality",
     "native": "Roetgen",
     "timezone": "Europe/Berlin",
@@ -5704,7 +5704,7 @@
     "latitude": "52.17372000",
     "longitude": "7.63395000",
     "county_id": 3528,
-    "wikiDataId": "Q32274297",
+    "wikiDataId": "Q182426",
     "type": "municipality",
     "native": "Saerbeck",
     "timezone": "Europe/Berlin",
@@ -5789,7 +5789,7 @@
     "latitude": "51.68333000",
     "longitude": "6.86667000",
     "county_id": 3510,
-    "wikiDataId": "Q32283596",
+    "wikiDataId": "Q163068",
     "type": "municipality",
     "native": "Schermbeck",
     "timezone": "Europe/Berlin",
@@ -6044,7 +6044,7 @@
     "latitude": "50.60000000",
     "longitude": "6.30000000",
     "county_id": 3514,
-    "wikiDataId": "Q49290245",
+    "wikiDataId": "Q200836",
     "type": "municipality",
     "native": "Simmerath",
     "timezone": "Europe/Berlin",
@@ -6282,7 +6282,7 @@
     "latitude": "51.93333000",
     "longitude": "6.86667000",
     "county_id": 3525,
-    "wikiDataId": "Q49291060",
+    "wikiDataId": "Q200177",
     "type": "municipality",
     "native": "Südlohn",
     "timezone": "Europe/Berlin",
@@ -6435,7 +6435,7 @@
     "latitude": "51.66520000",
     "longitude": "6.27371000",
     "county_id": 3506,
-    "wikiDataId": "Q49292010",
+    "wikiDataId": "Q243177",
     "type": "municipality",
     "native": "Uedem",
     "timezone": "Europe/Berlin",
@@ -6573,7 +6573,7 @@
     "county_id": 3532,
     "wikiDataId": "Q53907",
     "type": "city",
-    "native": "VLOTHO",
+    "native": "Vlotho",
     "timezone": "Europe/Berlin",
     "population": 18286,
     "population_year": 2025
@@ -6656,7 +6656,7 @@
     "latitude": "51.73333000",
     "longitude": "8.25000000",
     "county_id": 3529,
-    "wikiDataId": "Q49292460",
+    "wikiDataId": "Q2834",
     "type": "municipality",
     "native": "Wadersloh",
     "timezone": "Europe/Berlin",
@@ -6677,8 +6677,8 @@
     "type": "section",
     "native": "Wahn-Heide",
     "timezone": "Europe/Berlin",
-    "population": 7692,
-    "population_year": null
+    "population": 7993,
+    "population_year": 2025
   },
   {
     "id": 29939,
@@ -7013,7 +7013,7 @@
     "latitude": "52.31667000",
     "longitude": "7.88333000",
     "county_id": 3528,
-    "wikiDataId": "Q49292970",
+    "wikiDataId": "Q182471",
     "type": "municipality",
     "native": "Westerkappeln",
     "timezone": "Europe/Berlin",

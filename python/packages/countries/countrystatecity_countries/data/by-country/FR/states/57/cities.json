@@ -85,6 +85,23 @@
     "population_year": 2023
   },
   {
+    "id": 202813,
+    "name": "Ancy-Dornot",
+    "state_id": 5025,
+    "state_code": "57",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "49.05666700",
+    "longitude": "6.05838180",
+    "county_id": 3274,
+    "wikiDataId": "Q21979618",
+    "type": "municipality",
+    "native": "Ancy-Dornot",
+    "timezone": "Europe/Paris",
+    "population": 1490,
+    "population_year": 2023
+  },
+  {
     "id": 39374,
     "name": "Ancy-sur-Moselle",
     "state_id": 5025,
@@ -93,13 +110,13 @@
     "country_code": "FR",
     "latitude": "49.05689000",
     "longitude": "6.05775000",
-    "county_id": null,
+    "county_id": 3274,
     "wikiDataId": "Q21680",
     "type": "section",
     "native": "Ancy-sur-Moselle",
     "timezone": "Europe/Paris",
-    "population": 1455,
-    "population_year": null
+    "population": 1328,
+    "population_year": 2023
   },
   {
     "id": 39400,
@@ -570,7 +587,7 @@
     "latitude": "49.20531000",
     "longitude": "6.69668000",
     "county_id": 3270,
-    "wikiDataId": "Q34797557",
+    "wikiDataId": "Q21763",
     "type": "municipality",
     "native": "Creutzwald",
     "timezone": "Europe/Paris",
@@ -1471,7 +1488,7 @@
     "latitude": "49.06382000",
     "longitude": "6.15427000",
     "county_id": 3274,
-    "wikiDataId": "Q35725148",
+    "wikiDataId": "Q22271",
     "type": "municipality",
     "native": "Marly",
     "timezone": "Europe/Paris",

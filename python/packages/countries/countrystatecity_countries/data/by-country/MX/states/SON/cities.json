@@ -28,7 +28,7 @@
     "county_id": null,
     "wikiDataId": "Q20199700",
     "type": "locality",
-    "native": "Aconqui",
+    "native": "Aconchi",
     "timezone": "America/Hermosillo",
     "population": 1650,
     "population_year": 2020
@@ -234,8 +234,8 @@
     "type": "municipality",
     "native": "Arivechi",
     "timezone": "America/Hermosillo",
-    "population": 635,
-    "population_year": null
+    "population": 1177,
+    "population_year": 2020
   },
   {
     "id": 68353,
@@ -436,7 +436,7 @@
     "county_id": null,
     "wikiDataId": "Q2991325",
     "type": "locality",
-    "native": "Bacraac",
+    "native": "Bacerac",
     "timezone": "America/Hermosillo",
     "population": 1019,
     "population_year": 2020
@@ -572,7 +572,7 @@
     "county_id": null,
     "wikiDataId": "Q28051646",
     "type": "locality",
-    "native": "Basconco",
+    "native": "Basconcobe",
     "timezone": "America/Hermosillo",
     "population": 2913,
     "population_year": 2020
@@ -691,7 +691,7 @@
     "county_id": null,
     "wikiDataId": "Q27949120",
     "type": "locality",
-    "native": "Buaysiacobo",
+    "native": "Buaysiacobe",
     "timezone": "America/Hermosillo",
     "population": 4727,
     "population_year": 2020
@@ -795,8 +795,8 @@
     "type": "locality",
     "native": "Cananea",
     "timezone": "America/Hermosillo",
-    "population": 39451,
-    "population_year": null
+    "population": 38113,
+    "population_year": 2020
   },
   {
     "id": 170083,
@@ -997,7 +997,7 @@
     "county_id": null,
     "wikiDataId": "Q3844664",
     "type": "locality",
-    "native": "Compas",
+    "native": "Cumpas",
     "timezone": "America/Hermosillo",
     "population": 2934,
     "population_year": 2020
@@ -1033,8 +1033,8 @@
     "type": "locality",
     "native": "Ejido Lagunitas",
     "timezone": "America/Hermosillo",
-    "population": 1019,
-    "population_year": null
+    "population": 1217,
+    "population_year": 2020
   },
   {
     "id": 69932,
@@ -1320,7 +1320,7 @@
     "county_id": null,
     "wikiDataId": "Q20228593",
     "type": "locality",
-    "native": "Ettropopo",
+    "native": "Etchoropo",
     "timezone": "America/Hermosillo",
     "population": 1029,
     "population_year": 2020
@@ -1425,7 +1425,7 @@
     "native": "Granados",
     "timezone": "America/Hermosillo",
     "population": 1009,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 70644,
@@ -1442,6 +1442,23 @@
     "native": "Guasimas (de Belem)",
     "timezone": "America/Hermosillo",
     "population": 1959,
+    "population_year": 2020
+  },
+  {
+    "id": 194288,
+    "name": "Guaymas",
+    "state_id": 3468,
+    "state_code": "SON",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "28.14262000",
+    "longitude": "-110.62601000",
+    "county_id": null,
+    "wikiDataId": "Q4151211",
+    "type": "municipality",
+    "native": "Guaymas",
+    "timezone": "America/Hermosillo",
+    "population": 156863,
     "population_year": 2020
   },
   {
@@ -1679,8 +1696,8 @@
     "type": "municipality",
     "native": "Imuris",
     "timezone": "America/Hermosillo",
-    "population": 6924,
-    "population_year": null
+    "population": 12536,
+    "population_year": 2020
   },
   {
     "id": 70890,
@@ -1764,8 +1781,8 @@
     "type": "locality",
     "native": "Juraré",
     "timezone": "America/Hermosillo",
-    "population": 1451,
-    "population_year": null
+    "population": 1362,
+    "population_year": 2020
   },
   {
     "id": 71184,
@@ -2102,7 +2119,7 @@
     "county_id": null,
     "wikiDataId": "Q6005425",
     "type": "locality",
-    "native": "Masaana",
+    "native": "Masiaca",
     "timezone": "America/Hermosillo",
     "population": 1505,
     "population_year": 2020
@@ -2189,8 +2206,8 @@
     "type": "municipality",
     "native": "Moctezuma",
     "timezone": "America/Hermosillo",
-    "population": 4787,
-    "population_year": null
+    "population": 5173,
+    "population_year": 2020
   },
   {
     "id": 72184,
@@ -2359,8 +2376,8 @@
     "type": "locality",
     "native": "Nacozari Viejo",
     "timezone": "America/Hermosillo",
-    "population": 11872,
-    "population_year": null
+    "population": 9,
+    "population_year": 2020
   },
   {
     "id": 72297,
@@ -2459,7 +2476,7 @@
     "county_id": null,
     "wikiDataId": "Q61309970",
     "type": "locality",
-    "native": "Onava",
+    "native": "Ónavas",
     "timezone": "America/Hermosillo",
     "population": 350,
     "population_year": 2020
@@ -2595,7 +2612,7 @@
     "county_id": null,
     "wikiDataId": "Q20261820",
     "type": "locality",
-    "native": "El Paredoncito",
+    "native": "Paredoncito",
     "timezone": "America/Hermosillo",
     "population": 2400,
     "population_year": 2020
@@ -2665,8 +2682,8 @@
     "type": "locality",
     "native": "Plutarco Elías Calles (La Y Griega)",
     "timezone": "America/Hermosillo",
-    "population": 3725,
-    "population_year": null
+    "population": 5159,
+    "population_year": 2020
   },
   {
     "id": 72859,
@@ -2802,7 +2819,7 @@
     "native": "Puerto Peñasco",
     "timezone": "America/Hermosillo",
     "population": 62301,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 170108,
@@ -2835,8 +2852,8 @@
     "type": "locality",
     "native": "Querobabi",
     "timezone": "America/Hermosillo",
-    "population": 1988,
-    "population_year": null
+    "population": 1584,
+    "population_year": 2020
   },
   {
     "id": 73027,
@@ -3003,10 +3020,10 @@
     "county_id": null,
     "wikiDataId": "Q376541",
     "type": "municipality",
-    "native": "Sapahipa",
+    "native": "Sahuaripa",
     "timezone": "America/Hermosillo",
-    "population": 3600,
-    "population_year": null
+    "population": 5257,
+    "population_year": 2020
   },
   {
     "id": 73439,
@@ -3278,7 +3295,7 @@
     "native": "San Pedro de la Cueva",
     "timezone": "America/Hermosillo",
     "population": 1458,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 74370,
@@ -3413,8 +3430,8 @@
     "type": "municipality",
     "native": "Sáric",
     "timezone": "America/Hermosillo",
-    "population": 892,
-    "population_year": null
+    "population": 2058,
+    "population_year": 2020
   },
   {
     "id": 75088,
@@ -3462,7 +3479,7 @@
     "county_id": null,
     "wikiDataId": "Q992883",
     "type": "locality",
-    "native": "Sonoita",
+    "native": "Sonoyta",
     "timezone": "America/Hermosillo",
     "population": 11440,
     "population_year": 2020
@@ -3649,7 +3666,7 @@
     "county_id": null,
     "wikiDataId": "Q3311492",
     "type": "locality",
-    "native": "Tubo",
+    "native": "Tubutama",
     "timezone": "America/Hermosillo",
     "population": 217,
     "population_year": 2020
@@ -3668,8 +3685,8 @@
     "type": "municipality",
     "native": "Ures",
     "timezone": "America/Hermosillo",
-    "population": 3894,
-    "population_year": null
+    "population": 8548,
+    "population_year": 2020
   },
   {
     "id": 75969,
@@ -3706,23 +3723,6 @@
     "population_year": 2020
   },
   {
-    "id": 170123,
-    "name": "Villa Hidalgo",
-    "state_id": 3468,
-    "state_code": "SON",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "30.25000000",
-    "longitude": "-109.33333333",
-    "county_id": null,
-    "wikiDataId": "Q3311949",
-    "type": "municipality",
-    "native": "Villa Hidalgo",
-    "timezone": "America/Hermosillo",
-    "population": 1429,
-    "population_year": 2020
-  },
-  {
     "id": 76014,
     "name": "Villa Hidalgo",
     "state_id": 3468,
@@ -3737,6 +3737,23 @@
     "native": "Villa Hidalgo",
     "timezone": "America/Hermosillo",
     "population": 1183,
+    "population_year": 2020
+  },
+  {
+    "id": 170123,
+    "name": "Villa Hidalgo",
+    "state_id": 3468,
+    "state_code": "SON",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "30.25000000",
+    "longitude": "-109.33333333",
+    "county_id": null,
+    "wikiDataId": "Q3311949",
+    "type": "municipality",
+    "native": "Villa Hidalgo",
+    "timezone": "America/Hermosillo",
+    "population": 1429,
     "population_year": 2020
   },
   {
@@ -3757,23 +3774,6 @@
     "population_year": 2020
   },
   {
-    "id": 170124,
-    "name": "Villa Pesqueira",
-    "state_id": 3468,
-    "state_code": "SON",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "29.10000000",
-    "longitude": "-109.96666667",
-    "county_id": null,
-    "wikiDataId": "Q3844354",
-    "type": "municipality",
-    "native": "Villa Pesqueira",
-    "timezone": "America/Hermosillo",
-    "population": 1043,
-    "population_year": 2020
-  },
-  {
     "id": 76040,
     "name": "Villa Pesqueira",
     "state_id": 3468,
@@ -3788,6 +3788,23 @@
     "native": "Villa pesqueira",
     "timezone": "America/Hermosillo",
     "population": 483,
+    "population_year": 2020
+  },
+  {
+    "id": 170124,
+    "name": "Villa Pesqueira",
+    "state_id": 3468,
+    "state_code": "SON",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "29.10000000",
+    "longitude": "-109.96666667",
+    "county_id": null,
+    "wikiDataId": "Q3844354",
+    "type": "municipality",
+    "native": "Villa Pesqueira",
+    "timezone": "America/Hermosillo",
+    "population": 1043,
     "population_year": 2020
   },
   {
@@ -3808,23 +3825,6 @@
     "population_year": 2020
   },
   {
-    "id": 76252,
-    "name": "Yécora",
-    "state_id": 3468,
-    "state_code": "SON",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "28.37154000",
-    "longitude": "-108.92781000",
-    "county_id": null,
-    "wikiDataId": "Q22874690",
-    "type": "locality",
-    "native": "Yécora",
-    "timezone": "America/Hermosillo",
-    "population": 2453,
-    "population_year": 2020
-  },
-  {
     "id": 170125,
     "name": "Yécora",
     "state_id": 3468,
@@ -3842,6 +3842,23 @@
     "population_year": 2020
   },
   {
+    "id": 76252,
+    "name": "Yécora",
+    "state_id": 3468,
+    "state_code": "SON",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "28.37154000",
+    "longitude": "-108.92781000",
+    "county_id": null,
+    "wikiDataId": "Q22874690",
+    "type": "locality",
+    "native": "Yécora",
+    "timezone": "America/Hermosillo",
+    "population": 2453,
+    "population_year": 2020
+  },
+  {
     "id": 70358,
     "name": "Zamora",
     "state_id": 3468,
@@ -3853,7 +3870,7 @@
     "county_id": null,
     "wikiDataId": "Q20230225",
     "type": "locality",
-    "native": "Estación Zamora",
+    "native": "Zamora",
     "timezone": "America/Hermosillo",
     "population": 1107,
     "population_year": 2020

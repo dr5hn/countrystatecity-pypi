@@ -127,13 +127,13 @@
     "country_code": "FR",
     "latitude": "45.91971000",
     "longitude": "6.14393000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q565982",
     "type": "section",
     "native": "Annecy-le-Vieux",
     "timezone": "Europe/Paris",
-    "population": 21521,
-    "population_year": null
+    "population": 23301,
+    "population_year": 2023
   },
   {
     "id": 39416,
@@ -587,7 +587,7 @@
     "latitude": "45.92099000",
     "longitude": "6.60536000",
     "county_id": 3338,
-    "wikiDataId": "Q34796576",
+    "wikiDataId": "Q840817",
     "type": "municipality",
     "native": "Cordon",
     "timezone": "Europe/Paris",
@@ -620,13 +620,13 @@
     "country_code": "FR",
     "latitude": "45.90000000",
     "longitude": "6.10000000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q642409",
     "type": "section",
     "native": "Cran-Gevrier",
     "timezone": "Europe/Paris",
-    "population": 19354,
-    "population_year": null
+    "population": 17578,
+    "population_year": 2023
   },
   {
     "id": 41297,
@@ -758,7 +758,7 @@
     "longitude": "6.08302000",
     "county_id": null,
     "wikiDataId": "Q286980",
-    "type": "city",
+    "type": "locality",
     "native": "Épagny",
     "timezone": "Europe/Paris",
     "population": 3581,
@@ -790,13 +790,13 @@
     "country_code": "FR",
     "latitude": "46.06835000",
     "longitude": "6.29533000",
-    "county_id": null,
+    "county_id": 3338,
     "wikiDataId": "Q744569",
     "type": "municipality",
     "native": "Etaux",
     "timezone": "Europe/Paris",
-    "population": 1212,
-    "population_year": null
+    "population": 2180,
+    "population_year": 2023
   },
   {
     "id": 48109,
@@ -841,13 +841,13 @@
     "country_code": "FR",
     "latitude": "46.03783000",
     "longitude": "6.22453000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q291437",
     "type": "section",
     "native": "Évires",
     "timezone": "Europe/Paris",
-    "population": 1304,
-    "population_year": null
+    "population": 1449,
+    "population_year": 2023
   },
   {
     "id": 41782,
@@ -860,7 +860,7 @@
     "longitude": "6.29151000",
     "county_id": null,
     "wikiDataId": "Q828265",
-    "type": "city",
+    "type": "locality",
     "native": "Faverges",
     "timezone": "Europe/Paris",
     "population": 6580,
@@ -1453,13 +1453,13 @@
     "country_code": "FR",
     "latitude": "45.91836000",
     "longitude": "6.09422000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q912325",
     "type": "section",
     "native": "Meythet",
     "timezone": "Europe/Paris",
-    "population": 8538,
-    "population_year": null
+    "population": 8112,
+    "population_year": 2023
   },
   {
     "id": 44067,
@@ -1878,13 +1878,13 @@
     "country_code": "FR",
     "latitude": "45.96262000",
     "longitude": "6.15763000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q912262",
     "type": "section",
     "native": "Saint-Martin-Bellevue",
     "timezone": "Europe/Paris",
-    "population": 1938,
-    "population_year": null
+    "population": 3237,
+    "population_year": 2023
   },
   {
     "id": 46412,
@@ -2031,13 +2031,13 @@
     "country_code": "FR",
     "latitude": "45.88549000",
     "longitude": "6.08831000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q818981",
     "type": "section",
     "native": "Seynod",
     "timezone": "Europe/Paris",
-    "population": 18590,
-    "population_year": null
+    "population": 24642,
+    "population_year": 2023
   },
   {
     "id": 162029,
@@ -2082,13 +2082,30 @@
     "country_code": "FR",
     "latitude": "45.84098000",
     "longitude": "6.21374000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q542296",
     "type": "section",
     "native": "Talloires",
     "timezone": "Europe/Paris",
-    "population": 1604,
-    "population_year": null
+    "population": 1584,
+    "population_year": 2023
+  },
+  {
+    "id": 202835,
+    "name": "Talloires-Montmin",
+    "state_id": 5043,
+    "state_code": "74",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.83934218",
+    "longitude": "6.21489815",
+    "county_id": 3337,
+    "wikiDataId": "Q21979676",
+    "type": "municipality",
+    "native": "Talloires-Montmin",
+    "timezone": "Europe/Paris",
+    "population": 1903,
+    "population_year": 2023
   },
   {
     "id": 47170,
@@ -2150,13 +2167,13 @@
     "country_code": "FR",
     "latitude": "45.99510000",
     "longitude": "6.24557000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q845836",
     "type": "section",
     "native": "Thorens-Glières",
     "timezone": "Europe/Paris",
-    "population": 2829,
-    "population_year": null
+    "population": 3399,
+    "population_year": 2023
   },
   {
     "id": 47265,
@@ -2203,7 +2220,7 @@
     "longitude": "5.93863000",
     "county_id": null,
     "wikiDataId": "Q750996",
-    "type": "city",
+    "type": "locality",
     "native": "Vallières",
     "timezone": "Europe/Paris",
     "population": 1378,
@@ -2235,7 +2252,7 @@
     "country_code": "FR",
     "latitude": "46.26787000",
     "longitude": "6.26304000",
-    "county_id": null,
+    "county_id": 3340,
     "wikiDataId": "Q774121",
     "type": "municipality",
     "native": "Veigy-Foncenex",

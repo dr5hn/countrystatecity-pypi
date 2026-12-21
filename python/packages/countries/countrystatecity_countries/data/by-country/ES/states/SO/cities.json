@@ -1,5 +1,22 @@
 [
   {
+    "id": 203533,
+    "name": "Abejar",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.80750000",
+    "longitude": "-2.78555600",
+    "county_id": null,
+    "wikiDataId": "Q829271",
+    "type": "municipality",
+    "native": "Abejar",
+    "timezone": "Europe/Madrid",
+    "population": 287,
+    "population_year": 2025
+  },
+  {
     "id": 31907,
     "name": "Abejar",
     "state_id": 1208,
@@ -13,8 +30,8 @@
     "type": "locality",
     "native": "Abejar",
     "timezone": "Europe/Madrid",
-    "population": 386,
-    "population_year": null
+    "population": 285,
+    "population_year": 2025
   },
   {
     "id": 31939,
@@ -181,7 +198,7 @@
     "county_id": null,
     "wikiDataId": "Q830175",
     "type": "municipality",
-    "native": "Aldehuela de Periañez",
+    "native": "Aldehuela de Periáñez",
     "timezone": "Europe/Madrid",
     "population": 27,
     "population_year": 2025
@@ -249,10 +266,27 @@
     "county_id": null,
     "wikiDataId": "Q24015539",
     "type": "locality",
-    "native": "Almáluez",
+    "native": "Almaluez",
     "timezone": "Europe/Madrid",
-    "population": 243,
-    "population_year": null
+    "population": 64,
+    "population_year": 2025
+  },
+  {
+    "id": 203535,
+    "name": "Almaluez",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.28916700",
+    "longitude": "-2.26916700",
+    "county_id": null,
+    "wikiDataId": "Q377360",
+    "type": "municipality",
+    "native": "Almaluez",
+    "timezone": "Europe/Madrid",
+    "population": 113,
+    "population_year": 2025
   },
   {
     "id": 32271,
@@ -453,7 +487,7 @@
     "county_id": null,
     "wikiDataId": "Q837930",
     "type": "municipality",
-    "native": "Barça",
+    "native": "Barca",
     "timezone": "Europe/Madrid",
     "population": 116,
     "population_year": 2025
@@ -778,8 +812,25 @@
     "type": "locality",
     "native": "Carabantes",
     "timezone": "Europe/Madrid",
-    "population": 31,
-    "population_year": null
+    "population": 21,
+    "population_year": 2025
+  },
+  {
+    "id": 203536,
+    "name": "Carabantes",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.55194400",
+    "longitude": "-1.99666700",
+    "county_id": null,
+    "wikiDataId": "Q830906",
+    "type": "municipality",
+    "native": "Carabantes",
+    "timezone": "Europe/Madrid",
+    "population": 21,
+    "population_year": 2025
   },
   {
     "id": 33275,
@@ -999,8 +1050,25 @@
     "type": "locality",
     "native": "Ciria",
     "timezone": "Europe/Madrid",
-    "population": 100,
-    "population_year": null
+    "population": 68,
+    "population_year": 2025
+  },
+  {
+    "id": 203537,
+    "name": "Ciria",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.61805600",
+    "longitude": "-1.96583300",
+    "county_id": null,
+    "wikiDataId": "Q832152",
+    "type": "municipality",
+    "native": "Ciria",
+    "timezone": "Europe/Madrid",
+    "population": 67,
+    "population_year": 2025
   },
   {
     "id": 33689,
@@ -1122,6 +1190,23 @@
     "population_year": 2025
   },
   {
+    "id": 203538,
+    "name": "Deza",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.46277800",
+    "longitude": "-2.01916700",
+    "county_id": null,
+    "wikiDataId": "Q837203",
+    "type": "municipality",
+    "native": "Deza",
+    "timezone": "Europe/Madrid",
+    "population": 162,
+    "population_year": 2025
+  },
+  {
     "id": 33931,
     "name": "Deza",
     "state_id": 1208,
@@ -1135,8 +1220,8 @@
     "type": "locality",
     "native": "Deza",
     "timezone": "Europe/Madrid",
-    "population": 343,
-    "population_year": null
+    "population": 151,
+    "population_year": 2025
   },
   {
     "id": 33963,
@@ -1169,8 +1254,25 @@
     "type": "locality",
     "native": "El Burgo de Osma",
     "timezone": "Europe/Madrid",
-    "population": 5054,
-    "population_year": null
+    "population": 3637,
+    "population_year": 2025
+  },
+  {
+    "id": 203544,
+    "name": "El Royo",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.90833300",
+    "longitude": "-2.64444400",
+    "county_id": null,
+    "wikiDataId": "Q56222",
+    "type": "municipality",
+    "native": "El Royo",
+    "timezone": "Europe/Madrid",
+    "population": 248,
+    "population_year": 2025
   },
   {
     "id": 152800,
@@ -1186,8 +1288,8 @@
     "type": "locality",
     "native": "El Royo",
     "timezone": "Europe/Madrid",
-    "population": 251,
-    "population_year": null
+    "population": 184,
+    "population_year": 2025
   },
   {
     "id": 34087,
@@ -1237,8 +1339,25 @@
     "type": "locality",
     "native": "Espejón",
     "timezone": "Europe/Madrid",
-    "population": 200,
-    "population_year": null
+    "population": 127,
+    "population_year": 2025
+  },
+  {
+    "id": 203539,
+    "name": "Espejón",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.83083300",
+    "longitude": "-3.25944400",
+    "county_id": null,
+    "wikiDataId": "Q834118",
+    "type": "municipality",
+    "native": "Espejón",
+    "timezone": "Europe/Madrid",
+    "population": 122,
+    "population_year": 2025
   },
   {
     "id": 34142,
@@ -1271,8 +1390,25 @@
     "type": "locality",
     "native": "Frechilla de Almazán",
     "timezone": "Europe/Madrid",
-    "population": 34,
-    "population_year": null
+    "population": 12,
+    "population_year": 2025
+  },
+  {
+    "id": 203540,
+    "name": "Frechilla de Almazán",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.42583300",
+    "longitude": "-2.51527800",
+    "county_id": null,
+    "wikiDataId": "Q832077",
+    "type": "municipality",
+    "native": "Frechilla de Almazán",
+    "timezone": "Europe/Madrid",
+    "population": 20,
+    "population_year": 2025
   },
   {
     "id": 34256,
@@ -1543,8 +1679,25 @@
     "type": "locality",
     "native": "La Losilla",
     "timezone": "Europe/Madrid",
-    "population": 13,
-    "population_year": null
+    "population": 12,
+    "population_year": 2025
+  },
+  {
+    "id": 203541,
+    "name": "La Losilla",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.87222200",
+    "longitude": "-2.27861100",
+    "county_id": null,
+    "wikiDataId": "Q837352",
+    "type": "municipality",
+    "native": "La Losilla",
+    "timezone": "Europe/Madrid",
+    "population": 12,
+    "population_year": 2025
   },
   {
     "id": 152795,
@@ -1560,8 +1713,25 @@
     "type": "locality",
     "native": "La Póveda de Soria",
     "timezone": "Europe/Madrid",
-    "population": 110,
-    "population_year": null
+    "population": 40,
+    "population_year": 2025
+  },
+  {
+    "id": 203542,
+    "name": "La Póveda de Soria",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.01222200",
+    "longitude": "-2.50305500",
+    "county_id": null,
+    "wikiDataId": "Q836392",
+    "type": "municipality",
+    "native": "La Póveda de Soria",
+    "timezone": "Europe/Madrid",
+    "population": 108,
+    "population_year": 2025
   },
   {
     "id": 152798,
@@ -1577,8 +1747,25 @@
     "type": "locality",
     "native": "La Riba de Escalote",
     "timezone": "Europe/Madrid",
-    "population": 8,
-    "population_year": null
+    "population": 9,
+    "population_year": 2025
+  },
+  {
+    "id": 203543,
+    "name": "La Riba de Escalote",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.35166700",
+    "longitude": "-2.79694400",
+    "county_id": null,
+    "wikiDataId": "Q837301",
+    "type": "municipality",
+    "native": "La Riba de Escalote",
+    "timezone": "Europe/Madrid",
+    "population": 9,
+    "population_year": 2025
   },
   {
     "id": 34963,
@@ -1611,8 +1798,25 @@
     "type": "locality",
     "native": "Las Aldehuelas",
     "timezone": "Europe/Madrid",
-    "population": 60,
-    "population_year": null
+    "population": 10,
+    "population_year": 2025
+  },
+  {
+    "id": 203534,
+    "name": "Las Aldehuelas",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.99444400",
+    "longitude": "-2.36416700",
+    "county_id": null,
+    "wikiDataId": "Q831729",
+    "type": "municipality",
+    "native": "Las Aldehuelas",
+    "timezone": "Europe/Madrid",
+    "population": 58,
+    "population_year": 2025
   },
   {
     "id": 35048,
@@ -1630,6 +1834,57 @@
     "timezone": "Europe/Madrid",
     "population": 49,
     "population_year": 2025
+  },
+  {
+    "id": 152797,
+    "name": "Los Rábanos",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.71736390",
+    "longitude": "-2.47653100",
+    "county_id": null,
+    "wikiDataId": "Q836396",
+    "type": "municipality",
+    "native": "Los Rábanos",
+    "timezone": "Europe/Madrid",
+    "population": 470,
+    "population_year": 2025
+  },
+  {
+    "id": 203545,
+    "name": "Los Villares de Soria",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.86444400",
+    "longitude": "-2.35555600",
+    "county_id": null,
+    "wikiDataId": "Q836967",
+    "type": "municipality",
+    "native": "Los Villares de Soria",
+    "timezone": "Europe/Madrid",
+    "population": 72,
+    "population_year": 2025
+  },
+  {
+    "id": 152807,
+    "name": "Los Villares de Soria",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.86487420",
+    "longitude": "-2.35514430",
+    "county_id": null,
+    "wikiDataId": "Q120171487",
+    "type": "locality",
+    "native": "Los Villares de Soria",
+    "timezone": "Europe/Madrid",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 35203,
@@ -1660,7 +1915,7 @@
     "county_id": null,
     "wikiDataId": "Q830282",
     "type": "municipality",
-    "native": "Majan",
+    "native": "Maján",
     "timezone": "Europe/Madrid",
     "population": 10,
     "population_year": 2025
@@ -1728,7 +1983,7 @@
     "county_id": null,
     "wikiDataId": "Q830548",
     "type": "municipality",
-    "native": "Minho de Medinaceli",
+    "native": "Miño de Medinaceli",
     "timezone": "Europe/Madrid",
     "population": 73,
     "population_year": 2025
@@ -1990,7 +2245,7 @@
   },
   {
     "id": 35916,
-    "name": "Olvega",
+    "name": "Ólvega",
     "state_id": 1208,
     "state_code": "SO",
     "country_id": 207,
@@ -2000,7 +2255,7 @@
     "county_id": null,
     "wikiDataId": "Q623685",
     "type": "municipality",
-    "native": "Olvega",
+    "native": "Ólvega",
     "timezone": "Europe/Madrid",
     "population": 3782,
     "population_year": 2025
@@ -2122,23 +2377,6 @@
     "native": "Quintanas de Gormaz",
     "timezone": "Europe/Madrid",
     "population": 119,
-    "population_year": 2025
-  },
-  {
-    "id": 152797,
-    "name": "Rábanos Los",
-    "state_id": 1208,
-    "state_code": "SO",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "41.71736390",
-    "longitude": "-2.47653100",
-    "county_id": null,
-    "wikiDataId": "Q836396",
-    "type": "municipality",
-    "native": "Rábanos Los",
-    "timezone": "Europe/Madrid",
-    "population": 470,
     "population_year": 2025
   },
   {
@@ -2680,7 +2918,7 @@
     "county_id": null,
     "wikiDataId": "Q835085",
     "type": "municipality",
-    "native": "UCero",
+    "native": "Ucero",
     "timezone": "Europe/Madrid",
     "population": 80,
     "population_year": 2025
@@ -2992,23 +3230,6 @@
     "population_year": 2025
   },
   {
-    "id": 152807,
-    "name": "Villares de Soria Los",
-    "state_id": 1208,
-    "state_code": "SO",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "41.86487420",
-    "longitude": "-2.35514430",
-    "county_id": null,
-    "wikiDataId": "Q120171487",
-    "type": "locality",
-    "native": "Villares de Soria Los",
-    "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
-  },
-  {
     "id": 38314,
     "name": "Villasayas",
     "state_id": 1208,
@@ -3107,8 +3328,25 @@
     "type": "locality",
     "native": "Yanguas",
     "timezone": "Europe/Madrid",
-    "population": 106,
-    "population_year": null
+    "population": 105,
+    "population_year": 2025
+  },
+  {
+    "id": 203546,
+    "name": "Yanguas",
+    "state_id": 1208,
+    "state_code": "SO",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.10138900",
+    "longitude": "-2.33944400",
+    "county_id": null,
+    "wikiDataId": "Q486029",
+    "type": "municipality",
+    "native": "Yanguas",
+    "timezone": "Europe/Madrid",
+    "population": 104,
+    "population_year": 2025
   },
   {
     "id": 38434,

@@ -1,5 +1,39 @@
 [
   {
+    "id": 151031,
+    "name": "A Baña",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.96164580",
+    "longitude": "-8.75845680",
+    "county_id": null,
+    "wikiDataId": "Q1183411",
+    "type": "municipality",
+    "native": "A Baña",
+    "timezone": "Europe/Madrid",
+    "population": 3239,
+    "population_year": 2025
+  },
+  {
+    "id": 151036,
+    "name": "A Capela",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.45184690",
+    "longitude": "-8.02470050",
+    "county_id": null,
+    "wikiDataId": "Q581926",
+    "type": "municipality",
+    "native": "A Capela",
+    "timezone": "Europe/Madrid",
+    "population": 1165,
+    "population_year": 2025
+  },
+  {
     "id": 151038,
     "name": "A Coruña",
     "state_id": 5089,
@@ -34,6 +68,23 @@
     "population_year": 2025
   },
   {
+    "id": 151053,
+    "name": "A Pobra do Caramiñal",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.60316610",
+    "longitude": "-8.93868990",
+    "county_id": null,
+    "wikiDataId": "Q300525",
+    "type": "municipality",
+    "native": "A Pobra do Caramiñal",
+    "timezone": "Europe/Madrid",
+    "population": 9126,
+    "population_year": 2025
+  },
+  {
     "id": 31906,
     "name": "Abegondo",
     "state_id": 5089,
@@ -60,12 +111,12 @@
     "latitude": "42.90426000",
     "longitude": "-8.65551000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1353997",
+    "type": "municipality",
     "native": "Ames",
     "timezone": "Europe/Madrid",
-    "population": 32812,
-    "population_year": null
+    "population": 33276,
+    "population_year": 2025
   },
   {
     "id": 32411,
@@ -102,6 +153,23 @@
     "population_year": 2025
   },
   {
+    "id": 203214,
+    "name": "Arteixo",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.30000000",
+    "longitude": "-8.50000000",
+    "county_id": null,
+    "wikiDataId": "Q996161",
+    "type": "municipality",
+    "native": "Arteixo",
+    "timezone": "Europe/Madrid",
+    "population": 34403,
+    "population_year": 2025
+  },
+  {
     "id": 32522,
     "name": "Arteixo",
     "state_id": 5089,
@@ -115,8 +183,8 @@
     "type": "locality",
     "native": "Arteixo",
     "timezone": "Europe/Madrid",
-    "population": 34038,
-    "population_year": null
+    "population": 13341,
+    "population_year": 2025
   },
   {
     "id": 32529,
@@ -153,20 +221,20 @@
     "population_year": 2025
   },
   {
-    "id": 151031,
-    "name": "Baña A",
+    "id": 151059,
+    "name": "As Somozas",
     "state_id": 5089,
     "state_code": "C",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.96164580",
-    "longitude": "-8.75845680",
+    "latitude": "43.53540080",
+    "longitude": "-7.94398400",
     "county_id": null,
-    "wikiDataId": "Q1183411",
+    "wikiDataId": "Q1442802",
     "type": "municipality",
-    "native": "Baña A",
+    "native": "As Somozas",
     "timezone": "Europe/Madrid",
-    "population": 3239,
+    "population": 1042,
     "population_year": 2025
   },
   {
@@ -298,12 +366,12 @@
     "latitude": "43.43971340",
     "longitude": "-8.12839420",
     "county_id": null,
-    "wikiDataId": "Q3649129",
-    "type": "city",
-    "native": "Cabañas",
+    "wikiDataId": "Q974129",
+    "type": "municipality",
+    "native": "Cabanas",
     "timezone": "Europe/Madrid",
-    "population": 3296,
-    "population_year": null
+    "population": 3287,
+    "population_year": 2025
   },
   {
     "id": 33169,
@@ -337,23 +405,6 @@
     "native": "Cambre",
     "timezone": "Europe/Madrid",
     "population": 24765,
-    "population_year": 2025
-  },
-  {
-    "id": 151036,
-    "name": "Capela A",
-    "state_id": 5089,
-    "state_code": "C",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.45184690",
-    "longitude": "-8.02470050",
-    "county_id": null,
-    "wikiDataId": "Q581926",
-    "type": "municipality",
-    "native": "Capilla A",
-    "timezone": "Europe/Madrid",
-    "population": 1165,
     "population_year": 2025
   },
   {
@@ -506,8 +557,8 @@
     "type": "locality",
     "native": "Cesuras",
     "timezone": "Europe/Madrid",
-    "population": 2422,
-    "population_year": null
+    "population": 15,
+    "population_year": 2025
   },
   {
     "id": 33725,
@@ -693,8 +744,8 @@
     "type": "municipality",
     "native": "Frades",
     "timezone": "Europe/Madrid",
-    "population": 2163,
-    "population_year": null
+    "population": 2117,
+    "population_year": 2025
   },
   {
     "id": 34759,
@@ -808,16 +859,16 @@
     "latitude": "42.91283440",
     "longitude": "-8.02470050",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q912514",
+    "type": "municipality",
     "native": "Melide",
     "timezone": "Europe/Madrid",
-    "population": 7734,
-    "population_year": null
+    "population": 7817,
+    "population_year": 2025
   },
   {
     "id": 35410,
-    "name": "Mesia",
+    "name": "Mesía",
     "state_id": 5089,
     "state_code": "C",
     "country_id": 207,
@@ -827,7 +878,7 @@
     "county_id": null,
     "wikiDataId": "Q1606528",
     "type": "municipality",
-    "native": "Mesia",
+    "native": "Mesía",
     "timezone": "Europe/Madrid",
     "population": 2367,
     "population_year": 2025
@@ -978,12 +1029,12 @@
     "latitude": "43.49942180",
     "longitude": "-8.15790380",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1635664",
+    "type": "municipality",
     "native": "Neda",
     "timezone": "Europe/Madrid",
-    "population": 4868,
-    "population_year": null
+    "population": 4925,
+    "population_year": 2025
   },
   {
     "id": 35797,
@@ -1020,6 +1071,23 @@
     "population_year": 2025
   },
   {
+    "id": 151052,
+    "name": "O Pino",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.93590760",
+    "longitude": "-8.33303450",
+    "county_id": null,
+    "wikiDataId": "Q841313",
+    "type": "municipality",
+    "native": "O Pino",
+    "timezone": "Europe/Madrid",
+    "population": 4589,
+    "population_year": 2025
+  },
+  {
     "id": 35876,
     "name": "Oleiros",
     "state_id": 5089,
@@ -1048,7 +1116,7 @@
     "county_id": null,
     "wikiDataId": "Q1442661",
     "type": "municipality",
-    "native": "Órdenes",
+    "native": "Ordes",
     "timezone": "Europe/Madrid",
     "population": 12990,
     "population_year": 2025
@@ -1094,14 +1162,31 @@
     "state_code": "C",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.86189000",
-    "longitude": "-8.90181000",
+    "latitude": "42.85111111",
+    "longitude": "-8.92638889",
     "county_id": null,
     "wikiDataId": "Q936870",
     "type": "municipality",
     "native": "Outes",
     "timezone": "Europe/Madrid",
     "population": 5998,
+    "population_year": 2025
+  },
+  {
+    "id": 203217,
+    "name": "Oza Cesuras",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.16666700",
+    "longitude": "-8.20000000",
+    "county_id": null,
+    "wikiDataId": "Q13423086",
+    "type": "municipality",
+    "native": "Oza-Cesuras",
+    "timezone": "Europe/Madrid",
+    "population": 5159,
     "population_year": 2025
   },
   {
@@ -1131,12 +1216,12 @@
     "latitude": "43.28569570",
     "longitude": "-8.17625760",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q426243",
+    "type": "municipality",
     "native": "Paderne",
     "timezone": "Europe/Madrid",
-    "population": 2387,
-    "population_year": null
+    "population": 2450,
+    "population_year": 2025
   },
   {
     "id": 35995,
@@ -1156,37 +1241,37 @@
     "population_year": 2025
   },
   {
-    "id": 151052,
-    "name": "Pino O",
+    "id": 203828,
+    "name": "Palmeira",
     "state_id": 5089,
     "state_code": "C",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.93590760",
-    "longitude": "-8.33303450",
+    "latitude": "42.58002308",
+    "longitude": "-8.95995422",
     "county_id": null,
-    "wikiDataId": "Q841313",
-    "type": "municipality",
-    "native": "Pino O",
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Palmeira",
     "timezone": "Europe/Madrid",
-    "population": 4589,
+    "population": 1895,
     "population_year": 2025
   },
   {
-    "id": 151053,
-    "name": "Pobra do Caramiñal A",
+    "id": 203827,
+    "name": "Pastoriza",
     "state_id": 5089,
     "state_code": "C",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.60316610",
-    "longitude": "-8.93868990",
+    "latitude": "43.33386365",
+    "longitude": "-8.46503445",
     "county_id": null,
-    "wikiDataId": "Q300525",
-    "type": "municipality",
-    "native": "Pobra do Caramiñal a",
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Pastoriza",
     "timezone": "Europe/Madrid",
-    "population": 9126,
+    "population": 3730,
     "population_year": 2025
   },
   {
@@ -1258,6 +1343,23 @@
     "population_year": 2025
   },
   {
+    "id": 203215,
+    "name": "Ribeira",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.55648300",
+    "longitude": "-8.99220600",
+    "county_id": null,
+    "wikiDataId": "Q904130",
+    "type": "municipality",
+    "native": "Ribeira",
+    "timezone": "Europe/Madrid",
+    "population": 27102,
+    "population_year": 2025
+  },
+  {
     "id": 151057,
     "name": "Rois",
     "state_id": 5089,
@@ -1267,12 +1369,12 @@
     "latitude": "42.76244700",
     "longitude": "-8.70734290",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1442533",
+    "type": "municipality",
     "native": "Rois",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 4358,
+    "population_year": 2025
   },
   {
     "id": 36732,
@@ -1339,8 +1441,25 @@
     "type": "locality",
     "native": "Santiago de Compostela",
     "timezone": "Europe/Madrid",
-    "population": 99536,
-    "population_year": null
+    "population": 84276,
+    "population_year": 2025
+  },
+  {
+    "id": 203216,
+    "name": "Santiago de Compostela",
+    "state_id": 5089,
+    "state_code": "C",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.88333300",
+    "longitude": "-8.53333300",
+    "county_id": null,
+    "wikiDataId": "Q14314",
+    "type": "municipality",
+    "native": "Santiago de Compostela",
+    "timezone": "Europe/Madrid",
+    "population": 100965,
+    "population_year": 2025
   },
   {
     "id": 37132,
@@ -1377,31 +1496,14 @@
     "population_year": 2025
   },
   {
-    "id": 151059,
-    "name": "Somozas As",
-    "state_id": 5089,
-    "state_code": "C",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.53540080",
-    "longitude": "-7.94398400",
-    "county_id": null,
-    "wikiDataId": "Q1442802",
-    "type": "municipality",
-    "native": "SoMozas como",
-    "timezone": "Europe/Madrid",
-    "population": 1042,
-    "population_year": 2025
-  },
-  {
     "id": 37404,
     "name": "Teo",
     "state_id": 5089,
     "state_code": "C",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.75000000",
-    "longitude": "-8.50000000",
+    "latitude": "42.79489625",
+    "longitude": "-8.56210147",
     "county_id": null,
     "wikiDataId": "Q1635642",
     "type": "municipality",
@@ -1424,8 +1526,8 @@
     "type": "municipality",
     "native": "Toques",
     "timezone": "Europe/Madrid",
-    "population": 1070,
-    "population_year": null
+    "population": 1056,
+    "population_year": 2025
   },
   {
     "id": 151061,

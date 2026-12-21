@@ -1,22 +1,22 @@
 {
-  "sourceRelease": "v5.2.0-export.1",
-  "sourceCommit": "9b255c45fc53e02a8dff547d88558d4fe91784d5",
-  "sourceUrl": "https://github.com/dr5hn/countries-states-cities-database/releases/tag/v5.2.0-export.1",
+  "sourceRelease": "v6.4.0-export.1",
+  "sourceCommit": "20f85e36916285f80f6ce9931944a218a9e18ebc",
+  "sourceUrl": "https://github.com/dr5hn/countries-states-cities-database/releases/tag/v6.4.0-export.1",
   "checksums": {
-    "json-countries+states+cities.json.gz": "sha256:d748ee4faf6c8bda6c9f7f30e9126b14cb9e5fb0b6c187162a083e715479475d",
-    "json-cities.json.gz": "sha256:3d7e1a11440ae6eeaaa8ce2bbb8345ad5357085f93cbee2ad2d0f24680e7e87d",
-    "json-counties.json.gz": "sha256:7a7f73094e7f179bf7bc3c0c2c9afa8ca0259b021bb71c7a45d6c18368289326",
-    "json-postcodes.json.gz": "sha256:23b105f13d373e53ebab5f3761e0b24a7a3c142398141e7171e7e8e8094f9feb",
+    "json-countries+states+cities.json.gz": "sha256:f5e8ef711b94b28bbe387fa50de98336f3f6f656543eaaf325d84476133288b3",
+    "json-cities.json.gz": "sha256:fb662bafe61186a49afaae471a5f3eace077555f9175a89fbd25bf742ca2b441",
+    "json-counties.json.gz": "sha256:5ba52de35dc4979cee556d620283a9fc2f63c93345452e2dd2d1996c431b5ad6",
+    "json-postcodes.json.gz": "sha256:e887f235d7c5fd68836e4d1578992b5182248681374d2ebae00f04f29c5eacce",
     "NOTICE-4-72-Clausula-Licencia-Abierta.txt": "sha256:6d94032c8a4acd9da801682a96118192d0a2a309f785dfb5498085c8558a9f4d",
     "NOTICE-pc_rebuild_7-distribution-notices.txt": "sha256:26253aea0cb5d917d9cd44f70fe41551fe0db28e54d18ace6982e9428e99bb8b",
     "NOTICE-Posti-postal-code-terms.txt": "sha256:ac57a024e144a0a1a2cd4b49be645d186b61e008087ab8264bc52edbcbcd0708",
-    "NOTICE-SOURCES.txt": "sha256:2e9464691d4d526cb6810836b081f1d0a14cf10d9bc74e6406613bbf2eed9e6c",
+    "NOTICE-SOURCES.txt": "sha256:05d8cfc4f52c1a13a9a5cd6aeab886d9aacf1388c4157c0fb5817d5028321c4d",
     "NOTICE-Unicode-3.0.txt": "sha256:220ba0e1c43b99530d2d5bdb892a99dca0989414f51ab695ecd90163eaa1ec3b"
   },
   "counts": {
     "countries": 250,
-    "cities": 156169,
-    "counties": 14058,
+    "cities": 172355,
+    "counties": 14120,
     "postcodes": 728556
   }
 }

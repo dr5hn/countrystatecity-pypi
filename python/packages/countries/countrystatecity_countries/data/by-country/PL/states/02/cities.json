@@ -153,6 +153,23 @@
     "population_year": 2025
   },
   {
+    "id": 202317,
+    "name": "Bolków",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.92173056",
+    "longitude": "16.10082500",
+    "county_id": 3837,
+    "wikiDataId": "Q774352",
+    "type": "city",
+    "native": "Bolków",
+    "timezone": "Europe/Warsaw",
+    "population": 4497,
+    "population_year": 2026
+  },
+  {
     "id": 85932,
     "name": "Bozkow",
     "state_id": 1629,
@@ -1054,6 +1071,23 @@
     "population_year": 2026
   },
   {
+    "id": 202307,
+    "name": "Jemielno",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.52416667",
+    "longitude": "16.54444444",
+    "county_id": 3836,
+    "wikiDataId": "Q983932",
+    "type": "village",
+    "native": "Jemielno",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 172009,
     "name": "Jerzmanowa",
     "state_id": 1629,
@@ -1069,6 +1103,23 @@
     "timezone": "Europe/Warsaw",
     "population": 6060,
     "population_year": 2026
+  },
+  {
+    "id": 202292,
+    "name": "Jerzmanowa",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.60000000",
+    "longitude": "16.05000000",
+    "county_id": 3835,
+    "wikiDataId": "Q1005862",
+    "type": "village",
+    "native": "Jerzmanowa",
+    "timezone": "Europe/Warsaw",
+    "population": 1104,
+    "population_year": 2021
   },
   {
     "id": 172021,
@@ -1394,6 +1445,23 @@
     "population_year": 2026
   },
   {
+    "id": 202310,
+    "name": "Kondratowice",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.77389000",
+    "longitude": "16.93528000",
+    "county_id": 3849,
+    "wikiDataId": "Q130105",
+    "type": "village",
+    "native": "Kondratowice",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 172060,
     "name": "Kostomłoty",
     "state_id": 1629,
@@ -1409,6 +1477,40 @@
     "timezone": "Europe/Warsaw",
     "population": 7105,
     "population_year": 2026
+  },
+  {
+    "id": 202311,
+    "name": "Kostomłoty",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.04555556",
+    "longitude": "16.61138889",
+    "county_id": 3850,
+    "wikiDataId": "Q983941",
+    "type": "village",
+    "native": "Kostomłoty",
+    "timezone": "Europe/Warsaw",
+    "population": 1033,
+    "population_year": 2021
+  },
+  {
+    "id": 202293,
+    "name": "Kotla",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.74583333",
+    "longitude": "16.03472222",
+    "county_id": 3835,
+    "wikiDataId": "Q535321",
+    "type": "village",
+    "native": "Kotla",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 86722,
@@ -1496,6 +1598,23 @@
     "population_year": 2026
   },
   {
+    "id": 202312,
+    "name": "Krośnice",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.46666667",
+    "longitude": "17.36666667",
+    "county_id": 3845,
+    "wikiDataId": "Q443087",
+    "type": "village",
+    "native": "Krośnice",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 172035,
     "name": "Krotoszyce",
     "state_id": 1629,
@@ -1511,6 +1630,23 @@
     "timezone": "Europe/Warsaw",
     "population": 3318,
     "population_year": 2026
+  },
+  {
+    "id": 202294,
+    "name": "Krotoszyce",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.14694000",
+    "longitude": "16.04562000",
+    "county_id": 3841,
+    "wikiDataId": "Q983969",
+    "type": "village",
+    "native": "Krotoszyce",
+    "timezone": "Europe/Warsaw",
+    "population": 702,
+    "population_year": 2021
   },
   {
     "id": 86811,
@@ -1598,21 +1734,21 @@
     "population_year": 2026
   },
   {
-    "id": 86977,
-    "name": "Lądek-Zdrój",
+    "id": 202295,
+    "name": "Kunice",
     "state_id": 1629,
     "state_code": "02",
     "country_id": 176,
     "country_code": "PL",
-    "latitude": "50.34371000",
-    "longitude": "16.87946000",
-    "county_id": 3840,
-    "wikiDataId": "Q995889",
-    "type": "city",
-    "native": "Lądek-Zdrój",
+    "latitude": "51.22416667",
+    "longitude": "16.24777778",
+    "county_id": 3841,
+    "wikiDataId": "Q1792194",
+    "type": "village",
+    "native": "Kunice",
     "timezone": "Europe/Warsaw",
-    "population": 4771,
-    "population_year": 2026
+    "population": 1902,
+    "population_year": 2021
   },
   {
     "id": 172028,
@@ -1629,6 +1765,23 @@
     "native": "Lądek-Zdrój",
     "timezone": "Europe/Warsaw",
     "population": 7225,
+    "population_year": 2026
+  },
+  {
+    "id": 86977,
+    "name": "Lądek-Zdrój",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.34371000",
+    "longitude": "16.87946000",
+    "county_id": 3840,
+    "wikiDataId": "Q995889",
+    "type": "city",
+    "native": "Lądek-Zdrój",
+    "timezone": "Europe/Warsaw",
+    "population": 4771,
     "population_year": 2026
   },
   {
@@ -1904,6 +2057,23 @@
     "population_year": 2026
   },
   {
+    "id": 202318,
+    "name": "Lwówek Śląski",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.11666667",
+    "longitude": "15.58333333",
+    "county_id": 3844,
+    "wikiDataId": "Q219382",
+    "type": "city",
+    "native": "Lwówek Śląski",
+    "timezone": "Europe/Warsaw",
+    "population": 7800,
+    "population_year": 2026
+  },
+  {
     "id": 88758,
     "name": "Łagiewniki",
     "state_id": 1629,
@@ -2004,6 +2174,23 @@
     "timezone": "Europe/Warsaw",
     "population": 6325,
     "population_year": 2026
+  },
+  {
+    "id": 202309,
+    "name": "Marcinowice",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.86666667",
+    "longitude": "16.58333333",
+    "county_id": 3851,
+    "wikiDataId": "Q475097",
+    "type": "village",
+    "native": "Marcinowice",
+    "timezone": "Europe/Warsaw",
+    "population": 864,
+    "population_year": 2021
   },
   {
     "id": 172026,
@@ -2108,6 +2295,23 @@
     "population_year": 2026
   },
   {
+    "id": 202296,
+    "name": "Męcinka",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.07360000",
+    "longitude": "16.09677000",
+    "county_id": 3837,
+    "wikiDataId": "Q446238",
+    "type": "village",
+    "native": "Męcinka",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 172048,
     "name": "Międzybórz",
     "state_id": 1629,
@@ -2173,6 +2377,23 @@
     "native": "Międzylesie",
     "timezone": "Europe/Warsaw",
     "population": 6629,
+    "population_year": 2026
+  },
+  {
+    "id": 202314,
+    "name": "Miękinia",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.19000000",
+    "longitude": "16.73611111",
+    "county_id": 3850,
+    "wikiDataId": "Q521851",
+    "type": "city",
+    "native": "Miękinia",
+    "timezone": "Europe/Warsaw",
+    "population": 2287,
     "population_year": 2026
   },
   {
@@ -2244,6 +2465,23 @@
     "population_year": 2026
   },
   {
+    "id": 202313,
+    "name": "Mietków",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.97416667",
+    "longitude": "16.65000000",
+    "county_id": 3855,
+    "wikiDataId": "Q693767",
+    "type": "village",
+    "native": "Mietków",
+    "timezone": "Europe/Warsaw",
+    "population": 427,
+    "population_year": 2021
+  },
+  {
     "id": 172047,
     "name": "Milicz",
     "state_id": 1629,
@@ -2293,6 +2531,23 @@
     "timezone": "Europe/Warsaw",
     "population": 7492,
     "population_year": 2026
+  },
+  {
+    "id": 202297,
+    "name": "Miłkowice",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.25750000",
+    "longitude": "16.05666667",
+    "county_id": 3841,
+    "wikiDataId": "Q983959",
+    "type": "village",
+    "native": "Miłkowice",
+    "timezone": "Europe/Warsaw",
+    "population": 1847,
+    "population_year": 2021
   },
   {
     "id": 87053,
@@ -2380,6 +2635,23 @@
     "population_year": 2026
   },
   {
+    "id": 202298,
+    "name": "Mściwojów",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.04166667",
+    "longitude": "16.26888889",
+    "county_id": 3837,
+    "wikiDataId": "Q695796",
+    "type": "village",
+    "native": "Mściwojów",
+    "timezone": "Europe/Warsaw",
+    "population": 471,
+    "population_year": 2021
+  },
+  {
     "id": 172022,
     "name": "Mysłakowice",
     "state_id": 1629,
@@ -2429,6 +2701,23 @@
     "timezone": "Europe/Warsaw",
     "population": 4402,
     "population_year": 2026
+  },
+  {
+    "id": 202308,
+    "name": "Niechlów",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.68868000",
+    "longitude": "16.36817000",
+    "county_id": 3836,
+    "wikiDataId": "Q983954",
+    "type": "village",
+    "native": "Niechlów",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 172008,
@@ -2652,6 +2941,23 @@
     "population_year": 2026
   },
   {
+    "id": 202289,
+    "name": "Osiecznica",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.32750000",
+    "longitude": "15.41944444",
+    "county_id": 3833,
+    "wikiDataId": "Q989829",
+    "type": "village",
+    "native": "Osiecznica",
+    "timezone": "Europe/Warsaw",
+    "population": 1318,
+    "population_year": 2021
+  },
+  {
     "id": 87280,
     "name": "Osiedle Henrykowskie",
     "state_id": 1629,
@@ -2805,6 +3111,23 @@
     "population_year": 2026
   },
   {
+    "id": 202299,
+    "name": "Pęcław",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.64388889",
+    "longitude": "16.24138889",
+    "county_id": 3835,
+    "wikiDataId": "Q2121031",
+    "type": "village",
+    "native": "Pęcław",
+    "timezone": "Europe/Warsaw",
+    "population": 553,
+    "population_year": 2021
+  },
+  {
     "id": 87373,
     "name": "Piechowice",
     "state_id": 1629,
@@ -2837,6 +3160,23 @@
     "timezone": "Europe/Warsaw",
     "population": 4084,
     "population_year": 2026
+  },
+  {
+    "id": 202300,
+    "name": "Pielgrzymka",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.11972222",
+    "longitude": "15.81527778",
+    "county_id": 3858,
+    "wikiDataId": "Q574198",
+    "type": "village",
+    "native": "Pielgrzymka",
+    "timezone": "Europe/Warsaw",
+    "population": 823,
+    "population_year": 2021
   },
   {
     "id": 172092,
@@ -2973,6 +3313,40 @@
     "timezone": "Europe/Warsaw",
     "population": 1473,
     "population_year": 2026
+  },
+  {
+    "id": 202290,
+    "name": "Platerówka",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.06001000",
+    "longitude": "15.17212000",
+    "county_id": 3842,
+    "wikiDataId": "Q693904",
+    "type": "village",
+    "native": "Platerówka",
+    "timezone": "Europe/Warsaw",
+    "population": 569,
+    "population_year": 2021
+  },
+  {
+    "id": 202291,
+    "name": "Podgórzyn",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.83250000",
+    "longitude": "15.68361100",
+    "county_id": 3838,
+    "wikiDataId": "Q992939",
+    "type": "village",
+    "native": "Podgórzyn",
+    "timezone": "Europe/Warsaw",
+    "population": 1767,
+    "population_year": 2021
   },
   {
     "id": 87416,
@@ -3332,6 +3706,23 @@
     "population_year": 2026
   },
   {
+    "id": 202301,
+    "name": "Radwanice",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.57083333",
+    "longitude": "15.94777778",
+    "county_id": 3848,
+    "wikiDataId": "Q739656",
+    "type": "village",
+    "native": "Radwanice",
+    "timezone": "Europe/Warsaw",
+    "population": 2099,
+    "population_year": 2021
+  },
+  {
     "id": 87892,
     "name": "Radwanice",
     "state_id": 1629,
@@ -3568,6 +3959,23 @@
     "timezone": "Europe/Warsaw",
     "population": 2334,
     "population_year": 2026
+  },
+  {
+    "id": 202302,
+    "name": "Ruja",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.17333333",
+    "longitude": "16.41166667",
+    "county_id": 3841,
+    "wikiDataId": "Q983998",
+    "type": "village",
+    "native": "Ruja",
+    "timezone": "Europe/Warsaw",
+    "population": 267,
+    "population_year": 2021
   },
   {
     "id": 88829,
@@ -4029,6 +4437,23 @@
     "population_year": 2026
   },
   {
+    "id": 202321,
+    "name": "Strzelin",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.78333333",
+    "longitude": "17.06666667",
+    "county_id": 3849,
+    "wikiDataId": "Q719954",
+    "type": "city",
+    "native": "Strzelin",
+    "timezone": "Europe/Warsaw",
+    "population": 11757,
+    "population_year": 2026
+  },
+  {
     "id": 88259,
     "name": "Sulików",
     "state_id": 1629,
@@ -4162,6 +4587,23 @@
     "native": "Świerzawa",
     "timezone": "Europe/Warsaw",
     "population": 6833,
+    "population_year": 2026
+  },
+  {
+    "id": 202319,
+    "name": "Świerzawa",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.01361111",
+    "longitude": "15.89500000",
+    "county_id": 3858,
+    "wikiDataId": "Q387591",
+    "type": "city",
+    "native": "Świerzawa",
+    "timezone": "Europe/Warsaw",
+    "population": 1932,
     "population_year": 2026
   },
   {
@@ -4471,6 +4913,23 @@
     "population_year": 2026
   },
   {
+    "id": 202304,
+    "name": "Wądroże Wielkie",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.11472222",
+    "longitude": "16.33055556",
+    "county_id": 3837,
+    "wikiDataId": "Q693712",
+    "type": "village",
+    "native": "Wądroże Wielkie",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 88475,
     "name": "Walim",
     "state_id": 1629,
@@ -4537,6 +4996,23 @@
     "timezone": "Europe/Warsaw",
     "population": 8319,
     "population_year": 2026
+  },
+  {
+    "id": 202303,
+    "name": "Warta Bolesławiecka",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.23151000",
+    "longitude": "15.66771000",
+    "county_id": 3833,
+    "wikiDataId": "Q168835",
+    "type": "village",
+    "native": "Warta Bolesławiecka",
+    "timezone": "Europe/Warsaw",
+    "population": 1026,
+    "population_year": 2021
   },
   {
     "id": 88636,
@@ -4760,6 +5236,23 @@
     "population_year": 2026
   },
   {
+    "id": 202315,
+    "name": "Wisznia Mała",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.24750000",
+    "longitude": "17.04472222",
+    "county_id": 3852,
+    "wikiDataId": "Q983938",
+    "type": "village",
+    "native": "Wisznia Mała",
+    "timezone": "Europe/Warsaw",
+    "population": 983,
+    "population_year": 2021
+  },
+  {
     "id": 88565,
     "name": "Wleń",
     "state_id": 1629,
@@ -4774,6 +5267,23 @@
     "native": "Wleń",
     "timezone": "Europe/Warsaw",
     "population": 3780,
+    "population_year": 2026
+  },
+  {
+    "id": 202320,
+    "name": "Wleń",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.01666667",
+    "longitude": "15.67055556",
+    "county_id": 3844,
+    "wikiDataId": "Q1025316",
+    "type": "city",
+    "native": "Wleń",
+    "timezone": "Europe/Warsaw",
+    "population": 1516,
     "population_year": 2026
   },
   {
@@ -4930,6 +5440,23 @@
     "population_year": 2026
   },
   {
+    "id": 202305,
+    "name": "Zagrodno",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.18333000",
+    "longitude": "15.86667000",
+    "county_id": 3858,
+    "wikiDataId": "Q140411",
+    "type": "village",
+    "native": "Zagrodno",
+    "timezone": "Europe/Warsaw",
+    "population": 1317,
+    "population_year": 2021
+  },
+  {
     "id": 88681,
     "name": "Zakrzów",
     "state_id": 1629,
@@ -5030,6 +5557,23 @@
     "timezone": "Europe/Warsaw",
     "population": 5911,
     "population_year": 2026
+  },
+  {
+    "id": 202316,
+    "name": "Zawonia",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.31638889",
+    "longitude": "17.19722222",
+    "county_id": 3852,
+    "wikiDataId": "Q167785",
+    "type": "village",
+    "native": "Zawonia",
+    "timezone": "Europe/Warsaw",
+    "population": 1375,
+    "population_year": 2021
   },
   {
     "id": 88886,
@@ -5302,5 +5846,22 @@
     "timezone": "Europe/Warsaw",
     "population": 3328,
     "population_year": 2026
+  },
+  {
+    "id": 202306,
+    "name": "Żukowice",
+    "state_id": 1629,
+    "state_code": "02",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.67555556",
+    "longitude": "15.98250000",
+    "county_id": 3835,
+    "wikiDataId": "Q393197",
+    "type": "village",
+    "native": "Żukowice",
+    "timezone": "Europe/Warsaw",
+    "population": 40,
+    "population_year": 2021
   }
 ]

@@ -81,8 +81,8 @@
     "type": "locality",
     "native": "Alfredo V. Bonfil (Chacampalco)",
     "timezone": "America/Mexico_City",
-    "population": 2068,
-    "population_year": null
+    "population": 2166,
+    "population_year": 2020
   },
   {
     "id": 68219,
@@ -487,7 +487,7 @@
     "county_id": null,
     "wikiDataId": "Q2365849",
     "type": "locality",
-    "native": "Chino",
+    "native": "Chinameca",
     "timezone": "America/Mexico_City",
     "population": 3149,
     "population_year": 2020
@@ -570,12 +570,12 @@
     "latitude": "18.72963000",
     "longitude": "-99.32605000",
     "county_id": null,
-    "wikiDataId": "Q1104450",
+    "wikiDataId": "Q112326765",
     "type": "municipality",
     "native": "Coatetelco",
     "timezone": "America/Mexico_City",
     "population": 11347,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 69230,
@@ -623,7 +623,7 @@
     "county_id": null,
     "wikiDataId": "Q5139909",
     "type": "locality",
-    "native": "Cocoy",
+    "native": "Cocoyoc",
     "timezone": "America/Mexico_City",
     "population": 10178,
     "population_year": 2020
@@ -761,8 +761,8 @@
     "type": "locality",
     "native": "Colonia San Francisco",
     "timezone": "America/Mexico_City",
-    "population": 1004,
-    "population_year": null
+    "population": 1537,
+    "population_year": 2020
   },
   {
     "id": 69462,
@@ -830,7 +830,7 @@
     "native": "Cuautla",
     "timezone": "America/Mexico_City",
     "population": 157336,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 169353,
@@ -1360,6 +1360,23 @@
     "population_year": 2020
   },
   {
+    "id": 194228,
+    "name": "Jantetelco",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.70126000",
+    "longitude": "-98.78023000",
+    "county_id": null,
+    "wikiDataId": "Q17377213",
+    "type": "municipality",
+    "native": "Jantetelco",
+    "timezone": "America/Mexico_City",
+    "population": 18402,
+    "population_year": 2020
+  },
+  {
     "id": 71041,
     "name": "Jicarero",
     "state_id": 3465,
@@ -1526,8 +1543,8 @@
     "type": "locality",
     "native": "La Joya",
     "timezone": "America/Mexico_City",
-    "population": 13158,
-    "population_year": null
+    "population": 165,
+    "population_year": 2020
   },
   {
     "id": 71897,
@@ -1543,8 +1560,8 @@
     "type": "locality",
     "native": "Lázaro Cárdenas (El Empalme)",
     "timezone": "America/Mexico_City",
-    "population": 1507,
-    "population_year": null
+    "population": 1503,
+    "population_year": 2020
   },
   {
     "id": 71715,
@@ -1628,8 +1645,8 @@
     "type": "locality",
     "native": "Mazatepec",
     "timezone": "America/Mexico_City",
-    "population": 4572,
-    "population_year": null
+    "population": 4178,
+    "population_year": 2020
   },
   {
     "id": 169359,
@@ -1728,7 +1745,7 @@
     "county_id": null,
     "wikiDataId": "Q20149503",
     "type": "locality",
-    "native": "Mixtlcingo",
+    "native": "Mixtlalcingo",
     "timezone": "America/Mexico_City",
     "population": 2678,
     "population_year": 2020
@@ -2017,7 +2034,7 @@
     "county_id": null,
     "wikiDataId": "Q20298013",
     "type": "locality",
-    "native": "Puxta",
+    "native": "Puxtla",
     "timezone": "America/Mexico_City",
     "population": 1901,
     "population_year": 2020
@@ -2051,7 +2068,7 @@
     "county_id": null,
     "wikiDataId": "Q4407228",
     "type": "locality",
-    "native": "San Andrés de Cal",
+    "native": "San Andrés de la Cal",
     "timezone": "America/Mexico_City",
     "population": 1645,
     "population_year": 2020
@@ -2306,7 +2323,7 @@
     "county_id": null,
     "wikiDataId": "Q20264792",
     "type": "locality",
-    "native": "Telixtacas",
+    "native": "Telixtac",
     "timezone": "America/Mexico_City",
     "population": 5534,
     "population_year": 2020
@@ -2629,7 +2646,7 @@
     "county_id": null,
     "wikiDataId": "Q61253679",
     "type": "locality",
-    "native": "Tetel",
+    "native": "Tetelilla",
     "timezone": "America/Mexico_City",
     "population": 4278,
     "population_year": 2020
@@ -2799,7 +2816,7 @@
     "county_id": null,
     "wikiDataId": "Q2651781",
     "type": "locality",
-    "native": "Tapan",
+    "native": "Tlaltizapán",
     "timezone": "America/Mexico_City",
     "population": 10779,
     "population_year": 2020
@@ -2867,7 +2884,7 @@
     "county_id": null,
     "wikiDataId": "Q6147709",
     "type": "locality",
-    "native": "Tlatanchi",
+    "native": "Tlatenchi",
     "timezone": "America/Mexico_City",
     "population": 5787,
     "population_year": 2020
@@ -2935,7 +2952,7 @@
     "county_id": null,
     "wikiDataId": "Q20236646",
     "type": "locality",
-    "native": "Totolapano",
+    "native": "Totolapan",
     "timezone": "America/Mexico_City",
     "population": 6798,
     "population_year": 2020
@@ -3111,23 +3128,6 @@
     "population_year": 2020
   },
   {
-    "id": 169372,
-    "name": "Xochitepec",
-    "state_id": 3465,
-    "state_code": "MOR",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "18.78083333",
-    "longitude": "-99.23138889",
-    "county_id": null,
-    "wikiDataId": "Q2301283",
-    "type": "municipality",
-    "native": "Xochitepec",
-    "timezone": "America/Mexico_City",
-    "population": 73539,
-    "population_year": 2020
-  },
-  {
     "id": 76172,
     "name": "Xochitepec",
     "state_id": 3465,
@@ -3142,6 +3142,23 @@
     "native": "Xochitepec",
     "timezone": "America/Mexico_City",
     "population": 21862,
+    "population_year": 2020
+  },
+  {
+    "id": 169372,
+    "name": "Xochitepec",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.78083333",
+    "longitude": "-99.23138889",
+    "county_id": null,
+    "wikiDataId": "Q2301283",
+    "type": "municipality",
+    "native": "Xochitepec",
+    "timezone": "America/Mexico_City",
+    "population": 73539,
     "population_year": 2020
   },
   {
@@ -3241,7 +3258,7 @@
     "county_id": null,
     "wikiDataId": "Q61254958",
     "type": "locality",
-    "native": "Yecapexteca",
+    "native": "Yecapixteca",
     "timezone": "America/Mexico_City",
     "population": 1364,
     "population_year": 2020
@@ -3326,7 +3343,7 @@
     "county_id": null,
     "wikiDataId": "Q20236723",
     "type": "locality",
-    "native": "Zacatepec",
+    "native": "Zacatepec de Hidalgo",
     "timezone": "America/Mexico_City",
     "population": 21375,
     "population_year": 2020

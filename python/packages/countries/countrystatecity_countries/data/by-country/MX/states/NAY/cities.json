@@ -810,7 +810,7 @@
     "county_id": null,
     "wikiDataId": "Q5925186",
     "type": "locality",
-    "native": "Huajímico",
+    "native": "Huajimic",
     "timezone": "America/Mazatlan",
     "population": 1106,
     "population_year": 2020
@@ -1187,7 +1187,7 @@
     "native": "Las Varas",
     "timezone": "America/Mazatlan",
     "population": 14419,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 71697,
@@ -1632,6 +1632,23 @@
     "population_year": 2020
   },
   {
+    "id": 194229,
+    "name": "Ruiz",
+    "state_id": 3477,
+    "state_code": "NAY",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "22.01863000",
+    "longitude": "-104.87825000",
+    "county_id": null,
+    "wikiDataId": "Q1023929",
+    "type": "municipality",
+    "native": "Ruiz",
+    "timezone": "America/Mazatlan",
+    "population": 24096,
+    "population_year": 2020
+  },
+  {
     "id": 73445,
     "name": "San Blas",
     "state_id": 3477,
@@ -1883,8 +1900,8 @@
     "type": "locality",
     "native": "Santa Cruz",
     "timezone": "America/Mazatlan",
-    "population": 1316,
-    "population_year": null
+    "population": 1226,
+    "population_year": 2020
   },
   {
     "id": 74672,
@@ -2085,7 +2102,7 @@
     "county_id": null,
     "wikiDataId": "Q20264157",
     "type": "locality",
-    "native": "Téquula",
+    "native": "Tecuala",
     "timezone": "America/Mazatlan",
     "population": 13620,
     "population_year": 2020
@@ -2153,7 +2170,7 @@
     "county_id": null,
     "wikiDataId": "Q61251670",
     "type": "locality",
-    "native": "Tequesexpán",
+    "native": "Tequepexpan",
     "timezone": "America/Mazatlan",
     "population": 1363,
     "population_year": 2020
@@ -2340,7 +2357,7 @@
     "county_id": null,
     "wikiDataId": "Q8064130",
     "type": "locality",
-    "native": "Zacual",
+    "native": "Zacualpan",
     "timezone": "America/Mazatlan",
     "population": 4887,
     "population_year": 2020

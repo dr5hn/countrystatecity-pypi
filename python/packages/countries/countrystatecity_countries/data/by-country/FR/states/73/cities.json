@@ -8,13 +8,13 @@
     "country_code": "FR",
     "latitude": "45.50455000",
     "longitude": "6.50184000",
-    "county_id": null,
+    "county_id": 3334,
     "wikiDataId": "Q1222605",
     "type": "section",
     "native": "Aigueblanche",
     "timezone": "Europe/Paris",
-    "population": 2919,
-    "population_year": null
+    "population": 3186,
+    "population_year": 2023
   },
   {
     "id": 39285,
@@ -25,13 +25,13 @@
     "country_code": "FR",
     "latitude": "45.55559000",
     "longitude": "6.65042000",
-    "county_id": null,
+    "county_id": 3334,
     "wikiDataId": "Q405513",
     "type": "section",
     "native": "Aime",
     "timezone": "Europe/Paris",
-    "population": 3507,
-    "population_year": null
+    "population": 2394,
+    "population_year": 2023
   },
   {
     "id": 161656,
@@ -93,13 +93,13 @@
     "country_code": "FR",
     "latitude": "45.78786000",
     "longitude": "5.94528000",
-    "county_id": null,
+    "county_id": 3335,
     "wikiDataId": "Q528122",
     "type": "section",
     "native": "Albens",
     "timezone": "Europe/Paris",
-    "population": 2854,
-    "population_year": null
+    "population": 4004,
+    "population_year": 2023
   },
   {
     "id": 39304,
@@ -180,7 +180,7 @@
     "longitude": "6.70685000",
     "county_id": null,
     "wikiDataId": "Q49345852",
-    "type": "city",
+    "type": "locality",
     "native": "Belle-Plagne",
     "timezone": "Europe/Paris",
     "population": 1100,
@@ -382,7 +382,7 @@
     "country_code": "FR",
     "latitude": "45.66136000",
     "longitude": "5.92191000",
-    "county_id": null,
+    "county_id": 3335,
     "wikiDataId": "Q734567",
     "type": "municipality",
     "native": "Drumettaz-Clarafond",
@@ -756,13 +756,13 @@
     "country_code": "FR",
     "latitude": "45.50042000",
     "longitude": "6.00381000",
-    "county_id": null,
+    "county_id": 3335,
     "wikiDataId": "Q969210",
     "type": "section",
     "native": "Les Marches",
     "timezone": "Europe/Paris",
-    "population": 2304,
-    "population_year": null
+    "population": 2813,
+    "population_year": 2023
   },
   {
     "id": 44452,
@@ -773,13 +773,13 @@
     "country_code": "FR",
     "latitude": "45.55000000",
     "longitude": "6.66667000",
-    "county_id": null,
+    "county_id": 3334,
     "wikiDataId": "Q1217251",
     "type": "section",
     "native": "Mâcot-la-Plagne",
     "timezone": "Europe/Paris",
-    "population": 1696,
-    "population_year": null
+    "population": 1762,
+    "population_year": 2023
   },
   {
     "id": 43910,
@@ -1062,13 +1062,13 @@
     "country_code": "FR",
     "latitude": "45.59864000",
     "longitude": "5.63559000",
-    "county_id": null,
+    "county_id": 3335,
     "wikiDataId": "Q591760",
     "type": "section",
     "native": "Saint-Genix-sur-Guiers",
     "timezone": "Europe/Paris",
-    "population": 1958,
-    "population_year": null
+    "population": 2480,
+    "population_year": 2023
   },
   {
     "id": 46095,
@@ -1096,13 +1096,13 @@
     "country_code": "FR",
     "latitude": "45.38175000",
     "longitude": "6.50519000",
-    "county_id": null,
+    "county_id": 3334,
     "wikiDataId": "Q668034",
     "type": "section",
     "native": "Saint-Martin-de-Belleville",
     "timezone": "Europe/Paris",
-    "population": 3203,
-    "population_year": null
+    "population": 2619,
+    "population_year": 2023
   },
   {
     "id": 46337,
@@ -1173,6 +1173,23 @@
     "population_year": 2023
   },
   {
+    "id": 202834,
+    "name": "Salins-Fontaine",
+    "state_id": 5042,
+    "state_code": "73",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.47176400",
+    "longitude": "6.52873314",
+    "county_id": 3334,
+    "wikiDataId": "Q21979675",
+    "type": "municipality",
+    "native": "Salins-Fontaine",
+    "timezone": "Europe/Paris",
+    "population": 941,
+    "population_year": 2023
+  },
+  {
     "id": 46756,
     "name": "Salins-les-Thermes",
     "state_id": 5042,
@@ -1181,13 +1198,13 @@
     "country_code": "FR",
     "latitude": "45.47169000",
     "longitude": "6.53051000",
-    "county_id": null,
+    "county_id": 3334,
     "wikiDataId": "Q744811",
     "type": "section",
     "native": "Salins-les-Thermes",
     "timezone": "Europe/Paris",
-    "population": 1031,
-    "population_year": null
+    "population": 841,
+    "population_year": 2023
   },
   {
     "id": 47134,

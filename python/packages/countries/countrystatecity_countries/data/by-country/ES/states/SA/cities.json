@@ -249,7 +249,7 @@
     "county_id": null,
     "wikiDataId": "Q933527",
     "type": "municipality",
-    "native": "AldeARRODRIGO",
+    "native": "Aldearrodrigo",
     "timezone": "Europe/Madrid",
     "population": 143,
     "population_year": 2025
@@ -897,8 +897,8 @@
     "type": "locality",
     "native": "Calvarrasa de Arriba",
     "timezone": "Europe/Madrid",
-    "population": 615,
-    "population_year": null
+    "population": 603,
+    "population_year": 2025
   },
   {
     "id": 33157,
@@ -931,8 +931,25 @@
     "type": "locality",
     "native": "Calzada de Valdunciel",
     "timezone": "Europe/Madrid",
-    "population": 700,
-    "population_year": null
+    "population": 723,
+    "population_year": 2025
+  },
+  {
+    "id": 203477,
+    "name": "Calzada de Valdunciel",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.08638900",
+    "longitude": "-5.70250000",
+    "county_id": null,
+    "wikiDataId": "Q369301",
+    "type": "municipality",
+    "native": "Calzada de Valdunciel",
+    "timezone": "Europe/Madrid",
+    "population": 717,
+    "population_year": 2025
   },
   {
     "id": 33190,
@@ -1497,7 +1514,7 @@
   },
   {
     "id": 33975,
-    "name": "Ejeme",
+    "name": "Éjeme",
     "state_id": 1147,
     "state_code": "SA",
     "country_id": 207,
@@ -1507,7 +1524,7 @@
     "county_id": null,
     "wikiDataId": "Q1648510",
     "type": "municipality",
-    "native": "Ejeme",
+    "native": "Éjeme",
     "timezone": "Europe/Madrid",
     "population": 139,
     "population_year": 2025
@@ -1527,6 +1544,23 @@
     "native": "El Arco",
     "timezone": "Europe/Madrid",
     "population": 85,
+    "population_year": 2025
+  },
+  {
+    "id": 203476,
+    "name": "El Bodón",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.48777800",
+    "longitude": "-6.57638900",
+    "county_id": null,
+    "wikiDataId": "Q613473",
+    "type": "municipality",
+    "native": "El Bodón",
+    "timezone": "Europe/Madrid",
+    "population": 247,
     "population_year": 2025
   },
   {
@@ -1553,8 +1587,8 @@
     "state_code": "SA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "40.97010390",
-    "longitude": "-5.66353970",
+    "latitude": "40.56583333",
+    "longitude": "-6.12861111",
     "county_id": null,
     "wikiDataId": "Q1640774",
     "type": "municipality",
@@ -1577,8 +1611,25 @@
     "type": "locality",
     "native": "El Campo de Peñaranda",
     "timezone": "Europe/Madrid",
-    "population": 250,
-    "population_year": null
+    "population": 241,
+    "population_year": 2025
+  },
+  {
+    "id": 203478,
+    "name": "El Campo de Peñaranda",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.98361100",
+    "longitude": "-5.25000000",
+    "county_id": null,
+    "wikiDataId": "Q585510",
+    "type": "municipality",
+    "native": "El Campo de Peñaranda",
+    "timezone": "Europe/Madrid",
+    "population": 241,
+    "population_year": 2025
   },
   {
     "id": 152518,
@@ -1628,8 +1679,25 @@
     "type": "locality",
     "native": "El Maíllo",
     "timezone": "Europe/Madrid",
+    "population": 281,
+    "population_year": 2025
+  },
+  {
+    "id": 203483,
+    "name": "El Maíllo",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.56611100",
+    "longitude": "-6.18083300",
+    "county_id": null,
+    "wikiDataId": "Q1648527",
+    "type": "municipality",
+    "native": "El Maíllo",
+    "timezone": "Europe/Madrid",
     "population": 282,
-    "population_year": null
+    "population_year": 2025
   },
   {
     "id": 152532,
@@ -1751,6 +1819,23 @@
     "population_year": 2025
   },
   {
+    "id": 203487,
+    "name": "El Tornadizo",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.54277800",
+    "longitude": "-5.89250000",
+    "county_id": null,
+    "wikiDataId": "Q1640753",
+    "type": "municipality",
+    "native": "El Tornadizo",
+    "timezone": "Europe/Madrid",
+    "population": 88,
+    "population_year": 2025
+  },
+  {
     "id": 152553,
     "name": "El Tornadizo",
     "state_id": 1147,
@@ -1764,8 +1849,8 @@
     "type": "locality",
     "native": "El Tornadizo",
     "timezone": "Europe/Madrid",
-    "population": 86,
-    "population_year": null
+    "population": 87,
+    "population_year": 2025
   },
   {
     "id": 34044,
@@ -1951,8 +2036,42 @@
     "type": "locality",
     "native": "Forfoleda",
     "timezone": "Europe/Madrid",
-    "population": 204,
-    "population_year": null
+    "population": 202,
+    "population_year": 2025
+  },
+  {
+    "id": 203480,
+    "name": "Forfoleda",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.09527800",
+    "longitude": "-5.76055600",
+    "county_id": null,
+    "wikiDataId": "Q976425",
+    "type": "municipality",
+    "native": "Forfoleda",
+    "timezone": "Europe/Madrid",
+    "population": 207,
+    "population_year": 2025
+  },
+  {
+    "id": 203481,
+    "name": "Frades de la Sierra",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.65888900",
+    "longitude": "-5.77750000",
+    "county_id": null,
+    "wikiDataId": "Q609783",
+    "type": "municipality",
+    "native": "Frades de la Sierra",
+    "timezone": "Europe/Madrid",
+    "population": 163,
+    "population_year": 2025
   },
   {
     "id": 34236,
@@ -1968,8 +2087,8 @@
     "type": "locality",
     "native": "Frades de la Sierra",
     "timezone": "Europe/Madrid",
-    "population": 256,
-    "population_year": null
+    "population": 148,
+    "population_year": 2025
   },
   {
     "id": 34250,
@@ -2457,12 +2576,12 @@
     "latitude": "40.96838410",
     "longitude": "-5.46777690",
     "county_id": null,
-    "wikiDataId": "Q16642483",
-    "type": "city",
+    "wikiDataId": "Q2047711",
+    "type": "municipality",
     "native": "Huerta",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 282,
+    "population_year": 2025
   },
   {
     "id": 34760,
@@ -2567,6 +2686,23 @@
     "population_year": 2025
   },
   {
+    "id": 203474,
+    "name": "La Alberguería de Argañán",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.41194400",
+    "longitude": "-6.81416700",
+    "county_id": null,
+    "wikiDataId": "Q1777895",
+    "type": "municipality",
+    "native": "La Alberguería de Argañán",
+    "timezone": "Europe/Madrid",
+    "population": 94,
+    "population_year": 2025
+  },
+  {
     "id": 152504,
     "name": "La Alberguería de Argañán",
     "state_id": 1147,
@@ -2580,8 +2716,8 @@
     "type": "locality",
     "native": "La Alberguería de Argañán",
     "timezone": "Europe/Madrid",
-    "population": 98,
-    "population_year": null
+    "population": 94,
+    "population_year": 2025
   },
   {
     "id": 152508,
@@ -2590,14 +2726,31 @@
     "state_code": "SA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "40.50860900",
-    "longitude": "-6.39708840",
+    "latitude": "40.50250000",
+    "longitude": "-6.41416667",
     "county_id": null,
     "wikiDataId": "Q1994164",
     "type": "municipality",
     "native": "La Atalaya",
     "timezone": "Europe/Madrid",
     "population": 102,
+    "population_year": 2025
+  },
+  {
+    "id": 203475,
+    "name": "La Bastida",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.58500000",
+    "longitude": "-6.05861100",
+    "county_id": null,
+    "wikiDataId": "Q1768761",
+    "type": "municipality",
+    "native": "La Bastida",
+    "timezone": "Europe/Madrid",
+    "population": 22,
     "population_year": 2025
   },
   {
@@ -2614,8 +2767,8 @@
     "type": "locality",
     "native": "La Bastida",
     "timezone": "Europe/Madrid",
-    "population": 26,
-    "population_year": null
+    "population": 23,
+    "population_year": 2025
   },
   {
     "id": 34859,
@@ -2835,8 +2988,25 @@
     "type": "locality",
     "native": "La Rinconada de la Sierra",
     "timezone": "Europe/Madrid",
-    "population": 100,
-    "population_year": null
+    "population": 88,
+    "population_year": 2025
+  },
+  {
+    "id": 203484,
+    "name": "La Rinconada de la Sierra",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.61694400",
+    "longitude": "-6.01666700",
+    "county_id": null,
+    "wikiDataId": "Q1651943",
+    "type": "municipality",
+    "native": "La Rinconada de la Sierra",
+    "timezone": "Europe/Madrid",
+    "population": 97,
+    "population_year": 2025
   },
   {
     "id": 152545,
@@ -2969,7 +3139,7 @@
     "county_id": null,
     "wikiDataId": "Q1769442",
     "type": "municipality",
-    "native": "Laródrigo",
+    "native": "Larrodrigo",
     "timezone": "Europe/Madrid",
     "population": 178,
     "population_year": 2025
@@ -2989,7 +3159,41 @@
     "native": "Las Casas del Conde",
     "timezone": "Europe/Madrid",
     "population": 63,
-    "population_year": null
+    "population_year": 2025
+  },
+  {
+    "id": 203479,
+    "name": "Las Casas del Conde",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.50750000",
+    "longitude": "-6.04166700",
+    "county_id": null,
+    "wikiDataId": "Q1640703",
+    "type": "municipality",
+    "native": "Las Casas del Conde",
+    "timezone": "Europe/Madrid",
+    "population": 63,
+    "population_year": 2025
+  },
+  {
+    "id": 203489,
+    "name": "Las Veguillas",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.71638900",
+    "longitude": "-5.83111100",
+    "county_id": null,
+    "wikiDataId": "Q1910932",
+    "type": "municipality",
+    "native": "Las Veguillas",
+    "timezone": "Europe/Madrid",
+    "population": 275,
+    "population_year": 2025
   },
   {
     "id": 152554,
@@ -3005,8 +3209,8 @@
     "type": "locality",
     "native": "Las Veguillas",
     "timezone": "Europe/Madrid",
-    "population": 275,
-    "population_year": null
+    "population": 222,
+    "population_year": 2025
   },
   {
     "id": 35016,
@@ -3060,6 +3264,23 @@
     "population_year": 2025
   },
   {
+    "id": 152546,
+    "name": "Los Santos",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.54520100",
+    "longitude": "-5.79712100",
+    "county_id": null,
+    "wikiDataId": "Q523428",
+    "type": "municipality",
+    "native": "Los Santos",
+    "timezone": "Europe/Madrid",
+    "population": 570,
+    "population_year": 2025
+  },
+  {
     "id": 35163,
     "name": "Lumbrales",
     "state_id": 1147,
@@ -3107,8 +3328,25 @@
     "type": "locality",
     "native": "Macotera",
     "timezone": "Europe/Madrid",
-    "population": 1525,
-    "population_year": null
+    "population": 1009,
+    "population_year": 2025
+  },
+  {
+    "id": 203482,
+    "name": "Macotera",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.83111100",
+    "longitude": "-5.28694500",
+    "county_id": null,
+    "wikiDataId": "Q570936",
+    "type": "municipality",
+    "native": "Macotera",
+    "timezone": "Europe/Madrid",
+    "population": 1006,
+    "population_year": 2025
   },
   {
     "id": 35195,
@@ -4739,8 +4977,25 @@
     "type": "locality",
     "native": "San Pelayo de Guareña",
     "timezone": "Europe/Madrid",
-    "population": 148,
-    "population_year": null
+    "population": 79,
+    "population_year": 2025
+  },
+  {
+    "id": 203485,
+    "name": "San Pelayo de Guareña",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.11583300",
+    "longitude": "-5.86027800",
+    "county_id": null,
+    "wikiDataId": "Q958357",
+    "type": "municipality",
+    "native": "San Pelayo de Guareña",
+    "timezone": "Europe/Madrid",
+    "population": 86,
+    "population_year": 2025
   },
   {
     "id": 36939,
@@ -4803,12 +5058,12 @@
     "latitude": "40.70709620",
     "longitude": "-6.39841920",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1922022",
+    "type": "municipality",
     "native": "Sancti-Spíritus",
     "timezone": "Europe/Madrid",
-    "population": 961,
-    "population_year": null
+    "population": 713,
+    "population_year": 2025
   },
   {
     "id": 36941,
@@ -4927,23 +5182,6 @@
     "native": "Santiz",
     "timezone": "Europe/Madrid",
     "population": 225,
-    "population_year": 2025
-  },
-  {
-    "id": 152546,
-    "name": "Santos Los",
-    "state_id": 1147,
-    "state_code": "SA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "40.54520100",
-    "longitude": "-5.79712100",
-    "county_id": null,
-    "wikiDataId": "Q523428",
-    "type": "municipality",
-    "native": "Santos Los",
-    "timezone": "Europe/Madrid",
-    "population": 570,
     "population_year": 2025
   },
   {
@@ -5249,8 +5487,25 @@
     "type": "locality",
     "native": "Topas",
     "timezone": "Europe/Madrid",
-    "population": 681,
-    "population_year": null
+    "population": 485,
+    "population_year": 2025
+  },
+  {
+    "id": 203486,
+    "name": "Topas",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.15694400",
+    "longitude": "-5.63388900",
+    "county_id": null,
+    "wikiDataId": "Q706558",
+    "type": "municipality",
+    "native": "Topas",
+    "timezone": "Europe/Madrid",
+    "population": 518,
+    "population_year": 2025
   },
   {
     "id": 37461,
@@ -5434,7 +5689,7 @@
     "county_id": null,
     "wikiDataId": "Q1904273",
     "type": "municipality",
-    "native": "Váldemierque",
+    "native": "Valdemierque",
     "timezone": "Europe/Madrid",
     "population": 58,
     "population_year": 2025
@@ -5555,8 +5810,25 @@
     "type": "locality",
     "native": "Valverdón",
     "timezone": "Europe/Madrid",
-    "population": 264,
-    "population_year": null
+    "population": 255,
+    "population_year": 2025
+  },
+  {
+    "id": 203488,
+    "name": "Valverdón",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.04750000",
+    "longitude": "-5.77027800",
+    "county_id": null,
+    "wikiDataId": "Q987362",
+    "type": "municipality",
+    "native": "Valverdón",
+    "timezone": "Europe/Madrid",
+    "population": 266,
+    "population_year": 2025
   },
   {
     "id": 37901,
@@ -5963,8 +6235,25 @@
     "type": "locality",
     "native": "Villasrubias",
     "timezone": "Europe/Madrid",
-    "population": 236,
-    "population_year": null
+    "population": 231,
+    "population_year": 2025
+  },
+  {
+    "id": 203491,
+    "name": "Villasrubias",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.33805500",
+    "longitude": "-6.64027800",
+    "county_id": null,
+    "wikiDataId": "Q953891",
+    "type": "municipality",
+    "native": "Villasrubias",
+    "timezone": "Europe/Madrid",
+    "population": 231,
+    "population_year": 2025
   },
   {
     "id": 38345,
@@ -6002,7 +6291,7 @@
   },
   {
     "id": 38376,
-    "name": "Villoría",
+    "name": "Villoria",
     "state_id": 1147,
     "state_code": "SA",
     "country_id": 207,
@@ -6012,7 +6301,7 @@
     "county_id": null,
     "wikiDataId": "Q2000602",
     "type": "municipality",
-    "native": "Villoría",
+    "native": "Villoria",
     "timezone": "Europe/Madrid",
     "population": 1239,
     "population_year": 2025
@@ -6035,6 +6324,23 @@
     "population_year": 2025
   },
   {
+    "id": 203490,
+    "name": "Vilvestre",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.10305600",
+    "longitude": "-6.71861100",
+    "county_id": null,
+    "wikiDataId": "Q908671",
+    "type": "municipality",
+    "native": "Vilvestre",
+    "timezone": "Europe/Madrid",
+    "population": 374,
+    "population_year": 2025
+  },
+  {
     "id": 38385,
     "name": "Vilvestre",
     "state_id": 1147,
@@ -6048,8 +6354,8 @@
     "type": "locality",
     "native": "Vilvestre",
     "timezone": "Europe/Madrid",
-    "population": 527,
-    "population_year": null
+    "population": 374,
+    "population_year": 2025
   },
   {
     "id": 38402,
@@ -6065,8 +6371,25 @@
     "type": "locality",
     "native": "Vitigudino",
     "timezone": "Europe/Madrid",
-    "population": 2961,
-    "population_year": null
+    "population": 2299,
+    "population_year": 2025
+  },
+  {
+    "id": 203492,
+    "name": "Vitigudino",
+    "state_id": 1147,
+    "state_code": "SA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.01000000",
+    "longitude": "-6.43333300",
+    "county_id": null,
+    "wikiDataId": "Q525696",
+    "type": "municipality",
+    "native": "Vitigudino",
+    "timezone": "Europe/Madrid",
+    "population": 2344,
+    "population_year": 2025
   },
   {
     "id": 38432,
@@ -6114,7 +6437,7 @@
     "county_id": null,
     "wikiDataId": "Q2047612",
     "type": "municipality",
-    "native": "Zamayon",
+    "native": "Zamayón",
     "timezone": "Europe/Madrid",
     "population": 192,
     "population_year": 2025

@@ -27,7 +27,7 @@
     "longitude": "9.24296000",
     "county_id": null,
     "wikiDataId": "Q40227",
-    "type": "adm3",
+    "type": "locality",
     "native": "Albaredo Arnaboldi",
     "timezone": "Europe/Rome",
     "population": 205,
@@ -163,11 +163,11 @@
     "longitude": "8.92155000",
     "county_id": null,
     "wikiDataId": "Q40707",
-    "type": "adm3",
+    "type": "locality",
     "native": "Bastida de' Dossi",
     "timezone": "Europe/Rome",
-    "population": 199,
-    "population_year": null
+    "population": 137,
+    "population_year": 2021
   },
   {
     "id": 135902,
@@ -370,8 +370,8 @@
     "type": "locality",
     "native": "Bressana",
     "timezone": "Europe/Rome",
-    "population": 2716,
-    "population_year": null
+    "population": 2680,
+    "population_year": 2021
   },
   {
     "id": 136352,
@@ -418,11 +418,28 @@
     "longitude": "9.24585000",
     "county_id": null,
     "wikiDataId": "Q40733",
-    "type": "adm3",
+    "type": "locality",
     "native": "Campospinoso",
     "timezone": "Europe/Rome",
-    "population": 990,
-    "population_year": null
+    "population": 1062,
+    "population_year": 2021
+  },
+  {
+    "id": 202846,
+    "name": "Campospinoso Albaredo",
+    "state_id": 1676,
+    "state_code": "PV",
+    "country_id": 107,
+    "country_code": "IT",
+    "latitude": "45.09906400",
+    "longitude": "9.24246300",
+    "county_id": null,
+    "wikiDataId": "Q134485392",
+    "type": "municipality",
+    "native": "Campospinoso Albaredo",
+    "timezone": "Europe/Rome",
+    "population": 1333,
+    "population_year": 2026
   },
   {
     "id": 136701,
@@ -455,8 +472,8 @@
     "type": "locality",
     "native": "Canneto",
     "timezone": "Europe/Rome",
-    "population": 393,
-    "population_year": null
+    "population": 397,
+    "population_year": 2021
   },
   {
     "id": 136723,
@@ -506,8 +523,8 @@
     "type": "locality",
     "native": "Casa Ponte",
     "timezone": "Europe/Rome",
-    "population": 193,
-    "population_year": null
+    "population": 157,
+    "population_year": 2021
   },
   {
     "id": 137024,
@@ -557,8 +574,8 @@
     "type": "locality",
     "native": "Casei",
     "timezone": "Europe/Rome",
-    "population": 2162,
-    "population_year": null
+    "population": 2047,
+    "population_year": 2021
   },
   {
     "id": 166033,
@@ -591,8 +608,8 @@
     "type": "locality",
     "native": "Caseo",
     "timezone": "Europe/Rome",
-    "population": 33,
-    "population_year": null
+    "population": 20,
+    "population_year": 2021
   },
   {
     "id": 137086,
@@ -693,8 +710,8 @@
     "type": "locality",
     "native": "Castelletto Po",
     "timezone": "Europe/Rome",
-    "population": 661,
-    "population_year": null
+    "population": 640,
+    "population_year": 2021
   },
   {
     "id": 137255,
@@ -1305,8 +1322,8 @@
     "type": "locality",
     "native": "Giovenzano",
     "timezone": "Europe/Rome",
-    "population": 1336,
-    "population_year": null
+    "population": 1550,
+    "population_year": 2021
   },
   {
     "id": 138997,
@@ -1373,8 +1390,8 @@
     "type": "locality",
     "native": "Gravellona",
     "timezone": "Europe/Rome",
-    "population": 2415,
-    "population_year": null
+    "population": 2449,
+    "population_year": 2021
   },
   {
     "id": 166034,
@@ -1424,8 +1441,8 @@
     "type": "locality",
     "native": "Guinzano",
     "timezone": "Europe/Rome",
-    "population": 1310,
-    "population_year": null
+    "population": 1278,
+    "population_year": 2021
   },
   {
     "id": 139216,
@@ -1458,8 +1475,8 @@
     "type": "locality",
     "native": "Lambrinia",
     "timezone": "Europe/Rome",
-    "population": 1135,
-    "population_year": null
+    "population": 967,
+    "population_year": 2021
   },
   {
     "id": 139357,
@@ -1540,7 +1557,7 @@
     "longitude": "9.25656000",
     "county_id": null,
     "wikiDataId": "Q40720",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Lirio",
     "timezone": "Europe/Rome",
     "population": 122,
@@ -1747,8 +1764,8 @@
     "type": "locality",
     "native": "Mombelli",
     "timezone": "Europe/Rome",
-    "population": 154,
-    "population_year": null
+    "population": 119,
+    "population_year": 2021
   },
   {
     "id": 140333,
@@ -1781,8 +1798,8 @@
     "type": "locality",
     "native": "Montebello",
     "timezone": "Europe/Rome",
-    "population": 1076,
-    "population_year": null
+    "population": 935,
+    "population_year": 2021
   },
   {
     "id": 166035,
@@ -1900,8 +1917,8 @@
     "type": "locality",
     "native": "Mornico",
     "timezone": "Europe/Rome",
-    "population": 362,
-    "population_year": null
+    "population": 285,
+    "population_year": 2021
   },
   {
     "id": 140627,
@@ -2189,8 +2206,8 @@
     "type": "locality",
     "native": "Pometo",
     "timezone": "Europe/Rome",
-    "population": 270,
-    "population_year": null
+    "population": 250,
+    "population_year": 2021
   },
   {
     "id": 58843,
@@ -2240,8 +2257,8 @@
     "type": "locality",
     "native": "Pregola",
     "timezone": "Europe/Rome",
-    "population": 28,
-    "population_year": null
+    "population": 25,
+    "population_year": 2021
   },
   {
     "id": 59304,
@@ -2427,8 +2444,8 @@
     "type": "locality",
     "native": "Rotta",
     "timezone": "Europe/Rome",
-    "population": 1278,
-    "population_year": null
+    "population": 1249,
+    "population_year": 2021
   },
   {
     "id": 59682,
@@ -2461,8 +2478,8 @@
     "type": "locality",
     "native": "Ruino",
     "timezone": "Europe/Rome",
-    "population": 24,
-    "population_year": null
+    "population": 22,
+    "population_year": 2021
   },
   {
     "id": 59736,
@@ -2478,8 +2495,8 @@
     "type": "locality",
     "native": "Sairano",
     "timezone": "Europe/Rome",
-    "population": 1342,
-    "population_year": null
+    "population": 1209,
+    "population_year": 2021
   },
   {
     "id": 59768,
@@ -2597,8 +2614,8 @@
     "type": "locality",
     "native": "San Rocco",
     "timezone": "Europe/Rome",
-    "population": 262,
-    "population_year": null
+    "population": 233,
+    "population_year": 2021
   },
   {
     "id": 60296,
@@ -2682,8 +2699,8 @@
     "type": "locality",
     "native": "Santa Cristina",
     "timezone": "Europe/Rome",
-    "population": 1802,
-    "population_year": null
+    "population": 1599,
+    "population_year": 2021
   },
   {
     "id": 60438,
@@ -2937,8 +2954,8 @@
     "type": "locality",
     "native": "Torre Beretti",
     "timezone": "Europe/Rome",
-    "population": 479,
-    "population_year": null
+    "population": 409,
+    "population_year": 2021
   },
   {
     "id": 61364,
@@ -3311,8 +3328,8 @@
     "type": "locality",
     "native": "Vigonzone",
     "timezone": "Europe/Rome",
-    "population": 1081,
-    "population_year": null
+    "population": 960,
+    "population_year": 2021
   },
   {
     "id": 61987,
@@ -3566,7 +3583,7 @@
     "type": "locality",
     "native": "Zinasco Vecchio",
     "timezone": "Europe/Rome",
-    "population": 984,
-    "population_year": null
+    "population": 992,
+    "population_year": 2021
   }
 ]
