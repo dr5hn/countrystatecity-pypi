@@ -246,13 +246,13 @@
     "country_code": "FR",
     "latitude": "47.52576000",
     "longitude": "1.24661000",
-    "county_id": null,
+    "county_id": 3218,
     "wikiDataId": "Q1135459",
     "type": "section",
     "native": "Chouzy-sur-Cisse",
     "timezone": "Europe/Paris",
-    "population": 1798,
-    "population_year": null
+    "population": 1970,
+    "population_year": 2023
   },
   {
     "id": 41156,
@@ -263,13 +263,13 @@
     "country_code": "FR",
     "latitude": "47.41754000",
     "longitude": "1.42849000",
-    "county_id": null,
+    "county_id": 3220,
     "wikiDataId": "Q730148",
     "type": "section",
     "native": "Contres",
     "timezone": "Europe/Paris",
-    "population": 3406,
-    "population_year": null
+    "population": 3670,
+    "population_year": 2023
   },
   {
     "id": 41182,
@@ -637,13 +637,13 @@
     "country_code": "FR",
     "latitude": "47.34310000",
     "longitude": "1.18653000",
-    "county_id": null,
+    "county_id": 3220,
     "wikiDataId": "Q633743",
     "type": "section",
     "native": "Montrichard",
     "timezone": "Europe/Paris",
-    "population": 3745,
-    "population_year": null
+    "population": 3025,
+    "population_year": 2023
   },
   {
     "id": 161903,
@@ -790,13 +790,13 @@
     "country_code": "FR",
     "latitude": "47.49956000",
     "longitude": "1.17701000",
-    "county_id": null,
+    "county_id": 3218,
     "wikiDataId": "Q752907",
     "type": "section",
     "native": "Onzain",
     "timezone": "Europe/Paris",
-    "population": 3354,
-    "population_year": null
+    "population": 3120,
+    "population_year": 2023
   },
   {
     "id": 44802,
@@ -807,13 +807,30 @@
     "country_code": "FR",
     "latitude": "47.82252000",
     "longitude": "1.29383000",
-    "county_id": null,
+    "county_id": 3218,
     "wikiDataId": "Q1170097",
     "type": "section",
     "native": "Oucques",
     "timezone": "Europe/Paris",
-    "population": 1368,
-    "population_year": null
+    "population": 1439,
+    "population_year": 2023
+  },
+  {
+    "id": 202804,
+    "name": "Oucques La Nouvelle",
+    "state_id": 5009,
+    "state_code": "41",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.82316071",
+    "longitude": "1.29361213",
+    "county_id": 3218,
+    "wikiDataId": "Q27225786",
+    "type": "municipality",
+    "native": "Oucques La Nouvelle",
+    "timezone": "Europe/Paris",
+    "population": 1638,
+    "population_year": 2023
   },
   {
     "id": 44815,
@@ -824,13 +841,13 @@
     "country_code": "FR",
     "latitude": "47.91055000",
     "longitude": "1.52607000",
-    "county_id": null,
+    "county_id": 3218,
     "wikiDataId": "Q1170125",
     "type": "section",
     "native": "Ouzouer-le-Marché",
     "timezone": "Europe/Paris",
-    "population": 1634,
-    "population_year": null
+    "population": 1968,
+    "population_year": 2023
   },
   {
     "id": 45212,

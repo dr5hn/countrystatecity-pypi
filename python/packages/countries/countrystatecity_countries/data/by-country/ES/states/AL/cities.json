@@ -43,16 +43,33 @@
     "latitude": "36.74961000",
     "longitude": "-3.02055000",
     "county_id": null,
-    "wikiDataId": "Q576408",
-    "type": "city",
+    "wikiDataId": "Q49562",
+    "type": "municipality",
     "native": "Adra",
     "timezone": "Europe/Madrid",
-    "population": 25515,
-    "population_year": null
+    "population": 25501,
+    "population_year": 2025
+  },
+  {
+    "id": 203811,
+    "name": "Aguadulce",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.81490132",
+    "longitude": "-2.57051712",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Aguadulce",
+    "timezone": "Europe/Madrid",
+    "population": 18029,
+    "population_year": 2025
   },
   {
     "id": 32063,
-    "name": "Albánchez",
+    "name": "Albanchez",
     "state_id": 5095,
     "state_code": "AL",
     "country_id": 207,
@@ -62,7 +79,7 @@
     "county_id": null,
     "wikiDataId": "Q1358190",
     "type": "municipality",
-    "native": "Albánchez",
+    "native": "Albanchez",
     "timezone": "Europe/Madrid",
     "population": 688,
     "population_year": 2025
@@ -166,8 +183,25 @@
     "type": "locality",
     "native": "Alhabia",
     "timezone": "Europe/Madrid",
-    "population": 725,
-    "population_year": null
+    "population": 750,
+    "population_year": 2025
+  },
+  {
+    "id": 203100,
+    "name": "Alhabia",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.98981000",
+    "longitude": "-2.58675800",
+    "county_id": null,
+    "wikiDataId": "Q1444015",
+    "type": "municipality",
+    "native": "Alhabia",
+    "timezone": "Europe/Madrid",
+    "population": 743,
+    "population_year": 2025
   },
   {
     "id": 32233,
@@ -217,8 +251,25 @@
     "type": "city",
     "native": "Almería",
     "timezone": "Europe/Madrid",
-    "population": 763030,
+    "population": null,
     "population_year": null
+  },
+  {
+    "id": 203101,
+    "name": "Almería",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.84166700",
+    "longitude": "-2.46388900",
+    "county_id": null,
+    "wikiDataId": "Q10400",
+    "type": "municipality",
+    "native": "Almería",
+    "timezone": "Europe/Madrid",
+    "population": 205468,
+    "population_year": 2025
   },
   {
     "id": 32316,
@@ -323,6 +374,23 @@
     "population_year": 2025
   },
   {
+    "id": 203109,
+    "name": "Balanegra",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.74666700",
+    "longitude": "-2.90833300",
+    "county_id": null,
+    "wikiDataId": "Q5717072",
+    "type": "municipality",
+    "native": "Balanegra",
+    "timezone": "Europe/Madrid",
+    "population": 3055,
+    "population_year": 2025
+  },
+  {
     "id": 32699,
     "name": "Bayárcal",
     "state_id": 5095,
@@ -336,8 +404,25 @@
     "type": "locality",
     "native": "Bayárcal",
     "timezone": "Europe/Madrid",
-    "population": 296,
-    "population_year": null
+    "population": 294,
+    "population_year": 2025
+  },
+  {
+    "id": 203102,
+    "name": "Bayárcal",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.03010700",
+    "longitude": "-2.99534300",
+    "county_id": null,
+    "wikiDataId": "Q1358116",
+    "type": "municipality",
+    "native": "Bayárcal",
+    "timezone": "Europe/Madrid",
+    "population": 294,
+    "population_year": 2025
   },
   {
     "id": 32696,
@@ -595,6 +680,23 @@
     "population_year": 2025
   },
   {
+    "id": 203863,
+    "name": "Costacabana",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.83872139",
+    "longitude": "-2.37934055",
+    "county_id": null,
+    "wikiDataId": "Q5790080",
+    "type": "locality",
+    "native": "Costacabana",
+    "timezone": "Europe/Madrid",
+    "population": 1486,
+    "population_year": 2025
+  },
+  {
     "id": 33876,
     "name": "Cuevas del Almanzora",
     "state_id": 5095,
@@ -672,12 +774,12 @@
     "latitude": "36.86961030",
     "longitude": "-2.70832870",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1358222",
+    "type": "municipality",
     "native": "Felix",
     "timezone": "Europe/Madrid",
-    "population": 770,
-    "population_year": null
+    "population": 771,
+    "population_year": 2025
   },
   {
     "id": 34194,
@@ -727,8 +829,25 @@
     "type": "locality",
     "native": "Fondón",
     "timezone": "Europe/Madrid",
-    "population": 1133,
-    "population_year": null
+    "population": 773,
+    "population_year": 2025
+  },
+  {
+    "id": 203103,
+    "name": "Fondón",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.97916700",
+    "longitude": "-2.85833300",
+    "county_id": null,
+    "wikiDataId": "Q1358351",
+    "type": "municipality",
+    "native": "Fondón",
+    "timezone": "Europe/Madrid",
+    "population": 1152,
+    "population_year": 2025
   },
   {
     "id": 34558,
@@ -742,27 +861,27 @@
     "county_id": null,
     "wikiDataId": "Q23986000",
     "type": "locality",
-    "native": "Gador",
+    "native": "Gádor",
     "timezone": "Europe/Madrid",
-    "population": 3067,
-    "population_year": null
+    "population": 2678,
+    "population_year": 2025
   },
   {
-    "id": 151350,
-    "name": "Gallardos Los",
+    "id": 203104,
+    "name": "Gádor",
     "state_id": 5095,
     "state_code": "AL",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "37.16889990",
-    "longitude": "-1.94015240",
+    "latitude": "36.95307400",
+    "longitude": "-2.49162300",
     "county_id": null,
-    "wikiDataId": "Q120172289",
-    "type": "city",
-    "native": "Gallardos Los",
+    "wikiDataId": "Q940842",
+    "type": "municipality",
+    "native": "Gádor",
     "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
+    "population": 3130,
+    "population_year": 2025
   },
   {
     "id": 34427,
@@ -851,7 +970,7 @@
   },
   {
     "id": 34746,
-    "name": "Illar",
+    "name": "Íllar",
     "state_id": 5095,
     "state_code": "AL",
     "country_id": 207,
@@ -861,7 +980,7 @@
     "county_id": null,
     "wikiDataId": "Q1157982",
     "type": "municipality",
-    "native": "Illar",
+    "native": "Íllar",
     "timezone": "Europe/Madrid",
     "population": 492,
     "population_year": 2025
@@ -880,8 +999,42 @@
     "type": "locality",
     "native": "Instinción",
     "timezone": "Europe/Madrid",
-    "population": 498,
-    "population_year": null
+    "population": 507,
+    "population_year": 2025
+  },
+  {
+    "id": 203106,
+    "name": "Instinción",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.99289800",
+    "longitude": "-2.65959800",
+    "county_id": null,
+    "wikiDataId": "Q1358130",
+    "type": "municipality",
+    "native": "Instinción",
+    "timezone": "Europe/Madrid",
+    "population": 507,
+    "population_year": 2025
+  },
+  {
+    "id": 203864,
+    "name": "La Gangosa",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.80530973",
+    "longitude": "-2.61841898",
+    "county_id": null,
+    "wikiDataId": "Q5963521",
+    "type": "locality",
+    "native": "La Gangosa",
+    "timezone": "Europe/Madrid",
+    "population": 10220,
+    "population_year": 2025
   },
   {
     "id": 151360,
@@ -969,6 +1122,40 @@
     "population_year": 2025
   },
   {
+    "id": 151350,
+    "name": "Los Gallardos",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.16889990",
+    "longitude": "-1.94015240",
+    "county_id": null,
+    "wikiDataId": "Q120172289",
+    "type": "city",
+    "native": "Los Gallardos",
+    "timezone": "Europe/Madrid",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 203105,
+    "name": "Los Gallardos",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.16722200",
+    "longitude": "-1.93944400",
+    "county_id": null,
+    "wikiDataId": "Q1407152",
+    "type": "municipality",
+    "native": "Los Gallardos",
+    "timezone": "Europe/Madrid",
+    "population": 3110,
+    "population_year": 2025
+  },
+  {
     "id": 35147,
     "name": "Lubrín",
     "state_id": 5095,
@@ -987,7 +1174,7 @@
   },
   {
     "id": 35148,
-    "name": "Lucainena de las Torres",
+    "name": "Lucainena de Las Torres",
     "state_id": 5095,
     "state_code": "AL",
     "country_id": 207,
@@ -997,7 +1184,7 @@
     "county_id": null,
     "wikiDataId": "Q1358027",
     "type": "municipality",
-    "native": "Lucainena de las torres",
+    "native": "Lucainena de las Torres",
     "timezone": "Europe/Madrid",
     "population": 722,
     "population_year": 2025
@@ -1055,7 +1242,7 @@
   },
   {
     "id": 35473,
-    "name": "Mojacar",
+    "name": "Mojácar",
     "state_id": 5095,
     "state_code": "AL",
     "country_id": 207,
@@ -1065,7 +1252,7 @@
     "county_id": null,
     "wikiDataId": "Q496968",
     "type": "municipality",
-    "native": "Mojacar",
+    "native": "Mojácar",
     "timezone": "Europe/Madrid",
     "population": 7680,
     "population_year": 2025
@@ -1080,12 +1267,12 @@
     "latitude": "37.10611060",
     "longitude": "-2.64839840",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1632018",
+    "type": "municipality",
     "native": "Nacimiento",
     "timezone": "Europe/Madrid",
-    "population": 501,
-    "population_year": null
+    "population": 485,
+    "population_year": 2025
   },
   {
     "id": 35844,
@@ -1220,8 +1407,25 @@
     "type": "locality",
     "native": "Paterna del Río",
     "timezone": "Europe/Madrid",
-    "population": 396,
-    "population_year": null
+    "population": 337,
+    "population_year": 2025
+  },
+  {
+    "id": 203107,
+    "name": "Paterna del Río",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.02168500",
+    "longitude": "-2.95262300",
+    "county_id": null,
+    "wikiDataId": "Q1447785",
+    "type": "municipality",
+    "native": "Paterna del Río",
+    "timezone": "Europe/Madrid",
+    "population": 399,
+    "population_year": 2025
   },
   {
     "id": 151353,
@@ -1292,6 +1496,23 @@
     "population_year": 2025
   },
   {
+    "id": 203856,
+    "name": "Retamar",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.83199571",
+    "longitude": "-2.31271926",
+    "county_id": null,
+    "wikiDataId": "Q6106677",
+    "type": "locality",
+    "native": "Retamar",
+    "timezone": "Europe/Madrid",
+    "population": 10111,
+    "population_year": 2025
+  },
+  {
     "id": 36630,
     "name": "Rioja",
     "state_id": 5095,
@@ -1323,6 +1544,23 @@
     "native": "Roquetas de Mar",
     "timezone": "Europe/Madrid",
     "population": 111240,
+    "population_year": 2025
+  },
+  {
+    "id": 203780,
+    "name": "San José",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.76073014",
+    "longitude": "-2.11024018",
+    "county_id": null,
+    "wikiDataId": "Q1767113",
+    "type": "locality",
+    "native": "San José",
+    "timezone": "Europe/Madrid",
+    "population": 904,
     "population_year": 2025
   },
   {
@@ -1628,8 +1866,25 @@
     "type": "locality",
     "native": "Velefique",
     "timezone": "Europe/Madrid",
-    "population": 246,
-    "population_year": null
+    "population": 230,
+    "population_year": 2025
+  },
+  {
+    "id": 203108,
+    "name": "Velefique",
+    "state_id": 5095,
+    "state_code": "AL",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.19392900",
+    "longitude": "-2.40290200",
+    "county_id": null,
+    "wikiDataId": "Q980597",
+    "type": "municipality",
+    "native": "Velefique",
+    "timezone": "Europe/Madrid",
+    "population": 230,
+    "population_year": 2025
   },
   {
     "id": 38415,

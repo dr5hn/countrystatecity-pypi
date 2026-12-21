@@ -11,7 +11,7 @@
     "county_id": null,
     "wikiDataId": "Q131883",
     "type": "locality",
-    "native": "'s gravenmoer",
+    "native": "'s Gravenmoer",
     "timezone": "Europe/Amsterdam",
     "population": 2315,
     "population_year": null
@@ -45,7 +45,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "'T HOFKE",
+    "native": "'t Hofke",
     "timezone": "Europe/Amsterdam",
     "population": 3475,
     "population_year": null
@@ -113,7 +113,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Tuin",
+    "native": "Akert",
     "timezone": "Europe/Amsterdam",
     "population": 2000,
     "population_year": null
@@ -470,7 +470,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Bladhem",
+    "native": "Blaarthem",
     "timezone": "Europe/Amsterdam",
     "population": 2465,
     "population_year": null
@@ -810,7 +810,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Het stijgende",
+    "native": "De Reit",
     "timezone": "Europe/Amsterdam",
     "population": 6105,
     "population_year": null
@@ -827,7 +827,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "De onbeleefde",
+    "native": "De Rompert",
     "timezone": "Europe/Amsterdam",
     "population": 2440,
     "population_year": null
@@ -946,7 +946,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Don",
+    "native": "Donk",
     "timezone": "Europe/Amsterdam",
     "population": 3580,
     "population_year": null
@@ -1116,7 +1116,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Eken rood",
+    "native": "Ekenrooi",
     "timezone": "Europe/Amsterdam",
     "population": 3970,
     "population_year": null
@@ -1167,7 +1167,7 @@
     "county_id": null,
     "wikiDataId": "Q3057422",
     "type": "locality",
-    "native": "ERP",
+    "native": "Erp",
     "timezone": "Europe/Amsterdam",
     "population": 3600,
     "population_year": null
@@ -1218,7 +1218,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Gageldon",
+    "native": "Gageldonk",
     "timezone": "Europe/Amsterdam",
     "population": 4865,
     "population_year": null
@@ -1292,6 +1292,23 @@
     "population_year": null
   },
   {
+    "id": 194198,
+    "name": "Gemeente Tilburg",
+    "state_id": 2623,
+    "state_code": "NB",
+    "country_id": 156,
+    "country_code": "NL",
+    "latitude": "51.55750000",
+    "longitude": "5.09055555",
+    "county_id": null,
+    "wikiDataId": "Q26430",
+    "type": "municipality",
+    "native": "Tilburg",
+    "timezone": "Europe/Amsterdam",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 78019,
     "name": "Gemert",
     "state_id": 2623,
@@ -1354,7 +1371,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Genoten",
+    "native": "Genoenhuis",
     "timezone": "Europe/Amsterdam",
     "population": 3815,
     "population_year": null
@@ -1575,7 +1592,7 @@
     "county_id": null,
     "wikiDataId": "Q2296512",
     "type": "locality",
-    "native": "Haper",
+    "native": "Hapert",
     "timezone": "Europe/Amsterdam",
     "population": 4955,
     "population_year": null
@@ -2442,7 +2459,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Honing",
+    "native": "Melle",
     "timezone": "Europe/Amsterdam",
     "population": 4225,
     "population_year": null
@@ -2986,7 +3003,7 @@
     "county_id": null,
     "wikiDataId": "Q2413102",
     "type": "locality",
-    "native": "Neerzetten",
+    "native": "Putte",
     "timezone": "Europe/Amsterdam",
     "population": 3440,
     "population_year": null
@@ -3530,7 +3547,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Stepkolk",
+    "native": "Stepekolk",
     "timezone": "Europe/Amsterdam",
     "population": 1995,
     "population_year": null
@@ -3581,7 +3598,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Theerheide",
+    "native": "Theereheide",
     "timezone": "Europe/Amsterdam",
     "population": 4045,
     "population_year": null
@@ -3700,7 +3717,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Cruisebroek",
+    "native": "Vaartbroek",
     "timezone": "Europe/Amsterdam",
     "population": 5200,
     "population_year": null
@@ -3887,7 +3904,7 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Voldig",
+    "native": "Voldijn",
     "timezone": "Europe/Amsterdam",
     "population": 2785,
     "population_year": null

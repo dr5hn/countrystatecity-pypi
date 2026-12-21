@@ -11,7 +11,7 @@
     "county_id": 3779,
     "wikiDataId": "Q358674",
     "type": "municipality",
-    "native": "Admannshagen-bargeshagen",
+    "native": "Admannshagen-Bargeshagen",
     "timezone": "Europe/Berlin",
     "population": 2899,
     "population_year": 2025
@@ -503,7 +503,7 @@
     "longitude": "13.16917000",
     "county_id": null,
     "wikiDataId": "Q651220",
-    "type": "city",
+    "type": "section",
     "native": "Brandshagen",
     "timezone": "Europe/Berlin",
     "population": 1315,
@@ -538,7 +538,7 @@
     "county_id": 3783,
     "wikiDataId": "Q559019",
     "type": "city",
-    "native": "BRUEL",
+    "native": "Brüel",
     "timezone": "Europe/Berlin",
     "population": 2524,
     "population_year": 2025
@@ -657,7 +657,7 @@
     "county_id": 3778,
     "wikiDataId": "Q20335",
     "type": "municipality",
-    "native": "Karpin",
+    "native": "Carpin",
     "timezone": "Europe/Berlin",
     "population": 773,
     "population_year": 2025
@@ -2017,7 +2017,7 @@
     "county_id": 3781,
     "wikiDataId": "Q559949",
     "type": "municipality",
-    "native": "LÜBSTORF",
+    "native": "Lübstorf",
     "timezone": "Europe/Berlin",
     "population": 1485,
     "population_year": 2025
@@ -2374,7 +2374,7 @@
     "county_id": 3778,
     "wikiDataId": "Q49433",
     "type": "municipality",
-    "native": "Neukirchen",
+    "native": "Neuenkirchen",
     "timezone": "Europe/Berlin",
     "population": 1101,
     "population_year": 2025
@@ -2580,8 +2580,8 @@
     "type": "municipality",
     "native": "Ostseebad Dierhagen",
     "timezone": "Europe/Berlin",
-    "population": 1691,
-    "population_year": null
+    "population": 1475,
+    "population_year": 2025
   },
   {
     "id": 28171,
@@ -2597,8 +2597,8 @@
     "type": "municipality",
     "native": "Ostseebad Göhren",
     "timezone": "Europe/Berlin",
-    "population": 1280,
-    "population_year": null
+    "population": 1388,
+    "population_year": 2025
   },
   {
     "id": 28172,
@@ -2631,8 +2631,8 @@
     "type": "municipality",
     "native": "Ostseebad Prerow",
     "timezone": "Europe/Berlin",
-    "population": 1728,
-    "population_year": null
+    "population": 1324,
+    "population_year": 2025
   },
   {
     "id": 28174,
@@ -3411,7 +3411,7 @@
     "county_id": 3780,
     "wikiDataId": "Q640278",
     "type": "municipality",
-    "native": "SEHLEN",
+    "native": "Sehlen",
     "timezone": "Europe/Berlin",
     "population": 891,
     "population_year": 2025
@@ -3748,7 +3748,7 @@
     "country_code": "DE",
     "latitude": "53.91566000",
     "longitude": "13.24814000",
-    "county_id": null,
+    "county_id": 3782,
     "wikiDataId": "Q655303",
     "type": "city",
     "native": "Tutow",

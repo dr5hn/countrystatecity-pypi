@@ -52,7 +52,7 @@
   },
   {
     "id": 32070,
-    "name": "Alcalá de Guadaira",
+    "name": "Alcalá de Guadaíra",
     "state_id": 1193,
     "state_code": "SE",
     "country_id": 207,
@@ -62,7 +62,7 @@
     "county_id": null,
     "wikiDataId": "Q494781",
     "type": "municipality",
-    "native": "Alcalá de Guadaira",
+    "native": "Alcalá de Guadaíra",
     "timezone": "Europe/Madrid",
     "population": 77474,
     "population_year": 2025
@@ -167,6 +167,23 @@
     "native": "Arahal",
     "timezone": "Europe/Madrid",
     "population": 19546,
+    "population_year": 2025
+  },
+  {
+    "id": 203800,
+    "name": "Arahal",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.26248673",
+    "longitude": "-5.54529563",
+    "county_id": null,
+    "wikiDataId": "Q24014398",
+    "type": "locality",
+    "native": "Arahal",
+    "timezone": "Europe/Madrid",
+    "population": 18714,
     "population_year": 2025
   },
   {
@@ -374,6 +391,23 @@
     "population_year": 2025
   },
   {
+    "id": 203516,
+    "name": "Carmona",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.47111100",
+    "longitude": "-5.64222200",
+    "county_id": null,
+    "wikiDataId": "Q63092",
+    "type": "municipality",
+    "native": "Carmona",
+    "timezone": "Europe/Madrid",
+    "population": 30240,
+    "population_year": 2025
+  },
+  {
     "id": 33333,
     "name": "Carrión de los Céspedes",
     "state_id": 1193,
@@ -544,23 +578,6 @@
     "population_year": 2025
   },
   {
-    "id": 151457,
-    "name": "Corrales Los",
-    "state_id": 1193,
-    "state_code": "SE",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "37.10033910",
-    "longitude": "-4.98574960",
-    "county_id": null,
-    "wikiDataId": "Q1627519",
-    "type": "municipality",
-    "native": "Corrales Los",
-    "timezone": "Europe/Madrid",
-    "population": 4021,
-    "population_year": 2025
-  },
-  {
     "id": 33949,
     "name": "Dos Hermanas",
     "state_id": 1193,
@@ -608,8 +625,25 @@
     "type": "locality",
     "native": "El Castillo de las Guardas",
     "timezone": "Europe/Madrid",
-    "population": 1511,
-    "population_year": null
+    "population": 844,
+    "population_year": 2025
+  },
+  {
+    "id": 203517,
+    "name": "El Castillo de las Guardas",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.69362200",
+    "longitude": "-6.31391100",
+    "county_id": null,
+    "wikiDataId": "Q1447317",
+    "type": "municipality",
+    "native": "El Castillo de las Guardas",
+    "timezone": "Europe/Madrid",
+    "population": 1501,
+    "population_year": 2025
   },
   {
     "id": 151456,
@@ -642,8 +676,25 @@
     "type": "locality",
     "native": "El Cuervo de Sevilla",
     "timezone": "Europe/Madrid",
-    "population": 8716,
-    "population_year": null
+    "population": 8779,
+    "population_year": 2025
+  },
+  {
+    "id": 203531,
+    "name": "El Cuervo de Sevilla",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.85111100",
+    "longitude": "-6.04166700",
+    "county_id": null,
+    "wikiDataId": "Q62705",
+    "type": "municipality",
+    "native": "El Cuervo de Sevilla",
+    "timezone": "Europe/Madrid",
+    "population": 8783,
+    "population_year": 2025
   },
   {
     "id": 151458,
@@ -680,6 +731,40 @@
     "population_year": null
   },
   {
+    "id": 203519,
+    "name": "El Madroño",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.64527800",
+    "longitude": "-6.51027800",
+    "county_id": null,
+    "wikiDataId": "Q431308",
+    "type": "municipality",
+    "native": "El Madroño",
+    "timezone": "Europe/Madrid",
+    "population": 286,
+    "population_year": 2025
+  },
+  {
+    "id": 203532,
+    "name": "El Palmar de Troya",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.06328100",
+    "longitude": "-5.80632000",
+    "county_id": null,
+    "wikiDataId": "Q1011422",
+    "type": "municipality",
+    "native": "El Palmar de Troya",
+    "timezone": "Europe/Madrid",
+    "population": 2301,
+    "population_year": 2025
+  },
+  {
     "id": 151466,
     "name": "El Pedroso",
     "state_id": 1193,
@@ -710,8 +795,25 @@
     "type": "locality",
     "native": "El Real de la Jara",
     "timezone": "Europe/Madrid",
-    "population": 1531,
-    "population_year": null
+    "population": 1515,
+    "population_year": 2025
+  },
+  {
+    "id": 203526,
+    "name": "El Real de la Jara",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.95027800",
+    "longitude": "-6.15527800",
+    "county_id": null,
+    "wikiDataId": "Q1605678",
+    "type": "municipality",
+    "native": "El Real de la Jara",
+    "timezone": "Europe/Madrid",
+    "population": 1517,
+    "population_year": 2025
   },
   {
     "id": 151473,
@@ -761,8 +863,25 @@
     "type": "locality",
     "native": "El Saucejo",
     "timezone": "Europe/Madrid",
-    "population": 4213,
-    "population_year": null
+    "population": 3713,
+    "population_year": 2025
+  },
+  {
+    "id": 203528,
+    "name": "El Saucejo",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.07000000",
+    "longitude": "-5.09666700",
+    "county_id": null,
+    "wikiDataId": "Q1605562",
+    "type": "municipality",
+    "native": "El Saucejo",
+    "timezone": "Europe/Madrid",
+    "population": 4189,
+    "population_year": 2025
   },
   {
     "id": 151476,
@@ -778,8 +897,25 @@
     "type": "locality",
     "native": "El Viso del Alcor",
     "timezone": "Europe/Madrid",
-    "population": 19310,
-    "population_year": null
+    "population": 19473,
+    "population_year": 2025
+  },
+  {
+    "id": 203530,
+    "name": "El Viso del Alcor",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.38861100",
+    "longitude": "-5.71888900",
+    "county_id": null,
+    "wikiDataId": "Q969581",
+    "type": "municipality",
+    "native": "El Viso del Alcor",
+    "timezone": "Europe/Madrid",
+    "population": 19458,
+    "population_year": 2025
   },
   {
     "id": 34109,
@@ -999,8 +1135,25 @@
     "type": "locality",
     "native": "La Algaba",
     "timezone": "Europe/Madrid",
-    "population": 16666,
-    "population_year": null
+    "population": 16119,
+    "population_year": 2025
+  },
+  {
+    "id": 203514,
+    "name": "La Algaba",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.46166700",
+    "longitude": "-6.01361100",
+    "county_id": null,
+    "wikiDataId": "Q904151",
+    "type": "municipality",
+    "native": "La Algaba",
+    "timezone": "Europe/Madrid",
+    "population": 16803,
+    "population_year": 2025
   },
   {
     "id": 151454,
@@ -1017,23 +1170,6 @@
     "native": "La Campana",
     "timezone": "Europe/Madrid",
     "population": 5122,
-    "population_year": 2025
-  },
-  {
-    "id": 151460,
-    "name": "La Lantejuela",
-    "state_id": 1193,
-    "state_code": "SE",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "37.35444580",
-    "longitude": "-5.22275260",
-    "county_id": null,
-    "wikiDataId": "Q1605654",
-    "type": "municipality",
-    "native": "La Lentaela",
-    "timezone": "Europe/Madrid",
-    "population": 3857,
     "population_year": 2025
   },
   {
@@ -1054,6 +1190,23 @@
     "population_year": 2025
   },
   {
+    "id": 203518,
+    "name": "La Luisiana",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.52611100",
+    "longitude": "-5.24916700",
+    "county_id": null,
+    "wikiDataId": "Q958972",
+    "type": "municipality",
+    "native": "La Luisiana",
+    "timezone": "Europe/Madrid",
+    "population": 4618,
+    "population_year": 2025
+  },
+  {
     "id": 151467,
     "name": "La Puebla de Cazalla",
     "state_id": 1193,
@@ -1067,8 +1220,25 @@
     "type": "locality",
     "native": "La Puebla de Cazalla",
     "timezone": "Europe/Madrid",
-    "population": 10799,
-    "population_year": null
+    "population": 10837,
+    "population_year": 2025
+  },
+  {
+    "id": 203523,
+    "name": "La Puebla de Cazalla",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.22305600",
+    "longitude": "-5.31055500",
+    "county_id": null,
+    "wikiDataId": "Q1146831",
+    "type": "municipality",
+    "native": "La Puebla de Cazalla",
+    "timezone": "Europe/Madrid",
+    "population": 10830,
+    "population_year": 2025
   },
   {
     "id": 151468,
@@ -1084,8 +1254,25 @@
     "type": "locality",
     "native": "La Puebla de los Infantes",
     "timezone": "Europe/Madrid",
-    "population": 2927,
-    "population_year": null
+    "population": 2941,
+    "population_year": 2025
+  },
+  {
+    "id": 203524,
+    "name": "La Puebla de los Infantes",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.77861100",
+    "longitude": "-5.38916700",
+    "county_id": null,
+    "wikiDataId": "Q733989",
+    "type": "municipality",
+    "native": "La Puebla de los Infantes",
+    "timezone": "Europe/Madrid",
+    "population": 2949,
+    "population_year": 2025
   },
   {
     "id": 151469,
@@ -1102,6 +1289,23 @@
     "native": "La Puebla del Río",
     "timezone": "Europe/Madrid",
     "population": 10982,
+    "population_year": 2025
+  },
+  {
+    "id": 203525,
+    "name": "La Puebla del Río",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.26722200",
+    "longitude": "-6.06250000",
+    "county_id": null,
+    "wikiDataId": "Q1605737",
+    "type": "municipality",
+    "native": "La Puebla del Río",
+    "timezone": "Europe/Madrid",
+    "population": 11903,
     "population_year": 2025
   },
   {
@@ -1135,8 +1339,42 @@
     "type": "locality",
     "native": "La Roda de Andalucía",
     "timezone": "Europe/Madrid",
-    "population": 4180,
-    "population_year": null
+    "population": 4093,
+    "population_year": 2025
+  },
+  {
+    "id": 203527,
+    "name": "La Roda de Andalucía",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.20083300",
+    "longitude": "-4.77916700",
+    "county_id": null,
+    "wikiDataId": "Q1601705",
+    "type": "municipality",
+    "native": "La Roda de Andalucía",
+    "timezone": "Europe/Madrid",
+    "population": 4168,
+    "population_year": 2025
+  },
+  {
+    "id": 151460,
+    "name": "Lantejuela",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.35444580",
+    "longitude": "-5.22275260",
+    "county_id": null,
+    "wikiDataId": "Q1605654",
+    "type": "municipality",
+    "native": "Lantejuela",
+    "timezone": "Europe/Madrid",
+    "population": 3857,
+    "population_year": 2025
   },
   {
     "id": 151453,
@@ -1145,15 +1383,32 @@
     "state_code": "SE",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "36.98028730",
-    "longitude": "-5.93832910",
+    "latitude": "36.98380000",
+    "longitude": "-5.93933000",
     "county_id": null,
     "wikiDataId": "Q120173630",
     "type": "locality",
     "native": "Las Cabezas de San Juan",
     "timezone": "Europe/Madrid",
-    "population": 16410,
-    "population_year": null
+    "population": 14545,
+    "population_year": 2025
+  },
+  {
+    "id": 203515,
+    "name": "Las Cabezas de San Juan",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "36.98001800",
+    "longitude": "-5.93670600",
+    "county_id": null,
+    "wikiDataId": "Q63052",
+    "type": "municipality",
+    "native": "Las Cabezas de San Juan",
+    "timezone": "Europe/Madrid",
+    "population": 16388,
+    "population_year": 2025
   },
   {
     "id": 151464,
@@ -1169,8 +1424,25 @@
     "type": "locality",
     "native": "Las Navas de la Concepción",
     "timezone": "Europe/Madrid",
-    "population": 1520,
-    "population_year": null
+    "population": 1502,
+    "population_year": 2025
+  },
+  {
+    "id": 203521,
+    "name": "Las Navas de la Concepción",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.93305600",
+    "longitude": "-5.46583300",
+    "county_id": null,
+    "wikiDataId": "Q595005",
+    "type": "municipality",
+    "native": "Las Navas de la Concepción",
+    "timezone": "Europe/Madrid",
+    "population": 1501,
+    "population_year": 2025
   },
   {
     "id": 35011,
@@ -1224,6 +1496,57 @@
     "population_year": 2025
   },
   {
+    "id": 151457,
+    "name": "Los Corrales",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.10033910",
+    "longitude": "-4.98574960",
+    "county_id": null,
+    "wikiDataId": "Q1627519",
+    "type": "municipality",
+    "native": "Los Corrales",
+    "timezone": "Europe/Madrid",
+    "population": 4021,
+    "population_year": 2025
+  },
+  {
+    "id": 151463,
+    "name": "Los Molares",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.15622950",
+    "longitude": "-5.71915640",
+    "county_id": null,
+    "wikiDataId": "Q120174162",
+    "type": "locality",
+    "native": "Los Molares",
+    "timezone": "Europe/Madrid",
+    "population": 3669,
+    "population_year": 2025
+  },
+  {
+    "id": 203520,
+    "name": "Los Molares",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.15527800",
+    "longitude": "-5.71944400",
+    "county_id": null,
+    "wikiDataId": "Q1146804",
+    "type": "municipality",
+    "native": "Los Molares",
+    "timezone": "Europe/Madrid",
+    "population": 3659,
+    "population_year": 2025
+  },
+  {
     "id": 151465,
     "name": "Los Palacios y Villafranca",
     "state_id": 1193,
@@ -1237,8 +1560,25 @@
     "type": "locality",
     "native": "Los Palacios y Villafranca",
     "timezone": "Europe/Madrid",
-    "population": 36824,
-    "population_year": null
+    "population": 36370,
+    "population_year": 2025
+  },
+  {
+    "id": 203522,
+    "name": "Los Palacios y Villafranca",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.16000000",
+    "longitude": "-5.92361100",
+    "county_id": null,
+    "wikiDataId": "Q428954",
+    "type": "municipality",
+    "native": "Los Palacios y Villafranca",
+    "timezone": "Europe/Madrid",
+    "population": 38761,
+    "population_year": 2025
   },
   {
     "id": 35212,
@@ -1324,23 +1664,6 @@
     "timezone": "Europe/Madrid",
     "population": 2627,
     "population_year": 2025
-  },
-  {
-    "id": 151463,
-    "name": "Molares Los",
-    "state_id": 1193,
-    "state_code": "SE",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "37.15622950",
-    "longitude": "-5.71915640",
-    "county_id": null,
-    "wikiDataId": "Q120174162",
-    "type": "locality",
-    "native": "Molares Los",
-    "timezone": "Europe/Madrid",
-    "population": 2838,
-    "population_year": null
   },
   {
     "id": 35557,
@@ -1611,8 +1934,25 @@
     "type": "locality",
     "native": "Sevilla",
     "timezone": "Europe/Madrid",
-    "population": 686741,
-    "population_year": null
+    "population": 688714,
+    "population_year": 2025
+  },
+  {
+    "id": 203529,
+    "name": "Sevilla",
+    "state_id": 1193,
+    "state_code": "SE",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.38861100",
+    "longitude": "-5.99500000",
+    "county_id": null,
+    "wikiDataId": "Q8717",
+    "type": "municipality",
+    "native": "Sevilla",
+    "timezone": "Europe/Madrid",
+    "population": 689423,
+    "population_year": 2025
   },
   {
     "id": 37439,

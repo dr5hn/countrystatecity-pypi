@@ -12,7 +12,7 @@ Example:
     >>> euro_countries = get_countries_by_currency("EUR")
 """
 
-__version__ = "3.1.0"
+__version__ = "3.1.1"
 
 from .api import (
     get_all_currencies,

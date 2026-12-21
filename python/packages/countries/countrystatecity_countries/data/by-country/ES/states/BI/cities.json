@@ -125,12 +125,12 @@
     "state_code": "BI",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.97934580",
-    "longitude": "-2.39779280",
+    "latitude": "43.15750000",
+    "longitude": "-2.78916667",
     "county_id": null,
     "wikiDataId": "Q1228124",
     "type": "municipality",
-    "native": "Espina",
+    "native": "Arantzazu",
     "timezone": "Europe/Madrid",
     "population": 411,
     "population_year": 2025
@@ -164,7 +164,7 @@
     "county_id": null,
     "wikiDataId": "Q670080",
     "type": "municipality",
-    "native": "Arrankudiaga",
+    "native": "Arrankudiaga-Zollo",
     "timezone": "Europe/Madrid",
     "population": 1018,
     "population_year": 2025
@@ -387,8 +387,8 @@
     "type": "municipality",
     "native": "Bedia",
     "timezone": "Europe/Madrid",
-    "population": 1117,
-    "population_year": null
+    "population": 1111,
+    "population_year": 2025
   },
   {
     "id": 32831,
@@ -523,8 +523,8 @@
     "type": "municipality",
     "native": "Dima",
     "timezone": "Europe/Madrid",
-    "population": 1505,
-    "population_year": null
+    "population": 1531,
+    "population_year": 2025
   },
   {
     "id": 33961,
@@ -555,7 +555,7 @@
     "county_id": null,
     "wikiDataId": "Q1228081",
     "type": "municipality",
-    "native": "EA",
+    "native": "Ea",
     "timezone": "Europe/Madrid",
     "population": 824,
     "population_year": 2025
@@ -776,7 +776,7 @@
     "county_id": null,
     "wikiDataId": "Q1228072",
     "type": "municipality",
-    "native": "Gamiz-fika",
+    "native": "Gamiz-Fika",
     "timezone": "Europe/Madrid",
     "population": 1414,
     "population_year": 2025
@@ -1020,6 +1020,23 @@
     "population_year": null
   },
   {
+    "id": 203671,
+    "name": "Izurtza",
+    "state_id": 5094,
+    "state_code": "BI",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.15500000",
+    "longitude": "-2.63888900",
+    "county_id": null,
+    "wikiDataId": "Q682513",
+    "type": "municipality",
+    "native": "Izurtza",
+    "timezone": "Europe/Madrid",
+    "population": 224,
+    "population_year": 2025
+  },
+  {
     "id": 151270,
     "name": "Karrantza Harana/Valle de Carranza",
     "state_id": 5094,
@@ -1173,6 +1190,23 @@
     "population_year": 2025
   },
   {
+    "id": 203672,
+    "name": "Lezama",
+    "state_id": 5094,
+    "state_code": "BI",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.27472200",
+    "longitude": "-2.83333300",
+    "county_id": null,
+    "wikiDataId": "Q946068",
+    "type": "municipality",
+    "native": "Lezama",
+    "timezone": "Europe/Madrid",
+    "population": 2430,
+    "population_year": 2025
+  },
+  {
     "id": 151313,
     "name": "Loiu",
     "state_id": 5094,
@@ -1201,7 +1235,7 @@
     "county_id": null,
     "wikiDataId": "Q1227994",
     "type": "municipality",
-    "native": "Mallavia",
+    "native": "Mallabia",
     "timezone": "Europe/Madrid",
     "population": 1106,
     "population_year": 2025
@@ -1235,7 +1269,7 @@
     "county_id": null,
     "wikiDataId": "Q604810",
     "type": "municipality",
-    "native": "Markina-xemein",
+    "native": "Markina-Xemein",
     "timezone": "Europe/Madrid",
     "population": 5089,
     "population_year": 2025
@@ -1247,12 +1281,12 @@
     "state_code": "BI",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "43.40202230",
-    "longitude": "-2.87216510",
+    "latitude": "43.39639525",
+    "longitude": "-2.86877087",
     "county_id": null,
     "wikiDataId": "Q678721",
     "type": "municipality",
-    "native": "Maruri jatabé",
+    "native": "Maruri-Jatabe",
     "timezone": "Europe/Madrid",
     "population": 1129,
     "population_year": 2025
@@ -1315,8 +1349,8 @@
     "state_code": "BI",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "43.29965650",
-    "longitude": "-2.75247330",
+    "latitude": "43.28333300",
+    "longitude": "-2.75000000",
     "county_id": null,
     "wikiDataId": "Q1752925",
     "type": "municipality",
@@ -1451,8 +1485,8 @@
     "state_code": "BI",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "43.31667000",
-    "longitude": "-2.41667000",
+    "latitude": "43.32194444",
+    "longitude": "-2.41944444",
     "county_id": null,
     "wikiDataId": "Q595283",
     "type": "municipality",
@@ -1660,7 +1694,7 @@
     "county_id": null,
     "wikiDataId": "Q1228743",
     "type": "municipality",
-    "native": "Trucios-turtzioz",
+    "native": "Trucios-Turtzioz",
     "timezone": "Europe/Madrid",
     "population": 515,
     "population_year": 2025
@@ -1731,6 +1765,23 @@
     "native": "Urduña/Orduña",
     "timezone": "Europe/Madrid",
     "population": 4247,
+    "population_year": 2025
+  },
+  {
+    "id": 203673,
+    "name": "Usansolo",
+    "state_id": 5094,
+    "state_code": "BI",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.22194400",
+    "longitude": "-2.81861100",
+    "county_id": null,
+    "wikiDataId": "Q9092080",
+    "type": "municipality",
+    "native": "Usansolo",
+    "timezone": "Europe/Madrid",
+    "population": 4565,
     "population_year": 2025
   },
   {
@@ -1847,7 +1898,7 @@
     "county_id": null,
     "wikiDataId": "Q594280",
     "type": "municipality",
-    "native": "Ceberio",
+    "native": "Zeberio",
     "timezone": "Europe/Madrid",
     "population": 1087,
     "population_year": 2025

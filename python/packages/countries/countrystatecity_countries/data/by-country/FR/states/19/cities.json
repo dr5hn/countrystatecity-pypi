@@ -25,13 +25,13 @@
     "country_code": "FR",
     "latitude": "45.09325000",
     "longitude": "1.93778000",
-    "county_id": null,
+    "county_id": 3144,
     "wikiDataId": "Q320248",
     "type": "section",
     "native": "Argentat",
     "timezone": "Europe/Paris",
-    "population": 3112,
-    "population_year": null
+    "population": 2743,
+    "population_year": 2023
   },
   {
     "id": 161666,
@@ -331,13 +331,30 @@
     "country_code": "FR",
     "latitude": "45.24218000",
     "longitude": "1.78135000",
-    "county_id": null,
+    "county_id": 3144,
     "wikiDataId": "Q668209",
     "type": "section",
     "native": "Laguenne",
     "timezone": "Europe/Paris",
-    "population": 1545,
-    "population_year": null
+    "population": 1383,
+    "population_year": 2023
+  },
+  {
+    "id": 202785,
+    "name": "Laguenne-sur-Avalouze",
+    "state_id": 4986,
+    "state_code": "19",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.24195220",
+    "longitude": "1.78221993",
+    "county_id": 3144,
+    "wikiDataId": "Q59058110",
+    "type": "municipality",
+    "native": "Laguenne-sur-Avalouze",
+    "timezone": "Europe/Paris",
+    "population": 1577,
+    "population_year": 2023
   },
   {
     "id": 43068,
@@ -399,13 +416,13 @@
     "country_code": "FR",
     "latitude": "45.17075000",
     "longitude": "1.56393000",
-    "county_id": null,
+    "county_id": 3143,
     "wikiDataId": "Q194301",
     "type": "section",
     "native": "Malemort-sur-Corrèze",
     "timezone": "Europe/Paris",
-    "population": 7124,
-    "population_year": null
+    "population": 7738,
+    "population_year": 2023
   },
   {
     "id": 43781,

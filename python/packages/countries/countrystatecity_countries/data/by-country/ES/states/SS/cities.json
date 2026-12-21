@@ -45,7 +45,7 @@
     "county_id": null,
     "wikiDataId": "Q1631163",
     "type": "municipality",
-    "native": "AIA",
+    "native": "Aia",
     "timezone": "Europe/Madrid",
     "population": 2148,
     "population_year": 2025
@@ -252,23 +252,6 @@
     "native": "Aretxabaleta",
     "timezone": "Europe/Madrid",
     "population": 7178,
-    "population_year": 2025
-  },
-  {
-    "id": 151338,
-    "name": "Arrasate/Mondragón",
-    "state_id": 1191,
-    "state_code": "SS",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.06488650",
-    "longitude": "-2.49020810",
-    "county_id": null,
-    "wikiDataId": "Q491922",
-    "type": "municipality",
-    "native": "Mondragón / Mondragón",
-    "timezone": "Europe/Madrid",
-    "population": 22450,
     "population_year": 2025
   },
   {
@@ -507,23 +490,6 @@
     "native": "Deba",
     "timezone": "Europe/Madrid",
     "population": 5362,
-    "population_year": 2025
-  },
-  {
-    "id": 151342,
-    "name": "Donostia-San Sebastián",
-    "state_id": 1191,
-    "state_code": "SS",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.31823700",
-    "longitude": "-1.98170510",
-    "county_id": null,
-    "wikiDataId": "Q10313",
-    "type": "municipality",
-    "native": "Donostia-San Sebastián",
-    "timezone": "Europe/Madrid",
-    "population": 189866,
     "population_year": 2025
   },
   {
@@ -791,12 +757,12 @@
     "latitude": "43.14924640",
     "longitude": "-2.04446510",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1618296",
+    "type": "municipality",
     "native": "Ibarra",
     "timezone": "Europe/Madrid",
-    "population": 4112,
-    "population_year": null
+    "population": 4114,
+    "population_year": 2025
   },
   {
     "id": 34733,
@@ -961,12 +927,12 @@
     "latitude": "43.05235710",
     "longitude": "-2.33151430",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1113716",
+    "type": "municipality",
     "native": "Legazpi",
     "timezone": "Europe/Madrid",
-    "population": 8390,
-    "population_year": null
+    "population": 8384,
+    "population_year": 2025
   },
   {
     "id": 35024,
@@ -1051,6 +1017,23 @@
     "native": "Mendaro",
     "timezone": "Europe/Madrid",
     "population": 2028,
+    "population_year": 2025
+  },
+  {
+    "id": 151338,
+    "name": "Mondragón",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.06488650",
+    "longitude": "-2.49020810",
+    "county_id": null,
+    "wikiDataId": "Q491922",
+    "type": "municipality",
+    "native": "Arrasate/Mondragón",
+    "timezone": "Europe/Madrid",
+    "population": 22450,
     "population_year": 2025
   },
   {
@@ -1190,6 +1173,23 @@
     "population_year": 2025
   },
   {
+    "id": 203829,
+    "name": "Oria",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.25369132",
+    "longitude": "-2.01893700",
+    "county_id": null,
+    "wikiDataId": "Q23994144",
+    "type": "locality",
+    "native": "Oria",
+    "timezone": "Europe/Madrid",
+    "population": 941,
+    "population_year": 2025
+  },
+  {
     "id": 35952,
     "name": "Orio",
     "state_id": 1191,
@@ -1241,6 +1241,23 @@
     "population_year": 2025
   },
   {
+    "id": 151342,
+    "name": "San Sebastián",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.31823700",
+    "longitude": "-1.98170510",
+    "county_id": null,
+    "wikiDataId": "Q10313",
+    "type": "municipality",
+    "native": "Donostia/San Sebastián",
+    "timezone": "Europe/Madrid",
+    "population": 189866,
+    "population_year": 2025
+  },
+  {
     "id": 37194,
     "name": "Segura",
     "state_id": 1191,
@@ -1254,12 +1271,29 @@
     "type": "locality",
     "native": "Segura",
     "timezone": "Europe/Madrid",
-    "population": 1465,
-    "population_year": null
+    "population": 1493,
+    "population_year": 2025
+  },
+  {
+    "id": 203305,
+    "name": "Segura",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.00908600",
+    "longitude": "-2.25279200",
+    "county_id": null,
+    "wikiDataId": "Q532136",
+    "type": "municipality",
+    "native": "Segura",
+    "timezone": "Europe/Madrid",
+    "population": 1496,
+    "population_year": 2025
   },
   {
     "id": 151340,
-    "name": "Soraluze/Placencia de las Armas",
+    "name": "Soraluze-Placencia de las Armas",
     "state_id": 1191,
     "state_code": "SS",
     "country_id": 207,
@@ -1269,7 +1303,7 @@
     "county_id": null,
     "wikiDataId": "Q1633869",
     "type": "municipality",
-    "native": "Soraluze/Placencia de las Armas",
+    "native": "Soraluze-Placencia de las Armas",
     "timezone": "Europe/Madrid",
     "population": 3857,
     "population_year": 2025
@@ -1286,7 +1320,7 @@
     "county_id": null,
     "wikiDataId": "Q497801",
     "type": "municipality",
-    "native": "Toulouse",
+    "native": "Tolosa",
     "timezone": "Europe/Madrid",
     "population": 20070,
     "population_year": 2025
@@ -1422,7 +1456,7 @@
     "county_id": null,
     "wikiDataId": "Q974930",
     "type": "municipality",
-    "native": "Zeraín",
+    "native": "Zerain",
     "timezone": "Europe/Madrid",
     "population": 284,
     "population_year": 2025
@@ -1479,6 +1513,23 @@
     "population_year": 2025
   },
   {
+    "id": 203306,
+    "name": "Zumarraga",
+    "state_id": 1191,
+    "state_code": "SS",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.08305600",
+    "longitude": "-2.31666700",
+    "county_id": null,
+    "wikiDataId": "Q844508",
+    "type": "municipality",
+    "native": "Zumarraga",
+    "timezone": "Europe/Madrid",
+    "population": 9678,
+    "population_year": 2025
+  },
+  {
     "id": 38509,
     "name": "Zumarraga",
     "state_id": 1191,
@@ -1492,7 +1543,7 @@
     "type": "locality",
     "native": "Zumarraga",
     "timezone": "Europe/Madrid",
-    "population": 9687,
-    "population_year": null
+    "population": 9504,
+    "population_year": 2025
   }
 ]

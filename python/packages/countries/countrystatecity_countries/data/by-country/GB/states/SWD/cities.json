@@ -9,7 +9,7 @@
     "latitude": "51.55130000",
     "longitude": "-1.64701000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q1853617",
     "type": "adm3",
     "native": "Bishopstone",
     "timezone": "Europe/London",
@@ -27,7 +27,7 @@
     "longitude": "-1.77870000",
     "county_id": null,
     "wikiDataId": "Q24654406",
-    "type": "city",
+    "type": "town",
     "native": "Broad Blunsdon",
     "timezone": "Europe/London",
     "population": 6505,
@@ -64,8 +64,8 @@
     "type": "village",
     "native": "Hannington",
     "timezone": "Europe/London",
-    "population": 0,
-    "population_year": null
+    "population": 243,
+    "population_year": 2021
   },
   {
     "id": 49939,
@@ -95,11 +95,11 @@
     "longitude": "-1.78116000",
     "county_id": null,
     "wikiDataId": "Q200942",
-    "type": "adm2",
+    "type": "town",
     "native": "Swindon",
     "timezone": "Europe/London",
-    "population": 222193,
-    "population_year": null
+    "population": 183680,
+    "population_year": 2021
   },
   {
     "id": 51743,
@@ -132,7 +132,7 @@
     "type": "village",
     "native": "Wroughton",
     "timezone": "Europe/London",
-    "population": 6474,
-    "population_year": null
+    "population": 8229,
+    "population_year": 2021
   }
 ]

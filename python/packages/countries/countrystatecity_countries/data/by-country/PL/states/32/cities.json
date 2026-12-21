@@ -523,8 +523,8 @@
     "type": "village",
     "native": "Dolici",
     "timezone": "Europe/Warsaw",
-    "population": 2028,
-    "population_year": null
+    "population": 1790,
+    "population_year": 2021
   },
   {
     "id": 86193,
@@ -865,6 +865,23 @@
     "timezone": "Europe/Warsaw",
     "population": 6637,
     "population_year": 2025
+  },
+  {
+    "id": 202732,
+    "name": "Kalisz Pomorski",
+    "state_id": 1633,
+    "state_code": "32",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.29833333",
+    "longitude": "15.90583333",
+    "county_id": 4194,
+    "wikiDataId": "Q989561",
+    "type": "city",
+    "native": "Kalisz Pomorski",
+    "timezone": "Europe/Warsaw",
+    "population": 3914,
+    "population_year": 2026
   },
   {
     "id": 86601,
@@ -1674,13 +1691,13 @@
     "country_code": "PL",
     "latitude": "53.77307000",
     "longitude": "15.40607000",
-    "county_id": null,
+    "county_id": 4209,
     "wikiDataId": "Q558723",
     "type": "city",
     "native": "Resko",
     "timezone": "Europe/Warsaw",
-    "population": 4039,
-    "population_year": null
+    "population": 3708,
+    "population_year": 2026
   },
   {
     "id": 173371,

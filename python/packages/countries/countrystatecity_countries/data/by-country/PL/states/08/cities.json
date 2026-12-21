@@ -408,6 +408,23 @@
     "population_year": 2026
   },
   {
+    "id": 202408,
+    "name": "Jasień",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.75138889",
+    "longitude": "15.01750000",
+    "county_id": 3920,
+    "wikiDataId": "Q164241",
+    "type": "city",
+    "native": "Jasień",
+    "timezone": "Europe/Warsaw",
+    "population": 3889,
+    "population_year": 2026
+  },
+  {
     "id": 86553,
     "name": "Jenin",
     "state_id": 1631,
@@ -816,6 +833,23 @@
     "population_year": 2026
   },
   {
+    "id": 202400,
+    "name": "Lubrza",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.30000000",
+    "longitude": "15.43333000",
+    "county_id": 3917,
+    "wikiDataId": "Q2352048",
+    "type": "village",
+    "native": "Lubrza",
+    "timezone": "Europe/Warsaw",
+    "population": 1159,
+    "population_year": 2021
+  },
+  {
     "id": 86960,
     "name": "Lubsko",
     "state_id": 1631,
@@ -865,6 +899,23 @@
     "timezone": "Europe/Warsaw",
     "population": 4653,
     "population_year": 2026
+  },
+  {
+    "id": 202401,
+    "name": "Łagów",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.33430556",
+    "longitude": "15.29269444",
+    "county_id": 3917,
+    "wikiDataId": "Q345189",
+    "type": "village",
+    "native": "Łagów",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 88826,
@@ -929,10 +980,27 @@
     "county_id": 3911,
     "wikiDataId": "Q1915415",
     "type": "municipality",
-    "native": "MASZEWO",
+    "native": "Maszewo",
     "timezone": "Europe/Warsaw",
     "population": 2715,
     "population_year": 2026
+  },
+  {
+    "id": 202402,
+    "name": "Maszewo",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.06805556",
+    "longitude": "14.90777778",
+    "county_id": 3911,
+    "wikiDataId": "Q984052",
+    "type": "village",
+    "native": "Maszewo",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 87062,
@@ -1001,6 +1069,23 @@
     "timezone": "Europe/Warsaw",
     "population": 4191,
     "population_year": 2026
+  },
+  {
+    "id": 202403,
+    "name": "Niegosławice",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.58805556",
+    "longitude": "15.71305556",
+    "county_id": 3919,
+    "wikiDataId": "Q2369169",
+    "type": "village",
+    "native": "Niegosławice",
+    "timezone": "Europe/Warsaw",
+    "population": 893,
+    "population_year": 2021
   },
   {
     "id": 87175,
@@ -1275,6 +1360,23 @@
     "population_year": 2026
   },
   {
+    "id": 202399,
+    "name": "Pszczew",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.47805556",
+    "longitude": "15.78111111",
+    "county_id": 3912,
+    "wikiDataId": "Q1003304",
+    "type": "village",
+    "native": "Pszczew",
+    "timezone": "Europe/Warsaw",
+    "population": 1973,
+    "population_year": 2021
+  },
+  {
     "id": 88022,
     "name": "Rzepin",
     "state_id": 1631,
@@ -1286,9 +1388,26 @@
     "county_id": 3914,
     "wikiDataId": "Q2325072",
     "type": "municipality",
-    "native": "RZEPIN",
+    "native": "Rzepin",
     "timezone": "Europe/Warsaw",
     "population": 9295,
+    "population_year": 2026
+  },
+  {
+    "id": 202406,
+    "name": "Rzepin",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.34640000",
+    "longitude": "14.83227000",
+    "county_id": 3914,
+    "wikiDataId": "Q990823",
+    "type": "city",
+    "native": "Rzepin",
+    "timezone": "Europe/Warsaw",
+    "population": 6331,
     "population_year": 2026
   },
   {
@@ -1341,6 +1460,23 @@
     "timezone": "Europe/Warsaw",
     "population": 3273,
     "population_year": 2026
+  },
+  {
+    "id": 202404,
+    "name": "Siedlisko",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.76666667",
+    "longitude": "15.81666667",
+    "county_id": 3913,
+    "wikiDataId": "Q992462",
+    "type": "village",
+    "native": "Siedlisko",
+    "timezone": "Europe/Warsaw",
+    "population": 1842,
+    "population_year": 2021
   },
   {
     "id": 88079,
@@ -1666,6 +1802,23 @@
     "population_year": 2026
   },
   {
+    "id": 202407,
+    "name": "Sulęcin",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.44166667",
+    "longitude": "15.11666667",
+    "county_id": 3916,
+    "wikiDataId": "Q718038",
+    "type": "city",
+    "native": "Sulęcin",
+    "timezone": "Europe/Warsaw",
+    "population": 9477,
+    "population_year": 2026
+  },
+  {
     "id": 88841,
     "name": "Świdnica",
     "state_id": 1631,
@@ -1714,6 +1867,23 @@
     "native": "Świebodzin",
     "timezone": "Europe/Warsaw",
     "population": 28635,
+    "population_year": 2026
+  },
+  {
+    "id": 202409,
+    "name": "Świebodzin",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.25000000",
+    "longitude": "15.53333333",
+    "county_id": 3917,
+    "wikiDataId": "Q387463",
+    "type": "city",
+    "native": "Świebodzin",
+    "timezone": "Europe/Warsaw",
+    "population": 20404,
     "population_year": 2026
   },
   {
@@ -2072,6 +2242,23 @@
     "timezone": "Europe/Warsaw",
     "population": 2024,
     "population_year": 2026
+  },
+  {
+    "id": 202405,
+    "name": "Wymiarki",
+    "state_id": 1631,
+    "state_code": "08",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.50000000",
+    "longitude": "15.08333000",
+    "county_id": 3919,
+    "wikiDataId": "Q2350239",
+    "type": "village",
+    "native": "Wymiarki",
+    "timezone": "Europe/Warsaw",
+    "population": 1043,
+    "population_year": 2021
   },
   {
     "id": 88661,

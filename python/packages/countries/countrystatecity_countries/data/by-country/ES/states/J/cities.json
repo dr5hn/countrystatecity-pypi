@@ -385,7 +385,7 @@
     "county_id": null,
     "wikiDataId": "Q1646055",
     "type": "municipality",
-    "native": "Carcheles",
+    "native": "Cárcheles",
     "timezone": "Europe/Madrid",
     "population": 1291,
     "population_year": 2025
@@ -400,12 +400,12 @@
     "latitude": "38.25421970",
     "longitude": "-3.11775550",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
-    "native": "Castillo",
+    "wikiDataId": "Q1986588",
+    "type": "municipality",
+    "native": "Castellar",
     "timezone": "Europe/Madrid",
-    "population": 3156,
-    "population_year": null
+    "population": 3147,
+    "population_year": 2025
   },
   {
     "id": 33464,
@@ -487,10 +487,27 @@
     "county_id": null,
     "wikiDataId": "Q23986902",
     "type": "locality",
-    "native": "Chilluevar",
+    "native": "Chilluévar",
     "timezone": "Europe/Madrid",
-    "population": 1693,
-    "population_year": null
+    "population": 1265,
+    "population_year": 2025
+  },
+  {
+    "id": 203345,
+    "name": "Chilluévar",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.00189700",
+    "longitude": "-3.03104500",
+    "county_id": null,
+    "wikiDataId": "Q1645539",
+    "type": "municipality",
+    "native": "Chilluévar",
+    "timezone": "Europe/Madrid",
+    "population": 1309,
+    "population_year": 2025
   },
   {
     "id": 34084,
@@ -511,7 +528,7 @@
   },
   {
     "id": 34114,
-    "name": "Espelúy",
+    "name": "Espeluy",
     "state_id": 5100,
     "state_code": "J",
     "country_id": 207,
@@ -521,7 +538,7 @@
     "county_id": null,
     "wikiDataId": "Q1756703",
     "type": "municipality",
-    "native": "Espelúy",
+    "native": "Espeluy",
     "timezone": "Europe/Madrid",
     "population": 596,
     "population_year": 2025
@@ -589,7 +606,7 @@
     "county_id": null,
     "wikiDataId": "Q1756716",
     "type": "municipality",
-    "native": "Genave",
+    "native": "Génave",
     "timezone": "Europe/Madrid",
     "population": 548,
     "population_year": 2025
@@ -710,8 +727,25 @@
     "type": "locality",
     "native": "Ibros",
     "timezone": "Europe/Madrid",
-    "population": 2764,
-    "population_year": null
+    "population": 2758,
+    "population_year": 2025
+  },
+  {
+    "id": 203346,
+    "name": "Ibros",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.02106000",
+    "longitude": "-3.50313000",
+    "county_id": null,
+    "wikiDataId": "Q1641651",
+    "type": "municipality",
+    "native": "Ibros",
+    "timezone": "Europe/Madrid",
+    "population": 2773,
+    "population_year": 2025
   },
   {
     "id": 34781,
@@ -856,8 +890,8 @@
     "state_code": "J",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "37.92037570",
-    "longitude": "-2.99161990",
+    "latitude": "37.92035090",
+    "longitude": "-2.99414040",
     "county_id": null,
     "wikiDataId": "Q1645527",
     "type": "municipality",
@@ -880,8 +914,25 @@
     "type": "locality",
     "native": "La Puerta de Segura",
     "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
+    "population": 2112,
+    "population_year": 2025
+  },
+  {
+    "id": 203348,
+    "name": "La Puerta de Segura",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.34968100",
+    "longitude": "-2.73661900",
+    "county_id": null,
+    "wikiDataId": "Q1642144",
+    "type": "municipality",
+    "native": "La Puerta de Segura",
+    "timezone": "Europe/Madrid",
+    "population": 2223,
+    "population_year": 2025
   },
   {
     "id": 151434,
@@ -898,6 +949,23 @@
     "native": "Lahiguera",
     "timezone": "Europe/Madrid",
     "population": 1560,
+    "population_year": 2025
+  },
+  {
+    "id": 203793,
+    "name": "Lahiguera",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.97068691",
+    "longitude": "-3.98923318",
+    "county_id": null,
+    "wikiDataId": "Q23986495",
+    "type": "locality",
+    "native": "Lahiguera",
+    "timezone": "Europe/Madrid",
+    "population": 1562,
     "population_year": 2025
   },
   {
@@ -949,6 +1017,23 @@
     "native": "Lopera",
     "timezone": "Europe/Madrid",
     "population": 3502,
+    "population_year": 2025
+  },
+  {
+    "id": 151439,
+    "name": "Los Villares",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.68739180",
+    "longitude": "-3.81846670",
+    "county_id": null,
+    "wikiDataId": "Q279502",
+    "type": "municipality",
+    "native": "Los Villares",
+    "timezone": "Europe/Madrid",
+    "population": 6111,
     "population_year": 2025
   },
   {
@@ -1016,12 +1101,29 @@
     "type": "locality",
     "native": "Martos",
     "timezone": "Europe/Madrid",
-    "population": 24452,
-    "population_year": null
+    "population": 23381,
+    "population_year": 2025
+  },
+  {
+    "id": 203347,
+    "name": "Martos",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.72277800",
+    "longitude": "-3.96583300",
+    "county_id": null,
+    "wikiDataId": "Q695425",
+    "type": "municipality",
+    "native": "Martos",
+    "timezone": "Europe/Madrid",
+    "population": 24462,
+    "population_year": 2025
   },
   {
     "id": 35405,
-    "name": "Mengibar",
+    "name": "Mengíbar",
     "state_id": 5100,
     "state_code": "J",
     "country_id": 207,
@@ -1031,7 +1133,7 @@
     "county_id": null,
     "wikiDataId": "Q1645553",
     "type": "municipality",
-    "native": "Mengibar",
+    "native": "Mengíbar",
     "timezone": "Europe/Madrid",
     "population": 10250,
     "population_year": 2025
@@ -1254,8 +1356,25 @@
     "type": "locality",
     "native": "Santa Elena",
     "timezone": "Europe/Madrid",
-    "population": 866,
-    "population_year": null
+    "population": 864,
+    "population_year": 2025
+  },
+  {
+    "id": 203349,
+    "name": "Santa Elena",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.34340800",
+    "longitude": "-3.53962600",
+    "county_id": null,
+    "wikiDataId": "Q1774857",
+    "type": "municipality",
+    "native": "Santa Elena",
+    "timezone": "Europe/Madrid",
+    "population": 863,
+    "population_year": 2025
   },
   {
     "id": 37113,
@@ -1305,8 +1424,25 @@
     "type": "locality",
     "native": "Santisteban del Puerto",
     "timezone": "Europe/Madrid",
-    "population": 4457,
-    "population_year": null
+    "population": 4450,
+    "population_year": 2025
+  },
+  {
+    "id": 203350,
+    "name": "Santisteban del Puerto",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.24900100",
+    "longitude": "-3.20495700",
+    "county_id": null,
+    "wikiDataId": "Q953889",
+    "type": "municipality",
+    "native": "Santisteban del Puerto",
+    "timezone": "Europe/Madrid",
+    "population": 4451,
+    "population_year": 2025
   },
   {
     "id": 37143,
@@ -1377,23 +1513,6 @@
     "population_year": 2025
   },
   {
-    "id": 37501,
-    "name": "Torre del Campo",
-    "state_id": 5100,
-    "state_code": "J",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "37.77051000",
-    "longitude": "-3.89731000",
-    "county_id": null,
-    "wikiDataId": "Q1765676",
-    "type": "municipality",
-    "native": "Torre del Campo",
-    "timezone": "Europe/Madrid",
-    "population": 13888,
-    "population_year": 2025
-  },
-  {
     "id": 37511,
     "name": "Torreblascopedro",
     "state_id": 5100,
@@ -1405,9 +1524,26 @@
     "county_id": null,
     "wikiDataId": "Q1750949",
     "type": "municipality",
-    "native": "TorreBlascopedro",
+    "native": "Torreblascopedro",
     "timezone": "Europe/Madrid",
     "population": 2382,
+    "population_year": 2025
+  },
+  {
+    "id": 37501,
+    "name": "Torredelcampo",
+    "state_id": 5100,
+    "state_code": "J",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "37.77051000",
+    "longitude": "-3.89731000",
+    "county_id": null,
+    "wikiDataId": "Q1765676",
+    "type": "municipality",
+    "native": "Torredelcampo",
+    "timezone": "Europe/Madrid",
+    "population": 13888,
     "population_year": 2025
   },
   {
@@ -1595,23 +1731,6 @@
     "native": "Villardompardo",
     "timezone": "Europe/Madrid",
     "population": 893,
-    "population_year": 2025
-  },
-  {
-    "id": 151439,
-    "name": "Villares Los",
-    "state_id": 5100,
-    "state_code": "J",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "37.68739180",
-    "longitude": "-3.81846670",
-    "county_id": null,
-    "wikiDataId": "Q279502",
-    "type": "municipality",
-    "native": "Villares Los",
-    "timezone": "Europe/Madrid",
-    "population": 6111,
     "population_year": 2025
   },
   {

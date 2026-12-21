@@ -76,13 +76,13 @@
     "country_code": "FR",
     "latitude": "48.00113000",
     "longitude": "6.26492000",
-    "county_id": null,
+    "county_id": 3380,
     "wikiDataId": "Q768030",
     "type": "section",
     "native": "Bains-les-Bains",
     "timezone": "Europe/Paris",
-    "population": 1597,
-    "population_year": null
+    "population": 1101,
+    "population_year": 2023
   },
   {
     "id": 39758,
@@ -520,7 +520,7 @@
     "longitude": "6.79095000",
     "county_id": null,
     "wikiDataId": "Q1624699",
-    "type": "city",
+    "type": "locality",
     "native": "Granges-sur-Vologne",
     "timezone": "Europe/Paris",
     "population": 2492,
@@ -592,6 +592,23 @@
     "native": "La Bresse",
     "timezone": "Europe/Paris",
     "population": 3853,
+    "population_year": 2023
+  },
+  {
+    "id": 202845,
+    "name": "La Vôge-les-Bains",
+    "state_id": 5056,
+    "state_code": "88",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.00135728",
+    "longitude": "6.26450422",
+    "county_id": 3380,
+    "wikiDataId": "Q28009600",
+    "type": "municipality",
+    "native": "La Vôge-les-Bains",
+    "timezone": "Europe/Paris",
+    "population": 1545,
     "population_year": 2023
   },
   {
@@ -1164,13 +1181,13 @@
     "country_code": "FR",
     "latitude": "48.25000000",
     "longitude": "6.41667000",
-    "county_id": null,
+    "county_id": 3380,
     "wikiDataId": "Q829640",
     "type": "section",
     "native": "Thaon-les-Vosges",
     "timezone": "Europe/Paris",
-    "population": 8433,
-    "population_year": null
+    "population": 7425,
+    "population_year": 2023
   },
   {
     "id": 47431,

@@ -110,13 +110,30 @@
     "country_code": "FR",
     "latitude": "47.77653000",
     "longitude": "7.13145000",
-    "county_id": null,
+    "county_id": 3321,
     "wikiDataId": "Q325566",
     "type": "section",
     "native": "Aspach-le-Haut",
     "timezone": "Europe/Paris",
-    "population": 1180,
-    "population_year": null
+    "population": 1455,
+    "population_year": 2023
+  },
+  {
+    "id": 202825,
+    "name": "Aspach-Michelbach",
+    "state_id": 5036,
+    "state_code": "68",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.77455464",
+    "longitude": "7.13029949",
+    "county_id": 3321,
+    "wikiDataId": "Q21426935",
+    "type": "municipality",
+    "native": "Aspach-Michelbach",
+    "timezone": "Europe/Paris",
+    "population": 1747,
+    "population_year": 2023
   },
   {
     "id": 39749,
@@ -348,13 +365,13 @@
     "country_code": "FR",
     "latitude": "47.72131000",
     "longitude": "7.32009000",
-    "county_id": null,
+    "county_id": 3320,
     "wikiDataId": "Q367380",
     "type": "section",
     "native": "Brunstatt",
     "timezone": "Europe/Paris",
-    "population": 5816,
-    "population_year": null
+    "population": 6440,
+    "population_year": 2023
   },
   {
     "id": 161707,
@@ -535,13 +552,13 @@
     "country_code": "FR",
     "latitude": "47.71866000",
     "longitude": "7.30157000",
-    "county_id": null,
+    "county_id": 3320,
     "wikiDataId": "Q382501",
     "type": "section",
     "native": "Didenheim",
     "timezone": "Europe/Paris",
-    "population": 1842,
-    "population_year": null
+    "population": 1819,
+    "population_year": 2023
   },
   {
     "id": 41471,
@@ -943,13 +960,13 @@
     "country_code": "FR",
     "latitude": "48.11288000",
     "longitude": "7.42080000",
-    "county_id": null,
+    "county_id": 3319,
     "wikiDataId": "Q325085",
     "type": "section",
     "native": "Holtzwihr",
     "timezone": "Europe/Paris",
-    "population": 1129,
-    "population_year": null
+    "population": 1554,
+    "population_year": 2023
   },
   {
     "id": 42418,
@@ -1113,13 +1130,13 @@
     "country_code": "FR",
     "latitude": "48.13803000",
     "longitude": "7.26385000",
-    "county_id": null,
+    "county_id": 3319,
     "wikiDataId": "Q83485",
     "type": "section",
     "native": "Kaysersberg",
     "timezone": "Europe/Paris",
-    "population": 2815,
-    "population_year": null
+    "population": 2413,
+    "population_year": 2023
   },
   {
     "id": 161793,
@@ -1351,13 +1368,13 @@
     "country_code": "FR",
     "latitude": "47.77671000",
     "longitude": "6.99683000",
-    "county_id": null,
+    "county_id": 3321,
     "wikiDataId": "Q123649",
     "type": "section",
     "native": "Masevaux",
     "timezone": "Europe/Paris",
-    "population": 3475,
-    "population_year": null
+    "population": 3201,
+    "population_year": 2023
   },
   {
     "id": 161886,
@@ -1663,6 +1680,23 @@
     "native": "Pfetterhouse",
     "timezone": "Europe/Paris",
     "population": 987,
+    "population_year": 2023
+  },
+  {
+    "id": 202826,
+    "name": "Porte du Ried",
+    "state_id": 5036,
+    "state_code": "68",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.11375976",
+    "longitude": "7.41966887",
+    "county_id": 3319,
+    "wikiDataId": "Q21979635",
+    "type": "municipality",
+    "native": "Porte du Ried",
+    "timezone": "Europe/Paris",
+    "population": 1971,
     "population_year": 2023
   },
   {
@@ -2014,13 +2048,13 @@
     "country_code": "FR",
     "latitude": "48.13493000",
     "longitude": "7.29980000",
-    "county_id": null,
+    "county_id": 3319,
     "wikiDataId": "Q635255",
     "type": "section",
     "native": "Sigolsheim",
     "timezone": "Europe/Paris",
-    "population": 1038,
-    "population_year": null
+    "population": 1300,
+    "population_year": 2023
   },
   {
     "id": 47074,
@@ -2269,7 +2303,7 @@
     "country_code": "FR",
     "latitude": "47.55045000",
     "longitude": "7.31512000",
-    "county_id": null,
+    "county_id": 3318,
     "wikiDataId": "Q587939",
     "type": "municipality",
     "native": "Waldighofen",

@@ -266,7 +266,7 @@
     "county_id": null,
     "wikiDataId": "Q49953716",
     "type": "locality",
-    "native": "Atarja",
+    "native": "Atarjea",
     "timezone": "America/Mexico_City",
     "population": 434,
     "population_year": 2020
@@ -317,7 +317,7 @@
     "county_id": null,
     "wikiDataId": "Q49860452",
     "type": "locality",
-    "native": "Barrecos",
+    "native": "Barretos",
     "timezone": "America/Mexico_City",
     "population": 2025,
     "population_year": 2020
@@ -524,6 +524,23 @@
     "native": "Celaya",
     "timezone": "America/Mexico_City",
     "population": 378143,
+    "population_year": 2020
+  },
+  {
+    "id": 194209,
+    "name": "Celaya",
+    "state_id": 3469,
+    "state_code": "GUA",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "20.53681000",
+    "longitude": "-100.80678000",
+    "county_id": null,
+    "wikiDataId": "Q668273",
+    "type": "municipality",
+    "native": "Celaya",
+    "timezone": "America/Mexico_City",
+    "population": 521169,
     "population_year": 2020
   },
   {
@@ -863,8 +880,8 @@
     "type": "locality",
     "native": "Colonia Morelos",
     "timezone": "America/Mexico_City",
-    "population": 1102,
-    "population_year": null
+    "population": 1142,
+    "population_year": 2020
   },
   {
     "id": 69336,
@@ -1357,7 +1374,7 @@
     "native": "Dolores Hidalgo Cuna de la Independencia Nacional",
     "timezone": "America/Mexico_City",
     "population": 67101,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 168997,
@@ -1575,7 +1592,7 @@
     "county_id": null,
     "wikiDataId": "Q49946582",
     "type": "locality",
-    "native": "Carrizal Grande",
+    "native": "El Carrizal Grande",
     "timezone": "America/Mexico_City",
     "population": 3652,
     "population_year": 2020
@@ -1747,8 +1764,8 @@
     "type": "locality",
     "native": "El Fresno",
     "timezone": "America/Mexico_City",
-    "population": 1226,
-    "population_year": null
+    "population": 1107,
+    "population_year": 2020
   },
   {
     "id": 69975,
@@ -2272,7 +2289,7 @@
     "county_id": null,
     "wikiDataId": "Q49999046",
     "type": "locality",
-    "native": "Stanzuela de Romero",
+    "native": "Estanzuela de Romero",
     "timezone": "America/Mexico_City",
     "population": 1741,
     "population_year": 2020
@@ -2561,7 +2578,7 @@
     "county_id": null,
     "wikiDataId": "Q49903713",
     "type": "locality",
-    "native": "Gavia de Riona",
+    "native": "Gavia de Rionda",
     "timezone": "America/Mexico_City",
     "population": 1717,
     "population_year": 2020
@@ -2629,7 +2646,7 @@
     "county_id": null,
     "wikiDataId": "Q49905273",
     "type": "locality",
-    "native": "Guadalus de Tambula",
+    "native": "Guadalupe de Támbula",
     "timezone": "America/Mexico_City",
     "population": 1157,
     "population_year": 2020
@@ -2918,7 +2935,7 @@
     "county_id": null,
     "wikiDataId": "Q2651205",
     "type": "locality",
-    "native": "Jaral del Progresso",
+    "native": "Jaral del Progreso",
     "timezone": "America/Mexico_City",
     "population": 21756,
     "population_year": 2020
@@ -2971,8 +2988,8 @@
     "type": "locality",
     "native": "Jerécuaro",
     "timezone": "America/Mexico_City",
-    "population": 7748,
-    "population_year": null
+    "population": 8011,
+    "population_year": 2020
   },
   {
     "id": 169002,
@@ -3053,11 +3070,11 @@
     "longitude": "-100.74691000",
     "county_id": null,
     "wikiDataId": null,
-    "type": "city",
+    "type": "locality",
     "native": "Juan Martín",
     "timezone": "America/Mexico_City",
-    "population": 2791,
-    "population_year": null
+    "population": 3086,
+    "population_year": 2020
   },
   {
     "id": 71144,
@@ -3513,7 +3530,7 @@
     "county_id": null,
     "wikiDataId": "Q49992636",
     "type": "locality",
-    "native": "El norit",
+    "native": "La Norita",
     "timezone": "America/Mexico_City",
     "population": 1665,
     "population_year": 2020
@@ -3583,8 +3600,8 @@
     "type": "locality",
     "native": "La Palmita (La Palmita de San Gabriel)",
     "timezone": "America/Mexico_City",
-    "population": 1167,
-    "population_year": null
+    "population": 1193,
+    "population_year": 2020
   },
   {
     "id": 71470,
@@ -3632,7 +3649,7 @@
     "county_id": null,
     "wikiDataId": "Q49998270",
     "type": "locality",
-    "native": "Sardina",
+    "native": "La Sardina",
     "timezone": "America/Mexico_City",
     "population": 1363,
     "population_year": 2020
@@ -3920,11 +3937,11 @@
     "longitude": "-101.64501000",
     "county_id": null,
     "wikiDataId": "Q9022143",
-    "type": "adm2",
+    "type": "municipality",
     "native": "León",
     "timezone": "America/Mexico_City",
-    "population": 1579803,
-    "population_year": null
+    "population": 1721215,
+    "population_year": 2020
   },
   {
     "id": 71668,
@@ -4110,8 +4127,8 @@
     "type": "locality",
     "native": "Los Dolores (Las Quince Letras)",
     "timezone": "America/Mexico_City",
-    "population": 1778,
-    "population_year": null
+    "population": 2194,
+    "population_year": 2020
   },
   {
     "id": 71799,
@@ -4450,8 +4467,8 @@
     "type": "locality",
     "native": "Marfil",
     "timezone": "America/Mexico_City",
-    "population": 29375,
-    "population_year": null
+    "population": 33184,
+    "population_year": 2020
   },
   {
     "id": 71999,
@@ -4637,8 +4654,8 @@
     "type": "locality",
     "native": "Misión de Chichimecas",
     "timezone": "America/Mexico_City",
-    "population": 6716,
-    "population_year": null
+    "population": 9609,
+    "population_year": 2020
   },
   {
     "id": 72185,
@@ -4737,7 +4754,7 @@
     "county_id": null,
     "wikiDataId": "Q20209008",
     "type": "locality",
-    "native": "Moral",
+    "native": "Morales",
     "timezone": "America/Mexico_City",
     "population": 1489,
     "population_year": 2020
@@ -4822,7 +4839,7 @@
     "county_id": null,
     "wikiDataId": "Q20209121",
     "type": "locality",
-    "native": "Obrijelo",
+    "native": "Obrajuelo",
     "timezone": "America/Mexico_City",
     "population": 942,
     "population_year": 2020
@@ -5487,8 +5504,8 @@
     "type": "locality",
     "native": "Puerta del Monte",
     "timezone": "America/Mexico_City",
-    "population": 1136,
-    "population_year": null
+    "population": 970,
+    "population_year": 2020
   },
   {
     "id": 72977,
@@ -6063,7 +6080,7 @@
     "county_id": null,
     "wikiDataId": "Q20209988",
     "type": "locality",
-    "native": "San Antonio de los Tepets",
+    "native": "San Antonio de los Tepetates",
     "timezone": "America/Mexico_City",
     "population": 1188,
     "population_year": 2020
@@ -6231,12 +6248,12 @@
     "latitude": "20.96764000",
     "longitude": "-101.86972000",
     "county_id": null,
-    "wikiDataId": "Q7413455",
+    "wikiDataId": "Q49998464",
     "type": "locality",
     "native": "San Bernardo",
     "timezone": "America/Mexico_City",
-    "population": 1441,
-    "population_year": null
+    "population": 2508,
+    "population_year": 2020
   },
   {
     "id": 73442,
@@ -6420,7 +6437,7 @@
     "county_id": null,
     "wikiDataId": "Q50024664",
     "type": "locality",
-    "native": "San Felipe Quiricoeo",
+    "native": "San Felipe Quiriceo",
     "timezone": "America/Mexico_City",
     "population": 1102,
     "population_year": 2020
@@ -6456,8 +6473,8 @@
     "type": "locality",
     "native": "San Francisco (Baños de Agua Caliente)",
     "timezone": "America/Mexico_City",
-    "population": 2044,
-    "population_year": null
+    "population": 2085,
+    "population_year": 2020
   },
   {
     "id": 73611,
@@ -6624,7 +6641,7 @@
     "county_id": null,
     "wikiDataId": "Q50024648",
     "type": "locality",
-    "native": "San Ignacio de San José",
+    "native": "San Ignacio de San José Parangueo",
     "timezone": "America/Mexico_City",
     "population": 1315,
     "population_year": 2020
@@ -6834,6 +6851,23 @@
     "population_year": 2020
   },
   {
+    "id": 194210,
+    "name": "San José de Iturbide",
+    "state_id": 3469,
+    "state_code": "GUA",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "21.01722222",
+    "longitude": "-100.39527778",
+    "county_id": null,
+    "wikiDataId": "Q20209199",
+    "type": "municipality",
+    "native": "San José de Iturbide",
+    "timezone": "America/Mexico_City",
+    "population": 89558,
+    "population_year": 2020
+  },
+  {
     "id": 73831,
     "name": "San José de la Montaña",
     "state_id": 3469,
@@ -7017,8 +7051,8 @@
     "type": "locality",
     "native": "San José Iturbide",
     "timezone": "America/Mexico_City",
-    "population": 23471,
-    "population_year": null
+    "population": 27593,
+    "population_year": 2020
   },
   {
     "id": 73786,
@@ -7234,12 +7268,12 @@
     "latitude": "21.29771000",
     "longitude": "-100.51736000",
     "county_id": null,
-    "wikiDataId": "Q20292996",
+    "wikiDataId": "Q18419347",
     "type": "municipality",
     "native": "San Luis de la Paz",
     "timezone": "America/Mexico_City",
-    "population": 49914,
-    "population_year": null
+    "population": 128536,
+    "population_year": 2020
   },
   {
     "id": 74228,
@@ -7255,8 +7289,8 @@
     "type": "locality",
     "native": "San Miguel de Allende",
     "timezone": "America/Mexico_City",
-    "population": 160383,
-    "population_year": null
+    "population": 72452,
+    "population_year": 2020
   },
   {
     "id": 168988,
@@ -7933,7 +7967,7 @@
     "county_id": null,
     "wikiDataId": "Q20210607",
     "type": "locality",
-    "native": "Santo Tomás Huatzindoo",
+    "native": "Santo Tomás Huatzindeo",
     "timezone": "America/Mexico_City",
     "population": 1710,
     "population_year": 2020
@@ -8120,7 +8154,7 @@
     "county_id": null,
     "wikiDataId": "Q2651312",
     "type": "locality",
-    "native": "Tandacuao",
+    "native": "Tarandacuao",
     "timezone": "America/Mexico_City",
     "population": 5651,
     "population_year": 2020
@@ -8137,7 +8171,7 @@
     "county_id": null,
     "wikiDataId": "Q49998988",
     "type": "locality",
-    "native": "Taretano",
+    "native": "Taretán",
     "timezone": "America/Mexico_City",
     "population": 1398,
     "population_year": 2020
@@ -8330,23 +8364,6 @@
     "population_year": 2020
   },
   {
-    "id": 169018,
-    "name": "Uriangato",
-    "state_id": 3469,
-    "state_code": "GUA",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "20.12222222",
-    "longitude": "-101.16305556",
-    "county_id": null,
-    "wikiDataId": "Q20209208",
-    "type": "municipality",
-    "native": "Uriangato",
-    "timezone": "America/Mexico_City",
-    "population": 61494,
-    "population_year": 2020
-  },
-  {
     "id": 75891,
     "name": "Uriangato",
     "state_id": 3469,
@@ -8364,6 +8381,23 @@
     "population_year": 2020
   },
   {
+    "id": 169018,
+    "name": "Uriangato",
+    "state_id": 3469,
+    "state_code": "GUA",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "20.12222222",
+    "longitude": "-101.16305556",
+    "county_id": null,
+    "wikiDataId": "Q20209208",
+    "type": "municipality",
+    "native": "Uriangato",
+    "timezone": "America/Mexico_City",
+    "population": 61494,
+    "population_year": 2020
+  },
+  {
     "id": 75895,
     "name": "Urireo",
     "state_id": 3469,
@@ -8375,7 +8409,7 @@
     "county_id": null,
     "wikiDataId": "Q50029065",
     "type": "locality",
-    "native": "Urreo",
+    "native": "Urireo",
     "timezone": "America/Mexico_City",
     "population": 9383,
     "population_year": 2020
@@ -8428,8 +8462,8 @@
     "type": "locality",
     "native": "Valle de Santiago",
     "timezone": "America/Mexico_City",
-    "population": 68058,
-    "population_year": null
+    "population": 72663,
+    "population_year": 2020
   },
   {
     "id": 169019,
@@ -8517,23 +8551,6 @@
     "population_year": 2020
   },
   {
-    "id": 169021,
-    "name": "Villagrán",
-    "state_id": 3469,
-    "state_code": "GUA",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "20.54166667",
-    "longitude": "-101.00000000",
-    "county_id": null,
-    "wikiDataId": "Q20209212",
-    "type": "municipality",
-    "native": "Villagrán",
-    "timezone": "America/Mexico_City",
-    "population": 65791,
-    "population_year": 2020
-  },
-  {
     "id": 76079,
     "name": "Villagrán",
     "state_id": 3469,
@@ -8548,6 +8565,23 @@
     "native": "Villagrán",
     "timezone": "America/Mexico_City",
     "population": 28109,
+    "population_year": 2020
+  },
+  {
+    "id": 169021,
+    "name": "Villagrán",
+    "state_id": 3469,
+    "state_code": "GUA",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "20.54166667",
+    "longitude": "-101.00000000",
+    "county_id": null,
+    "wikiDataId": "Q20209212",
+    "type": "municipality",
+    "native": "Villagrán",
+    "timezone": "America/Mexico_City",
+    "population": 65791,
     "population_year": 2020
   },
   {
@@ -8579,7 +8613,7 @@
     "county_id": null,
     "wikiDataId": "Q20209213",
     "type": "municipality",
-    "native": "Xichi",
+    "native": "Xichú",
     "timezone": "America/Mexico_City",
     "population": 11143,
     "population_year": 2020
@@ -8616,6 +8650,23 @@
     "native": "Yerbabuena",
     "timezone": "America/Mexico_City",
     "population": 15476,
+    "population_year": 2020
+  },
+  {
+    "id": 194211,
+    "name": "Yuriria",
+    "state_id": 3469,
+    "state_code": "GUA",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "20.18317000",
+    "longitude": "-101.22573000",
+    "county_id": null,
+    "wikiDataId": "Q2598895",
+    "type": "municipality",
+    "native": "Yuriria",
+    "timezone": "America/Mexico_City",
+    "population": 68741,
     "population_year": 2020
   },
   {

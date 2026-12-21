@@ -833,6 +833,23 @@
     "population_year": 2026
   },
   {
+    "id": 202553,
+    "name": "Gać",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.02611111",
+    "longitude": "22.35944444",
+    "county_id": 4037,
+    "wikiDataId": "Q1496728",
+    "type": "village",
+    "native": "Gać",
+    "timezone": "Europe/Warsaw",
+    "population": 1527,
+    "population_year": 2021
+  },
+  {
     "id": 86289,
     "name": "Gać",
     "state_id": 1626,
@@ -867,6 +884,23 @@
     "population_year": 2026
   },
   {
+    "id": 202557,
+    "name": "Gawłuszowice",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.41366000",
+    "longitude": "21.38283000",
+    "county_id": 4034,
+    "wikiDataId": "Q5528510",
+    "type": "village",
+    "native": "Gawłuszowice",
+    "timezone": "Europe/Warsaw",
+    "population": 484,
+    "population_year": 2021
+  },
+  {
     "id": 86296,
     "name": "Giedlarowa",
     "state_id": 1626,
@@ -898,6 +932,23 @@
     "native": "Głogów Małopolski",
     "timezone": "Europe/Warsaw",
     "population": 20606,
+    "population_year": 2026
+  },
+  {
+    "id": 202561,
+    "name": "Głogów Małopolski",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.16666667",
+    "longitude": "21.96666667",
+    "county_id": 4039,
+    "wikiDataId": "Q1025309",
+    "type": "city",
+    "native": "Głogów Małopolski",
+    "timezone": "Europe/Warsaw",
+    "population": 11201,
     "population_year": 2026
   },
   {
@@ -1020,6 +1071,23 @@
     "population_year": 2026
   },
   {
+    "id": 202559,
+    "name": "Gorzyce",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.66667000",
+    "longitude": "21.85000000",
+    "county_id": 4043,
+    "wikiDataId": "Q2526969",
+    "type": "village",
+    "native": "Gorzyce",
+    "timezone": "Europe/Warsaw",
+    "population": 6428,
+    "population_year": 2021
+  },
+  {
     "id": 86366,
     "name": "Grabownica Starzeńska",
     "state_id": 1626,
@@ -1052,6 +1120,23 @@
     "timezone": "Europe/Warsaw",
     "population": 9887,
     "population_year": 2026
+  },
+  {
+    "id": 202560,
+    "name": "Grębów",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.56667000",
+    "longitude": "21.86667000",
+    "county_id": 4043,
+    "wikiDataId": "Q3069417",
+    "type": "village",
+    "native": "Grębów",
+    "timezone": "Europe/Warsaw",
+    "population": 2950,
+    "population_year": 2021
   },
   {
     "id": 86377,
@@ -2890,6 +2975,23 @@
     "population_year": 2026
   },
   {
+    "id": 202554,
+    "name": "Narol",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.35027778",
+    "longitude": "23.32722222",
+    "county_id": 4032,
+    "wikiDataId": "Q2439514",
+    "type": "city",
+    "native": "Narol",
+    "timezone": "Europe/Warsaw",
+    "population": 1902,
+    "population_year": 2026
+  },
+  {
     "id": 87147,
     "name": "Niebieszczany",
     "state_id": 1626,
@@ -3111,23 +3213,6 @@
     "population_year": 2026
   },
   {
-    "id": 172786,
-    "name": "Nowa Sarzyna",
-    "state_id": 1626,
-    "state_code": "18",
-    "country_id": 176,
-    "country_code": "PL",
-    "latitude": "50.32222222",
-    "longitude": "22.31861111",
-    "county_id": 4031,
-    "wikiDataId": "Q741050",
-    "type": "municipality",
-    "native": "Nowa Sarzyna",
-    "timezone": "Europe/Warsaw",
-    "population": 20632,
-    "population_year": 2026
-  },
-  {
     "id": 87174,
     "name": "Nowa Sarzyna",
     "state_id": 1626,
@@ -3142,6 +3227,23 @@
     "native": "Nowa Sarzyna",
     "timezone": "Europe/Warsaw",
     "population": 5168,
+    "population_year": 2026
+  },
+  {
+    "id": 172786,
+    "name": "Nowa Sarzyna",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.32222222",
+    "longitude": "22.31861111",
+    "county_id": 4031,
+    "wikiDataId": "Q741050",
+    "type": "municipality",
+    "native": "Nowa Sarzyna",
+    "timezone": "Europe/Warsaw",
+    "population": 20632,
     "population_year": 2026
   },
   {
@@ -3751,7 +3853,7 @@
     "county_id": 4037,
     "wikiDataId": "Q983875",
     "type": "city",
-    "native": "Peworsk",
+    "native": "Przeworsk",
     "timezone": "Europe/Warsaw",
     "population": 14319,
     "population_year": 2026
@@ -4037,13 +4139,13 @@
     "country_code": "PL",
     "latitude": "50.05229000",
     "longitude": "21.60891000",
-    "county_id": null,
+    "county_id": 4038,
     "wikiDataId": "Q336375",
-    "type": "adm2",
+    "type": "city",
     "native": "Ropczyce",
     "timezone": "Europe/Warsaw",
-    "population": 15815,
-    "population_year": null
+    "population": 15809,
+    "population_year": 2026
   },
   {
     "id": 172821,
@@ -4095,6 +4197,23 @@
     "timezone": "Europe/Warsaw",
     "population": 6066,
     "population_year": 2026
+  },
+  {
+    "id": 202555,
+    "name": "Roźwienica",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "49.95277000",
+    "longitude": "22.59424000",
+    "county_id": 4027,
+    "wikiDataId": "Q1997923",
+    "type": "village",
+    "native": "Roźwienica",
+    "timezone": "Europe/Warsaw",
+    "population": 770,
+    "population_year": 2021
   },
   {
     "id": 87976,
@@ -4896,6 +5015,23 @@
     "population_year": 2026
   },
   {
+    "id": 202558,
+    "name": "Tuszów Narodowy",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.37083333",
+    "longitude": "21.46333333",
+    "county_id": 4034,
+    "wikiDataId": "Q2684637",
+    "type": "village",
+    "native": "Tuszów Narodowy",
+    "timezone": "Europe/Warsaw",
+    "population": 970,
+    "population_year": 2021
+  },
+  {
     "id": 88437,
     "name": "Tyczyn",
     "state_id": 1626,
@@ -5659,6 +5795,23 @@
     "timezone": "Europe/Warsaw",
     "population": 6818,
     "population_year": 2026
+  },
+  {
+    "id": 202556,
+    "name": "Zarzecze",
+    "state_id": 1626,
+    "state_code": "18",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "49.98633000",
+    "longitude": "22.53716000",
+    "county_id": 4037,
+    "wikiDataId": "Q2200930",
+    "type": "village",
+    "native": "Zarzecze",
+    "timezone": "Europe/Warsaw",
+    "population": 1519,
+    "population_year": 2021
   },
   {
     "id": 88718,

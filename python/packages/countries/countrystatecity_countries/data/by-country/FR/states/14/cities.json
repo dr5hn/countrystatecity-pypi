@@ -59,13 +59,13 @@
     "country_code": "FR",
     "latitude": "49.02012000",
     "longitude": "-0.63238000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q232534",
     "type": "section",
     "native": "Aunay-sur-Odon",
     "timezone": "Europe/Paris",
-    "population": 3038,
-    "population_year": null
+    "population": 3367,
+    "population_year": 2023
   },
   {
     "id": 39635,
@@ -180,7 +180,7 @@
     "longitude": "-0.32585000",
     "county_id": null,
     "wikiDataId": "Q49346076",
-    "type": "city",
+    "type": "locality",
     "native": "Beuville",
     "timezone": "Europe/Paris",
     "population": 2311,
@@ -280,13 +280,13 @@
     "country_code": "FR",
     "latitude": "49.21189000",
     "longitude": "-0.51428000",
-    "county_id": null,
+    "county_id": 3126,
     "wikiDataId": "Q858686",
     "type": "section",
     "native": "Bretteville-l’Orgueilleuse",
     "timezone": "Europe/Paris",
-    "population": 2298,
-    "population_year": null
+    "population": 3081,
+    "population_year": 2023
   },
   {
     "id": 40290,
@@ -452,7 +452,7 @@
     "longitude": "-0.09219000",
     "county_id": null,
     "wikiDataId": "Q34789766",
-    "type": "city",
+    "type": "locality",
     "native": "Canon",
     "timezone": "Europe/Paris",
     "population": 4926,
@@ -484,13 +484,13 @@
     "country_code": "FR",
     "latitude": "49.09017000",
     "longitude": "-0.80501000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q309133",
     "type": "section",
     "native": "Caumont-l'Éventé",
     "timezone": "Europe/Paris",
-    "population": 1348,
-    "population_year": null
+    "population": 1367,
+    "population_year": 2023
   },
   {
     "id": 161713,
@@ -518,13 +518,13 @@
     "country_code": "FR",
     "latitude": "49.16611000",
     "longitude": "-0.52544000",
-    "county_id": null,
+    "county_id": 3126,
     "wikiDataId": "Q839861",
     "type": "section",
     "native": "Cheux",
     "timezone": "Europe/Paris",
-    "population": 1141,
-    "population_year": null
+    "population": 1521,
+    "population_year": 2023
   },
   {
     "id": 41066,
@@ -552,13 +552,13 @@
     "country_code": "FR",
     "latitude": "49.07857000",
     "longitude": "-0.40156000",
-    "county_id": null,
+    "county_id": 3126,
     "wikiDataId": "Q232056",
     "type": "section",
     "native": "Clinchamps-sur-Orne",
     "timezone": "Europe/Paris",
-    "population": 1025,
-    "population_year": null
+    "population": 1352,
+    "population_year": 2023
   },
   {
     "id": 41090,
@@ -620,13 +620,13 @@
     "country_code": "FR",
     "latitude": "48.84881000",
     "longitude": "-0.55214000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q244196",
     "type": "section",
     "native": "Condé-sur-Noireau",
     "timezone": "Europe/Paris",
-    "population": 6364,
-    "population_year": null
+    "population": 4195,
+    "population_year": 2023
   },
   {
     "id": 41181,
@@ -690,7 +690,7 @@
     "longitude": "-0.53976000",
     "county_id": null,
     "wikiDataId": "Q243675",
-    "type": "city",
+    "type": "locality",
     "native": "Creully",
     "timezone": "Europe/Paris",
     "population": 1490,
@@ -706,7 +706,7 @@
     "latitude": "49.28310000",
     "longitude": "-0.56340000",
     "county_id": 3125,
-    "wikiDataId": null,
+    "wikiDataId": "Q27031578",
     "type": "municipality",
     "native": "Creully sur Seulles",
     "timezone": "Europe/Paris",
@@ -1130,13 +1130,13 @@
     "country_code": "FR",
     "latitude": "49.31604000",
     "longitude": "-1.10384000",
-    "county_id": null,
+    "county_id": 3125,
     "wikiDataId": "Q28681086",
     "type": "section",
     "native": "Isigny-sur-Mer",
     "timezone": "Europe/Paris",
-    "population": 3549,
-    "population_year": null
+    "population": 2480,
+    "population_year": 2023
   },
   {
     "id": 42848,
@@ -1166,11 +1166,28 @@
     "longitude": "0.41250000",
     "county_id": null,
     "wikiDataId": "Q1014214",
-    "type": "city",
+    "type": "locality",
     "native": "La Vespière",
     "timezone": "Europe/Paris",
     "population": 1016,
     "population_year": null
+  },
+  {
+    "id": 202780,
+    "name": "La Vespière-Friardel",
+    "state_id": 4981,
+    "state_code": "14",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "49.01851142",
+    "longitude": "0.41211269",
+    "county_id": 3127,
+    "wikiDataId": "Q21979799",
+    "type": "municipality",
+    "native": "La Vespière-Friardel",
+    "timezone": "Europe/Paris",
+    "population": 1179,
+    "population_year": 2023
   },
   {
     "id": 161830,
@@ -1232,13 +1249,13 @@
     "country_code": "FR",
     "latitude": "48.88333000",
     "longitude": "-0.71667000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q217193",
     "type": "section",
     "native": "Le Theil-Bocage",
     "timezone": "Europe/Paris",
-    "population": 1955,
-    "population_year": null
+    "population": 222,
+    "population_year": 2023
   },
   {
     "id": 161858,
@@ -1300,13 +1317,13 @@
     "country_code": "FR",
     "latitude": "49.00500000",
     "longitude": "0.15020000",
-    "county_id": null,
+    "county_id": 3127,
     "wikiDataId": "Q366389",
     "type": "section",
     "native": "Livarot",
     "timezone": "Europe/Paris",
-    "population": 2656,
-    "population_year": null
+    "population": 2055,
+    "population_year": 2023
   },
   {
     "id": 161862,
@@ -1387,7 +1404,7 @@
     "longitude": "-0.37471000",
     "county_id": null,
     "wikiDataId": "Q217943",
-    "type": "city",
+    "type": "section",
     "native": "May-sur-Orne",
     "timezone": "Europe/Paris",
     "population": 1795,
@@ -1470,13 +1487,13 @@
     "country_code": "FR",
     "latitude": "49.11494000",
     "longitude": "-0.16472000",
-    "county_id": null,
+    "county_id": 3126,
     "wikiDataId": "Q728304",
     "type": "section",
     "native": "Moult",
     "timezone": "Europe/Paris",
-    "population": 1179,
-    "population_year": null
+    "population": 2851,
+    "population_year": 2023
   },
   {
     "id": 161911,
@@ -1812,11 +1829,28 @@
     "longitude": "-0.37391000",
     "county_id": null,
     "wikiDataId": "Q679283",
-    "type": "city",
+    "type": "section",
     "native": "Saint-Martin-de-Fontenay",
     "timezone": "Europe/Paris",
     "population": 1962,
     "population_year": null
+  },
+  {
+    "id": 202779,
+    "name": "Saint-Martin-de-May",
+    "state_id": 4981,
+    "state_code": "14",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "49.10103154",
+    "longitude": "-0.37460930",
+    "county_id": 3126,
+    "wikiDataId": "Q130550841",
+    "type": "municipality",
+    "native": "Saint-Martin-de-May",
+    "timezone": "Europe/Paris",
+    "population": 4529,
+    "population_year": 2023
   },
   {
     "id": 46282,
@@ -1827,13 +1861,13 @@
     "country_code": "FR",
     "latitude": "49.01091000",
     "longitude": "-0.84500000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q653340",
     "type": "section",
     "native": "Saint-Martin-des-Besaces",
     "timezone": "Europe/Paris",
-    "population": 1105,
-    "population_year": null
+    "population": 1192,
+    "population_year": 2023
   },
   {
     "id": 162013,
@@ -1861,13 +1895,13 @@
     "country_code": "FR",
     "latitude": "49.01667000",
     "longitude": "-0.03333000",
-    "county_id": null,
+    "county_id": 3127,
     "wikiDataId": "Q243649",
     "type": "section",
     "native": "Saint-Pierre-sur-Dives",
     "timezone": "Europe/Paris",
-    "population": 3658,
-    "population_year": null
+    "population": 3170,
+    "population_year": 2023
   },
   {
     "id": 46508,
@@ -1895,13 +1929,13 @@
     "country_code": "FR",
     "latitude": "48.84035000",
     "longitude": "-1.04773000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q845115",
     "type": "section",
     "native": "Saint-Sever-Calvados",
     "timezone": "Europe/Paris",
-    "population": 1486,
-    "population_year": null
+    "population": 1222,
+    "population_year": 2023
   },
   {
     "id": 46571,
@@ -2048,13 +2082,13 @@
     "country_code": "FR",
     "latitude": "48.98434000",
     "longitude": "-0.47519000",
-    "county_id": null,
+    "county_id": 3126,
     "wikiDataId": "Q839963",
     "type": "section",
     "native": "Thury-Harcourt",
     "timezone": "Europe/Paris",
-    "population": 1909,
-    "population_year": null
+    "population": 2000,
+    "population_year": 2023
   },
   {
     "id": 162043,
@@ -2218,13 +2252,13 @@
     "country_code": "FR",
     "latitude": "48.85381000",
     "longitude": "-0.67485000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q845014",
     "type": "section",
     "native": "Vassy",
     "timezone": "Europe/Paris",
-    "population": 1734,
-    "population_year": null
+    "population": 1633,
+    "population_year": 2023
   },
   {
     "id": 47532,
@@ -2235,13 +2269,13 @@
     "country_code": "FR",
     "latitude": "48.84130000",
     "longitude": "-0.85309000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q217143",
     "type": "section",
     "native": "Vaudry",
     "timezone": "Europe/Paris",
-    "population": 1559,
-    "population_year": null
+    "population": 1533,
+    "population_year": 2023
   },
   {
     "id": 47590,
@@ -2320,7 +2354,7 @@
     "country_code": "FR",
     "latitude": "48.83849000",
     "longitude": "-0.88929000",
-    "county_id": null,
+    "county_id": 3128,
     "wikiDataId": "Q220684",
     "type": "section",
     "native": "Vire",

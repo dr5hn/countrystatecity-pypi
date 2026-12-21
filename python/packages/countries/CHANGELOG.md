@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.1.1] - 2026-12-21
+
+### Changed
+
+- Refresh the pinned upstream export, notices and release provenance.
+
 ## [3.1.0] - 2026-11-04
 
 ### Added

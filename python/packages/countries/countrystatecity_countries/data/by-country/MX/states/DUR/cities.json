@@ -353,8 +353,8 @@
     "type": "municipality",
     "native": "Cuencamé",
     "timezone": "America/Monterrey",
-    "population": 9848,
-    "population_year": null
+    "population": 34955,
+    "population_year": 2020
   },
   {
     "id": 69612,
@@ -793,7 +793,7 @@
     "county_id": null,
     "wikiDataId": "Q5124149",
     "type": "locality",
-    "native": "Ciudad Guadalupe Victoria",
+    "native": "Guadalupe Victoria",
     "timezone": "America/Monterrey",
     "population": 18696,
     "population_year": 2020
@@ -829,8 +829,8 @@
     "type": "municipality",
     "native": "Guanaceví",
     "timezone": "America/Monterrey",
-    "population": 2908,
-    "population_year": null
+    "population": 9869,
+    "population_year": 2020
   },
   {
     "id": 70623,
@@ -844,7 +844,7 @@
     "county_id": null,
     "wikiDataId": "Q49906565",
     "type": "locality",
-    "native": "Guatarépe",
+    "native": "Guatimapé",
     "timezone": "America/Monterrey",
     "population": 1112,
     "population_year": 2020
@@ -946,7 +946,7 @@
     "county_id": null,
     "wikiDataId": "Q2607022",
     "type": "locality",
-    "native": "India",
+    "native": "Indé",
     "timezone": "America/Monterrey",
     "population": 571,
     "population_year": 2020
@@ -1322,8 +1322,8 @@
     "type": "municipality",
     "native": "Mapimí",
     "timezone": "America/Monterrey",
-    "population": 5623,
-    "population_year": null
+    "population": 26932,
+    "population_year": 2020
   },
   {
     "id": 72107,
@@ -2240,8 +2240,8 @@
     "type": "locality",
     "native": "Santa María del Oro",
     "timezone": "America/Monterrey",
-    "population": 5878,
-    "population_year": null
+    "population": 6342,
+    "population_year": 2020
   },
   {
     "id": 74883,
@@ -2275,6 +2275,23 @@
     "native": "Santiago Papasquiaro",
     "timezone": "America/Monterrey",
     "population": 30063,
+    "population_year": 2020
+  },
+  {
+    "id": 194207,
+    "name": "Santiago Papasquiaro",
+    "state_id": 3453,
+    "state_code": "DUR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "24.97069000",
+    "longitude": "-105.70752000",
+    "county_id": null,
+    "wikiDataId": "Q7420331",
+    "type": "municipality",
+    "native": "Santiago Papasquiaro",
+    "timezone": "America/Monterrey",
+    "population": 49207,
     "population_year": 2020
   },
   {
@@ -2363,6 +2380,23 @@
     "population_year": 2020
   },
   {
+    "id": 194208,
+    "name": "Súchil",
+    "state_id": 3453,
+    "state_code": "DUR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "23.44259000",
+    "longitude": "-104.13859000",
+    "county_id": null,
+    "wikiDataId": "Q3383088",
+    "type": "municipality",
+    "native": "Súchil",
+    "timezone": "America/Monterrey",
+    "population": 6917,
+    "population_year": 2020
+  },
+  {
     "id": 75180,
     "name": "Tamazula",
     "state_id": 3453,
@@ -2408,7 +2442,7 @@
     "county_id": null,
     "wikiDataId": "Q592043",
     "type": "locality",
-    "native": "Tayolita",
+    "native": "Tayoltita",
     "timezone": "America/Monterrey",
     "population": 5817,
     "population_year": 2020

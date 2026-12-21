@@ -13,8 +13,25 @@
     "type": "locality",
     "native": "Abenójar",
     "timezone": "Europe/Madrid",
-    "population": 1683,
-    "population_year": null
+    "population": 1197,
+    "population_year": 2025
+  },
+  {
+    "id": 203193,
+    "name": "Abenójar",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.87916700",
+    "longitude": "-4.35777800",
+    "county_id": null,
+    "wikiDataId": "Q1614505",
+    "type": "municipality",
+    "native": "Abenójar",
+    "timezone": "Europe/Madrid",
+    "population": 1309,
+    "population_year": 2025
   },
   {
     "id": 31956,
@@ -217,8 +234,25 @@
     "type": "locality",
     "native": "Almagro",
     "timezone": "Europe/Madrid",
-    "population": 9049,
-    "population_year": null
+    "population": 9238,
+    "population_year": 2025
+  },
+  {
+    "id": 203194,
+    "name": "Almagro",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.88823800",
+    "longitude": "-3.71182200",
+    "county_id": null,
+    "wikiDataId": "Q752280",
+    "type": "municipality",
+    "native": "Almagro",
+    "timezone": "Europe/Madrid",
+    "population": 9190,
+    "population_year": 2025
   },
   {
     "id": 32276,
@@ -251,8 +285,25 @@
     "type": "locality",
     "native": "Almodóvar del Campo",
     "timezone": "Europe/Madrid",
-    "population": 5706,
-    "population_year": null
+    "population": 5006,
+    "population_year": 2025
+  },
+  {
+    "id": 203195,
+    "name": "Almodóvar del Campo",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.71861100",
+    "longitude": "-4.16666700",
+    "county_id": null,
+    "wikiDataId": "Q1631896",
+    "type": "municipality",
+    "native": "Almodóvar del Campo",
+    "timezone": "Europe/Madrid",
+    "population": 5637,
+    "population_year": 2025
   },
   {
     "id": 152014,
@@ -489,8 +540,25 @@
     "type": "locality",
     "native": "Campo de Criptana",
     "timezone": "Europe/Madrid",
-    "population": 12932,
-    "population_year": null
+    "population": 12883,
+    "population_year": 2025
+  },
+  {
+    "id": 203196,
+    "name": "Campo de Criptana",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "39.40666700",
+    "longitude": "-3.12500000",
+    "county_id": null,
+    "wikiDataId": "Q681080",
+    "type": "municipality",
+    "native": "Campo de Criptana",
+    "timezone": "Europe/Madrid",
+    "population": 12868,
+    "population_year": 2025
   },
   {
     "id": 33529,
@@ -608,8 +676,25 @@
     "type": "locality",
     "native": "Ciudad Real",
     "timezone": "Europe/Madrid",
-    "population": 75909,
-    "population_year": null
+    "population": 73930,
+    "population_year": 2025
+  },
+  {
+    "id": 203197,
+    "name": "Ciudad Real",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.98333300",
+    "longitude": "-3.91666700",
+    "county_id": null,
+    "wikiDataId": "Q15093",
+    "type": "municipality",
+    "native": "Ciudad Real",
+    "timezone": "Europe/Madrid",
+    "population": 76217,
+    "population_year": 2025
   },
   {
     "id": 33800,
@@ -629,23 +714,6 @@
     "population_year": 2025
   },
   {
-    "id": 152019,
-    "name": "Cortijos Los",
-    "state_id": 5105,
-    "state_code": "CR",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "39.31446440",
-    "longitude": "-4.05193860",
-    "county_id": null,
-    "wikiDataId": "Q1642127",
-    "type": "municipality",
-    "native": "Cortijos Los",
-    "timezone": "Europe/Madrid",
-    "population": 848,
-    "population_year": 2025
-  },
-  {
     "id": 33905,
     "name": "Cózar",
     "state_id": 5105,
@@ -659,8 +727,25 @@
     "type": "locality",
     "native": "Cózar",
     "timezone": "Europe/Madrid",
-    "population": 1305,
-    "population_year": null
+    "population": 906,
+    "population_year": 2025
+  },
+  {
+    "id": 203198,
+    "name": "Cózar",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.65965700",
+    "longitude": "-3.07250500",
+    "county_id": null,
+    "wikiDataId": "Q659398",
+    "type": "municipality",
+    "native": "Cózar",
+    "timezone": "Europe/Madrid",
+    "population": 903,
+    "population_year": 2025
   },
   {
     "id": 33909,
@@ -706,12 +791,12 @@
     "latitude": "39.12332860",
     "longitude": "-3.90181850",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1983190",
+    "type": "municipality",
     "native": "Fernán Caballero",
     "timezone": "Europe/Madrid",
     "population": 965,
-    "population_year": null
+    "population_year": 2025
   },
   {
     "id": 34212,
@@ -744,8 +829,25 @@
     "type": "locality",
     "native": "Fuencaliente",
     "timezone": "Europe/Madrid",
-    "population": 1001,
-    "population_year": null
+    "population": 63,
+    "population_year": 2025
+  },
+  {
+    "id": 203199,
+    "name": "Fuencaliente",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.40527800",
+    "longitude": "-4.30527800",
+    "county_id": null,
+    "wikiDataId": "Q1632151",
+    "type": "municipality",
+    "native": "Fuencaliente",
+    "timezone": "Europe/Madrid",
+    "population": 1007,
+    "population_year": 2025
   },
   {
     "id": 34285,
@@ -918,6 +1020,40 @@
     "population_year": 2025
   },
   {
+    "id": 152019,
+    "name": "Los Cortijos",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "39.31446440",
+    "longitude": "-4.05193860",
+    "county_id": null,
+    "wikiDataId": "Q1642127",
+    "type": "municipality",
+    "native": "Los Cortijos",
+    "timezone": "Europe/Madrid",
+    "population": 848,
+    "population_year": 2025
+  },
+  {
+    "id": 152026,
+    "name": "Los Pozuelos de Calatrava",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.90000000",
+    "longitude": "-4.16666700",
+    "county_id": null,
+    "wikiDataId": "Q1658747",
+    "type": "municipality",
+    "native": "Los Pozuelos de Calatrava",
+    "timezone": "Europe/Madrid",
+    "population": 326,
+    "population_year": 2025
+  },
+  {
     "id": 152025,
     "name": "Luciana",
     "state_id": 5105,
@@ -927,12 +1063,12 @@
     "latitude": "38.98516760",
     "longitude": "-4.29296380",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1632160",
+    "type": "municipality",
     "native": "Luciana",
     "timezone": "Europe/Madrid",
-    "population": 360,
-    "population_year": null
+    "population": 350,
+    "population_year": 2025
   },
   {
     "id": 35219,
@@ -1048,7 +1184,7 @@
     "county_id": null,
     "wikiDataId": "Q1644456",
     "type": "municipality",
-    "native": "Moral de calatrava",
+    "native": "Moral de Calatrava",
     "timezone": "Europe/Madrid",
     "population": 5184,
     "population_year": 2025
@@ -1190,20 +1326,20 @@
     "population_year": null
   },
   {
-    "id": 152026,
-    "name": "Pozuelos de Calatrava Los",
+    "id": 203200,
+    "name": "Pozuelo de Calatrava",
     "state_id": 5105,
     "state_code": "CR",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "38.90000000",
-    "longitude": "-4.16666700",
+    "latitude": "38.91222200",
+    "longitude": "-3.83777800",
     "county_id": null,
-    "wikiDataId": "Q1658747",
+    "wikiDataId": "Q644491",
     "type": "municipality",
-    "native": "Pozuelos de Calatrava Los",
+    "native": "Pozuelo de Calatrava",
     "timezone": "Europe/Madrid",
-    "population": 326,
+    "population": 4055,
     "population_year": 2025
   },
   {
@@ -1254,8 +1390,25 @@
     "type": "locality",
     "native": "Puerto Lápice",
     "timezone": "Europe/Madrid",
-    "population": 865,
-    "population_year": null
+    "population": 827,
+    "population_year": 2025
+  },
+  {
+    "id": 203201,
+    "name": "Puerto Lápice",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "39.32444500",
+    "longitude": "-3.48111100",
+    "county_id": null,
+    "wikiDataId": "Q1630316",
+    "type": "municipality",
+    "native": "Puerto Lápice",
+    "timezone": "Europe/Madrid",
+    "population": 824,
+    "population_year": 2025
   },
   {
     "id": 36457,
@@ -1373,8 +1526,25 @@
     "type": "locality",
     "native": "Santa Cruz de los Cáñamos",
     "timezone": "Europe/Madrid",
-    "population": 637,
-    "population_year": null
+    "population": 466,
+    "population_year": 2025
+  },
+  {
+    "id": 203202,
+    "name": "Santa Cruz de los Cáñamos",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.63777800",
+    "longitude": "-2.86833300",
+    "county_id": null,
+    "wikiDataId": "Q948096",
+    "type": "municipality",
+    "native": "Santa Cruz de los Cáñamos",
+    "timezone": "Europe/Madrid",
+    "population": 463,
+    "population_year": 2025
   },
   {
     "id": 37032,
@@ -1577,8 +1747,25 @@
     "type": "locality",
     "native": "Villahermosa",
     "timezone": "Europe/Madrid",
-    "population": 2422,
-    "population_year": null
+    "population": 1706,
+    "population_year": 2025
+  },
+  {
+    "id": 203203,
+    "name": "Villahermosa",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.74903500",
+    "longitude": "-2.87156800",
+    "county_id": null,
+    "wikiDataId": "Q860261",
+    "type": "municipality",
+    "native": "Villahermosa",
+    "timezone": "Europe/Madrid",
+    "population": 1712,
+    "population_year": 2025
   },
   {
     "id": 38130,
@@ -1629,6 +1816,23 @@
     "native": "Villanueva de la Fuente",
     "timezone": "Europe/Madrid",
     "population": 1831,
+    "population_year": 2025
+  },
+  {
+    "id": 203204,
+    "name": "Villanueva de los Infantes",
+    "state_id": 5105,
+    "state_code": "CR",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "38.73416700",
+    "longitude": "-3.01666700",
+    "county_id": null,
+    "wikiDataId": "Q768433",
+    "type": "municipality",
+    "native": "Villanueva de los Infantes",
+    "timezone": "Europe/Madrid",
+    "population": 4733,
     "population_year": 2025
   },
   {

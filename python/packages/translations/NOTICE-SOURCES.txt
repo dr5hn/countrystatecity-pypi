@@ -1685,3 +1685,861 @@ CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 Dataset: 37 States and 774 Local Government Areas (LGAs) of Nigeria (JSON); edition: 2026.06 (master).
 Retrieved: 2026-10-30T00:00:00Z.
 Modifications: selected LGA administrative division records with OCHA COD-AB boundary centres via Open Admin Data, remapped to CSC state IDs, typed as municipality at level 2 (type_local: local government area; area council for FCT), and enriched with IANA Africa/Lagos timezone. Point ledger: NG_lga_points_2026-10.csv. No provider endorsement is implied.
+
+German Kreis links: Source: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, Q3 2026; reuse with source attribution as permitted in the existing Destatis SOURCES block. BKG VG250, 1 January 2026, Datenlizenz Deutschland - Namensnennung - Version 2.0, https://www.govdata.de/dl-de/by-2-0 . https://gdz.bkg.bund.de/ . Wikidata contributors, CC0. Modifications: matched existing rows by official AGS/Kreis codes and added county_id; geometry used only to check containment. No endorsement implied.
+
+Romanian commune links: Institutul National de Statistica (INS), SIRUTA S1 2026. Official dataset metadata licence quote: "Creative Commons Attribution 4.0"; https://data.gov.ro/dataset/721c9059-5f87-4c79-9854-a1d5c18f58d5 ; https://creativecommons.org/licenses/by/4.0/ . ANCPI-derived UAT polygons, 2025 edition, geo-spatial.org; metadata licence quote: "Creative Commons Attribution 4.0 International (CC BY 4.0)"; https://services.geo-spatial.org/data/administrative_boundaries/lau/ro_admin_lau_polygon.geojson . Wikidata contributors, CC0. Modifications: matched existing villages/localities by SIRUTA and SIRSUP and added parent_id; geometry used only to check containment. No endorsement implied.
+
+France municipality Wikidata corrections (muni_items_v5x, 3 November 2026). Source: INSEE, Code officiel géographique 2026 (Licence Ouverte 2.0), already credited above; Wikidata contributors, structured own-item claims (CC0 1.0). Boundary checks: DINUM/data.gouv.fr API Découpage Administratif, https://geo.api.gouv.fr/communes , retrieved 3 November 2026, IGN ADMIN EXPRESS commune contours, https://geoservices.ign.fr/adminexpress , Licence Ouverte 2.0 (https://www.etalab.gouv.fr/licence-ouverte-open-licence/). Only metropolitan French commune contours are used. Modifications: exact register identity and polygon containment checks; no geometry or coordinates copied into CSC. Only wikiDataId corrections. Per-row proof: .github/fixes-docs/ledgers/fr_muni_items_v5x.jsonl and .sources.json.
+
+Switzerland municipality Wikidata corrections (muni_items_v5x, 3 November 2026). Source: Swiss Federal Statistical Office (BFS/OFS), official commune register snapshot 20 October 2026, https://www.agvchapp.bfs.admin.ch/ ; source attribution under Swiss open government data terms. Boundaries: swissBOUNDARIES3D, edition January 2026, © swisstopo, https://www.swisstopo.admin.ch/en/landscape-model-swissboundaries3d ; free use with source attribution, https://www.swisstopo.admin.ch/en/terms-and-conditions-free-geodata-and-geoservices . Wikidata contributors, structured own-item claims, CC0 1.0. Modifications: exact current BFS identity and unchanged point containment checks; only wikiDataId corrections, no geometry or point copying. Per-row proof: .github/fixes-docs/ledgers/ch_muni_items_v5x.jsonl and .sources.json.
+
+Germany municipality Wikidata corrections (muni_items_v5x, 3 November 2026). Sources already credited: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, Q3 2026; BKG VG250, 1 January 2026, dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0 ; Wikidata contributors, CC0 1.0. Modifications: exact own-Gemeinde AGS identity and unchanged point containment checks; only wikiDataId corrections. No geometry or coordinates copied into CSC. Per-row proof: .github/fixes-docs/ledgers/de_muni_items_v5x.jsonl and .sources.json.
+
+US place-to-functioning-town links (us_mcd_links_v5x):
+US Census Bureau, 2020 Census PL94-171 geographic headers (all block PLACE/COUSUB relationships), 2020/2024 Gazetteer and ACS2024 TIGERweb polygons; public domain under 17 USC 105. Geometry checked only; no coordinates copied. CT county-subdivision crosswalk preserves 2020-to-current town identity.
+Sources, URLs, editions, retrieval times and SHA-256: .github/fixes-docs/ledgers/us_mcd_links_v5x.sources.json; changed-row evidence: .github/fixes-docs/ledgers/us_mcd_links_v5x.jsonl.
+
+Romania UAT additions and locality parent links (2026-11-03). Institutul National de Statistica (INS), SIRUTA S1 2026. Official dataset metadata licence quote: "Creative Commons Attribution 4.0"; https://data.gov.ro/dataset/721c9059-5f87-4c79-9854-a1d5c18f58d5 ; https://creativecommons.org/licenses/by/4.0/ . ANCPI-derived UAT polygons, 2025-03-26 edition, geo-spatial.org; metadata licence quote: "Creative Commons Attribution 4.0 International (CC BY 4.0)"; https://services.geo-spatial.org/data/administrative_boundaries/lau/ro_admin_lau_polygon.geojson . Wikidata contributors, CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing . Modifications: add independently identified missing UATs from their own P843 and P625, and link villages/localities by SIRUTA SIRSUP and judet. Polygons used solely for containment checks; no boundary coordinates copied. No population imported without a verified open INS UAT-total source. No endorsement implied. Per-record evidence and exact source hashes: .github/fixes-docs/ledgers/ro_communes_v5x.jsonl and ro_communes_v5x.sources.json.
+
+US functioning town/township additions and place links (PA, OH, IL, MI, NY, NJ; us_townships_v5x_build_2_combined):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_pa_v5x.jsonl and .github/fixes-docs/ledgers/us_townships_pa_v5x.sources.json, .github/fixes-docs/ledgers/us_townships_oh_v5x.jsonl and .github/fixes-docs/ledgers/us_townships_oh_v5x.sources.json, .github/fixes-docs/ledgers/us_townships_il_v5x.jsonl and .github/fixes-docs/ledgers/us_townships_il_v5x.sources.json, .github/fixes-docs/ledgers/us_townships_mi_v5x.jsonl and .github/fixes-docs/ledgers/us_townships_mi_v5x.sources.json, .github/fixes-docs/ledgers/us_townships_ny_v5x.jsonl and .github/fixes-docs/ledgers/us_townships_ny_v5x.sources.json, .github/fixes-docs/ledgers/us_townships_nj_v5x.jsonl and .github/fixes-docs/ledgers/us_townships_nj_v5x.sources.json.
+
+Own-category pilot (own_types_v5x; 4 November 2026). Sources already credited in this notice: Statistisches Bundesamt (Destatis), GV-ISys Q3 2026 (source-attributed reuse); BKG VG250 1 January 2026 (dl-de/by-2-0); Statistical Office of the Republic of Serbia (RZS), current opština register (RZS attribution and modification notice); Ministry of the Interior / NLSC Taiwan, township code register (Open Government Data License 1.0); Haut-Commissariat au Plan (HCP), RGPH 2024 legal territorial register (CC BY 4.0); National Records of Scotland, mid-2020 locality geography (OGL v3.0, Crown copyright); Wikidata contributors (CC0 1.0). Modifications by Countries States Cities Database: selected exact-code own categories and independently proved direct depth on existing sampled rows; translated standard English categories and retained local terms. No geometry, point, population, name, identity, membership or ancestry copied or changed. No source endorsement. Per-row codes, editions, retrieval dates, exact source hashes and reviewed v4 continuity: .github/fixes-docs/ledgers/own_types_v5x.jsonl and own_types_v5x.sources.json.
+
+Sampled direct-parent links (parents_v5x, #1643)
+Australian Bureau of Statistics, ASGS Edition 3 SAL 2021 and LGA 2025 GDA2020 boundaries: CC BY 4.0. Based on Australian Bureau of Statistics data; ABS data used with permission from the Australian Bureau of Statistics. https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files .
+ISTAT, Località abitate 2021 (LocalitaPuntuali_21.zip) and confini amministrativi 1 January 2026: CC BY 4.0, https://www.istat.it/note-legali/ .
+Statistics Netherlands (CBS), Wijk- en Buurtkaart 2026; Kadaster/PDOK, BRK gemeentegebied: CC BY 4.0. https://api.pdok.nl/cbs/wijken-en-buurten-2026/ogc/v1/ ; https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/ .
+INEGI, AGEEML municipios June 2026 and localidades August 2026; Marco Geoestadístico Encuesta Intercensal 2025, edition 2026. Términos de Libre Uso, https://www.inegi.org.mx/inegi/terminos.html . Sources and original dates match the existing INEGI block.
+GeoNames, https://download.geonames.org/export/dump/MX.zip , municipality feature 8582349 (Tingüindín), captured 6 November 2026; CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Attribution: GeoNames. Point coordinates normalized to eight decimal places, unchanged numerically. Licence statement from the retained readme: "This work is licensed under a Creative Commons Attribution 4.0 License," https://download.geonames.org/export/dump/readme.txt .
+Wikidata own-item statements and the new Dutch parent point: CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing .
+Modifications: selected four immediate parent links and two municipal records; used the own GeoNames municipality point (CC BY 4.0) inside its own municipio instead of its outside Wikidata point. Existing names, points, types, IDs and county links are retained. No population or source geometry is imported. No source endorsement implied. Per-record proofs, source hashes and held reasons: .github/fixes-docs/ledgers/parents_v5x.jsonl and parents_v5x.sources.json.
+
+US functioning town/township additions and place links (MO, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_mo_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_mo_v6x.sources.json.
+
+US functioning town/township additions and place links (NE, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_ne_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_ne_v6x.sources.json.
+
+US functioning town/township additions and place links (SD, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_sd_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_sd_v6x.sources.json.
+
+US functioning town/township additions and place links (IN, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_in_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_in_v6x.sources.json.
+
+US functioning town/township additions and place links (KS, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_ks_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_ks_v6x.sources.json.
+
+US functioning town/township additions and place links (ND, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_nd_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_nd_v6x.sources.json.
+
+US functioning town/township additions and place links (MN, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_mn_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_mn_v6x.sources.json.
+
+US functioning town/township additions and place links (WI, us_townships_v6x):
+US Census Bureau 2020/2024 Gazetteers, ACS2024 TIGERweb and 2020 Census PL94-171 geographic headers; public domain US Government work (17 USC 105). Gazetteer internal points and MCD population counts copied; all-block PLACE/COUSUB relationship and own polygon containment checked. Wikidata CC0 identity checks only. Timezone boundaries: timezonefinder / timezone-boundary-builder, OpenStreetMap contributors, ODbL 1.0.
+Evidence, exact source URLs, editions, archived retrieval times and SHA-256: .github/fixes-docs/ledgers/us_townships_wi_v6x.jsonl and .github/fixes-docs/ledgers/us_townships_wi_v6x.sources.json.
+
+MX missing seats (mx_seats_v6x, 13 November 2026). INEGI AGEEML June/August 2026 and Censo 2020 ITER, Términos de Libre Uso, https://www.inegi.org.mx/inegi/terminos.html ; Wikidata contributors CC0 1.0, https://www.wikidata.org/wiki/Wikidata:Licensing ; GeoNames CC BY 4.0, https://download.geonames.org/export/dump/ (identity checks only). Two own-place Wikidata points rounded to eight decimals; INEGI names, codes and populations attributed, urban classes and parent links added. Raw INEGI polygons used only for checking; no geometry copied. San Bartolo municipio classified at its unchanged original point. No endorsement implied. Evidence: .github/fixes-docs/ledgers/mx_seats_v6x.jsonl and .sources.json.
+
+RO register-coded seat additions (v6.x, all). INS SIRUTA S1 2026 (CC BY 4.0); Wikidata contributors (P843/P625/P1082, CC0 1.0); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/ro_seats_v6x_all.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, 02_04). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GUS 2026 own town-component population tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_02_04.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, 06_08). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GUS 2026 own town-component population tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_06_08.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, 10_12). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GUS 2026 own town-component population tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_10_12.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, 14_16_18). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GUS 2026 own town-component population tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_14_16_18.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, 20_22_24). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GUS 2026 own town-component population tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_20_22_24.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, 26_28_30_32). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GUS 2026 own town-component population tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_26_28_30_32.jsonl and adjacent sources registry. No endorsement implied.
+
+PL register-coded seat additions (v6.x, residual). GUS TERYT TERC/current SIMC registers and legal seat list (source attribution); Wikidata contributors (P1653/P36/P4046/P625/P1082, CC0 1.0); GUS NSP2021 own-locality census tables (source attribution); GeoNames (CC BY 4.0, fallback settlement points only); OpenStreetMap contributors (ODbL 1.0, Dominów settlement point, https://www.openstreetmap.org/copyright). CSC adds independently identified settlements; coordinates rounded to eight decimals; no municipal points or parent populations copied. Existing territories remain unchanged. Per-row evidence: .github/fixes-docs/ledgers/pl_seats_v6x_residual.jsonl and adjacent sources registry. No endorsement implied.
+2 existing same-entity settlements receive only the independently proved name, identity and classification/factual corrections listed in the ledger; no removal or redirect.
+
+Germany close-out v6.x: Statistisches Bundesamt (Destatis), GV-ISys territorial date 30 September 2026; population at 31 December 2025 (Zensus 2022 basis), Datenlizenz Deutschland - Namensnennung - Version 2.0, https://www.govdata.de/dl-de/by-2-0 . Selected population/class facts joined to independently proved existing Gemeinden; see .github/fixes-docs/ledgers/de_closeout_v6x.jsonl and .sources.json. Geometry checks only: © GeoBasis-DE / BKG (2026), dl-de/by-2-0; Wikidata structured identity data CC0. No register points or municipal totals for parts copied.
+
+Australia close-out v6.x (#1643): Based on Australian Bureau of Statistics data. ABS data used with permission from the Australian Bureau of Statistics. 2021 Census of Population and Housing, G01 Tot_P_P usual residents, 10 August 2021, own Suburbs and Localities (SAL); ASGS Edition 3 SAL 2021, UCL 2021 and LGA 2025 boundaries used only for identity/containment checks. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; https://www.abs.gov.au/website-privacy-copyright-and-disclaimer . Modified by selecting and joining own-geography counts and adding their reference year; no ABS endorsement. Wikidata structured identity support CC0. Original retrieval dates and SHA-256 hashes: .github/fixes-docs/ledgers/au_closeout_v6x.sources.json . No LGA or parent totals assigned to localities; no points or parent fields edited.
+
+Istituto Nazionale di Statistica (ISTAT) — Italy own-entity population close-out (it_closeout_v6x)
+Località puntuali italiane 2021: POP21 resident population, 31 December 2021; Località italiane 2021 boundaries.
+POSAS: Popolazione residente per età e sesso al 1 gennaio 2026 (stima), age 999 own comune total; administrative boundaries 1 January 2026 and SITUAS same-comune AP/RN recodings.
+Sources: https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip ; https://www.istat.it/storage/cartografia/basi_territoriali/2021/Localita_21.zip ; https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip ; https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2026/
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ ; agency terms https://www.istat.it/note-legali/ .
+Modifications: selected own-entity observations, normalized integer counts, matched existing CSC rows by own code/name/point and added observation years. Original points retained. Derived matching is not an unchanged ISTAT publication; no endorsement implied.
+Wikidata structured claims and labels: CC0, https://www.wikidata.org/wiki/Wikidata:Licensing ; dated archives and fresh literal own-item captures retain their dates and hashes.
+
+Mexico population with year close-out (mx_closeout_v6x)
+Fuente: INEGI, Censo de Población y Vivienda 2020, Principales resultados por localidad (ITER), POBTOT; fecha de referencia 15 de marzo de 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos
+Identity and continuity: INEGI Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades, localidad September 2026 / municipio June 2026; update history from March 2020. https://www.inegi.org.mx/app/ageeml/
+Reuse under INEGI Términos de Libre Uso de la Información: https://www.inegi.org.mx/inegi/terminos.html . Independent transformation: select own locality POBTOT and attach year 2020; replace differing undated figures only after the same-entity checks. No endorsement or analysis by INEGI is implied. Original metadata, exact source hashes, before/after values and holds: .github/fixes-docs/ledgers/mx_closeout_v6x.jsonl and mx_closeout_v6x.sources.json. Earlier reviewed own-item structured data: Wikidata CC0 1.0; https://www.wikidata.org/wiki/Wikidata:Licensing .
+
+Romania own UAT population close-out (ro_closeout_v6x)
+Source: Institutul Național de Statistică, România, Recensământul Populației și Locuințelor 2021, definitive Table 1.22, resident population at 1 December 2021.
+https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.22.xlsx
+Reuse: official-statistics attribution route, Law 226/2009 article 32(5): "se face numai cu indicarea sursei." https://legislatie.just.ro/Public/DetaliiDocument/187473
+Own SIRUTA UAT totals only; no seat-village substitution. See .github/fixes-docs/ledgers/ro_closeout_v6x.jsonl and ro_closeout_v6x.sources.json.
+
+Germany types v6.x (de_types_v6x): Statistisches Bundesamt (Destatis), GV-ISys 30.09.2026 / GV100AD, dl-de/by-2-0, https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html ; unchanged-point checks: © GeoBasis-DE / BKG (2026), VG250 01.01.2026, dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0 ; Wikidata structured identity data CC0. Stadt Bochum, Stadtgebiet - Statistische Bezirke (Stadtteile), dl-de-zero-2.0, https://opendata.ruhr/dataset/bochum-stadtbezirksgliederung_statistische_bezirke ; selected Hordel designation/urban-parent facts adapted to existing records, no geometry or points copied. Per-row proof and held reasons: .github/fixes-docs/ledgers/de_types_v6x.jsonl and .sources.json. Population, names, IDs and points unchanged.
+
+France own-unit RP2023 close-out (fr_closeout_v6x)
+Source : Insee — Populations de référence 2023, population municipale (PMUN), published/updated 18 December 2025; geography 1 January 2025; effective 1 January 2026.
+https://www.insee.fr/fr/statistiques/8680726
+Download: https://www.insee.fr/fr/statistiques/fichier/8680726/ensemble.zip
+Reuse: Licence Ouverte / Open Licence version 2.0 (Etalab); https://www.insee.fr/fr/information/2008466 ; https://www.data.gouv.fr/pages/legal/licences/etalab-2-0
+Modifications: selected own COM figures from donnees_communes.csv and own COMD/COMA figures from donnees_communes_deleguees.csv, linked to existing same-entity records, and recorded reference year 2023. Commune déléguée/associée figures are their own component counts, never the commune nouvelle total.
+COG 2025/2026 (Insee, same licence) verifies scope and changes; Wikidata (CC0) verifies literal own items/codes. No endorsement by Insee is implied.
+Review and before/after facts: .github/fixes-docs/ledgers/fr_closeout_v6x.jsonl and fr_closeout_v6x.sources.json.
+
+Japan MIC local-government roster (jp_tld_v6x)
+Source: Ministry of Internal Affairs and Communications, current posted national local-government code roster, 1 January 2024 edition; retrieved 14 November 2026. https://www.soumu.go.jp/denshijiti/code.html ; https://www.soumu.go.jp/main_content/000925835.xlsx . MIC current terms: Public Data License 1.0, https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html ; https://www.digital.go.jp/resources/open_data/public_data_license_v1.0 (CC BY 4.0 compatible). Attribution: Source: MIC. Modified by matching existing own codes and deriving hierarchy depth; this is an independent CSC adaptation, no government endorsement. e-Stat 2020 census own names and classes remain covered by the existing Japan Standard Terms 2.0 credit. No counts, points or names copied. Row evidence: .github/fixes-docs/ledgers/jp_tld_v6x.jsonl and .sources.json.
+
+Romania close-out sample repairs (ro_close_v6x)
+INS SIRUTA S1 2026, CC BY 4.0: https://data.gov.ro/dataset/721c9059-5f87-4c79-9854-a1d5c18f58d5 ; https://creativecommons.org/licenses/by/4.0/ . Wikidata contributors, own P843/P625/P1566, CC0 1.0: https://www.wikidata.org/wiki/Wikidata:Licensing . GeoNames, Romanian daily country dump, 14 November 2026, CC BY 4.0: https://download.geonames.org/export/dump/RO.zip . CSC re-sources two own settlement points from GeoNames and one from Wikidata, rounds to eight decimals, binds fourteen villages/localities to their immediate SIRUTA UATs, and corrects six Bucharest sectors to their own INS RPL2021 definitive Table 1.22 totals (1 December 2021). INS source: https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.22.xlsx . Reuse: Law 226/2009 art.32(5), source attribution; https://legislatie.just.ro/Public/DetaliiDocument/187473 . No seat or parent totals substituted. No endorsement implied. Before/after values, licence basis, per-row feature ids, edition, retrieval receipts and hashes: .github/fixes-docs/ledgers/ro_close_v6x.jsonl and ro_close_v6x.sources.json.
+
+France model and inhabited places (fr_tld2_v6x)
+Source : Insee, Code officiel géographique 2025/2026 (geography 1 January 2026); https://www.insee.fr/fr/information/2560452 . Licence Ouverte / Open Licence 2.0, https://github.com/etalab/licence-ouverte/blob/master/LO.md . CSC selects current own-unit legal kinds, official names and COMPARENT links; successor identities and populations are not transferred.
+© IGN, BD TOPO® v3, September 2026 edition per IGN catalogue metadata; zone_d_habitation WFS responses retrieved 16 November 2026. https://data.geopf.fr/wfs/ows ; https://geoservices.ign.fr/bdtopo ; IGN-published licence metadata: https://www.data.gouv.fr/datasets/bd-topo-r . Licence Ouverte / Open Licence version 2.0, https://github.com/etalab/licence-ouverte/blob/master/LO.md . CSC matches existing unchanged points and names to inhabited features, maps Lieu-dit habité / Quartier to local classifications, derives hierarchy depth and joins independently proved commune parents. No IGN coordinates or parent populations copied. Preserve attribution, update date and modification notice; no endorsement implied.
+Wikidata contributors, literal own-item codes, chronology and multilingual labels, CC0 1.0: https://www.wikidata.org/wiki/Wikidata:Licensing . Retained receipts, source hashes, row hashes and all decisions: .github/fixes-docs/ledgers/fr_tld2_v6x.jsonl and fr_tld2_v6x.sources.json.
+
+France current commune additions and held-place links (fr_communes_v6x). Source: Insee COG 2025/2026 and own RP2023 PMUN, geography 1 January 2025, effective 1 January 2026; Wikidata contributors CC0. See existing source credits and licences above. CSC selects chef-lieu coordinates, rounds to eight decimals, checks own commune polygon containment, adds independently proved current communes and links existing own places. Edition: ADMIN EXPRESS COG 2026, retrieved 16 November 2026. No endorsement implied. Per-row decisions and provenance: .github/fixes-docs/ledgers/fr_communes_v6x.jsonl and fr_communes_v6x.sources.json.
+
+US type/level review (us_tld_v6x, #1643):
+- US Census Bureau, 2020 national place and county subdivision Gazetteers and TIGER/Line boundaries (US government work, public domain): https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html
+- US Census Bureau, 2020 P.L. 94-171 P1 total (legacy segment 1 P0010001, exact LOGRECNO join): https://api.census.gov/data/2020/dec/pl/groups/P1.html
+- USGS GNIS Populated Places national download (US government work, public domain): https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip
+- Wikidata structured statements (CC0), literal own-item IDs and independently verified parent rows: https://www.wikidata.org/wiki/Wikidata:Licensing
+- Complete changed/held review: .github/fixes-docs/ledgers/us_tld_v6x.jsonl and us_tld_v6x.sources.json
+
+Brazil municipality binding (br_tld_v6x)
+Instituto Brasileiro de Geografia e Estatística (IBGE): DTB 2025 (reference 31 December 2025) and Malha Municipal Digital 2025, retrieved/rechecked 16 November 2026.
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+IBGE explicitly licenses the municipal boundary product under a licence compatible with Creative Commons BY 4.0; technical note 01/2026, printed page 9 (PDF page 11): https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf
+Original geometry retained; selected extracts are reference containment checks, not legal demarcation. The DTB register is factual reference; no separate standardized DTB licence is asserted.
+Wikidata structured identifiers, labels, aliases and claims: CC0, QLever bulk discovery then paced live wbgetentities with maxlag=5. Per-row source captures and complete changed/held decisions: .github/fixes-docs/ledgers/br_tld_v6x.jsonl and br_tld_v6x.sources.json.
+
+Brazil 2022 resident population (br_pop_v6x)
+Source: Instituto Brasileiro de Geografia e Estatística (IBGE), Censo Demográfico 2022, SIDRA table 4714, territorial level N6 Município, variable 93 População residente, period 2022 (Pessoas), current revised counts.
+https://apisidra.ibge.gov.br/values/t/4714/n6/all/v/93/p/2022
+Retrieved: 2026-11-16T08:27:26.766634+00:00; source SHA-256: ec3c169ff4e6f59641c3ec681aabe2b96b65edf2273e2f319eaa37d565413558.
+Reuse basis: Decreto 8.777/2016 art. 3 IV and art. 4 as amended by Decreto 9.903/2019 (unrestricted reuse and free use of published federal data); IBGE open-data plan lists Censo Demográfico 2022. No standardized census CC licence asserted.
+CSC selected the counts, joined them by each município’s own IBGE code, and converted the format.
+
+US item corrections, missing items and former CDPs (us_fix3_v6x, #1643):
+- US Census Bureau, 2020 national place Gazetteer, full-resolution TIGER/Line boundaries and P.L. 94-171 P1 total, exact LOGRECNO join (US government work, public domain): https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html
+- USGS GNIS Populated Places national download (US government work, public domain): https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip
+- Wikidata literal structured statements, CC0: https://www.wikidata.org/wiki/Wikidata:Licensing
+- Complete scanned/changed/held ledger: .github/fixes-docs/ledgers/us_fix3_v6x.jsonl and us_fix3_v6x.sources.json
+
+Italy type/depth closeout (it_tld_v6x): ISTAT Località puntuali 2021 (POP21), confini amministrativi 1 January 2026 and SITUAS variations, CC BY 4.0; Wikidata own-item claims, CC0. https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/ https://www.istat.it/note-legali/ https://www.wikidata.org/
+
+Italy current comune additions and held-place links (it_comuni_v6x): ISTAT confini amministrativi 1 January 2026, CC BY 4.0 per operative ISTAT note-legali grant (https://creativecommons.org/licenses/by/4.0/), polygons transformed to WGS84 for containment; POSAS resident population 1 January 2026 (estimate), Località puntuali 2021 and SITUAS, ISTAT CC BY 4.0. Own Wikidata P635/P625, CC0 1.0. https://www.istat.it/it/archivio/222527 https://demo.istat.it/ https://www.istat.it/note-legali/ https://www.wikidata.org/
+
+Mexico locality and municipio classification (mx_tld_v6x)
+Fuente: INEGI, Censo de Población y Vivienda 2020, Principales resultados por localidad (ITER), POBTOT; referencia 15 de marzo de 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos
+INEGI AGEEML, localidades August 2026, municipios June 2026: https://www.inegi.org.mx/app/ageeml/ . INEGI Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026, published 22 September 2026.
+INEGI Términos de Libre Uso: https://www.inegi.org.mx/inegi/terminos.html . Independent transformation: select own active locality codes or exact name/state/point matches, checking every stored point within 1 km or inside the bound municipio, map AMBITO U/R, link proved municipios and use own locality ITER POBTOT; classify own municipal codes only with interior polygon proof. No INEGI endorsement. Own-item structured data: Wikidata CC0, https://www.wikidata.org/wiki/Wikidata:Licensing . Exact source receipts, before/after values and all holds: .github/fixes-docs/ledgers/mx_tld_v6x.jsonl and mx_tld_v6x.sources.json.
+
+France close sample points (fr_close_v6x)
+Publisher: IGN; Wikidata contributors; GeoNames; Insee
+Edition: IGN ADMIN EXPRESS COG 2026 (January 2026 geography), WFS retrieved 16 November 2026; Wikidata literal item revisions and GeoNames archive dates in fr_close_v6x.sources.json.
+Source: https://www.data.gouv.fr/datasets/admin-express/
+Service: https://data.geopf.fr/wfs/ows
+Licence: IGN/Insee Licence Ouverte / Open Licence 2.0; Wikidata structured data CC0; GeoNames CC BY 4.0.
+Terms: https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Terms: https://www.wikidata.org/wiki/Wikidata:Licensing
+Terms: https://www.geonames.org/export/
+Credit: Source: IGN, ADMIN EXPRESS COG 2026; Insee, COG 2026; Wikidata contributors; GeoNames.
+Changes by CSC: select own chef-lieu or own P625 inside its own territory, format coordinate pairs to eight decimals, fill two current own commune item identifiers and two own arrondissement links; no population, year, class, depth or identity transfer.
+Per-row point feature, revision, before/after values, sample holds and capture hashes: .github/fixes-docs/ledgers/fr_close_v6x.jsonl and .sources.json.
+
+# AU classification closeout (218 reviewed rows; #1643)
+# ABS SAL 2021 / LGA 2025 and Census G01, CC BY 4.0; Geoscape Administrative Boundaries AUG26, CC BY 4.0; Queensland place names, CC BY 4.0; Wikidata CC0.
+# Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0.
+# Exact sources, dates, hashes, attribution and all decisions: .github/fixes-docs/ledgers/au_tld_v6x.jsonl and .github/fixes-docs/ledgers/au_tld_v6x.sources.json
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/non-abs-structures/suburbs-and-localities
+https://data.gov.au/data/dataset/geoscape-administrative-boundaries
+
+Wrong Wikidata items, AU/MX/US (#1643, v6.x):
+ABS SAL 2021/G01 Census, CC BY 4.0: https://www.abs.gov.au/census/find-census-data/datapacks
+Incorporates Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia, CC BY 4.0: https://data.gov.au/data/dataset/geoscape-administrative-boundaries
+INEGI AGEEML/Marco Geoestadistico and Censo de Poblacion y Vivienda 2020 ITER, Terms of Free Use: https://www.inegi.org.mx/programas/ccpv/2020/
+US Census Bureau 2020 Gazetteer/TIGER/P.L. 94-171, US Government public domain: https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2020.html
+Wikidata structured data CC0: https://www.wikidata.org/wiki/Wikidata:Licensing
+Complete decisions, dates, hashes and transformations: .github/fixes-docs/ledgers/wrong_items_v6x.jsonl and .github/fixes-docs/ledgers/wrong_items_v6x.sources.json
+
+Spain classification audit (es_tld_v6x, #1643)
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es.
+Padrón municipal 1 January 2025 (published 11 December 2025); Nomenclátor 1 January 2025 (published 28 January 2026).
+https://www.ine.es/pob_xls/pobmun.zip
+https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip
+INE reuse terms: https://www.ine.es/dyngs/AYU/index.htm?cid=125
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ ; supplied without warranty.
+Changes: exact own code/name/municipal-containment classification of existing ES rows and own-unit population/year selection. Ambiguous identities held. INE does not endorse this reuse.
+Obra derivada de BDLJE 2026-08-10 CC-BY 4.0 Instituto Geográfico Nacional (ign.es). Changes: stored-point municipal containment only.
+IGN terms: https://centrodedescargas.cnig.es/CentroDescargas/politica-datos
+Wikidata contributors, structured data CC0: https://www.wikidata.org/wiki/Wikidata:Licensing ; own item captures with revision/hash receipts.
+Every decision, hold and source: .github/fixes-docs/ledgers/es_tld_v6x.jsonl and es_tld_v6x.sources.json.
+
+Italy dated locality population closeout (it_pop2_v6x): ISTAT Località puntuali 2021, each centro/nucleo own POP21, and POSAS resident population 1 January 2026 (estimate), CC BY 4.0; locality and current comune polygons and SITUAS continuity retained. Wikidata own-item claims, CC0 1.0. Reuses Italy builds #2227/#2228 and #2257/#2258 with retained source hashes, bindings and credits. https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/ https://demo.istat.it/ https://www.istat.it/note-legali/ https://www.wikidata.org/
+
+Mexico 2020 dated population fills (mx_pop2_v6x)
+Fuente: INEGI, Censo de Población y Vivienda 2020, ITER POBTOT; reference 15 March 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos . AGEEML 2026 https://www.inegi.org.mx/app/ageeml/ ; Marco Geoestadístico 2026. INEGI Términos de Libre Uso https://www.inegi.org.mx/inegi/terminos.html . Independent transformation: bind own municipio or locality codes, validate stored point, name, item ownership and population fit; select own 2020 count. No INEGI endorsement. Wikidata CC0 https://www.wikidata.org/wiki/Wikidata:Licensing . Evidence and holds: .github/fixes-docs/ledgers/mx_pop2_v6x.jsonl and mx_pop2_v6x.sources.json.
+
+# AU dated population closeout (#1643); .github/fixes-docs/ledgers/au_pop3_v6x.jsonl
+# Australian Bureau of Statistics 2021 Census G01 Tot_P_P and SAL/LGA 2021 polygons, CC BY 4.0; Wikidata CC0.
+# Original archive dates, evidence file hashes, bindings and holds: .github/fixes-docs/ledgers/au_pop3_v6x.sources.json
+https://www.abs.gov.au/census/find-census-data/datapacks
+
+Code-proved dated population corrections (pop_codeproved_v6x), issue #1643.
+ISTAT Località 2021 POP21 and POSAS 1 January 2026 resident estimate (Prepotto), CC BY 4.0; INEGI Censo 2020 ITER POBTOT, Marco Geoestadístico, Términos de Libre Uso; ONS/Nomis PP002 All persons 2021 parish estimates, Open Government Licence v3.0. Wikidata identity statements CC0.
+https://www.istat.it/note-legali/
+https://www.inegi.org.mx/inegi/terminos.html
+https://www.nomisweb.co.uk/home/copyright.asp
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Modifications: population and population_year only, own or previously recorded official codes, strict stored-point containment, unique bound row and matching unit kind; dual settlement/parish items held for owner. No counts aggregated; no source endorsement. Evidence: pop_codeproved_v6x.jsonl and pop_codeproved_v6x.sources.json, retained delivery sources.
+
+Census 2021 parish populations (gb_pop3_v6x)
+Source: Office for National Statistics licensed under the Open Government Licence v.3.0.
+ONS/Nomis PP002 All persons, Value: usual residents 21 March 2021, December 2022 parish geography; disclosure-controlled UPRN best-fit estimates.
+https://www.nomisweb.co.uk/home/copyright.asp
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Modifications: owner-designated existing village/parish rows retained as parishes; population and population_year only; code binding or unique normalized-name/point join, ownership checked. No count aggregation. Archived Wikidata identity statements: CC0.
+
+# wrong_items_clear_2 — live-confirmed Wikidata item corrections
+# Wikidata CC0 https://www.wikidata.org/wiki/Wikidata:Licensing ; https://www.wikidata.org/wiki/Special:EntityData/ ; https://qlever.dev/api/wikidata
+# Special:EntityData one item per request, >=1.05 seconds between starts; QLever complete P279 ancestry.
+# Per-row live claims, official code-and-point evidence and source hashes: .github/fixes-docs/ledgers/items_clear_v6x.jsonl and .github/fixes-docs/ledgers/items_clear_v6x.sources.json.
+# Base c0b0b1b02102e686fd1bfddde49439cab8ecf577; 360 cleared, 30 corrected, 5096 held; wikiDataId only; no identity events.
+
+# wrong_items_clear_3: live-confirmed wrong-country Wikidata items (#1643)
+# Wikidata CC0 https://www.wikidata.org/wiki/Wikidata:Licensing ; https://www.wikidata.org/wiki/Special:EntityData/
+# Tunisia envelope: https://github.com/datasets/geo-countries (Natural Earth, public domain).
+# Evidence and 25 guarded decisions: .github/fixes-docs/ledgers/items_clear3_v6x.jsonl and .github/fixes-docs/ledgers/items_clear3_v6x.sources.json
+# Base 268ce005dd0164ee8181d043cf2c187b535a2702; wikiDataId only; no identity events.
+
+Spain population-year package (es_pop_v6x; #1643).
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Padrón municipal and Nomenclátor, 1 January 2025, published 11 December 2025 / 28 January 2026. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Changes: match existing Spain records to their own unit and set population and year; ambiguous identities held. INE does not endorse this reuse. https://www.ine.es/nomen2/index.do https://www.ine.es/pob_xls/pobmun.zip
+Obra derivada de BDLJE 2026-08-10 CC-BY 4.0 Instituto Geográfico Nacional (ign.es). Changes: municipal containment tests on unchanged CSC points.
+Wikidata contributors, structured data CC0; individual live Special:EntityData revisions retained. No item reassigned.
+
+Mexico own-code Censo 2020 municipio population fills (mx_pop3_v6x)
+Fuente: INEGI, Censo de Población y Vivienda 2020, ITER POBTOT LOC=0000; reference 15 March 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos . Marco Geoestadístico, Encuesta Intercensal 2025, edition 2026. INEGI Términos de Libre Uso https://www.inegi.org.mx/inegi/terminos.html . Independent transformation: own literal municipio code, state, exact name (case/accents), strict point containment and exclusive ownership; replace undated figures with official 2020 total. No INEGI endorsement. Wikidata CC0 https://www.wikidata.org/wiki/Wikidata:Licensing . Evidence and holds: .github/fixes-docs/ledgers/mx_pop3_v6x.jsonl and mx_pop3_v6x.sources.json.
+
+GB classification and dated settlement populations (gb_tld_v6x; #1643)
+Office for National Statistics: Built-up Areas December 2022, Census 2021 built-up-area characteristics (published counts rounded to five, England excluding London and Wales), Register of Geographic Codes June 2026 and Local Authority Districts May 2026 boundaries. Source: ONS licensed under the Open Government Licence v.3.0; Contains OS data Crown copyright and database right.
+National Records of Scotland: Settlements and Localities mid-2020 boundaries, locality relationships and all-age/all-sex population estimates. NRS Open Government Licence v3.0.
+Source: NISRA, Settlement Development Limits 2015 boundaries/bands and Census 2021 CT0046 settlement usual-resident counts, Open Government Licence v3.0.
+Cabinet Office: official list of UK cities, Open Government Licence v3.0. Wikidata own-item identity statements: CC0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+https://onsgeo.github.io/Built_Up_Areas/
+https://www.gov.uk/government/publications/list-of-cities/list-of-cities-html
+Modifications: selected existing rows through literal own GSS code or exact official name and agreeing own class, strict unchanged-point containment and unique owner. Only type, type_local, level, population and population_year. Name-bound count changes require an old/new gap no greater than 1.5; own-code counts use the published total regardless of gap. No aggregation or geometry changes. No claim that 2011 BUA subdivisions are 2022 geography. Literal source URLs and exact response-file SHA-256 receipts are in gb_tld_v6x.sources.json and the row ledger.
+
+GB dual settlement/parish amendment (top15_gb_build_tld2)
+Owner rule dated 18 November: combined settlement/parish own items retained as parishes.
+ONS Register of Geographic Codes (June 2026), operation/termination dates select own E04/W04 code valid 21 March 2021; ONS December 2022 parish/community boundaries, contains OS data Crown copyright and database right. ONS/Nomis PP002 All persons Value, Census 2021 usual residents on December 2022 parish geography; disclosure-controlled UPRN best fit, no aggregation. Open Government Licence v3.0.
+https://www.nomisweb.co.uk/datasets/c2021pp002
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Council names and styles from official councils' own sites, factual evidence retained with exact URL and SHA-256. Wikidata own items refreshed singly (CC0); original GB pilot responses reused only after SHA-256 verification for competing-code ownership. No BUA fallback for dual items; unproved rows held.
+
+Romania parent closure evidence (ro_close3_v6x)
+INS SIRUTA S1 2026, CC BY 4.0: https://data.gov.ro/dataset/721c9059-5f87-4c79-9854-a1d5c18f58d5 . ANCPI-derived UAT boundaries, geo-spatial.org, 2025-05-05, CC BY 4.0: https://services.geo-spatial.org/data/administrative_boundaries/lau/ro_admin_lau_polygon.geojson ; licence metadata: https://services.geo-spatial.org/geonetwork/srv/api/records/5d90a442-0659-4ad9-9af1-9b890b2ff0c8/formatters/xml . Wikidata contributors, CC0: https://www.wikidata.org/wiki/Wikidata:Licensing . Parent name/point and live own-code proofs, original source hashes and item correction: .github/fixes-docs/ledgers/ro_close3_v6x.jsonl and ro_close3_v6x.sources.json.
+
+Brazil 2026 município population estimates (br_pop2026_v6x)
+Instituto Brasileiro de Geografia e Estatística (IBGE), Estimativas de População, SIDRA table 6579, variable 9324, period 2026, level N6 Município, Pessoas.
+https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2026
+CSC joined estimated resident counts by each independently bound município municipal code; includes rural territory, not urban-seat or metropolitan population. Source response SHA-256: 2af3c54c40389e6aa25a347ae4ac023e9b1c0b5d7da7eccf76ccd85fd6716a73.
+Reuse: owner's existing IBGE decision under Decreto 8.777/2016 art.3 IV and art.4 as amended by Decreto 9.903/2019; IBGE PDA names table 6579. No invented estimate CC licence. IBGE DTB2025 checks current code/name/state; MMD2025 checks own point containment, under its compatible CC BY4.0 cartographic licence. No IBGE endorsement.
+Before/after values, row guards, bindings and holds: .github/fixes-docs/ledgers/br_pop2026_v6x.jsonl and .sources.json.
+
+Mexico Censo 2020 locality population fills (mx_pop4_v6x)
+Fuente: INEGI Censo de Población y Vivienda 2020, ITER POBTOT, reference 15 March 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos . Marco Geoestadístico, Encuesta Intercensal 2025, edition 2026. https://www.inegi.org.mx/inegi/terminos.html . Independent transformation: own-code or exclusive locality-polygon bindings, population and year only. No INEGI endorsement. Wikidata CC0. Proofs and holds: .github/fixes-docs/ledgers/mx_pop4_v6x.jsonl and mx_pop4_v6x.sources.json.
+
+# AU section classifications and own SAL 2021 counts (#1643)
+# ABS ASGS SAL 2021 / Census G01, CC BY 4.0; Queensland place names, CC BY 4.0; Wikidata CC0.
+# Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0. AUG26.
+# All 111 decisions, source dates, URLs, hashes and attribution: .github/fixes-docs/ledgers/au_tld3_v6x.jsonl and .github/fixes-docs/ledgers/au_tld3_v6x.sources.json
+https://www.abs.gov.au/census/find-census-data/datapacks
+https://data.gov.au/data/dataset/geoscape-administrative-boundaries
+
+# Own-item point corrections and existing AU/GB classifications/counts (#1643, v6.x)
+# Coordinates copied from Wikidata, CC0 1.0 Universal; own literal items, revisions, precision and exact response hashes in .github/fixes-docs/ledgers/points_own_item_v6x.jsonl and .sources.json.
+# ABS Census G01 / SAL 2021 CC BY 4.0; incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0. Queensland CC BY 4.0.
+# ONS, NRS, NISRA Open Government Licence v3.0; contains OS data © Crown copyright and database right.
+https://www.wikidata.org/wiki/Wikidata:Licensing
+https://www.abs.gov.au/census/find-census-data/datapacks
+
+Puerto Rico reconciliation (#1643; pr_reconcile_build_1b): Wikidata CC0, live Special:EntityData receipts; US Census TIGERweb municipio and barrio polygons, public domain. 1 city item clear; 7 owner-conflicting corrections held, 25 municipio-state item clears, 2 factual same-key country/state corrections. Mapping ledger: .github/fixes-docs/ledgers/pr_reconcile_v6x.jsonl. No retirements or automatic redirects.
+
+Italy option B classification (it_tld2_v6x, #1643): ISTAT SITUAS extinction dates, successors and merger laws; Census 2021 locality polygons and names; 1 January 2026 comune boundaries. ISTAT CC BY 4.0, https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/ ; https://situas.istat.it/ . Municipal and other official frazione evidence is individually attributed in .github/fixes-docs/ledgers/it_tld2_v6x.sources.json. Wikidata corroboration: CC0. No population or identity edits.
+
+Italy close sample (it_close_v6x), related to #1643.
+ISTAT Census 2021 localities, own LOC_ID 05809110019 La Massimina-Casal Lumbroso: POP21 13796, year 2021; not the whole Roma comune. ISTAT LocalitaPuntuali_21 and Localita_21, and 1 January 2026 comune boundaries; CC BY 4.0 under https://www.istat.it/note-legali/ . CSC joined existing own rows to independent official codes and checked point/territory containment; no ISTAT endorsement. https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/
+Wikidata contributors, CC0 structured data: Barchi settlement Q30022585 replaces former-comune item Q190242 without changing the represented census centre; Calcata Nuova own item Q49281707 filled. Literal live labels/points and independent ISTAT centres retained: https://www.wikidata.org/wiki/Special:EntityData/Q30022585.json https://www.wikidata.org/wiki/Special:EntityData/Q49281707.json https://www.wikidata.org/wiki/Wikidata:Licensing . No coordinates copied.
+No field evidence is silently exempted. Full 60-row outcomes, failed-field holds, before/after values and full row hashes: .github/fixes-docs/ledgers/it_close_v6x.jsonl and .sources.json. This correction package does not grant Italy closure.
+
+Statistics Poland (GUS): NSP 2021 population at 31 March 2021, BDL P4182 / 1639616 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; provided as-is without warranty); Population, size and structure and vital statistics in Poland by territorial division at 30 June 2026, Tabela_III.xls (published 15 October 2026); TERYT SIMC / TERC catalogues, including census-date statistical SIMC. GUS reuse: https://bip.stat.gov.pl/kontakt/ponowne-wykorzystywanie-informacji-sektora-publicznego/ and https://stat.gov.pl/copyright?contrast=default . Retrieved/reused November 2026; exact capture dates, editions, source URLs and SHA-256 in pl_pop_v6x.sources.json. Adaptations: code/name/spatial joins, scope filtering, selected population and population_year fields; GUS does not endorse processing. Wikidata contributors: CC0, codes/class evidence only. Boundary checks: GUGiK PRG; Wykorzystano/opracowano na podstawie materiałów państwowego zasobu geodezyjnego i kartograficznego. https://api.dane.gov.pl/datasets/726 ; boundaries are checking evidence, not added geometry.
+
+Mexico INEGI unit typing and Censo 2020 counts (mx_tld3_v6x)
+Fuente: INEGI Censo de Población y Vivienda 2020, ITER POBTOT, reference 15 March 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos . INEGI AGEEML and Marco Geoestadístico, Encuesta Intercensal 2025, edition 2026. https://www.inegi.org.mx/app/ageeml/ . Terms: https://www.inegi.org.mx/inegi/terminos.html . Independent transformation: own-code and own-unit geometry or exclusive urban polygon bindings, classification and own-unit population. No INEGI endorsement. Wikidata CC0. Full proofs and holds: .github/fixes-docs/ledgers/mx_tld3_v6x.jsonl and mx_tld3_v6x.sources.json.
+
+Brazil município additions (br_add_v6x): names/identity: IBGE DTB 2025; population: IBGE SIDRA 6579 variable 9324, 2026 município estimates (including rural territory), joined by official municipal code. Reuse: owner accepted Decreto 8.777/2016 arts 3 IV and 4 as amended by Decreto 9.903/2019; retain IBGE attribution. Coordinates copied from own Wikidata P625 (CC0), rounded to 8 decimals; containment checked against IBGE Malha Municipal 2025 (CC BY 4.0). Timezone checked with timezone-boundary-builder 2026e (ODbL), zone.tab (IANA public domain); no boundary geometry redistributed. Sources: https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2026 ; https://www.wikidata.org/wiki/Special:EntityData/Q3136609.json ; https://www.wikidata.org/wiki/Special:EntityData/Q123021065.json . Evidence: .github/fixes-docs/ledgers/br_add_v6x.sources.json
+
+Brazil own-place additions (br_add2_v6x): names and classifications: IBGE Localidades 2022, GDF LC 958/2019 official annex, Instituto Pereira Passos (IPP/CTPE), Prefeitura da Cidade do Rio de Janeiro. IBGE credited under the owner-accepted open-data decree basis. GeoNames own point coordinates: GeoNames, CC BY 4.0, https://download.geonames.org/export/dump/cities1000.zip ; terms: https://download.geonames.org/export/dump/readme.txt ; IPP bairro names and containment: Instituto Pereira Passos - IPP/CTPE, CC BY 4.0, https://services1.arcgis.com/OlP4dGNtIcnD3RYf/arcgis/rest/services/IPSBairros/FeatureServer/0/query?f=geojson&where=1%3D1&outFields=*&outSR=4326 . Population: Instituto Pereira Passos, PCRJ, a partir de IBGE (SIDRA, 2024), Censo 2022 preliminary bairro aggregation, CC BY 4.0; https://www.arcgis.com/sharing/rest/content/items/fd354740f1934bf5bf8e9b0e2b509aa9?f=json ; linked data: https://pgeo3.rio.rj.gov.br/arcgis/rest/services/Censo/Limites_administrativos_Censo_2022/MapServer/2/query?f=json&where=1%3D1&outFields=*&returnGeometry=false . CC BY 4.0 legal code: https://creativecommons.org/licenses/by/4.0/legalcode . All reused material is provided as-is, without warranties; no endorsement implied. Changes: selected records, mapped classifications, coordinates rounded to eight decimals; no geometry-derived point or population substitution. Wikidata own P625 and item facts: CC0. GDF law: https://www.sinj.df.gov.br/sinj/Diario/0e000a66-ad68-3c1f-b980-6f910d2c24b0/DODF%20243%2023-12-2019%20SUPLEMENTO%20C.pdf . IBGE Malha 2025 and GDF boundaries are reference containment only; timezone-boundary-builder 2026e (ODbL) and IANA zone.tab (public domain) used to validate zone assignments; no geometry redistributed in country exports. Per-place receipts and licences: .github/fixes-docs/ledgers/br_add2_v6x.sources.json
+
+Brazil municipality scope repair (br_scope_v6x): IBGE DTB 2025 names and codes; Malha Municipal 2025 CC BY 4.0 reference containment; SIDRA 6579 variable 9324, 2026 whole-município estimates including rural territory. Owner existing reuse decision: Decreto 8.777/2016 arts 3 IV and 4, amended Decreto 9.903/2019; IBGE credited. Coordinates: own Wikidata P625 CC0, eight decimal places; own P1585 identity. Timezones: timezone-boundary-builder 2026e (ODbL), IANA zone.tab (public domain), polygons used for reference only. Distinct small places retain identity and lose unproved municipal-looking populations under the documented factor-1.5 rule. Evidence: .github/fixes-docs/ledgers/br_scope_v6x.jsonl and .sources.json.
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2026
+https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip
+
+Brazil remaining registers (br_rest_v6x): additional sources beyond br_add2_v6x: GDF Laws 7.190/2022 and 7.191/2022 create Arapoanga and Água Quente; Laws 7.917/2026 and 7.918/2026 create Ponte Alta and 26 de Setembro (both in the captured official gazette). GDF official law and current RA polygons are legal/containment references only. GeoNames complete Brazil dump, GeoNames CC BY 4.0: copied own place coordinates, rounded to eight decimals. Other sources and their attribution, preliminary IPP Censo 2022 CC BY 4.0 population terms, Wikidata CC0, IBGE and timezone reference notices remain as credited in br_add2_v6x. Changes: selected records and mapped classifications; material as-is, no endorsement.
+https://www.sinj.df.gov.br/sinj/Norma/164ced441f82436993efa9448246e377/Lei_7190_21_12_2022.html
+https://www.sinj.df.gov.br/sinj/Norma/ee49b13b3d5443fb8198732f885ca231/Lei_7191_21_12_2022.html
+https://www.sinj.df.gov.br/sinj/TextoArquivoDiario.aspx?id_file=b6bd66f2-c0f5-3e98-bb04-23d54c2d34f6
+https://download.geonames.org/export/dump/BR.zip
+
+Brazil seat-rule owner binding (br_recall_v6x): Wikidata contributors, CC0 structured facts and own P1585; IBGE DTB 2025 official names/codes/estados and Malha Municipal 2025 CC BY 4.0 reference containment. Same-place wikiDataId corrections only; no point/name/type/population changes. Localidades 2022 official seats and GeoNames CC BY 4.0 support separately named recall diagnostics. No endorsement implied. Per-place evidence: .github/fixes-docs/ledgers/br_recall_v6x.jsonl and .sources.json.
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip
+https://download.geonames.org/export/dump/cities1000.zip
+Brazil missing11 recall additions (#1643)
+Wikidata structured facts: CC0; own P625 points only.
+IBGE Localidades 2022 categories/codes: https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip
+IBGE DTB 2025 district classification: https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+IBGE 2025 polygon containment: https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+GeoNames CC BY 4.0 identity and optional own point: https://download.geonames.org/export/dump/BR.zip
+timezone-boundary-builder 2026e ODbL reference containment: https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip
+
+Spain scope audit (es_scope_v6x; issue 1643)
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es.
+INE municipio register 1 January 2026 and current-year REL changes; Padrón and Nomenclátor 1 January 2025.
+Padrón published 11 December 2025; Nomenclátor published 28 January 2026. Statistical reuse: CC BY 4.0.
+Changes: complete missing-municipio inventory, preserved settlement identities, own-code and point-bound classifications, dated own-unit counts and explicit holds. INE does not endorse this reuse.
+Obra derivada de BDLJE 2026-08-10 CC-BY 4.0 Instituto Geográfico Nacional (ign.es). Changes: strict stored-point municipal containment; no official geometry redistributed in city rows.
+Wikidata contributors, structured data CC0; own-item EntityData and QLever captures with hashes.
+Timezone-boundary-builder 2026e, ODbL; point-in-polygon timezone assignment. Geometry not redistributed in city rows.
+Municipal lists and regulations establish terminology and ancestry only; no neighbourhood population is inferred from a parent total.
+Sources (saved retrieval receipts in es_scope_v6x.sources.json):
+https://contractaciopublica.cat/portal-api/descarrega-document-antic/84809168/b5553b5f983c9525f8e6bb8ae5fa3778
+https://programaseducativos.aytoburgos.es/en/web/ayuntamiento-de-burgos/-/reglamento-de-organizaci%C3%B3n-y-funcionamiento-de-los-distritos-municipales-de-la-ciudad-de-burgos-
+https://creativecommons.org/licenses/by/4.0/legalcode.es
+https://centrodedescargas.cnig.es/CentroDescargas/politica-datos
+https://www.ine.es/daco/daco42/codmun/26codmun.xlsx
+https://www.ine.es/daco/daco42/codmun/codmun_anual.htm
+https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177031&idp=1254735976614
+https://www.ine.es/nomen2/index.do
+https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177011&menu=resultados&idp=1254734710990
+https://www.ine.es/daco/daco42/codmun/diccionario26.xlsx
+https://qlever.dev/api/wikidata
+https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf
+https://www.ine.es/dyngs/AYU/index.htm?cid=125
+https://centrodedescargas.cnig.es/CentroDescargas/documentos/atom/au/lineas_limite_gml.zip
+https://www.wikidata.org/wiki/Special:EntityData/Q1001991.json
+https://www.wikidata.org/wiki/Special:EntityData/Q10305.json
+https://www.wikidata.org/wiki/Special:EntityData/Q10400.json
+https://www.wikidata.org/wiki/Special:EntityData/Q108064499.json
+https://www.wikidata.org/wiki/Special:EntityData/Q115769827.json
+https://www.wikidata.org/wiki/Special:EntityData/Q11681338.json
+https://www.wikidata.org/wiki/Special:EntityData/Q120171067.json
+https://www.wikidata.org/wiki/Special:EntityData/Q120171175.json
+https://www.wikidata.org/wiki/Special:EntityData/Q120171270.json
+https://www.wikidata.org/wiki/Special:EntityData/Q120172289.json
+https://www.wikidata.org/wiki/Special:EntityData/Q120173397.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1233485.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1233513.json
+https://www.wikidata.org/wiki/Special:EntityData/Q12392493.json
+https://www.wikidata.org/wiki/Special:EntityData/Q13049643.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1324017.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1353997.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1368938.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1489481.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1501940.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1631759.json
+https://www.wikidata.org/wiki/Special:EntityData/Q16518534.json
+https://www.wikidata.org/wiki/Special:EntityData/Q16558420.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1752987.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1763370.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1763376.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1763694.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1773540.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1928529.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1947988.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1959105.json
+https://www.wikidata.org/wiki/Special:EntityData/Q197689.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2000929.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2001937.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2002296.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2003054.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2017682.json
+https://www.wikidata.org/wiki/Special:EntityData/Q20546326.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2076109.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2118556.json
+https://www.wikidata.org/wiki/Special:EntityData/Q22827659.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23977929.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23979490.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23979863.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23979871.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23980336.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23982941.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23988746.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23990751.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23992991.json
+https://www.wikidata.org/wiki/Special:EntityData/Q23993044.json
+https://www.wikidata.org/wiki/Special:EntityData/Q24001476.json
+https://www.wikidata.org/wiki/Special:EntityData/Q24003606.json
+https://www.wikidata.org/wiki/Special:EntityData/Q24009589.json
+https://www.wikidata.org/wiki/Special:EntityData/Q267946.json
+https://www.wikidata.org/wiki/Special:EntityData/Q27678714.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2842046.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2899165.json
+https://www.wikidata.org/wiki/Special:EntityData/Q2944737.json
+https://www.wikidata.org/wiki/Special:EntityData/Q3095047.json
+https://www.wikidata.org/wiki/Special:EntityData/Q3297924.json
+https://www.wikidata.org/wiki/Special:EntityData/Q331385.json
+https://www.wikidata.org/wiki/Special:EntityData/Q3314337.json
+https://www.wikidata.org/wiki/Special:EntityData/Q3649129.json
+https://www.wikidata.org/wiki/Special:EntityData/Q3751386.json
+https://www.wikidata.org/wiki/Special:EntityData/Q3813816.json
+https://www.wikidata.org/wiki/Special:EntityData/Q430748.json
+https://www.wikidata.org/wiki/Special:EntityData/Q49562.json
+https://www.wikidata.org/wiki/Special:EntityData/Q52631.json
+https://www.wikidata.org/wiki/Special:EntityData/Q5483711.json
+https://www.wikidata.org/wiki/Special:EntityData/Q575644.json
+https://www.wikidata.org/wiki/Special:EntityData/Q576408.json
+https://www.wikidata.org/wiki/Special:EntityData/Q5821873.json
+https://www.wikidata.org/wiki/Special:EntityData/Q5823.json
+https://www.wikidata.org/wiki/Special:EntityData/Q589403.json
+https://www.wikidata.org/wiki/Special:EntityData/Q5970566.json
+https://www.wikidata.org/wiki/Special:EntityData/Q656196.json
+https://www.wikidata.org/wiki/Special:EntityData/Q794954.json
+https://www.wikidata.org/wiki/Special:EntityData/Q807230.json
+https://www.wikidata.org/wiki/Special:EntityData/Q816284.json
+https://www.wikidata.org/wiki/Special:EntityData/Q81802.json
+https://www.wikidata.org/wiki/Special:EntityData/Q8560730.json
+https://www.wikidata.org/wiki/Special:EntityData/Q8964986.json
+https://www.wikidata.org/wiki/Special:EntityData/Q9018307.json
+https://www.wikidata.org/wiki/Special:EntityData/Q9052125.json
+https://www.wikidata.org/wiki/Special:EntityData/Q919536.json
+https://www.wikidata.org/wiki/Special:EntityData/Q953368.json
+https://www.wikidata.org/wiki/Special:EntityData/Q970554.json
+https://www.wikidata.org/wiki/Special:EntityData/Q983564.json
+https://www.wikidata.org/wiki/Special:EntityData/Q985602.json
+https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Barrios/Barrios.csv
+https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Barrios/Barrios.kml
+https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Distritos/Distritos.kml
+https://datos.madrid.es/dataset/213583-0-cartografia-distritos-1-5000/downloads
+https://www-2.munimadrid.es/fsdescargas/VISAE_WEBPUB/NTI/135-2021-01281/contenido_no_modificable/docsExpdte/ES_L01280796_2021_0000000000000098024e4e051a6c83.pdf
+https://sedeelectronica.pamplona.es/FichaTramite.aspx?id=20-45713
+https://www.pamplona.es/sites/default/files/2022-11/plano-castellano-2023.pdf
+https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip
+https://www.ine.es/pob_xls/pobmun.zip
+https://tlr-palmajove.palma.cat/documents/39028/14879291/Firma_20240603_Acta_num_5_Junta_Mpal_Districte_Platja_de_Palma_i_Pla_de_Sant_Jordi_-_SEFYCU_3550760%2B%281%29.pdf/9d0d9567-69e3-4539-fa96-02e787e2ded1?t=1730969262070
+https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026e/timezones.geojson.zip
+https://zaragoza.es/sede/portal/bomberos/plan-emergencia/
+https://www.zaragoza.es/sede/servicio/normativa/109
+https://www.zaragoza.es/sede/portal/servicios-sociales/mujer/cultura/enlace/mujer/paseos/distrito-sur
+https://www.boe.es/boe/dias/1993/05/14/pdfs/A14700-14700.pdf
+Every missing municipio and every changed or held old row: .github/fixes-docs/ledgers/es_scope_v6x.jsonl.
+
+Brazil close-out corrections (br_close2_v6x)
+IBGE: latest own whole-município estimates, SIDRA 6579 variable 9324, 2026 (including rural territory), joined by official DTB 2025 code/name/estado. Reuse: federal aggregate-data basis, Decreto 8.777/2016 arts 3 IV and 4, amended Decreto 9.903/2019; retained IBGE PDA and full terms review. No census/estimate CC licence invented. The latest publisher-listed own bairro and distrito basic aggregate files are the IBGE Censo 2022 edition dated 2026-05-20. Their V0001 field is Total de pessoas in the saved official dictionary. National IBGE codes are joined independently of IPP codes; the reference year stays 2022. Rio rows remain bound to the reviewed IPP Censo 2022 bairro polygons. I compare these with IBGE published Censo 2022 bairro polygons joined by CD_BAIRRO, using GRS80 ellipsoidal equal-area symmetric difference divided by IPP area, maximum 1%. Only passing rows receive IBGE counts. All other Rio targets retain master count and year as population holds; per-row measured areas are in the ledger. Other preliminary counts are preserved as held values, not silently accepted by the gate.
+Wikidata contributors: CC0 structured data, own identifiers and one own P625 point rounded to eight decimal places. GeoNames: CC BY4.0, own named/admin2 points used as independent witnesses. IBGE MMD2025 CC BY4.0-compatible geometry and timezone-boundary-builder 2026e ODbL geometry are reference checks only; no polygon-derived coordinates copied. CSC selected and joined these observations; changes and before-values are in .github/fixes-docs/ledgers/br_close2_v6x.jsonl and .sources.json. No endorsement.
+https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2026
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+https://download.geonames.org/export/dump/BR.zip
+https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_csv/Agregados_por_bairros_basico_BR_20260520.zip
+https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Distrito_csv/Agregados_por_distritos_basico_BR_20260520.zip
+
+US residual local type and level (us_ld_v6x, #1643):
+- US Census Bureau, 2020 and 2025 place Gazetteers and full-resolution TIGER/Line boundaries (public domain US government work): https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_place_national.zip ; https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip ; Puerto Rico municipio county equivalents: https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1/query?where=STATE%3D%2772%27&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson
+- NYC Department of City Planning, Population Division, Neighborhood Name Centroids (2014): https://www.nyc.gov/assets/planning/download/zip/data-maps/open-data/nyc_nhoodsnames201408.zip ; reference checks only, no dataset coordinate changed.
+- Wikidata literal one-item EntityData statements, CC0; all item URLs, retrieval times and byte hashes in us_ld_v6x.sources.json.
+- Changed and held row evidence: .github/fixes-docs/ledgers/us_ld_v6x.jsonl and us_ld_v6x.sources.json.
+
+US neighbourhood review follow-up (us_ld_v6x, #1643):
+- DC Office of Planning, Neighborhood Clusters; CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/f6c703ebe2534fc3800609a07bad8f5b?f=pjson
+- City of Los Angeles Bureau of Engineering, Neighborhood Councils (Certified); CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/9c8639737e3a457a8c0f6a93f9c36974?f=pjson
+- City of Cleveland Urban Analytics and Innovation, Neighborhood Profiles; ODbL: https://www.arcgis.com/sharing/rest/content/items/f86ca66820b04bbfb616df2ee75c617b?f=pjson
+- City of Norwalk GIS, Neighborhoods; informational reference use: https://www.arcgis.com/sharing/rest/content/items/6678ae078fec45b79c5303bccba35287?f=pjson
+- NYC Department of City Planning, 2020 NTAs; informational reference use: https://data.cityofnewyork.us/api/views/9nt8-h7nd.json
+- Verification only: no source geometry, coordinate, ACS value or neighbourhood boundary copied into CSC. Original source geometry is unchanged. Changed classification evidence and four restored holds are in us_ld_v6x.jsonl; receipts and usage assessments are in us_ld_v6x.sources.json. Attribution and licence notices must travel with exports, API and package documentation under Administrative Structure Policy rule 8.
+
+US neighbourhood two-route evidence follow-up (us_ld_v6x, #1643):
+- DC Office of Planning, Neighborhood Clusters; CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/f6c703ebe2534fc3800609a07bad8f5b?f=pjson
+- City of Los Angeles Bureau of Engineering, Neighborhood Councils (Certified); CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/9c8639737e3a457a8c0f6a93f9c36974?f=pjson
+- City of Cleveland Urban Analytics and Innovation, Neighborhood Profiles; ODbL: https://www.arcgis.com/sharing/rest/content/items/f86ca66820b04bbfb616df2ee75c617b?f=pjson
+- City of Norwalk GIS, Neighborhoods; informational reference use: https://www.arcgis.com/sharing/rest/content/items/6678ae078fec45b79c5303bccba35287?f=pjson
+- NYC Department of City Planning, 2020 NTAs; informational reference use: https://data.cityofnewyork.us/api/views/9nt8-h7nd.json
+- USGS GNIS, own nonhistorical Populated Place identity and unique incorporated-parent containment: https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip
+- Verification only: no source geometry, coordinate, ACS value or neighbourhood boundary copied into CSC. Original source geometry is unchanged. Per-row route A/B checks and four previously restored holds are in us_ld_v6x.jsonl; receipts and usage assessments are in us_ld_v6x.sources.json. Attribution and licence notices must travel with exports, API and package documentation under Administrative Structure Policy rule 8.
+
+Native LATAM v6.x: native_latam_v6x (#1643)
+Publisher: Instituto Nacional de Estadística y Geografía (INEGI), Mexico.
+Dataset: Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades (AGEEML). Municipio cutoff 01/06/2026; localidad cutoff 01/10/2026. Retrieved 2026-11-28T12:50:54.454005+00:00.
+Dataset URLs: https://www.inegi.org.mx/app/api/cateml/catuniAPI/EXPMUNAGEM/?nquery=1&entidad=00&busqueda=cve_ent%3D00&fecha=01%2F06%2F2026&forNom=3&ri=0&rf=600000&orden=0+asc&union=1&type_=2&encodingType=1
+https://data.europa.eu/proxy?uri=https%3A%2F%2Fwww.inegi.org.mx%2Fapp%2Fapi%2Fcateml%2FcatuniAPI%2FEXPLOCAGEML%2F%3Fnquery%3D1%26entidad%3D01%26busqueda%3Dcve_ent%253D01%26fecha%3D01%252F10%252F2026%26forNom%3D3%26ri%3D0%26rf%3D600000%26orden%3D0%2Basc%26union%3D1%26type_%3D2%26encodingType%3D1
+Territory checks: Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026 (published 2026-09-22); retained October 2026 geometry receipts are in the source manifest.
+Terms: INEGI Términos de Libre Uso de la Información, https://www.inegi.org.mx/inegi/terminos.html (terms retrieved 2026-10-11T09:51:14.689354+00:00).
+Attribution: Fuente: INEGI, Catálogo Único de Claves de Áreas Geoestadísticas Estatales, Municipales y Localidades (AGEEML), municipio 01/06/2026, localidad 01/10/2026; Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026.
+Reuse: Copying, redistribution, extraction, adaptation and commercial products are permitted. Preserve source metadata and credit. Disclose transformations to recipients. Do not imply INEGI performed or endorsed CSC transformations. INEGI is not responsible for downstream interpretation or use.
+Changes by CSC: I selected native names and reformatted names to their written form. I retained accents after the recorded official-name and own-item checks. I used territory geometry only to check stored points.
+
+Publisher: Departamento Administrativo Nacional de Estadística (DANE), Colombia.
+Datasets: DIVIPOLA municipal names, service snapshot retrieved 2026-11-28T12:47:08.827636+00:00; Marco Geoestadístico Nacional (MGN) 2025 municipio territory snapshot retrieved 2026-10-09T13:16:54.165758+00:00.
+Dataset URLs: https://services.arcgis.com/ioNRSZMYYlx0PUaB/arcgis/rest/services/MUNICIPIOS/FeatureServer/0/query?where=1%3D1&outFields=*&f=json
+https://services.arcgis.com/ioNRSZMYYlx0PUaB/arcgis/rest/services/MGN2025_MPIO_GRAFICO/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=geojson
+Licence and conditions: Creative Commons Attribution 4.0 International (CC BY 4.0), identified by DANE at https://geoportal.dane.gov.co/acerca-del-geoportal/licencia-y-condiciones-de-uso/ (retrieved 2026-11-28T13:59:30.958524+00:00).
+Licence legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en (read from the saved response retrieved 2026-11-28T14:02:56.998513+00:00).
+Attribution: Departamento Administrativo Nacional de Estadística - DANE: www.dane.gov.co.
+Reuse: Credit DANE, retain supplied source, copyright, licence and warranty notices and indicate modifications, including previous modifications. Copying, adaptation and commercial reuse are permitted under CC BY 4.0. Do not imply endorsement or impose restrictions that prevent exercise of the licensed rights. The material is supplied without warranties under the licence.
+Changes by CSC: I selected native names and reformatted names to their written form, preserving DANE letters and accents while converting register capitals to written case. I used MGN geometry only to check stored points.
+
+Wikidata own-item checks: CC0 structured data; individual saved response URLs, revisions and receipts are retained in the ledger and source manifest.
+Evidence: .github/fixes-docs/ledgers/native_latam_v6x.jsonl and native_latam_v6x.sources.json.
+
+native_fix_2 — native spelling evidence (retrieved 28 November 2026; historical notices above retained)
+
+Instituto Brasileiro de Geografia e Estatística (IBGE)
+Dataset: Divisão Territorial Brasileira 2025, data base 31/12/2025; Localidades do Brasil, Censo Demográfico 2022; Malha Municipal Digital 2025
+Fonte: IBGE — Divisão Territorial Brasileira 2025; Localidades do Brasil, Censo Demográfico 2022; Malha Municipal Digital 2025.
+Reuse: DTB/Localidades: credited federal open-data reuse under Decreto 8.777/2016, as amended by Decreto 9.903/2019; MMD: attribution licence compatible with CC BY 4.0
+Terms: https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html (retrieved 2026-11-28T14:58:40.592323+00:00)
+Terms: https://legis.senado.gov.br/norma/414686/publicacao/15632056 (retrieved 2026-11-28T14:58:41.366475+00:00)
+Terms: https://legis.senado.gov.br/norma/31172938/publicacao/31172949 (retrieved 2026-11-28T14:58:43.357146+00:00)
+Terms: https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf (retrieved 2026-11-16T07:44:43.284663+00:00)
+Changes: Selected local names represented as UTF-8 JSON native strings; written case and accents retained or reconciled with the own Portuguese label. Geometry used only for identity checks; no cartographic generalisation or boundary alteration.
+Dataset source: https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip (retrieved 2026-11-28T14:58:40.590943+00:00)
+Dataset source: https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip (retrieved 2026-11-28T14:58:40.592065+00:00)
+Dataset source: https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip (retrieved 2026-11-28T14:58:40.592273+00:00)
+MMD © IBGE 2026. Supplied as-is; approximate statistical boundaries do not establish legal demarcation, jurisdiction, property or royalties. IBGE disclaims responsibility for other uses and derived effects. No official endorsement is implied.
+
+Direção-Geral do Território (DGT)
+Dataset: Carta Administrativa Oficial de Portugal (CAOP) 2025
+Informação proveniente da Direção-Geral do Território (DGT), Carta Administrativa Oficial de Portugal (CAOP) 2025.
+Reuse: CC BY 4.0
+Terms: https://www.dgterritorio.gov.pt/dados-abertos (read on 2026-11-28 through the r.jina.ai reader; receipt in the ledger sources file)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected names represented as UTF-8 JSON native strings. Original geometry used for point checks; no geometry modified or distributed in the contribution.
+CAOP 2025 attributes/geometries used from dated October 2026 captures. Licensed material is provided as-is, without warranties. No DGT endorsement is implied.
+
+Instituto Nacional de Estatística – Portugal (Statistics Portugal)
+Dataset: Censos 2021 — Lugares por freguesia, C21_LUGF_PT
+Source: Instituto Nacional de Estatística – Portugal (Statistics Portugal), Censos 2021 — Lugares por freguesia, reference period 2021.
+Reuse: CC BY 4.0
+Terms: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_cont_inst&INST=3585857 (retrieved 2026-10-09T11:00:39.463742+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected official locality/parish names represented as UTF-8 JSON native strings; unmodified original locality/parish-part polygons used only for identity checks. The database is an adapted selection, not an official INE product.
+Dataset source: https://mapas.ine.pt/download/filesGPG/2021localitiesFregs/C21_LUGF_PT.zip (retrieved 2026-10-11T19:02:06.845261+00:00)
+The original data selection and JSON representation were modified. INE retains copyright; material is provided as-is without warranties. No INE endorsement is implied.
+
+Wikidata contributors
+Dataset: Literal own-item Portuguese labels and identifiers, retrieved 2026-11-28; QLever bulk comparison
+Wikidata contributors; structured data under CC0.
+Reuse: CC0 structured data
+Terms: https://www.wikidata.org/wiki/Wikidata:Copyright (retrieved 2026-10-10T10:56:51.489900+00:00)
+Changes: Selected labels, identifiers and revisions cited as corroborating evidence; no text from non-structured namespaces copied into place names.
+
+Spain close-out audit (es_close_v6x, #1643)
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Padrón municipal and Nomenclátor, 1 January 2025, published 11 December 2025 / 28 January 2026. CC BY4.0.
+https://www.ine.es/pob_xls/pobmun.zip
+https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip
+https://www.ine.es/dyngs/AYU/index.htm?cid=125
+Obra derivada de BDLJE 2026-08-10 CC-BY 4.0 Instituto Geográfico Nacional (ign.es). Municipal containment checks; geometry not copied into CSC.
+https://centrodedescargas.cnig.es/CentroDescargas/politica-datos
+Wikidata contributors, CC0 structured own-item P625; literal live revisions, receipts and global ownership checks retained. GeoNames, CC BY4.0; archived own-point witnesses, edition retained in the receipt.
+Ayuntamiento de Madrid, Estadística, Padrón Municipal de Habitantes, revisión a 1 de enero de 2026, approved 30 April 2026. Own named district figures; CC BY4.0/general municipal reuse terms.
+https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Avance/Primeros_resultados_2026.pdf
+https://datos.madrid.es/pages/condiciones-de-uso
+Changes: CSC selected and joined own INE/Madrid population observations, corrected verified parent/depth and current municipio names, and replaced unproved/outside points only with literal own live CC0 P625 inside their own territory. No endorsement by the publishers. Per-record before/after evidence and all holds: .github/fixes-docs/ledgers/es_close_v6x.jsonl and .sources.json.
+
+native_fix_3 - native spelling evidence, researched 30 November 2026; earlier notices retained
+
+Statistisches Bundesamt (Destatis)
+Dataset: Gemeindeverzeichnis GV-ISys, territorial date 30 September 2026
+Source: Statistisches Bundesamt (Destatis), Gemeindeverzeichnis GV-ISys, 30 September 2026.
+Reuse: Datenlizenz Deutschland - Namensnennung - Version 2.0
+Source: https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugQ/AuszugGV3QAktuell.xlsx?__blob=publicationFile (retrieved 2026-10-20T09:20:57.267030+00:00)
+Terms: https://www.destatis.de/DE/Service/OpenData/_inhalt.html (retrieved 2026-11-30T13:38:46.787968+00:00)
+Terms: https://www.govdata.de/dl-de/by-2-0 (retrieved 2026-11-30T13:39:40.884452+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Bundesamt für Kartographie und Geodäsie (BKG)
+Dataset: VG250 administrative units, 1 January 2026, original GeoPackage
+© BKG (2026) dl-de/by-2-0. BKG: https://www.bkg.bund.de. Data sources: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf
+Reuse: dl-de/by-2-0
+Source: https://daten.gdz.bkg.bund.de/produkte/vg/vg250_ebenen_0101/aktuell/vg250_01-01.utm32s.gpkg.ebenen.zip (retrieved 2026-10-09T03:46:34.542521+00:00)
+Terms: https://www.govdata.de/dl-de/by-2-0 (retrieved 2026-11-30T13:39:40.884452+00:00)
+Additional terms in the source archive: dokumentation/nutzungsbedingungen_vg250.pdf
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Centraal Bureau voor de Statistiek (CBS)
+Dataset: Wijken en buurten 2026, retrieved 9 October 2026
+Source: Statistics Netherlands (CBS), Wijken en buurten 2026.
+Reuse: CC BY 4.0
+Source: https://api.pdok.nl/cbs/wijken-en-buurten-2026/ogc/v1/collections/buurten/items?f=json&limit=1000 (retrieved 2026-10-11T20:57:19.809216+00:00)
+Source: https://api.pdok.nl/cbs/wijken-en-buurten-2026/ogc/v1/collections/wijken/items?f=json&limit=1000 (retrieved 2026-10-11T20:57:36.038496+00:00)
+Terms: https://www.cbs.nl/nl-nl/over-ons/website/copyright (retrieved 2026-11-30T13:38:46.786714+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Kadaster via PDOK
+Dataset: Basisregistratie Adressen en Gebouwen (BAG), woonplaatsen snapshot 8 October 2026
+Source: Kadaster / PDOK, BAG woonplaatsen, snapshot 8 October 2026.
+Reuse: Public Domain Mark 1.0
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections?f=json (retrieved 2026-10-09T06:31:04.735070+00:00)
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items?f=json&limit=1000 (retrieved 2026-10-09T06:31:38.665593+00:00)
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items?cursor=A-k%7CIpfKxA&f=json&limit=1000 (retrieved 2026-10-09T06:34:19.007825+00:00)
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items?cursor=B9E%7CIpfKxA&f=json&limit=1000 (retrieved 2026-10-09T06:34:39.828890+00:00)
+Terms: https://api.pdok.nl/kadaster/bag/ogc/v2/collections?f=json (retrieved 2026-10-09T06:31:04.735070+00:00)
+Terms: https://creativecommons.org/publicdomain/mark/1.0/deed.nl (retrieved 2026-11-30T13:45:47.002876+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Statistics Poland (GUS)
+Dataset: TERYT TERC and SIMC, archive filenames dated 30 June 2026; record STAN_NA 1 January 2026
+Source: Główny Urząd Statystyczny (Statistics Poland), TERYT TERC/SIMC, record date 1 January 2026; capture dates in the source registry.
+Reuse: Plain attribution reuse: GUS copyright and public-sector reuse terms
+Source: https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx (retrieved 2026-10-20T07:58:58.011467+00:00)
+Source: https://eteryt.stat.gov.pl/eTeryt/rejestr_teryt/udostepnianie_danych/baza_teryt/uzytkownicy_indywidualni/pobieranie/pliki_pelne.aspx (retrieved 2026-10-20T07:58:56.328885+00:00)
+Terms: https://stat.gov.pl/copyright?contrast=default (retrieved 2026-11-30T13:38:46.788039+00:00)
+Terms: https://bip.stat.gov.pl/kontakt/ponowne-wykorzystywanie-informacji-sektora-publicznego/ (retrieved 2026-11-21T06:51:31.379513+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Główny Urząd Geodezji i Kartografii (GUGiK)
+Dataset: Państwowy Rejestr Granic (PRG), archive 30 July 2026, A03_Granice_gmin original extracted members
+Wykorzystano/opracowano na podstawie materiałów państwowego zasobu geodezyjnego i kartograficznego.
+Reuse: Unrestricted reuse with the prescribed PZGiK attribution; original extracted members retained, HTTP status unknown
+Source: https://api.dane.gov.pl/media/resources/20260730/00_jednostki_administracyjne_c8fa66ca.zip (retrieved 2026-10-09T05:11:21.399889+00:00)
+Terms: https://api.dane.gov.pl/datasets/726 (retrieved 2026-11-21T06:53:04.197533+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Istituto Nazionale di Statistica (ISTAT)
+Dataset: Confini amministrativi, 1 January 2026; Località puntuali, Census 2021
+Source: Istituto Nazionale di Statistica (ISTAT), Confini amministrativi 1 January 2026; Località puntuali Census 2021.
+Reuse: CC BY 4.0
+Source: https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip (retrieved 2026-10-08 archived, SHA-256 reverified 2026-10-23)
+Source: https://www.istat.it/storage/cartografia/basi_territoriali/2021/LocalitaPuntuali_21.zip (retrieved 2026-10-23T09:19:16.419657+00:00)
+Terms: https://www.istat.it/note-legali/ (retrieved 2026-11-30T13:38:48.407292+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Institutul Național de Statistică (INS)
+Dataset: SIRUTA S1 2026, original official CSV
+Source: Institutul Național de Statistică (INS), SIRUTA S1 2026.
+Reuse: CC BY 4.0 per the official dataset metadata
+Source: https://data.gov.ro/dataset/721c9059-5f87-4c79-9854-a1d5c18f58d5/resource/dac903f0-32b5-489a-89e7-2c80d96cf68d/download/siruta_s1_2026.csv (retrieved 2026-10-08T20:02:57.190781+00:00)
+Terms: https://data.gov.ro/api/3/action/package_show?id=721c9059-5f87-4c79-9854-a1d5c18f58d5 (retrieved 2026-10-08T20:02:56.188427+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+geo-spatial.org / ANCPI-derived administrative boundary contributors
+Dataset: Romanian UAT boundaries, dated 5 May 2025
+Source: geo-spatial.org, ANCPI-derived Romanian UAT administrative boundaries, 5 May 2025.
+Reuse: CC BY 4.0 per the dataset legal constraints
+Source: https://services.geo-spatial.org/data/administrative_boundaries/lau/ro_admin_lau_polygon.geojson (retrieved 2026-10-08T19:58:29.078378+00:00)
+Terms: https://services.geo-spatial.org/geonetwork/srv/api/records/5d90a442-0659-4ad9-9af1-9b890b2ff0c8/formatters/xml (retrieved 2026-10-08T19:58:09.663058+00:00)
+Terms: https://creativecommons.org/licenses/by/4.0/legalcode (retrieved 2026-11-28T14:58:47.994346+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+Wikidata contributors
+Dataset: QLever bulk candidate discovery and paced literal own-item local labels, revisions, identifiers and English sitelinks, 30 November 2026
+Wikidata contributors; structured data under CC0 1.0.
+Reuse: CC0 1.0 structured data
+Terms: https://www.wikidata.org/wiki/Wikidata:Copyright (retrieved 2026-10-10T10:56:51.489900+00:00)
+Terms: https://creativecommons.org/publicdomain/zero/1.0/legalcode.en (retrieved 2026-11-30T13:46:33.000816+00:00)
+Changes: Selected native names represented as UTF-8 JSON; register descriptors removed, written case or explicit abbreviation/accent layout reconciled only as recorded per row. Original geometry/points used for identity checks. No geometry, coordinates, population, names or other fields changed. Material is provided as-is without warranties; no publisher endorsement is implied.
+
+native_fix_3c - own-scope correction to native_fix_3
+Statistics Poland (GUS): own TERYT SIMC settlement records, 1 January 2026; five unproved point bindings held.
+Centraal Bureau voor de Statistiek (CBS): Bevolkingskernen 2021, Putte BK01717; CC BY 4.0.
+Source: https://service.pdok.nl/cbs/bevolkingskernen/2021/wfs/v1_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bevolkingskernen%3Abevolkingskernen&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=10&FILTER=%3CFilter+xmlns%3D%22http%3A%2F%2Fwww.opengis.net%2Fogc%22%3E%3CPropertyIsEqualTo%3E%3CPropertyName%3Ekernnummer%3C%2FPropertyName%3E%3CLiteral%3EBK01717%3C%2FLiteral%3E%3C%2FPropertyIsEqualTo%3E%3C%2FFilter%3E
+Kadaster / PDOK: own BAG woonplaats 1003 Putte; Public Domain Mark 1.0.
+Source: https://api.pdok.nl/kadaster/bag/ogc/v2/collections/woonplaats/items/3afaa988-7b48-54b8-9023-a9fb6116243d?f=json
+Wikidata contributors: current literal EntityData country, own-scope and point checks; CC0 1.0.
+Changes: selected names represented as UTF-8 JSON; prior notices retained; no publisher endorsement or warranties.
+
+US local-type and level follow-up (us_ld2_v6x, #1643):
+- USGS GNIS Populated Places; US federal public domain: https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/PopulatedPlaces_National_Text.zip
+- US Census Bureau 2020 Gazetteer and TIGER/Line; US federal public domain: https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_place_national.zip
+- City of Los Angeles Bureau of Engineering, Neighborhood Councils (Certified); CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/9c8639737e3a457a8c0f6a93f9c36974?f=pjson
+- Boston Planning Department, Boston Neighborhood Boundaries; Open Data Commons PDDL 1.0: https://www.arcgis.com/sharing/rest/content/items/fefd5fb156d9419e80a3944a62bd64ab?f=pjson
+- All source polygons and labels are reference evidence only. No point, geometry, boundary, population or source attribute is copied into CSC. The existing stored points remain unchanged. Boston planning neighbourhoods are approximate, not statutory boundaries. Source geometry is unchanged. The sidecar records five-field source receipts and per-row evidence. Attribution and licence notices travel with exports, API and package documentation under policy rule 8.
+
+Institut Cartogràfic i Geològic de Catalunya (ICGC) — CC BY 4.0.
+Source: https://datacloud.icgc.cat/datacloud/divisions-administratives/json/divisions-administratives-v2r2-20260120.zip
+Licence and attribution: https://www.icgc.cat/ca/LICGC/Informacio-publica/Transparencia/Reutilitzacio-de-la-informacio
+Retrieved 2026-11-30T15:22:26.455740+00:00. Adapted for regional county names, province lists, representative points and municipio membership. No endorsement is implied.
+
+Arabako Foru Aldundia / Diputación Foral de Álava — CC BY 4.0.
+Source: https://geo.araba.eus/deskargak/Cartografia_Base/DivisionesAdministrativas/Informaci%C3%B3n_vectorial/DivisionesAdministrativas_SHP_Municipios_20261109.zip
+Licence and attribution: https://geo.araba.eus/es
+Retrieved 2026-11-30T15:26:32.952341+00:00. Adapted for regional county names, province lists, representative points and municipio membership. No endorsement is implied.
+
+Junta de Castilla y León — CC BY 4.0.
+Source: https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/registro-de-municipios-de-castilla-y-leon/exports/json
+Licence and attribution: https://datosabiertos.jcyl.es/web/es/catalogo-datos/terminos.html
+Retrieved 2026-11-30T15:24:34.695370+00:00. Adapted for regional county names, province lists, representative points and municipio membership. No endorsement is implied.
+
+Mexico 2020 dated population fills (mx_pop5_v6x)
+Fuente: INEGI, Censo de Población y Vivienda 2020, Principales resultados por localidad (ITER), POBTOT; referencia 15 de marzo de 2020. https://www.inegi.org.mx/programas/ccpv/2020/#datos_abiertos . INEGI Marco Geoestadístico, Encuesta Intercensal 2025, edición 2026, municipio and locality polygons used for the point checks. INEGI Términos de Libre Uso: https://www.inegi.org.mx/inegi/terminos.html . Wikidata own-item codes, labels and aliases, CC0 1.0: https://www.wikidata.org/wiki/Wikidata:Licensing .
+Modifications: population and population_year only; each row receives its own municipio or locality total; the stored point is checked inside the unit or within 1 km of a point-only rural locality. No source endorsement is implied. Evidence: .github/fixes-docs/ledgers/mx_pop5_v6x.jsonl and mx_pop5_v6x.sources.json.
+
+Brazil distrito additions and child links (br_close3_v6x)
+Instituto Brasileiro de Geografia e Estatística (IBGE): DTB2025 distrito identities and município membership; original Censo 2022 district polygons for strict point containment; Localidades do Brasil 2022 official seat points; Censo 2022 Agregados por Distrito v0001 (Total de pessoas), population_year 2022; dictionary and historical Campinas district names. Reuse follows existing federal open-data notices (Decreto 8.777/2016 arts 3 IV and 4, amended Decreto 9.903/2019), IBGE PDA and retained technical terms. Coordinates come from official Localidades, never geometry-derived. District totals belong only to their district rows. Wikidata contributors: CC0 own labels, district classes, municipality links and contained point witnesses; seven unused own items attached. Wikimedia Wikipedia API used only for item discovery. Existing publishers only; no endorsement. The ledger and .sources.json retain before-values, row hashes, source hashes and five-fact receipts.
+https://api.github.com/repos/dr5hn/countries-states-cities-database/issues/1643
+https://biblioteca.ibge.gov.br/visualizacao/dtb/saopaulo/campinas.pdf
+https://biblioteca.ibge.gov.br/visualizacao/livros/liv102268.pdf
+https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Distrito_csv/Agregados_por_distritos_basico_BR_20260520.zip
+https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/divisao_territorial/2025/DTB_2025.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/Localidades_Brasil_shp.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/AL_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/BA_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/MA_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/MG_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/PA_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/RN_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/SC_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/distritos/shp/UF/SP_distritos_CD2022.zip
+https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip
+https://legis.senado.gov.br/norma/31172938/publicacao/31172949
+https://legis.senado.gov.br/norma/414686/publicacao/15632056
+https://pt.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=Sobrado%20%28Casa%20Nova%29%7CAlter%20do%20Ch%C3%A3o%20%28Santar%C3%A9m%29%7CSousas%7CJoaquim%20Eg%C3%ADdio%7CArcadas%7CJardim%20Presidente%20Dutra%7CQuem-Quem%7CCastelo%20dos%20Sonhos
+https://www.wikidata.org/wiki/Special:EntityData/Q10305982.json
+https://www.wikidata.org/wiki/Special:EntityData/Q10307140.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1751337.json
+https://www.wikidata.org/wiki/Special:EntityData/Q1802783.json
+https://www.wikidata.org/wiki/Special:EntityData/Q18482128.json
+https://www.wikidata.org/wiki/Special:EntityData/Q18484762.json
+https://www.wikidata.org/wiki/Special:EntityData/Q225060.json
+https://www.wikidata.org/wiki/Special:EntityData/Q48872021.json
+https://www.wikidata.org/wiki/Special:EntityData/Q7565242.json
+
+Population copy-forward audit (pop_copyforward_v6x, #1643)
+Philippine Statistics Authority: 2024 POPCEN, resident municipal population on 1 July 2024; CC BY 4.0. Source: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president . Terms: https://psa.gov.ph/terms-of-use . Changes: selected own municipal population and year values; no endorsement. Original technical notes are retained in the work package.
+Office of the Registrar General & Census Commissioner, India: Primary Census Abstract 2011, own statutory town Deoli, Rajasthan, 2011 population. Government Open Data Licence - India: https://www.data.gov.in/Godl . Source: https://censusindia.gov.in/nada/index.php/catalog/42559/download/46185/2011-IndiaStateDistSbDistTwn-0000.xlsx . Changes: own dated town total; no urban agglomeration or outgrowth total imported; no endorsement.
+Instituto Brasileiro de Geografia e Estatística (IBGE): table 6579, variable 9324, estimated resident population of municipio 1400605, reference 2026. Source: https://apisidra.ibge.gov.br/values/t/6579/n6/1400605/v/9324/p/2026 . Municipal identity and point containment: https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip . Reuse follows the existing federal open-data framework, Decreto 8777/2016 as amended by Decreto 9903/2019. Changes: population and year only; no endorsement.
+US Census Bureau: 2020 Census P.L. 94-171, P0010001/P1_001N; US federal public domain. Exact same-name source-city figures are verified through original geography LOGRECNO joins and CRC-checked P1 ZIP members. Sources: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Wisconsin/wi2020.pl.zip ; https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/California/ca2020.pl.zip . Raw Census place polygons and current own-item codes/points check identity. Changes: clearing two copied city totals; no new US count or year imported.
+Croatian Bureau of Statistics (DZS): final Census 2021 total of the općina Sveta Nedelja, Istria; Croatian Open Licence, attribution. Source: https://podaci.dzs.hr/media/td3jvrbu/popis_2021-stanovnistvo_po_gradovima_opcinama.xlsx . Licence: https://data.gov.hr/id/licence/otvorena-dozvola-rh . DGU official administrative GML supplies municipality code, name, county and strict point containment: https://geoportal.dgu.hr/services/atom/INSPIRE_Administrative_Units_(AU).zip . Changes: own dated općina total only; no naselje or other grad total is assigned; no endorsement.
+Jilin, Huaibei/Anhui, Fushun, Ningxia, Chaisang/Jiujiang, Jingtai/Gansu, Taian/Shandong and Hunan statistics/government publishers: retained official 2020 census publications establish which different administrative unit exactly has a copied figure. Verification only; no population or year is imported from those publishers. Wikidata contributors: literal current point, name and administrative-code evidence, CC0 1.0. Names and coordinates remain unchanged. The adjacent ledger and sources catalogue retain exact source rows, scope, code and point checks, retrieval facts and hashes.
+
+US city-published neighborhood follow-up (us_ld3_v6x, #1643):
+- City of Baltimore Department of Planning; Baltimore City Code Article 1 section 9-8(b), unrestricted open licence: https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8
+- City of Cleveland Open Data; ODbL 1.0: https://www.arcgis.com/sharing/rest/content/items/f86ca66820b04bbfb616df2ee75c617b?f=pjson
+- City of Miami Department of Innovation and Technology, GIS Team; CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/8ef18f46840e44a2ad330b126a9edfe0?f=pjson
+- City of San Diego; CC BY 4.0: https://www.arcgis.com/sharing/rest/content/items/2bb5016a0ca6467d97ed9a36f9f62044?f=pjson
+- City and County of San Francisco, DataSF; PDDL 1.0: https://data.sf.gov/api/views/j2bu-swwd.json
+- Cleveland: Contains information from City of Cleveland Open Data, Neighborhood Characteristics, made available under the Open Data Commons Open Database License (ODbL) 1.0. The two derived classification bindings and source references in us_ld3_v6x are available under ODbL 1.0. No geometry is redistributed.
+- Reference checks only. No source geometry or coordinates copied. San Francisco analysis neighborhoods are approximate census-tract groupings, not statutory boundaries. Attribution, source disclaimers and licence notices travel with exports, API and packages under policy rule 8. Existing notices are preserved.
+
+Spain recall additions (es_recall_v6x, #1643)
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Nomenclátor, 1 January 2025. CC BY4.0. Own singular and núcleo counts, never municipio totals substituted for their parts.
+https://www.ine.es/nomen_files/nacional/es/Nacional_2025.zip
+Obra derivada de NGBE, Instituto Geográfico Nacional (ign.es), CC BY4.0. Selected official written geographical names and literal own-place points rounded to eight decimal places.
+https://www.ign.es/wfs-inspire/ngbe?SERVICE=WFS&REQUEST=GetCapabilities
+Wikidata contributors, CC0 structured data. Selected unused own items and their English article titles. GeoNames, CC BY4.0, frozen recall comparison and discovery only. Timezone polygons retained under ODbL for comparison only. Existing publishers; no endorsement. Evidence and every hold: .github/fixes-docs/ledgers/es_recall_v6x.jsonl and .sources.json.
+
+# AU scope and 2021 population review (#1643)
+# Australian Bureau of Statistics: 2021 Census G01 usual residents and ASGS Edition 3 SAL, UCL, SUA and LGA boundaries. CC BY 4.0. Selected records and transformed points for checks.
+# Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0. Wikidata CC0.
+# Per-dataset terms, original retrieval dates, minimal receipts and row decisions: .github/fixes-docs/ledgers/au_pop4_v6x.jsonl and .github/fixes-docs/ledgers/au_pop4_v6x.sources.json
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_LGA_for_AUS_short-header.zip
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_AUS_short-header.zip
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SUA_for_AUS_short-header.zip
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_UCL_for_AUS_short-header.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/LGA_2021_AUST_GDA2020_SHP.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SAL_2021_AUST_GDA2020_SHP.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SUA_2021_AUST_GDA2020.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/UCL_2021_AUST_GDA2020_SHP.zip
+
+pl_tld1_v6x: Poland classification and parent review. Statistics Poland (GUS), TERYT SIMC and TERC record date 1 January 2026; NSP 2021 BDL P4182 variable 1639616 at 31 March 2021; population Tabela_III.xls at 30 June 2026. GUS attribution/reuse notices above retained. GUGiK PRNG localities, export 30 November 2026, resource 26773 via dane.gov.pl; PRG gmina and county boundaries archive 30 July 2026. Wykorzystano/opracowano na podstawie materiałów państwowego zasobu geodezyjnego i kartograficznego. Wikidata contributors, CC0: QLever discovery and paced single-item EntityData class/code checks. Changes: selected classification and parent fields only; register joins and spatial checks are CSC processing. No publisher endorsement. Per-source editions, URLs, retrieval times, status and exact SHA-256 are retained in pl_tld1_v6x.sources.json. No coordinates or population copied.
+
+# AU scope and 2021 population review (#1643)
+# Australian Bureau of Statistics: 2021 Census G01 usual residents and ASGS Edition 3 SAL, UCL, SUA and LGA boundaries. CC BY 4.0. Selected records and transformed points for checks.
+# Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0. Wikidata CC0.
+# Per-dataset terms, original retrieval dates, minimal receipts and row decisions: .github/fixes-docs/ledgers/au_pop5_v6x.jsonl and .github/fixes-docs/ledgers/au_pop5_v6x.sources.json
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_LGA_for_AUS_short-header.zip
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_AUS_short-header.zip
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SUA_for_AUS_short-header.zip
+https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_UCL_for_AUS_short-header.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/LGA_2021_AUST_GDA2020_SHP.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SAL_2021_AUST_GDA2020_SHP.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SUA_2021_AUST_GDA2020.zip
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/UCL_2021_AUST_GDA2020_SHP.zip
+
+El Oro cantón seats (ec_2197_v6x, issue #2197)
+Publisher: Instituto Nacional de Estadística y Censos (INEC), Ecuador
+Source: Clasificador Geográfico Estadístico 2024, El Oro, pages 11-14.
+https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2024.zip
+Use: factual corroboration of six seat relationships and El Guabo spelling; no census population or coordinate copied. Local names and item identifiers are attested on the own Wikidata items (CC0). No endorsement.
+Publisher: Wikidata contributors
+Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Use: own town / urban parish item identities and names; P625 coordinates for Paccha Q13190191, Balsas Q4852560, Chilla Q13189358 and La Victoria Q112004702. Retrieved 4 December 2026. Coordinates formatted to eight decimals only.
+Publisher: GeoNames
+Source: https://download.geonames.org/export/dump/EC.zip, retrieved 4 December 2026.
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; https://www.geonames.org/about.html
+Use: Arenillas 3660559 and Marcabelí 3654367 coordinates, formatted to eight decimals; El Guabo 3657722 point verification. No GeoNames population imported; no endorsement.
+Publisher: geoBoundaries
+Source: https://www.geoboundaries.org/api/current/gbOpen/ECU/ADM1/ , boundary ECU-ADM1-780006, El Oro EC-O, reference year 2011, CC0 1.0.
+Use: province containment evidence only; no coordinate copied from geometry.
+
+# AU local types and levels, fourth pass (#1643)
+# All 91 decisions, exact dataset editions, retrieval dates, hashes and attribution: .github/fixes-docs/ledgers/au_tld4_v6x.jsonl and .github/fixes-docs/ledgers/au_tld4_v6x.sources.json
+# ABS ASGS Edition 3 SAL/LGA/UCL/SUA 2021, CC BY 4.0. Classifications modified; populations unchanged.
+# ABS ASGS Edition 3 LGA 2025 GDA2020 boundaries, Australian Bureau of Statistics, CC BY 4.0. Used for parent containment checks.
+https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/LGA_2025_AUST_GDA2020.zip
+# Incorporates or developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under CC BY 4.0. AUG26.
+# Queensland current place names © State of Queensland (Department of Resources), CC BY 4.0.
+# GeoNames Australia country dump, CC BY 4.0. Three source points copied; exact feature rows in the ledger.
+https://download.geonames.org/export/dump/AU.zip
+https://download.geonames.org/export/dump/readme.txt
+# Wikidata CC0 1.0; sixteen P625 points copied from the literal own items.
+
+Germany types round 4 v6.x (de_types2_v6x):
+© BKG (2026) dl-de/by-2-0. GN250 edition 31.12.2024; https://gdz.bkg.bund.de/index.php/default/open-data/geographische-namen-1-250-000-gn250.html ; data sources: https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_gn250.pdf .
+© GeoBasis-DE / BKG (2026) dl-de/by-2-0. DLM250 edition 2025-12 and VG250 01.01.2026. Licence: https://www.govdata.de/dl-de/by-2-0 .
+GN250 own Gemeindeteil designations and AGS adapted to existing rows; DLM250/VG250 are containment evidence. No source point or geometry is copied to contribution rows.
+© OpenStreetMap contributors. Boundary relation snapshot 2026-12-04T16:27:21Z. https://www.openstreetmap.org/copyright/en . Data available under ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/ .
+Selected own local designations and parent bindings are adapted from OSM. Keep attribution and ODbL notices, share adapted databases under ODbL and provide the access to data required by that licence. The adapted per-row data and source records are supplied in .github/fixes-docs/ledgers/de_types2_v6x.jsonl and its .sources.json sidecar.
+Statistisches Bundesamt (Destatis), GV-ISys/GV100AD 30.09.2026, dl-de/by-2-0; Wikidata structured data CC0. Retained municipal sources: Stadt Bochum and ALKIS Berlin, dl-de-zero-2.0.
+Modifications: existing DE type, type_local and level facts and proved empty parent_id only. Names, ids, points and populations are unchanged.
+
+# GB own-code Wikidata items v6.x (#1643)
+# Evidence: .github/fixes-docs/ledgers/gb_items_v6x.jsonl and gb_items_v6x.sources.json
+# Wikidata structured data: CC0 1.0. Only own wikiDataId values copied.
+# Source: Office for National Statistics licensed under the Open Government Licence v.3.0
+# Contains OS data © Crown copyright and database right 2026
+https://www.ons.gov.uk/methodology/geography/licences
+# Contains NRS data © Crown copyright and database right 2026
+# Contains Ordnance Survey data © Crown copyright and database right 2026
+# NRS official settlements/localities used for identity checks under OGL v3.0.
+https://www.nrscotland.gov.uk/publications/geography-products-licensing-and-pricing/
+# Source: NISRA. Official settlement geography used for held identity checks. OGL; LPS/OSNI branded mapping excluded.
+https://www.nisra.gov.uk/crown-copyright
+# No population, type, type_local, level, point, parent, name or id is changed.
+
+Germany population round 5 v6.x (de_pop5_v6x):
+© Amt für Statistik Berlin-Brandenburg 2026. Einwohnerregisterstatistik Berlin, 30.06.2026, table 11. CC BY 3.0 DE. https://www.statistik-berlin-brandenburg.de/a-i-5-hj/ ; licence: https://creativecommons.org/licenses/by/3.0/de/ .
+Freie und Hansestadt Hamburg, Statistisches Amt für Hamburg und Schleswig-Holstein (Statistikamt Nord). Melderegister 31.12.2025, T3_1; Bezirke 30.06.2026, T1_1, Fortschreibung auf Basis Zensus 2022. dl-de/by-2-0. https://suche.transparenz.hamburg.de/dataset/bevoelkerung-in-hamburg-am-31-12-2025-auszaehlung-aus-dem-melderegister ; https://suche.transparenz.hamburg.de/dataset/bevolkerung-der-bezirke-in-hamburg-2-quartal-2026-a-i-2-vj-2-26-hh .
+Stadt Köln – Amt für Stadtentwicklung und Statistik, Kommunale Statistikstelle; Bürgerdienste. Statistischer Datenkatalog 2012–2025, A0355A Einwohner*innen mit Hauptwohnsitz, 31.12.2025. dl-de/by-2-0. https://offenedaten-koeln.de/dataset/statistischer-datenkatalog-koeln .
+Geometry evidence: Geoportal Berlin / ALKIS Berlin Ortsteile, dl-de-zero-2.0; Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung, dl-de/by-2-0; Stadt Köln KGG Stadtteile/Stadtbezirke, dl-de-zero-2.0. https://gdi.berlin.de/geonetwork/srv/ger/csw?service=CSW&request=GetRecordById&version=2.0.2&outputschema=http://www.isotc211.org/2005/gmd&elementsetname=full&id=61bd3084-c4b0-34e4-9a00-01daabb315f5 ; https://geodienste.hamburg.de/HH_WFS_Verwaltungsgrenzen?SERVICE=WFS&REQUEST=GetCapabilities ; https://offenedaten-koeln.de/dataset/stadtteile-koeln ; https://offenedaten-koeln.de/dataset/stadtbezirke-koeln .
+Datenlizenz Deutschland terms: https://www.govdata.de/dl-de/by-2-0 ; https://www.govdata.de/dl-de/zero-2-0 . Wikidata structured identity evidence: CC0.
+Modifications: selected official own-unit population totals and reference years adapted to existing DE rows. No source point or boundary copied. Exact table rows, retrieval receipts, licence checks and held decisions: .github/fixes-docs/ledgers/de_pop5_v6x.jsonl and its .sources.json sidecar.

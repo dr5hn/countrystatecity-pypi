@@ -187,6 +187,23 @@
     "population_year": null
   },
   {
+    "id": 202205,
+    "name": "Așchileu Mare",
+    "state_id": 4734,
+    "state_code": "CJ",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "46.98333333",
+    "longitude": "23.48416667",
+    "county_id": null,
+    "wikiDataId": "Q261457",
+    "type": "village",
+    "native": "Așchileu Mare",
+    "timezone": "Europe/Bucharest",
+    "population": 473,
+    "population_year": 2021
+  },
+  {
     "id": 90022,
     "name": "Baciu",
     "state_id": 4734,
@@ -1149,7 +1166,7 @@
     "longitude": "23.86667000",
     "county_id": null,
     "wikiDataId": null,
-    "type": "adm2",
+    "type": "locality",
     "native": "Dej",
     "timezone": "Europe/Bucharest",
     "population": 31475,
@@ -1646,6 +1663,23 @@
     "native": "Jucu",
     "timezone": "Europe/Bucharest",
     "population": 5349,
+    "population_year": 2021
+  },
+  {
+    "id": 202206,
+    "name": "Jucu de Sus",
+    "state_id": 4734,
+    "state_code": "CJ",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "46.85486200",
+    "longitude": "23.79316500",
+    "county_id": null,
+    "wikiDataId": "Q3890105",
+    "type": "village",
+    "native": "Jucu de Sus",
+    "timezone": "Europe/Bucharest",
+    "population": 2187,
     "population_year": 2021
   },
   {
@@ -2567,6 +2601,23 @@
     "population_year": 2021
   },
   {
+    "id": 202207,
+    "name": "Sânmărtin",
+    "state_id": 4734,
+    "state_code": "CJ",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "47.00952700",
+    "longitude": "24.07811000",
+    "county_id": null,
+    "wikiDataId": "Q12152838",
+    "type": "village",
+    "native": "Sânmărtin",
+    "timezone": "Europe/Bucharest",
+    "population": 192,
+    "population_year": 2021
+  },
+  {
     "id": 96539,
     "name": "Sânnicoară",
     "state_id": 4734,
@@ -2921,6 +2972,23 @@
     "native": "Unguraș",
     "timezone": "Europe/Bucharest",
     "population": 1647,
+    "population_year": 2021
+  },
+  {
+    "id": 175027,
+    "name": "Unguraș",
+    "state_id": 4734,
+    "state_code": "CJ",
+    "country_id": 181,
+    "country_code": "RO",
+    "latitude": "47.09718800",
+    "longitude": "24.05576200",
+    "county_id": null,
+    "wikiDataId": "Q12725236",
+    "type": "municipality",
+    "native": "Unguraș",
+    "timezone": "Europe/Bucharest",
+    "population": 2443,
     "population_year": 2021
   },
   {

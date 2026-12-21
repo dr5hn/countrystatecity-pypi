@@ -28,10 +28,27 @@
     "county_id": null,
     "wikiDataId": "Q24012528",
     "type": "locality",
-    "native": "Abarzuza",
+    "native": "Abárzuza/Abartzuza",
     "timezone": "Europe/Madrid",
-    "population": 550,
-    "population_year": null
+    "population": 504,
+    "population_year": 2025
+  },
+  {
+    "id": 203412,
+    "name": "Abárzuza/Abartzuza",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.72638900",
+    "longitude": "-2.02250000",
+    "county_id": null,
+    "wikiDataId": "Q1636186",
+    "type": "municipality",
+    "native": "Abárzuza/Abartzuza",
+    "timezone": "Europe/Madrid",
+    "population": 510,
+    "population_year": 2025
   },
   {
     "id": 153002,
@@ -137,7 +154,7 @@
   },
   {
     "id": 153006,
-    "name": "Aibar/Oibar",
+    "name": "Aibar",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -147,27 +164,27 @@
     "county_id": null,
     "wikiDataId": "Q1645830",
     "type": "municipality",
-    "native": "Aibar/oibar",
+    "native": "Aibar/Oibar",
     "timezone": "Europe/Madrid",
     "population": 754,
     "population_year": 2025
   },
   {
-    "id": 153008,
+    "id": 203413,
     "name": "Allín/Allin",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.70876730",
-    "longitude": "-2.07531890",
+    "latitude": "42.70888900",
+    "longitude": "-2.07555600",
     "county_id": null,
-    "wikiDataId": "Q120172535",
-    "type": "locality",
+    "wikiDataId": "Q1635693",
+    "type": "municipality",
     "native": "Allín/Allin",
     "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
+    "population": 881,
+    "population_year": 2025
   },
   {
     "id": 32256,
@@ -198,7 +215,7 @@
     "county_id": null,
     "wikiDataId": "Q1635681",
     "type": "municipality",
-    "native": "Altsasu",
+    "native": "Altsasu/Alsasua",
     "timezone": "Europe/Madrid",
     "population": 7717,
     "population_year": 2025
@@ -221,23 +238,6 @@
     "population_year": 2025
   },
   {
-    "id": 32370,
-    "name": "Ancín",
-    "state_id": 1204,
-    "state_code": "NA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.66047000",
-    "longitude": "-2.18885000",
-    "county_id": null,
-    "wikiDataId": "Q1645748",
-    "type": "municipality",
-    "native": "Ancín",
-    "timezone": "Europe/Madrid",
-    "population": 363,
-    "population_year": 2025
-  },
-  {
     "id": 153010,
     "name": "Ancín/Antzin",
     "state_id": 1204,
@@ -251,8 +251,25 @@
     "type": "locality",
     "native": "Ancín/Antzin",
     "timezone": "Europe/Madrid",
-    "population": 396,
-    "population_year": null
+    "population": 349,
+    "population_year": 2025
+  },
+  {
+    "id": 32370,
+    "name": "Ancín/Antzin",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.66047000",
+    "longitude": "-2.18885000",
+    "county_id": null,
+    "wikiDataId": "Q1645748",
+    "type": "municipality",
+    "native": "Ancín/Antzin",
+    "timezone": "Europe/Madrid",
+    "population": 363,
+    "population_year": 2025
   },
   {
     "id": 32374,
@@ -261,8 +278,8 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.38144000",
-    "longitude": "-1.67305000",
+    "latitude": "42.37694444",
+    "longitude": "-1.94194444",
     "county_id": null,
     "wikiDataId": "Q425775",
     "type": "municipality",
@@ -346,8 +363,8 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "43.03669550",
-    "longitude": "-2.01274050",
+    "latitude": "43.03694444",
+    "longitude": "-1.98722222",
     "county_id": null,
     "wikiDataId": "Q1773024",
     "type": "municipality",
@@ -363,8 +380,8 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.91795070",
-    "longitude": "-1.84148280",
+    "latitude": "42.91250000",
+    "longitude": "-1.86500000",
     "county_id": null,
     "wikiDataId": "Q1753006",
     "type": "municipality",
@@ -385,7 +402,7 @@
     "county_id": null,
     "wikiDataId": "Q1645785",
     "type": "municipality",
-    "native": "Aranarache",
+    "native": "Aranarache/Aranaratxe",
     "timezone": "Europe/Madrid",
     "population": 70,
     "population_year": 2025
@@ -402,10 +419,10 @@
     "county_id": null,
     "wikiDataId": "Q120172801",
     "type": "locality",
-    "native": "Aranarache / aranaratxe",
+    "native": "Aranarache/Aranaratxe",
     "timezone": "Europe/Madrid",
     "population": 70,
-    "population_year": null
+    "population_year": 2025
   },
   {
     "id": 153017,
@@ -681,7 +698,7 @@
   },
   {
     "id": 153022,
-    "name": "Atez",
+    "name": "Atetz",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -691,7 +708,7 @@
     "county_id": null,
     "wikiDataId": "Q1645800",
     "type": "municipality",
-    "native": "Atez",
+    "native": "Atetz",
     "timezone": "Europe/Madrid",
     "population": 227,
     "population_year": 2025
@@ -708,7 +725,7 @@
     "county_id": null,
     "wikiDataId": "Q5431",
     "type": "municipality",
-    "native": "Auritz / burguete",
+    "native": "Auritz/Burguete",
     "timezone": "Europe/Madrid",
     "population": 235,
     "population_year": 2025
@@ -725,7 +742,7 @@
     "county_id": null,
     "wikiDataId": "Q792921",
     "type": "municipality",
-    "native": "Ayegui",
+    "native": "Ayegui/Aiegi",
     "timezone": "Europe/Madrid",
     "population": 2589,
     "population_year": 2025
@@ -783,7 +800,7 @@
   },
   {
     "id": 32640,
-    "name": "Barañáin",
+    "name": "Barañain",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -793,7 +810,7 @@
     "county_id": null,
     "wikiDataId": "Q768691",
     "type": "municipality",
-    "native": "Barañáin",
+    "native": "Barañáin/Barañain",
     "timezone": "Europe/Madrid",
     "population": 19642,
     "population_year": 2025
@@ -825,12 +842,29 @@
     "latitude": "42.60216400",
     "longitude": "-2.10141000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
-    "native": "Barbarín",
+    "wikiDataId": "Q1757482",
+    "type": "municipality",
+    "native": "Barbarin",
     "timezone": "Europe/Madrid",
     "population": 46,
-    "population_year": null
+    "population_year": 2025
+  },
+  {
+    "id": 203414,
+    "name": "Bargota",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.56111100",
+    "longitude": "-2.31194400",
+    "county_id": null,
+    "wikiDataId": "Q1757471",
+    "type": "municipality",
+    "native": "Bargota",
+    "timezone": "Europe/Madrid",
+    "population": 237,
+    "population_year": 2025
   },
   {
     "id": 32663,
@@ -846,8 +880,8 @@
     "type": "locality",
     "native": "Bargota",
     "timezone": "Europe/Madrid",
-    "population": 377,
-    "population_year": null
+    "population": 237,
+    "population_year": 2025
   },
   {
     "id": 32664,
@@ -856,8 +890,8 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "41.96667000",
-    "longitude": "-1.63333000",
+    "latitude": "41.97102000",
+    "longitude": "-1.66274510",
     "county_id": null,
     "wikiDataId": "Q1645760",
     "type": "municipality",
@@ -895,10 +929,10 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "municipality",
-    "native": "Bazta",
+    "native": "Baztan",
     "timezone": "Europe/Madrid",
-    "population": 7863,
-    "population_year": null
+    "population": 7851,
+    "population_year": 2025
   },
   {
     "id": 153070,
@@ -997,14 +1031,31 @@
     "county_id": null,
     "wikiDataId": "Q820748",
     "type": "municipality",
-    "native": "Beriáín",
+    "native": "Beriáin",
     "timezone": "Europe/Madrid",
     "population": 4195,
     "population_year": 2025
   },
   {
+    "id": 203852,
+    "name": "Berrioplano",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.85293834",
+    "longitude": "-1.69324007",
+    "county_id": null,
+    "wikiDataId": "Q120173191",
+    "type": "locality",
+    "native": "Berrioplano",
+    "timezone": "Europe/Madrid",
+    "population": 671,
+    "population_year": 2025
+  },
+  {
     "id": 32864,
-    "name": "Berriobeiti",
+    "name": "Berrioplano/Berriobeiti",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -1014,7 +1065,7 @@
     "county_id": null,
     "wikiDataId": "Q1763760",
     "type": "municipality",
-    "native": "Berriobeiti",
+    "native": "Berrioplano/Berriobeiti",
     "timezone": "Europe/Madrid",
     "population": 7645,
     "population_year": 2025
@@ -1026,8 +1077,8 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.83067000",
-    "longitude": "-1.66648000",
+    "latitude": "42.83611111",
+    "longitude": "-1.67138889",
     "county_id": null,
     "wikiDataId": "Q1645776",
     "type": "municipality",
@@ -1099,7 +1150,7 @@
     "county_id": null,
     "wikiDataId": "Q1757477",
     "type": "municipality",
-    "native": "Biurrun-olcoz",
+    "native": "Biurrun-Olcoz",
     "timezone": "Europe/Madrid",
     "population": 227,
     "population_year": 2025
@@ -1136,11 +1187,28 @@
     "native": "Burgui/Burgi",
     "timezone": "Europe/Madrid",
     "population": 190,
-    "population_year": null
+    "population_year": 2025
+  },
+  {
+    "id": 203415,
+    "name": "Burgui/Burgi",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.73679000",
+    "longitude": "-0.98677400",
+    "county_id": null,
+    "wikiDataId": "Q1637042",
+    "type": "municipality",
+    "native": "Burgui/Burgi",
+    "timezone": "Europe/Madrid",
+    "population": 187,
+    "population_year": 2025
   },
   {
     "id": 33031,
-    "name": "Burlata",
+    "name": "Burlada",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -1315,12 +1383,12 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.68270000",
-    "longitude": "-1.03121000",
+    "latitude": "42.67777778",
+    "longitude": "-1.04444444",
     "county_id": null,
     "wikiDataId": "Q1636245",
     "type": "municipality",
-    "native": "Castillonuevo",
+    "native": "Castillonuevo/Gazteluberri",
     "timezone": "Europe/Madrid",
     "population": 14,
     "population_year": 2025
@@ -1454,12 +1522,12 @@
     "latitude": "41.92205420",
     "longitude": "-1.42051990",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
-    "native": "Cortés",
+    "wikiDataId": "Q1637031",
+    "type": "municipality",
+    "native": "Cortes",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 3165,
+    "population_year": 2025
   },
   {
     "id": 33929,
@@ -1514,7 +1582,7 @@
   },
   {
     "id": 33943,
-    "name": "Doneztebe/Santesteban",
+    "name": "Doneztebe-Santesteban",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -1524,7 +1592,7 @@
     "county_id": null,
     "wikiDataId": "Q1647359",
     "type": "municipality",
-    "native": "Doneztebe",
+    "native": "Doneztebe/Santesteban",
     "timezone": "Europe/Madrid",
     "population": 1854,
     "population_year": 2025
@@ -1541,26 +1609,9 @@
     "county_id": null,
     "wikiDataId": "Q943700",
     "type": "municipality",
-    "native": "Echarri",
+    "native": "Echarri/Etxarri",
     "timezone": "Europe/Madrid",
     "population": 78,
-    "population_year": 2025
-  },
-  {
-    "id": 153043,
-    "name": "Egüés",
-    "state_id": 1204,
-    "state_code": "NA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.82497300",
-    "longitude": "-1.55204070",
-    "county_id": null,
-    "wikiDataId": "Q1627534",
-    "type": "municipality",
-    "native": "Egüés",
-    "timezone": "Europe/Madrid",
-    "population": 22825,
     "population_year": 2025
   },
   {
@@ -1577,8 +1628,25 @@
     "type": "locality",
     "native": "El Busto",
     "timezone": "Europe/Madrid",
-    "population": 54,
-    "population_year": null
+    "population": 56,
+    "population_year": 2025
+  },
+  {
+    "id": 203416,
+    "name": "El Busto",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.54888900",
+    "longitude": "-2.24166700",
+    "county_id": null,
+    "wikiDataId": "Q673453",
+    "type": "municipality",
+    "native": "El Busto",
+    "timezone": "Europe/Madrid",
+    "population": 55,
+    "population_year": 2025
   },
   {
     "id": 34036,
@@ -1609,10 +1677,10 @@
     "county_id": null,
     "wikiDataId": "Q8775081",
     "type": "locality",
-    "native": "Elorz",
+    "native": "Elorz/Elortz",
     "timezone": "Europe/Madrid",
-    "population": 4330,
-    "population_year": null
+    "population": 345,
+    "population_year": 2025
   },
   {
     "id": 34065,
@@ -1626,6 +1694,23 @@
     "county_id": null,
     "wikiDataId": "Q24012463",
     "type": "locality",
+    "native": "Enériz/Eneritz",
+    "timezone": "Europe/Madrid",
+    "population": 328,
+    "population_year": 2025
+  },
+  {
+    "id": 203417,
+    "name": "Enériz/Eneritz",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.66462400",
+    "longitude": "-1.74372500",
+    "county_id": null,
+    "wikiDataId": "Q956576",
+    "type": "municipality",
     "native": "Enériz/Eneritz",
     "timezone": "Europe/Madrid",
     "population": 328,
@@ -1692,12 +1777,12 @@
     "latitude": "42.94180590",
     "longitude": "-1.44984890",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q674983",
+    "type": "municipality",
     "native": "Erro",
     "timezone": "Europe/Madrid",
-    "population": 743,
-    "population_year": null
+    "population": 812,
+    "population_year": 2025
   },
   {
     "id": 34099,
@@ -1730,8 +1815,25 @@
     "type": "locality",
     "native": "Esparza de Salazar/Espartza Zaraitzu",
     "timezone": "Europe/Madrid",
-    "population": 76,
-    "population_year": null
+    "population": 75,
+    "population_year": 2025
+  },
+  {
+    "id": 203418,
+    "name": "Esparza de Salazar/Espartza Zaraitzu",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.86048600",
+    "longitude": "-1.09255200",
+    "county_id": null,
+    "wikiDataId": "Q1764633",
+    "type": "municipality",
+    "native": "Esparza de Salazar/Espartza Zaraitzu",
+    "timezone": "Europe/Madrid",
+    "population": 75,
+    "population_year": 2025
   },
   {
     "id": 34133,
@@ -2041,7 +2143,7 @@
   },
   {
     "id": 34394,
-    "name": "Gallipienzo/Galipentzu",
+    "name": "Gallipienzo",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -2051,7 +2153,7 @@
     "county_id": null,
     "wikiDataId": "Q593987",
     "type": "municipality",
-    "native": "Gallipienzo",
+    "native": "Gallipienzo/Galipentzu",
     "timezone": "Europe/Madrid",
     "population": 100,
     "population_year": 2025
@@ -2072,6 +2174,23 @@
     "timezone": "Europe/Madrid",
     "population": 93,
     "population_year": null
+  },
+  {
+    "id": 203419,
+    "name": "Gallués/Galoze",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.78394800",
+    "longitude": "-1.10028200",
+    "county_id": null,
+    "wikiDataId": "Q2447353",
+    "type": "municipality",
+    "native": "Gallués/Galoze",
+    "timezone": "Europe/Madrid",
+    "population": 91,
+    "population_year": 2025
   },
   {
     "id": 153057,
@@ -2176,23 +2295,6 @@
     "population_year": 2025
   },
   {
-    "id": 34491,
-    "name": "Goñi",
-    "state_id": 1204,
-    "state_code": "NA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.85167000",
-    "longitude": "-1.90358000",
-    "county_id": null,
-    "wikiDataId": "Q1773019",
-    "type": "municipality",
-    "native": "Goñi",
-    "timezone": "Europe/Madrid",
-    "population": 166,
-    "population_year": 2025
-  },
-  {
     "id": 153058,
     "name": "Güesa/Gorza",
     "state_id": 1204,
@@ -2206,8 +2308,25 @@
     "type": "locality",
     "native": "Güesa/Gorza",
     "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
+    "population": 24,
+    "population_year": 2025
+  },
+  {
+    "id": 203420,
+    "name": "Güesa/Gorza",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.80636800",
+    "longitude": "-1.09470800",
+    "county_id": null,
+    "wikiDataId": "Q2470020",
+    "type": "municipality",
+    "native": "Güesa/Gorza",
+    "timezone": "Europe/Madrid",
+    "population": 36,
+    "population_year": 2025
   },
   {
     "id": 153059,
@@ -2323,7 +2442,7 @@
     "county_id": null,
     "wikiDataId": "Q956415",
     "type": "municipality",
-    "native": "Iguzquiza",
+    "native": "Igúzquiza",
     "timezone": "Europe/Madrid",
     "population": 307,
     "population_year": 2025
@@ -2381,7 +2500,7 @@
   },
   {
     "id": 153064,
-    "name": "Isaba/Izaba",
+    "name": "Isaba",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -2391,7 +2510,7 @@
     "county_id": null,
     "wikiDataId": "Q545577",
     "type": "municipality",
-    "native": "Exceso / excusas",
+    "native": "Isaba/Izaba",
     "timezone": "Europe/Madrid",
     "population": 384,
     "population_year": 2025
@@ -2465,6 +2584,23 @@
     "population_year": null
   },
   {
+    "id": 203421,
+    "name": "Iza/Itza",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.88250000",
+    "longitude": "-1.76750000",
+    "county_id": null,
+    "wikiDataId": "Q1902298",
+    "type": "municipality",
+    "native": "Iza/Itza",
+    "timezone": "Europe/Madrid",
+    "population": 1459,
+    "population_year": 2025
+  },
+  {
     "id": 153066,
     "name": "Izagaondoa",
     "state_id": 1204,
@@ -2476,7 +2612,7 @@
     "county_id": null,
     "wikiDataId": "Q1676138",
     "type": "municipality",
-    "native": "Tyzakanda",
+    "native": "Izagaondoa",
     "timezone": "Europe/Madrid",
     "population": 153,
     "population_year": 2025
@@ -2495,8 +2631,25 @@
     "type": "locality",
     "native": "Izalzu/Itzaltzu",
     "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
+    "population": 36,
+    "population_year": 2025
+  },
+  {
+    "id": 203422,
+    "name": "Izalzu/Itzaltzu",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.91352400",
+    "longitude": "-1.05672400",
+    "county_id": null,
+    "wikiDataId": "Q2572202",
+    "type": "municipality",
+    "native": "Izalzu/Itzaltzu",
+    "timezone": "Europe/Madrid",
+    "population": 36,
+    "population_year": 2025
   },
   {
     "id": 153068,
@@ -2544,7 +2697,7 @@
     "county_id": null,
     "wikiDataId": "Q17709",
     "type": "municipality",
-    "native": "Juslapeña",
+    "native": "Juslapeña/Txulapain",
     "timezone": "Europe/Madrid",
     "population": 562,
     "population_year": 2025
@@ -2580,8 +2733,8 @@
     "type": "municipality",
     "native": "Lana",
     "timezone": "Europe/Madrid",
-    "population": 157,
-    "population_year": null
+    "population": 149,
+    "population_year": 2025
   },
   {
     "id": 153073,
@@ -2593,12 +2746,12 @@
     "latitude": "42.99804480",
     "longitude": "-1.61992410",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1647913",
+    "type": "municipality",
     "native": "Lantz",
     "timezone": "Europe/Madrid",
-    "population": 151,
-    "population_year": null
+    "population": 150,
+    "population_year": 2025
   },
   {
     "id": 34972,
@@ -2669,6 +2822,23 @@
     "population_year": 2025
   },
   {
+    "id": 153008,
+    "name": "Larrión",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.70876730",
+    "longitude": "-2.07531890",
+    "county_id": null,
+    "wikiDataId": "Q120172535",
+    "type": "locality",
+    "native": "Larrión",
+    "timezone": "Europe/Madrid",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 35008,
     "name": "Lazagurría",
     "state_id": 1204,
@@ -2697,7 +2867,7 @@
     "county_id": null,
     "wikiDataId": "Q1647462",
     "type": "municipality",
-    "native": "Leache",
+    "native": "Leache/Leatxe",
     "timezone": "Europe/Madrid",
     "population": 38,
     "population_year": 2025
@@ -2763,16 +2933,16 @@
     "latitude": "43.00504570",
     "longitude": "-1.89649220",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1773037",
+    "type": "municipality",
     "native": "Lekunberri",
     "timezone": "Europe/Madrid",
-    "population": 1697,
-    "population_year": null
+    "population": 1746,
+    "population_year": 2025
   },
   {
     "id": 153076,
-    "name": "Leoz/Leotz",
+    "name": "Leoz",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -2782,7 +2952,7 @@
     "county_id": null,
     "wikiDataId": "Q1773034",
     "type": "municipality",
-    "native": "REAZ / LEOTZ",
+    "native": "Leoz/Leotz",
     "timezone": "Europe/Madrid",
     "population": 202,
     "population_year": 2025
@@ -2840,7 +3010,7 @@
   },
   {
     "id": 35044,
-    "name": "Lezáun",
+    "name": "Lezaun",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -2850,7 +3020,7 @@
     "county_id": null,
     "wikiDataId": "Q1773001",
     "type": "municipality",
-    "native": "Lezáun",
+    "native": "Lezaun",
     "timezone": "Europe/Madrid",
     "population": 248,
     "population_year": 2025
@@ -2874,7 +3044,7 @@
   },
   {
     "id": 35060,
-    "name": "Lizoáin",
+    "name": "Lizoain",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -2882,12 +3052,12 @@
     "latitude": "42.79868000",
     "longitude": "-1.46753000",
     "county_id": null,
-    "wikiDataId": "Q23995186",
+    "wikiDataId": "Q12262513",
     "type": "locality",
-    "native": "Lazoan",
+    "native": "Lizoain",
     "timezone": "Europe/Madrid",
-    "population": 300,
-    "population_year": null
+    "population": 64,
+    "population_year": 2025
   },
   {
     "id": 153078,
@@ -2901,7 +3071,7 @@
     "county_id": null,
     "wikiDataId": "Q1776948",
     "type": "municipality",
-    "native": "Lizoáin-Arriasgoiti",
+    "native": "Lizoain-Arriasgoiti/Lizoainibar-Arriasgoiti",
     "timezone": "Europe/Madrid",
     "population": 287,
     "population_year": 2025
@@ -2986,7 +3156,7 @@
     "county_id": null,
     "wikiDataId": "Q1647428",
     "type": "municipality",
-    "native": "Luquín",
+    "native": "Luquin",
     "timezone": "Europe/Madrid",
     "population": 135,
     "population_year": 2025
@@ -3003,7 +3173,7 @@
     "county_id": null,
     "wikiDataId": "Q524479",
     "type": "municipality",
-    "native": "Luzaide / Valcarlos",
+    "native": "Luzaide/Valcarlos",
     "timezone": "Europe/Madrid",
     "population": 336,
     "population_year": 2025
@@ -3122,7 +3292,7 @@
     "county_id": null,
     "wikiDataId": "Q1648110",
     "type": "municipality",
-    "native": "Mendigorría",
+    "native": "Mendigorria",
     "timezone": "Europe/Madrid",
     "population": 1261,
     "population_year": 2025
@@ -3207,7 +3377,7 @@
     "county_id": null,
     "wikiDataId": "Q1914401",
     "type": "municipality",
-    "native": "Monreal",
+    "native": "Monreal/Elo",
     "timezone": "Europe/Madrid",
     "population": 511,
     "population_year": 2025
@@ -3226,8 +3396,8 @@
     "type": "locality",
     "native": "Monreal/Elo",
     "timezone": "Europe/Madrid",
-    "population": 369,
-    "population_year": null
+    "population": 512,
+    "population_year": 2025
   },
   {
     "id": 153083,
@@ -3239,12 +3409,29 @@
     "latitude": "41.96297720",
     "longitude": "-1.69429390",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1772992",
+    "type": "municipality",
     "native": "Monteagudo",
     "timezone": "Europe/Madrid",
-    "population": 1085,
-    "population_year": null
+    "population": 1073,
+    "population_year": 2025
+  },
+  {
+    "id": 203423,
+    "name": "Morentin",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.61416700",
+    "longitude": "-2.01250000",
+    "county_id": null,
+    "wikiDataId": "Q1647941",
+    "type": "municipality",
+    "native": "Morentin",
+    "timezone": "Europe/Madrid",
+    "population": 110,
+    "population_year": 2025
   },
   {
     "id": 35626,
@@ -3260,8 +3447,8 @@
     "type": "locality",
     "native": "Morentin",
     "timezone": "Europe/Madrid",
-    "population": 175,
-    "population_year": null
+    "population": 109,
+    "population_year": 2025
   },
   {
     "id": 153084,
@@ -3360,7 +3547,7 @@
     "county_id": null,
     "wikiDataId": "Q120453",
     "type": "municipality",
-    "native": "Muruzabal",
+    "native": "Muruzábal",
     "timezone": "Europe/Madrid",
     "population": 283,
     "population_year": 2025
@@ -3400,23 +3587,6 @@
     "population_year": 2025
   },
   {
-    "id": 153044,
-    "name": "Noáin (Valle de Elorz)/Noain (Elortzibar)",
-    "state_id": 1204,
-    "state_code": "NA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.75923970",
-    "longitude": "-1.63338480",
-    "county_id": null,
-    "wikiDataId": "Q1648807",
-    "type": "municipality",
-    "native": "Noáin (Valle de Elorz) / Noain (Elrorigar)",
-    "timezone": "Europe/Madrid",
-    "population": 8486,
-    "population_year": 2025
-  },
-  {
     "id": 35852,
     "name": "Obanos",
     "state_id": 1204,
@@ -3445,10 +3615,27 @@
     "county_id": null,
     "wikiDataId": "Q120173387",
     "type": "locality",
-    "native": "Ochagavía / otsagabia",
+    "native": "Ochagavía/Otsagabia",
     "timezone": "Europe/Madrid",
     "population": null,
     "population_year": null
+  },
+  {
+    "id": 203424,
+    "name": "Ochagavía/Otsagabia",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.90560000",
+    "longitude": "-1.09110000",
+    "county_id": null,
+    "wikiDataId": "Q1780242",
+    "type": "municipality",
+    "native": "Ochagavía/Otsagabia",
+    "timezone": "Europe/Madrid",
+    "population": 492,
+    "population_year": 2025
   },
   {
     "id": 35858,
@@ -3462,7 +3649,7 @@
     "county_id": null,
     "wikiDataId": "Q1647454",
     "type": "municipality",
-    "native": "OCO",
+    "native": "Oco",
     "timezone": "Europe/Madrid",
     "population": 65,
     "population_year": 2025
@@ -3486,7 +3673,7 @@
   },
   {
     "id": 153089,
-    "name": "Oitz",
+    "name": "Oiz",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -3496,7 +3683,7 @@
     "county_id": null,
     "wikiDataId": "Q1922581",
     "type": "municipality",
-    "native": "Oitz",
+    "native": "Oiz",
     "timezone": "Europe/Madrid",
     "population": 129,
     "population_year": 2025
@@ -3530,7 +3717,7 @@
     "county_id": null,
     "wikiDataId": "Q1641794",
     "type": "municipality",
-    "native": "Olazagutía",
+    "native": "Olazti/Olazagutía",
     "timezone": "Europe/Madrid",
     "population": 1444,
     "population_year": 2025
@@ -3554,7 +3741,7 @@
   },
   {
     "id": 35882,
-    "name": "Olite/Erriberri",
+    "name": "Olite",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -3564,27 +3751,10 @@
     "county_id": null,
     "wikiDataId": "Q837062",
     "type": "municipality",
-    "native": "Olite",
+    "native": "Olite/Erriberri",
     "timezone": "Europe/Madrid",
     "population": 4069,
     "population_year": 2025
-  },
-  {
-    "id": 153095,
-    "name": "Ollo",
-    "state_id": 1204,
-    "state_code": "NA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.86736780",
-    "longitude": "-1.85841140",
-    "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
-    "native": "Ojo",
-    "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
   },
   {
     "id": 35920,
@@ -3598,7 +3768,7 @@
     "county_id": null,
     "wikiDataId": "Q1647898",
     "type": "municipality",
-    "native": "Olóriz",
+    "native": "Olóriz/Oloritz",
     "timezone": "Europe/Madrid",
     "population": 210,
     "population_year": 2025
@@ -3690,7 +3860,7 @@
   },
   {
     "id": 35956,
-    "name": "Oronz",
+    "name": "Oronz/Orontze",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -3700,7 +3870,7 @@
     "county_id": null,
     "wikiDataId": "Q2329544",
     "type": "municipality",
-    "native": "Oronz",
+    "native": "Oronz/Orontze",
     "timezone": "Europe/Madrid",
     "population": 51,
     "population_year": 2025
@@ -3719,12 +3889,12 @@
     "type": "locality",
     "native": "Oronz/Orontze",
     "timezone": "Europe/Madrid",
-    "population": 56,
-    "population_year": null
+    "population": 51,
+    "population_year": 2025
   },
   {
     "id": 153098,
-    "name": "Oroz-Betelu/Orotz-Betelu",
+    "name": "Oroz-Betelu",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -3734,26 +3904,9 @@
     "county_id": null,
     "wikiDataId": "Q1647421",
     "type": "municipality",
-    "native": "Oroz-Betelu / Orotz-Betelu",
+    "native": "Oroz-Betelu/Orotz-Betelu",
     "timezone": "Europe/Madrid",
     "population": 143,
-    "population_year": 2025
-  },
-  {
-    "id": 153104,
-    "name": "Orreaga/Roncesvalles",
-    "state_id": 1204,
-    "state_code": "NA",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "43.00917740",
-    "longitude": "-1.31951000",
-    "county_id": null,
-    "wikiDataId": "Q917891",
-    "type": "municipality",
-    "native": "Roncesvalles / roncesvalles",
-    "timezone": "Europe/Madrid",
-    "population": 25,
     "population_year": 2025
   },
   {
@@ -3792,7 +3945,7 @@
   },
   {
     "id": 36142,
-    "name": "Peralta/Azkoien",
+    "name": "Peralta",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -3802,7 +3955,7 @@
     "county_id": null,
     "wikiDataId": "Q984865",
     "type": "municipality",
-    "native": "Peralta",
+    "native": "Peralta/Azkoien",
     "timezone": "Europe/Madrid",
     "population": 6071,
     "population_year": 2025
@@ -3904,7 +4057,7 @@
     "county_id": null,
     "wikiDataId": "Q1647418",
     "type": "municipality",
-    "native": "Pueyo",
+    "native": "Pueyo/Puiu",
     "timezone": "Europe/Madrid",
     "population": 384,
     "population_year": 2025
@@ -3938,7 +4091,7 @@
     "county_id": null,
     "wikiDataId": "Q949393",
     "type": "municipality",
-    "native": "Romanzado",
+    "native": "Romanzado/Erromantzatua",
     "timezone": "Europe/Madrid",
     "population": 180,
     "population_year": 2025
@@ -3961,6 +4114,40 @@
     "population_year": 2025
   },
   {
+    "id": 153104,
+    "name": "Roncesvalles",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "43.00917740",
+    "longitude": "-1.31951000",
+    "county_id": null,
+    "wikiDataId": "Q917891",
+    "type": "municipality",
+    "native": "Orreaga/Roncesvalles",
+    "timezone": "Europe/Madrid",
+    "population": 25,
+    "population_year": 2025
+  },
+  {
+    "id": 203425,
+    "name": "Sada",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.57320600",
+    "longitude": "-1.39352100",
+    "county_id": null,
+    "wikiDataId": "Q633493",
+    "type": "municipality",
+    "native": "Sada",
+    "timezone": "Europe/Madrid",
+    "population": 130,
+    "population_year": 2025
+  },
+  {
     "id": 36758,
     "name": "Saldías",
     "state_id": 1204,
@@ -3979,7 +4166,7 @@
   },
   {
     "id": 36764,
-    "name": "Salinas de Oro",
+    "name": "Salinas de Oro/Jaitz",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -3989,7 +4176,7 @@
     "county_id": null,
     "wikiDataId": "Q1648042",
     "type": "municipality",
-    "native": "Salinas de Oro",
+    "native": "Salinas de Oro/Jaitz",
     "timezone": "Europe/Madrid",
     "population": 110,
     "population_year": 2025
@@ -4008,8 +4195,8 @@
     "type": "locality",
     "native": "Salinas de Oro/Jaitz",
     "timezone": "Europe/Madrid",
-    "population": 112,
-    "population_year": null
+    "population": 110,
+    "population_year": 2025
   },
   {
     "id": 36795,
@@ -4059,8 +4246,25 @@
     "type": "locality",
     "native": "Sangüesa/Zangoza",
     "timezone": "Europe/Madrid",
-    "population": 4862,
-    "population_year": null
+    "population": 4698,
+    "population_year": 2025
+  },
+  {
+    "id": 203426,
+    "name": "Sangüesa/Zangoza",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.56509000",
+    "longitude": "-1.25317800",
+    "county_id": null,
+    "wikiDataId": "Q842228",
+    "type": "municipality",
+    "native": "Sangüesa/Zangoza",
+    "timezone": "Europe/Madrid",
+    "population": 4883,
+    "population_year": 2025
   },
   {
     "id": 36950,
@@ -4086,8 +4290,8 @@
     "state_code": "NA",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "42.36667000",
-    "longitude": "-1.63333000",
+    "latitude": "42.38989933",
+    "longitude": "-1.54716675",
     "county_id": null,
     "wikiDataId": "Q1647926",
     "type": "municipality",
@@ -4106,12 +4310,12 @@
     "latitude": "42.83513000",
     "longitude": "-1.10040710",
     "county_id": null,
-    "wikiDataId": "Q120173542",
+    "wikiDataId": "Q12267109",
     "type": "locality",
     "native": "Sarriés/Sartze",
     "timezone": "Europe/Madrid",
-    "population": null,
-    "population_year": null
+    "population": 21,
+    "population_year": 2025
   },
   {
     "id": 37169,
@@ -4125,10 +4329,10 @@
     "county_id": null,
     "wikiDataId": "Q9074708",
     "type": "locality",
-    "native": "Sarro",
+    "native": "Sarriguren",
     "timezone": "Europe/Madrid",
-    "population": 14779,
-    "population_year": null
+    "population": 17002,
+    "population_year": 2025
   },
   {
     "id": 37174,
@@ -4344,12 +4548,12 @@
     "latitude": "42.67551060",
     "longitude": "-1.70556300",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q1647372",
+    "type": "municipality",
     "native": "Ucar",
     "timezone": "Europe/Madrid",
-    "population": 159,
-    "population_year": null
+    "population": 194,
+    "population_year": 2025
   },
   {
     "id": 153061,
@@ -4363,14 +4567,14 @@
     "county_id": null,
     "wikiDataId": "Q1647888",
     "type": "municipality",
-    "native": "Uharte-arakil",
+    "native": "Uharte Arakil",
     "timezone": "Europe/Madrid",
     "population": 770,
     "population_year": 2025
   },
   {
     "id": 37677,
-    "name": "Ujué",
+    "name": "Ujué/Uxue",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -4380,7 +4584,7 @@
     "county_id": null,
     "wikiDataId": "Q943072",
     "type": "municipality",
-    "native": "Ujú",
+    "native": "Ujué/Uxue",
     "timezone": "Europe/Madrid",
     "population": 168,
     "population_year": 2025
@@ -4431,7 +4635,7 @@
     "county_id": null,
     "wikiDataId": "Q1647468",
     "type": "municipality",
-    "native": "Unzúé",
+    "native": "Unzué/Untzue",
     "timezone": "Europe/Madrid",
     "population": 164,
     "population_year": 2025
@@ -4448,10 +4652,10 @@
     "county_id": null,
     "wikiDataId": "Q120172857",
     "type": "locality",
-    "native": "Unzúé / untzue",
+    "native": "Unzué/Untzue",
     "timezone": "Europe/Madrid",
-    "population": 165,
-    "population_year": null
+    "population": 153,
+    "population_year": 2025
   },
   {
     "id": 153115,
@@ -4465,7 +4669,7 @@
     "county_id": null,
     "wikiDataId": "Q1647365",
     "type": "municipality",
-    "native": "Urdax / urdax",
+    "native": "Urdazubi/Urdax",
     "timezone": "Europe/Madrid",
     "population": 354,
     "population_year": 2025
@@ -4523,7 +4727,7 @@
   },
   {
     "id": 153120,
-    "name": "Urrotz",
+    "name": "Urroz",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -4533,7 +4737,7 @@
     "county_id": null,
     "wikiDataId": "Q1647396",
     "type": "municipality",
-    "native": "Urrotz",
+    "native": "Urroz",
     "timezone": "Europe/Madrid",
     "population": 175,
     "population_year": 2025
@@ -4550,14 +4754,31 @@
     "county_id": null,
     "wikiDataId": "Q120172886",
     "type": "locality",
-    "native": "Urroz-villa",
+    "native": "Urroz-Villa",
     "timezone": "Europe/Madrid",
-    "population": 404,
-    "population_year": null
+    "population": 406,
+    "population_year": 2025
+  },
+  {
+    "id": 203427,
+    "name": "Urroz-Villa",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.77809100",
+    "longitude": "-1.45942400",
+    "county_id": null,
+    "wikiDataId": "Q1648004",
+    "type": "municipality",
+    "native": "Urroz-Villa",
+    "timezone": "Europe/Madrid",
+    "population": 403,
+    "population_year": 2025
   },
   {
     "id": 37701,
-    "name": "Urzainqui",
+    "name": "Urzainqui/Urzainki",
     "state_id": 1204,
     "state_code": "NA",
     "country_id": 207,
@@ -4567,7 +4788,7 @@
     "county_id": null,
     "wikiDataId": "Q1648019",
     "type": "municipality",
-    "native": "Urzainqui",
+    "native": "Urzainqui/Urzainki",
     "timezone": "Europe/Madrid",
     "population": 76,
     "population_year": 2025
@@ -4584,10 +4805,10 @@
     "county_id": null,
     "wikiDataId": "Q120172888",
     "type": "locality",
-    "native": "Urzainqui / urzainki",
+    "native": "Urzainqui/Urzainki",
     "timezone": "Europe/Madrid",
-    "population": 111,
-    "population_year": null
+    "population": 77,
+    "population_year": 2025
   },
   {
     "id": 37709,
@@ -4621,6 +4842,74 @@
     "native": "Uztárroz/Uztarroze",
     "timezone": "Europe/Madrid",
     "population": 136,
+    "population_year": 2025
+  },
+  {
+    "id": 34491,
+    "name": "Val de Goñi/Goñerri",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.85167000",
+    "longitude": "-1.90358000",
+    "county_id": null,
+    "wikiDataId": "Q1773019",
+    "type": "municipality",
+    "native": "Val de Goñi/Goñerri",
+    "timezone": "Europe/Madrid",
+    "population": 166,
+    "population_year": 2025
+  },
+  {
+    "id": 153043,
+    "name": "Valle de Egüés",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.82497300",
+    "longitude": "-1.55204070",
+    "county_id": null,
+    "wikiDataId": "Q1627534",
+    "type": "municipality",
+    "native": "Valle de Egüés/Eguesibar",
+    "timezone": "Europe/Madrid",
+    "population": 22825,
+    "population_year": 2025
+  },
+  {
+    "id": 153044,
+    "name": "Valle de Elorz/Elortzibar",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.75923970",
+    "longitude": "-1.63338480",
+    "county_id": null,
+    "wikiDataId": "Q1648807",
+    "type": "municipality",
+    "native": "Valle de Elorz/Elortzibar",
+    "timezone": "Europe/Madrid",
+    "population": 8486,
+    "population_year": 2025
+  },
+  {
+    "id": 153095,
+    "name": "Valle de Ollo/Ollaran",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.86736780",
+    "longitude": "-1.85841140",
+    "county_id": null,
+    "wikiDataId": "Q1647377",
+    "type": "municipality",
+    "native": "Valle de Ollo/Ollaran",
+    "timezone": "Europe/Madrid",
+    "population": 453,
     "population_year": 2025
   },
   {
@@ -4667,12 +4956,12 @@
     "latitude": "42.51544770",
     "longitude": "-2.37279470",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q907241",
+    "type": "municipality",
     "native": "Viana",
     "timezone": "Europe/Madrid",
-    "population": 0,
-    "population_year": null
+    "population": 4441,
+    "population_year": 2025
   },
   {
     "id": 153125,
@@ -4686,10 +4975,27 @@
     "county_id": null,
     "wikiDataId": "Q120172797",
     "type": "locality",
-    "native": "Vidángoz / Bidankoze",
+    "native": "Vidángoz/Bidankoze",
     "timezone": "Europe/Madrid",
     "population": null,
     "population_year": null
+  },
+  {
+    "id": 203428,
+    "name": "Vidángoz/Bidankoze",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.80107020",
+    "longitude": "-1.01358020",
+    "county_id": null,
+    "wikiDataId": "Q1645687",
+    "type": "municipality",
+    "native": "Vidángoz/Bidankoze",
+    "timezone": "Europe/Madrid",
+    "population": 74,
+    "population_year": 2025
   },
   {
     "id": 38055,
@@ -4807,8 +5113,25 @@
     "type": "locality",
     "native": "Zabalza/Zabaltza",
     "timezone": "Europe/Madrid",
-    "population": 297,
-    "population_year": null
+    "population": 56,
+    "population_year": 2025
+  },
+  {
+    "id": 203429,
+    "name": "Zabalza/Zabaltza",
+    "state_id": 1204,
+    "state_code": "NA",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "42.76763100",
+    "longitude": "-1.80632200",
+    "county_id": null,
+    "wikiDataId": "Q609420",
+    "type": "municipality",
+    "native": "Zabalza/Zabaltza",
+    "timezone": "Europe/Madrid",
+    "population": 285,
+    "population_year": 2025
   },
   {
     "id": 153034,

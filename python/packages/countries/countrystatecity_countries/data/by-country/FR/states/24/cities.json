@@ -59,13 +59,13 @@
     "country_code": "FR",
     "latitude": "45.14086000",
     "longitude": "0.74701000",
-    "county_id": null,
+    "county_id": 3157,
     "wikiDataId": "Q1058558",
     "type": "section",
     "native": "Atur",
     "timezone": "Europe/Paris",
-    "population": 1588,
-    "population_year": null
+    "population": 1957,
+    "population_year": 2023
   },
   {
     "id": 39802,
@@ -76,13 +76,13 @@
     "country_code": "FR",
     "latitude": "45.19305000",
     "longitude": "0.81528000",
-    "county_id": null,
+    "county_id": 3157,
     "wikiDataId": "Q175550",
     "type": "section",
     "native": "Bassillac",
     "timezone": "Europe/Paris",
-    "population": 1876,
-    "population_year": null
+    "population": 1871,
+    "population_year": 2023
   },
   {
     "id": 161679,
@@ -110,13 +110,30 @@
     "country_code": "FR",
     "latitude": "44.76662000",
     "longitude": "0.76916000",
-    "county_id": null,
+    "county_id": 3155,
     "wikiDataId": "Q177155",
     "type": "section",
     "native": "Beaumont-du-Périgord",
     "timezone": "Europe/Paris",
-    "population": 1222,
-    "population_year": null
+    "population": 974,
+    "population_year": 2023
+  },
+  {
+    "id": 202787,
+    "name": "Beaumontois en Périgord",
+    "state_id": 4990,
+    "state_code": "24",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "44.76984302",
+    "longitude": "0.76744209",
+    "county_id": 3155,
+    "wikiDataId": "Q21979654",
+    "type": "municipality",
+    "native": "Beaumontois en Périgord",
+    "timezone": "Europe/Paris",
+    "population": 1733,
+    "population_year": 2023
   },
   {
     "id": 39936,
@@ -127,13 +144,13 @@
     "country_code": "FR",
     "latitude": "44.77632000",
     "longitude": "1.00588000",
-    "county_id": null,
+    "county_id": 3158,
     "wikiDataId": "Q273562",
     "type": "section",
     "native": "Belvès",
     "timezone": "Europe/Paris",
-    "population": 1494,
-    "population_year": null
+    "population": 1180,
+    "population_year": 2023
   },
   {
     "id": 39945,
@@ -960,13 +977,30 @@
     "country_code": "FR",
     "latitude": "45.12121000",
     "longitude": "0.71157000",
-    "county_id": null,
+    "county_id": 3157,
     "wikiDataId": "Q1076582",
     "type": "section",
     "native": "Notre-Dame-de-Sanilhac",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 3347,
+    "population_year": 2023
+  },
+  {
+    "id": 202788,
+    "name": "Pays de Belvès",
+    "state_id": 4990,
+    "state_code": "24",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "44.77697960",
+    "longitude": "1.00551075",
+    "county_id": 3158,
+    "wikiDataId": "Q21979649",
+    "type": "municipality",
+    "native": "Pays de Belvès",
+    "timezone": "Europe/Paris",
+    "population": 1298,
+    "population_year": 2023
   },
   {
     "id": 44877,
@@ -1105,6 +1139,23 @@
     "population_year": 2023
   },
   {
+    "id": 202789,
+    "name": "Saint Aulaye-Puymangou",
+    "state_id": 4990,
+    "state_code": "24",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.20418054",
+    "longitude": "0.13806879",
+    "county_id": 3157,
+    "wikiDataId": "Q21979651",
+    "type": "municipality",
+    "native": "Saint Aulaye-Puymangou",
+    "timezone": "Europe/Paris",
+    "population": 1450,
+    "population_year": 2023
+  },
+  {
     "id": 45771,
     "name": "Saint-Antoine-de-Breuilh",
     "state_id": 4990,
@@ -1147,13 +1198,13 @@
     "country_code": "FR",
     "latitude": "45.20000000",
     "longitude": "0.13333000",
-    "county_id": null,
+    "county_id": 3157,
     "wikiDataId": "Q1011474",
     "type": "section",
     "native": "Saint-Aulaye",
     "timezone": "Europe/Paris",
-    "population": 1492,
-    "population_year": null
+    "population": 1372,
+    "population_year": 2023
   },
   {
     "id": 45879,
@@ -1283,13 +1334,30 @@
     "country_code": "FR",
     "latitude": "45.30563000",
     "longitude": "0.87328000",
-    "county_id": null,
+    "county_id": 3157,
     "wikiDataId": "Q175153",
     "type": "section",
     "native": "Sorges",
     "timezone": "Europe/Paris",
-    "population": 1165,
-    "population_year": null
+    "population": 1338,
+    "population_year": 2023
+  },
+  {
+    "id": 202790,
+    "name": "Sorges et Ligueux en Périgord",
+    "state_id": 4990,
+    "state_code": "24",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.30709731",
+    "longitude": "0.87219061",
+    "county_id": 3157,
+    "wikiDataId": "Q21979653",
+    "type": "municipality",
+    "native": "Sorges et Ligueux en Périgord",
+    "timezone": "Europe/Paris",
+    "population": 1650,
+    "population_year": 2023
   },
   {
     "id": 47086,

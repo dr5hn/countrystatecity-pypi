@@ -42,13 +42,13 @@
     "country_code": "FR",
     "latitude": "48.81667000",
     "longitude": "-0.50000000",
-    "county_id": null,
+    "county_id": 3290,
     "wikiDataId": "Q625444",
     "type": "section",
     "native": "Athis-de-l'Orne",
     "timezone": "Europe/Paris",
-    "population": 2605,
-    "population_year": null
+    "population": 2466,
+    "population_year": 2023
   },
   {
     "id": 161670,
@@ -110,13 +110,13 @@
     "country_code": "FR",
     "latitude": "48.55720000",
     "longitude": "-0.41383000",
-    "county_id": null,
+    "county_id": 3289,
     "wikiDataId": "Q1003125",
     "type": "section",
     "native": "Bagnoles-de-l'Orne",
     "timezone": "Europe/Paris",
-    "population": 2454,
-    "population_year": null
+    "population": 2372,
+    "population_year": 2023
   },
   {
     "id": 39931,
@@ -213,7 +213,7 @@
     "latitude": "48.60925000",
     "longitude": "-0.55058000",
     "county_id": 3290,
-    "wikiDataId": "Q34791662",
+    "wikiDataId": "Q534494",
     "type": "municipality",
     "native": "Champsecret",
     "timezone": "Europe/Paris",
@@ -246,13 +246,13 @@
     "country_code": "FR",
     "latitude": "48.38103000",
     "longitude": "0.85093000",
-    "county_id": null,
+    "county_id": 3291,
     "wikiDataId": "Q1049738",
     "type": "section",
     "native": "Condé-sur-Huisne",
     "timezone": "Europe/Paris",
-    "population": 1202,
-    "population_year": null
+    "population": 1238,
+    "population_year": 2023
   },
   {
     "id": 41138,
@@ -282,7 +282,7 @@
     "longitude": "-0.19942000",
     "county_id": null,
     "wikiDataId": "Q34797143",
-    "type": "city",
+    "type": "locality",
     "native": "Courteilles",
     "timezone": "Europe/Paris",
     "population": 1041,
@@ -331,13 +331,13 @@
     "country_code": "FR",
     "latitude": "48.59208000",
     "longitude": "-0.64588000",
-    "county_id": null,
+    "county_id": 3290,
     "wikiDataId": "Q659992",
     "type": "section",
     "native": "Domfront",
     "timezone": "Europe/Paris",
-    "population": 4402,
-    "population_year": null
+    "population": 3402,
+    "population_year": 2023
   },
   {
     "id": 161748,
@@ -365,13 +365,13 @@
     "country_code": "FR",
     "latitude": "48.71751000",
     "longitude": "-0.12409000",
-    "county_id": null,
+    "county_id": 3290,
     "wikiDataId": "Q273689",
     "type": "section",
     "native": "Écouché",
     "timezone": "Europe/Paris",
-    "population": 1413,
-    "population_year": null
+    "population": 1351,
+    "population_year": 2023
   },
   {
     "id": 162104,
@@ -388,6 +388,23 @@
     "native": "Écouché-les-Vallées",
     "timezone": "Europe/Paris",
     "population": 2193,
+    "population_year": 2023
+  },
+  {
+    "id": 202816,
+    "name": "Écouves",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.50347561",
+    "longitude": "0.10137171",
+    "county_id": 3289,
+    "wikiDataId": "Q21294343",
+    "type": "municipality",
+    "native": "Écouves",
+    "timezone": "Europe/Paris",
+    "population": 1663,
     "population_year": 2023
   },
   {
@@ -422,6 +439,23 @@
     "native": "Gacé",
     "timezone": "Europe/Paris",
     "population": 1766,
+    "population_year": 2023
+  },
+  {
+    "id": 202815,
+    "name": "Giel-Courteilles",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.76442467",
+    "longitude": "-0.19668796",
+    "county_id": 3290,
+    "wikiDataId": "Q212395",
+    "type": "municipality",
+    "native": "Giel-Courteilles",
+    "timezone": "Europe/Paris",
+    "population": 488,
     "population_year": 2023
   },
   {
@@ -467,13 +501,13 @@
     "country_code": "FR",
     "latitude": "48.55194000",
     "longitude": "-0.50878000",
-    "county_id": null,
+    "county_id": 3289,
     "wikiDataId": "Q631579",
     "type": "section",
     "native": "Juvigny-sous-Andaine",
     "timezone": "Europe/Paris",
-    "population": 1071,
-    "population_year": null
+    "population": 899,
+    "population_year": 2023
   },
   {
     "id": 161794,
@@ -502,7 +536,7 @@
     "latitude": "48.66227000",
     "longitude": "-0.51955000",
     "county_id": 3290,
-    "wikiDataId": "Q35708439",
+    "wikiDataId": "Q517588",
     "type": "municipality",
     "native": "La Ferrière-aux-Étangs",
     "timezone": "Europe/Paris",
@@ -553,7 +587,7 @@
     "latitude": "48.76202000",
     "longitude": "-0.59876000",
     "county_id": 3290,
-    "wikiDataId": "Q35708877",
+    "wikiDataId": "Q683107",
     "type": "municipality",
     "native": "La Lande-Patry",
     "timezone": "Europe/Paris",
@@ -603,13 +637,13 @@
     "country_code": "FR",
     "latitude": "48.52984000",
     "longitude": "0.75239000",
-    "county_id": null,
+    "county_id": 3291,
     "wikiDataId": "Q1095564",
     "type": "section",
     "native": "Longny-au-Perche",
     "timezone": "Europe/Paris",
-    "population": 1630,
-    "population_year": null
+    "population": 1250,
+    "population_year": 2023
   },
   {
     "id": 43727,
@@ -690,7 +724,7 @@
     "longitude": "-0.24455000",
     "county_id": null,
     "wikiDataId": "Q39919997",
-    "type": "city",
+    "type": "section",
     "native": "Pont-Écrepin",
     "timezone": "Europe/Paris",
     "population": 1032,
@@ -722,13 +756,13 @@
     "country_code": "FR",
     "latitude": "48.76667000",
     "longitude": "-0.25000000",
-    "county_id": null,
+    "county_id": 3290,
     "wikiDataId": "Q748431",
     "type": "section",
     "native": "Putanges-Pont-Écrepin",
     "timezone": "Europe/Paris",
-    "population": null,
-    "population_year": null
+    "population": 929,
+    "population_year": 2023
   },
   {
     "id": 45415,
@@ -741,7 +775,7 @@
     "longitude": "0.10278000",
     "county_id": null,
     "wikiDataId": "Q248914",
-    "type": "city",
+    "type": "locality",
     "native": "Radon",
     "timezone": "Europe/Paris",
     "population": 1035,
@@ -775,11 +809,28 @@
     "longitude": "0.77185000",
     "county_id": null,
     "wikiDataId": "Q1347005",
-    "type": "city",
+    "type": "locality",
     "native": "Rémalard",
     "timezone": "Europe/Paris",
     "population": 1268,
     "population_year": null
+  },
+  {
+    "id": 202817,
+    "name": "Rémalard en Perche",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.42937632",
+    "longitude": "0.77444621",
+    "county_id": 3291,
+    "wikiDataId": "Q21619535",
+    "type": "municipality",
+    "native": "Rémalard en Perche",
+    "timezone": "Europe/Paris",
+    "population": 1866,
+    "population_year": 2023
   },
   {
     "id": 161960,
@@ -796,6 +847,23 @@
     "native": "Rives d'Andaine",
     "timezone": "Europe/Paris",
     "population": 2844,
+    "population_year": 2023
+  },
+  {
+    "id": 202814,
+    "name": "Sablons sur Huisne",
+    "state_id": 5029,
+    "state_code": "61",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.38143179",
+    "longitude": "0.84818579",
+    "county_id": 3291,
+    "wikiDataId": "Q21619546",
+    "type": "municipality",
+    "native": "Sablons sur Huisne",
+    "timezone": "Europe/Paris",
+    "population": 1976,
     "population_year": 2023
   },
   {
@@ -928,7 +996,7 @@
     "longitude": "-0.42521000",
     "county_id": null,
     "wikiDataId": "Q9357562",
-    "type": "city",
+    "type": "locality",
     "native": "Tessé-la-Madeleine",
     "timezone": "Europe/Paris",
     "population": 1302,
@@ -943,13 +1011,13 @@
     "country_code": "FR",
     "latitude": "48.76437000",
     "longitude": "-0.73333000",
-    "county_id": null,
+    "county_id": 3290,
     "wikiDataId": "Q1115228",
     "type": "section",
     "native": "Tinchebray",
     "timezone": "Europe/Paris",
-    "population": 3102,
-    "population_year": null
+    "population": 2533,
+    "population_year": 2023
   },
   {
     "id": 162045,
@@ -977,13 +1045,13 @@
     "country_code": "FR",
     "latitude": "48.58951000",
     "longitude": "0.65253000",
-    "county_id": null,
+    "county_id": 3291,
     "wikiDataId": "Q1340300",
     "type": "section",
     "native": "Tourouvre",
     "timezone": "Europe/Paris",
-    "population": 1667,
-    "population_year": null
+    "population": 1473,
+    "population_year": 2023
   },
   {
     "id": 162047,
