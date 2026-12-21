@@ -1,6 +1,7 @@
 """Tests for country API functions."""
 
 import pytest
+from pydantic import ValidationError
 
 from countrystatecity_countries import (
     get_countries,
@@ -10,6 +11,7 @@ from countrystatecity_countries import (
     get_country_by_id,
     search_countries,
 )
+from countrystatecity_countries.loaders import DataLoader
 from countrystatecity_countries.models import Country
 
 
@@ -26,6 +28,28 @@ def test_get_countries_has_us():
     countries = get_countries()
     us_codes = [c.iso2 for c in countries]
     assert "US" in us_codes
+
+
+def test_get_countries_isolates_nested_mutation():
+    """Returned containers must not mutate later calls or cached source data."""
+    first = get_countries()
+    original = get_countries()
+    country = next(row for row in first if row.timezones)
+    country.translations["test"] = "changed"
+    country.timezones[0]["zoneName"] = "changed"
+    first.clear()
+
+    assert get_countries() == original
+
+
+@pytest.mark.parametrize("invalid", [{"unexpected": True}, {"iso2": "USA"}])
+def test_get_countries_validates_input(monkeypatch, invalid):
+    """Bulk loading retains model validation for unknown and malformed fields."""
+    row = dict(DataLoader.load_countries()[0], **invalid)
+    monkeypatch.setattr(DataLoader, "load_countries", lambda: [row])
+
+    with pytest.raises(ValidationError):
+        get_countries()
 
 
 def test_get_country_by_id():

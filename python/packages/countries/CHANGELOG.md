@@ -5,6 +5,12 @@
 ### Changed
 
 - Refresh the pinned upstream export, notices and release provenance.
+- Snapshot: 250 countries, 5,327 states, 172,355 cities and 14,120 county equivalents. No city IDs retired; IDs 143005 and 143190 move from US to PR with new state relationships.
+- Keep package descriptions independent of snapshot counts and document the migration bundle.
+
+### Fixed
+
+- Validate country lists in bulk with Pydantic while preserving input validation and independent returned containers.
 
 ## [3.1.0] - 2026-11-04
 

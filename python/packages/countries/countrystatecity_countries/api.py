@@ -3,8 +3,12 @@
 import re
 from typing import List, Optional
 
+from pydantic import TypeAdapter
+
 from .loaders import DataLoader
 from .models import City, Country, County, State
+
+_countries_adapter = TypeAdapter(List[Country])
 
 
 def get_counties_of_country(country_code: str) -> List[County]:
@@ -52,8 +56,7 @@ def get_countries() -> List[Country]:
         >>> len(countries) > 0
         True
     """
-    data = DataLoader.load_countries()
-    return [Country(**country) for country in data]
+    return _countries_adapter.validate_python(DataLoader.load_countries())
 
 
 def get_country_by_id(country_id: int) -> Optional[Country]:
