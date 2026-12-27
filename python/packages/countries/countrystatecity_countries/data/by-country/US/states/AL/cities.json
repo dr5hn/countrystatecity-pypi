@@ -2550,6 +2550,23 @@
     "population_year": 2020
   },
   {
+    "id": 212100,
+    "name": "Horton",
+    "state_id": 1456,
+    "state_code": "AL",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "34.20092830",
+    "longitude": "-86.29692480",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "America/Chicago",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 118756,
     "name": "Hueytown",
     "state_id": 1456,
@@ -2650,6 +2667,23 @@
     "timezone": "America/Chicago",
     "population": 13497,
     "population_year": 2020
+  },
+  {
+    "id": 204309,
+    "name": "Jack",
+    "state_id": 1456,
+    "state_code": "AL",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "31.57405130",
+    "longitude": "-86.00022510",
+    "county_id": 556,
+    "wikiDataId": "Q6110865",
+    "type": "locality",
+    "native": "Jack",
+    "timezone": "America/Chicago",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 119060,

@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Agay",
     "timezone": "Asia/Manila",
-    "population": 3976,
-    "population_year": null
+    "population": 2649,
+    "population_year": 2024
   },
   {
     "id": 81280,
@@ -98,8 +98,8 @@
     "type": "section",
     "native": "Basag",
     "timezone": "Asia/Manila",
-    "population": 2799,
-    "population_year": null
+    "population": 4062,
+    "population_year": 2024
   },
   {
     "id": 144396,
@@ -153,6 +153,23 @@
     "population_year": 2024
   },
   {
+    "id": 221631,
+    "name": "Calamba",
+    "state_id": 1323,
+    "state_code": "AGN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.10361000",
+    "longitude": "125.59417000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Calamba",
+    "timezone": "Asia/Manila",
+    "population": 3086,
+    "population_year": 2024
+  },
+  {
     "id": 82060,
     "name": "Caloc-an",
     "state_id": 1323,
@@ -167,6 +184,23 @@
     "native": "Caloc-an",
     "timezone": "Asia/Manila",
     "population": 5603,
+    "population_year": 2024
+  },
+  {
+    "id": 230003,
+    "name": "Carmen",
+    "state_id": 1323,
+    "state_code": "AGN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.98948530",
+    "longitude": "125.29314000",
+    "county_id": null,
+    "wikiDataId": "Q627434",
+    "type": "municipality",
+    "native": "Carmen",
+    "timezone": "Asia/Manila",
+    "population": 23304,
     "population_year": 2024
   },
   {
@@ -285,8 +319,8 @@
     "type": "municipality",
     "native": "Jabonga",
     "timezone": "Asia/Manila",
-    "population": 3245,
-    "population_year": null
+    "population": 25937,
+    "population_year": 2024
   },
   {
     "id": 82784,
@@ -317,10 +351,10 @@
     "county_id": null,
     "wikiDataId": "Q31811645",
     "type": "section",
-    "native": "Kinabhangan",
+    "native": "Kinabjangan",
     "timezone": "Asia/Manila",
-    "population": 2626,
-    "population_year": null
+    "population": 3910,
+    "population_year": 2024
   },
   {
     "id": 82918,
@@ -371,7 +405,7 @@
     "native": "Las Nieves",
     "timezone": "Asia/Manila",
     "population": 32402,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 144449,
@@ -384,11 +418,11 @@
     "longitude": "125.50194444",
     "county_id": null,
     "wikiDataId": "Q31811852",
-    "type": "city",
+    "type": "section",
     "native": "Libertad",
     "timezone": "Asia/Manila",
-    "population": 250353,
-    "population_year": null
+    "population": 24880,
+    "population_year": 2024
   },
   {
     "id": 83183,
@@ -405,6 +439,23 @@
     "native": "Los Angeles",
     "timezone": "Asia/Manila",
     "population": 5861,
+    "population_year": 2024
+  },
+  {
+    "id": 216306,
+    "name": "Magallanes, Agusan del Norte",
+    "state_id": 1323,
+    "state_code": "AGN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.02250000",
+    "longitude": "125.51790000",
+    "county_id": null,
+    "wikiDataId": "Q627572",
+    "type": "municipality",
+    "native": "Magallanes",
+    "timezone": "Asia/Manila",
+    "population": 22780,
     "population_year": 2024
   },
   {
@@ -476,6 +527,40 @@
     "population_year": null
   },
   {
+    "id": 216307,
+    "name": "Remedios T. Romualdez",
+    "state_id": 1323,
+    "state_code": "AGN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.05180000",
+    "longitude": "125.58500000",
+    "county_id": null,
+    "wikiDataId": "Q627638",
+    "type": "municipality",
+    "native": "Remedios T. Romualdez",
+    "timezone": "Asia/Manila",
+    "population": 17250,
+    "population_year": 2024
+  },
+  {
+    "id": 221532,
+    "name": "Rizal",
+    "state_id": 1323,
+    "state_code": "AGN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.92917000",
+    "longitude": "125.39861000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Rizal",
+    "timezone": "Asia/Manila",
+    "population": 3720,
+    "population_year": 2024
+  },
+  {
     "id": 145299,
     "name": "San Pablo",
     "state_id": 1323,
@@ -489,7 +574,7 @@
     "type": "city",
     "native": "San Pablo",
     "timezone": "Asia/Manila",
-    "population": 26166,
+    "population": null,
     "population_year": null
   },
   {
@@ -520,11 +605,11 @@
     "longitude": "125.56444444",
     "county_id": null,
     "wikiDataId": "Q31510107",
-    "type": "city",
+    "type": "section",
     "native": "Santa Ana",
     "timezone": "Asia/Manila",
-    "population": 2452,
-    "population_year": null
+    "population": 3536,
+    "population_year": 2024
   },
   {
     "id": 144503,
@@ -591,7 +676,7 @@
     "type": "section",
     "native": "Tungao",
     "timezone": "Asia/Manila",
-    "population": 8910,
-    "population_year": null
+    "population": 6109,
+    "population_year": 2024
   }
 ]

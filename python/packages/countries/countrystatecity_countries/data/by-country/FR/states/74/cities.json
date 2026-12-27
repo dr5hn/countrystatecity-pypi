@@ -306,6 +306,23 @@
     "population_year": 2023
   },
   {
+    "id": 204096,
+    "name": "Beaumont",
+    "state_id": 5043,
+    "state_code": "74",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.09391207",
+    "longitude": "6.10145350",
+    "county_id": 3339,
+    "wikiDataId": "Q729960",
+    "type": "municipality",
+    "native": "Beaumont",
+    "timezone": "Europe/Paris",
+    "population": 3097,
+    "population_year": 2023
+  },
+  {
     "id": 39921,
     "name": "Bellevaux",
     "state_id": 5043,
@@ -756,7 +773,7 @@
     "country_code": "FR",
     "latitude": "45.93584000",
     "longitude": "6.08302000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q286980",
     "type": "locality",
     "native": "Épagny",
@@ -858,7 +875,7 @@
     "country_code": "FR",
     "latitude": "45.75116000",
     "longitude": "6.29151000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q828265",
     "type": "locality",
     "native": "Faverges",
@@ -1683,6 +1700,23 @@
     "population_year": 2023
   },
   {
+    "id": 204020,
+    "name": "Pringy",
+    "state_id": 5043,
+    "state_code": "74",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.94666667",
+    "longitude": "6.12194444",
+    "county_id": 3337,
+    "wikiDataId": "Q680266",
+    "type": "section",
+    "native": "Pringy",
+    "timezone": "Europe/Paris",
+    "population": 4633,
+    "population_year": 2023
+  },
+  {
     "id": 45313,
     "name": "Publier",
     "state_id": 5043,
@@ -2218,7 +2252,7 @@
     "country_code": "FR",
     "latitude": "45.90043000",
     "longitude": "5.93863000",
-    "county_id": null,
+    "county_id": 3337,
     "wikiDataId": "Q750996",
     "type": "locality",
     "native": "Vallières",
@@ -2394,6 +2428,23 @@
     "native": "Viuz-la-Chiésaz",
     "timezone": "Europe/Paris",
     "population": 1351,
+    "population_year": 2023
+  },
+  {
+    "id": 203925,
+    "name": "Vougy",
+    "state_id": 5043,
+    "state_code": "74",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "46.06708899",
+    "longitude": "6.49129652",
+    "county_id": 3338,
+    "wikiDataId": "Q262264",
+    "type": "municipality",
+    "native": "Vougy",
+    "timezone": "Europe/Paris",
+    "population": 1659,
     "population_year": 2023
   }
 ]

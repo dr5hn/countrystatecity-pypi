@@ -25,9 +25,9 @@
     "country_code": "GB",
     "latitude": "51.86393000",
     "longitude": "-2.20087000",
-    "county_id": null,
+    "county_id": 8007,
     "wikiDataId": "Q4862033",
-    "type": "city",
+    "type": "section",
     "native": "Barnwood",
     "timezone": "Europe/London",
     "population": 2500,
@@ -110,7 +110,7 @@
     "country_code": "GB",
     "latitude": "51.74822000",
     "longitude": "-2.57747000",
-    "county_id": null,
+    "county_id": 8006,
     "wikiDataId": "Q4959718",
     "type": "village",
     "native": "Bream",
@@ -128,7 +128,7 @@
     "latitude": "51.71973000",
     "longitude": "-2.18553000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q24654398",
     "type": "city",
     "native": "Brimscombe",
     "timezone": "Europe/London",
@@ -183,8 +183,8 @@
     "type": "town",
     "native": "Cheltenham",
     "timezone": "Europe/London",
-    "population": 116447,
-    "population_year": null
+    "population": 115940,
+    "population_year": 2021
   },
   {
     "id": 48972,
@@ -285,8 +285,8 @@
     "type": "town",
     "native": "Coleford",
     "timezone": "Europe/London",
-    "population": 10371,
-    "population_year": null
+    "population": 9275,
+    "population_year": 2021
   },
   {
     "id": 49108,
@@ -442,6 +442,23 @@
     "population_year": 2021
   },
   {
+    "id": 209050,
+    "name": "Kingswood",
+    "state_id": 2373,
+    "state_code": "GLS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.62620000",
+    "longitude": "-2.36626000",
+    "county_id": 8008,
+    "wikiDataId": "Q1611353",
+    "type": "village",
+    "native": "Kingswood",
+    "timezone": "Europe/London",
+    "population": 1612,
+    "population_year": 2021
+  },
+  {
     "id": 50265,
     "name": "Lechlade",
     "state_id": 2373,
@@ -450,9 +467,9 @@
     "country_code": "GB",
     "latitude": "51.69403000",
     "longitude": "-1.69128000",
-    "county_id": null,
+    "county_id": 8005,
     "wikiDataId": "Q939609",
-    "type": "city",
+    "type": "town",
     "native": "Lechlade",
     "timezone": "Europe/London",
     "population": 2469,
@@ -620,7 +637,7 @@
     "country_code": "GB",
     "latitude": "51.82994000",
     "longitude": "-1.83712000",
-    "county_id": null,
+    "county_id": 8005,
     "wikiDataId": "Q1242893",
     "type": "village",
     "native": "Northleach",
@@ -654,7 +671,7 @@
     "country_code": "GB",
     "latitude": "51.85501000",
     "longitude": "-2.55054000",
-    "county_id": null,
+    "county_id": 8006,
     "wikiDataId": "Q3446438",
     "type": "village",
     "native": "Ruardean",
@@ -671,7 +688,7 @@
     "country_code": "GB",
     "latitude": "51.71972000",
     "longitude": "-2.47750000",
-    "county_id": null,
+    "county_id": 8008,
     "wikiDataId": "Q1241160",
     "type": "village",
     "native": "Sharpness",
@@ -727,8 +744,8 @@
     "type": "town",
     "native": "Stonehouse",
     "timezone": "Europe/London",
-    "population": 7481,
-    "population_year": null
+    "population": 7711,
+    "population_year": 2021
   },
   {
     "id": 51484,
@@ -756,7 +773,7 @@
     "country_code": "GB",
     "latitude": "51.73394000",
     "longitude": "-1.97968000",
-    "county_id": null,
+    "county_id": 8005,
     "wikiDataId": null,
     "type": "city",
     "native": "Stratton",
@@ -829,7 +846,7 @@
     "type": "city",
     "native": "Westfield",
     "timezone": "Europe/London",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {

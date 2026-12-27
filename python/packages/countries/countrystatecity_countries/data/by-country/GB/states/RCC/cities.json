@@ -51,6 +51,23 @@
     "population_year": 2021
   },
   {
+    "id": 223152,
+    "name": "Eston",
+    "state_id": 2527,
+    "state_code": "RCC",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.55932000",
+    "longitude": "-1.14340000",
+    "county_id": null,
+    "wikiDataId": "Q1910635",
+    "type": "town",
+    "native": "Eston",
+    "timezone": "Europe/London",
+    "population": 29635,
+    "population_year": 2021
+  },
+  {
     "id": 49764,
     "name": "Guisborough",
     "state_id": 2527,
@@ -66,6 +83,23 @@
     "timezone": "Europe/London",
     "population": 18874,
     "population_year": 2021
+  },
+  {
+    "id": 223144,
+    "name": "Kirkleatham",
+    "state_id": 2527,
+    "state_code": "RCC",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.58848000",
+    "longitude": "-1.08181000",
+    "county_id": null,
+    "wikiDataId": "Q6415752",
+    "type": "village",
+    "native": "Kirkleatham",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 50308,
@@ -170,6 +204,23 @@
     "population_year": 2021
   },
   {
+    "id": 209021,
+    "name": "Skelton-in-Cleveland",
+    "state_id": 2527,
+    "state_code": "RCC",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.56190000",
+    "longitude": "-0.98740000",
+    "county_id": null,
+    "wikiDataId": "Q2361767",
+    "type": "town",
+    "native": "Skelton",
+    "timezone": "Europe/London",
+    "population": 6895,
+    "population_year": 2021
+  },
+  {
     "id": 51324,
     "name": "Skinningrove",
     "state_id": 2527,
@@ -180,7 +231,7 @@
     "longitude": "-0.89869000",
     "county_id": null,
     "wikiDataId": "Q7535541",
-    "type": "city",
+    "type": "village",
     "native": "Skinningrove",
     "timezone": "Europe/London",
     "population": 1606,

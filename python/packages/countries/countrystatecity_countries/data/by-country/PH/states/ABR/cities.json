@@ -30,8 +30,8 @@
     "type": "municipality",
     "native": "Bangued",
     "timezone": "Asia/Manila",
-    "population": 2482,
-    "population_year": null
+    "population": 48331,
+    "population_year": 2024
   },
   {
     "id": 81770,
@@ -136,6 +136,23 @@
     "population_year": 2024
   },
   {
+    "id": 230000,
+    "name": "Dolores",
+    "state_id": 1324,
+    "state_code": "ABR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.64900000",
+    "longitude": "120.71030000",
+    "county_id": null,
+    "wikiDataId": "Q28096",
+    "type": "municipality",
+    "native": "Dolores",
+    "timezone": "Asia/Manila",
+    "population": 11967,
+    "population_year": 2024
+  },
+  {
     "id": 145214,
     "name": "La Paz",
     "state_id": 1324,
@@ -221,6 +238,23 @@
     "population_year": 2024
   },
   {
+    "id": 83102,
+    "name": "Licuan",
+    "state_id": 1324,
+    "state_code": "ABR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.60908160",
+    "longitude": "120.90543770",
+    "county_id": null,
+    "wikiDataId": "Q29045",
+    "type": "municipality",
+    "native": "Licuan",
+    "timezone": "Asia/Manila",
+    "population": 4301,
+    "population_year": 2024
+  },
+  {
     "id": 144823,
     "name": "Licuan",
     "state_id": 1324,
@@ -235,23 +269,6 @@
     "native": "Licuan",
     "timezone": "Asia/Manila",
     "population": null,
-    "population_year": null
-  },
-  {
-    "id": 83102,
-    "name": "Licuan",
-    "state_id": 1324,
-    "state_code": "ABR",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "17.60908160",
-    "longitude": "120.90543770",
-    "county_id": null,
-    "wikiDataId": "Q29045",
-    "type": "adm3",
-    "native": "Licuan",
-    "timezone": "Asia/Manila",
-    "population": 0,
     "population_year": null
   },
   {
@@ -286,7 +303,7 @@
     "native": "Malibcong",
     "timezone": "Asia/Manila",
     "population": 4167,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83482,
@@ -340,8 +357,25 @@
     "population_year": 2024
   },
   {
+    "id": 230001,
+    "name": "Pilar",
+    "state_id": 1324,
+    "state_code": "ABR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.41680000",
+    "longitude": "120.59540000",
+    "county_id": null,
+    "wikiDataId": "Q29109",
+    "type": "municipality",
+    "native": "Pilar",
+    "timezone": "Asia/Manila",
+    "population": 10498,
+    "population_year": 2024
+  },
+  {
     "id": 144852,
-    "name": "Sal-Lapadan",
+    "name": "Sallapadan",
     "state_id": 1324,
     "state_code": "ABR",
     "country_id": 174,
@@ -349,12 +383,12 @@
     "latitude": "17.46667000",
     "longitude": "120.78333000",
     "county_id": null,
-    "wikiDataId": "Q31499247",
-    "type": "adm3",
+    "wikiDataId": "Q29116",
+    "type": "municipality",
     "native": "Sallapadan",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 6328,
+    "population_year": 2024
   },
   {
     "id": 144853,
@@ -371,6 +405,23 @@
     "native": "San Isidro",
     "timezone": "Asia/Manila",
     "population": 4771,
+    "population_year": 2024
+  },
+  {
+    "id": 230002,
+    "name": "San Juan",
+    "state_id": 1324,
+    "state_code": "ABR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.68340000",
+    "longitude": "120.73200000",
+    "county_id": null,
+    "wikiDataId": "Q29123",
+    "type": "municipality",
+    "native": "San Juan",
+    "timezone": "Asia/Manila",
+    "population": 10777,
     "population_year": 2024
   },
   {

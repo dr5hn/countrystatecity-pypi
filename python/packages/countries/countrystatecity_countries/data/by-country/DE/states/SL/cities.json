@@ -17,6 +17,23 @@
     "population_year": 2025
   },
   {
+    "id": 208320,
+    "name": "Besch",
+    "state_id": 3020,
+    "state_code": "SL",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.50515185",
+    "longitude": "6.36942777",
+    "county_id": 3753,
+    "wikiDataId": "Q617959",
+    "type": "section",
+    "native": "Besch",
+    "timezone": "Europe/Berlin",
+    "population": 1478,
+    "population_year": 2019
+  },
+  {
     "id": 24094,
     "name": "Bexbach",
     "state_id": 3020,
@@ -76,7 +93,7 @@
     "country_code": "DE",
     "latitude": "49.52061000",
     "longitude": "6.67651000",
-    "county_id": null,
+    "county_id": 3753,
     "wikiDataId": "Q921024",
     "type": "section",
     "native": "Britten",
@@ -100,6 +117,23 @@
     "timezone": "Europe/Berlin",
     "population": 21295,
     "population_year": 2025
+  },
+  {
+    "id": 208312,
+    "name": "Eft",
+    "state_id": 3020,
+    "state_code": "SL",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.47533218",
+    "longitude": "6.44421793",
+    "county_id": 3753,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Eft",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 25014,
@@ -626,6 +660,23 @@
     "native": "Ottweiler",
     "timezone": "Europe/Berlin",
     "population": 14177,
+    "population_year": 2025
+  },
+  {
+    "id": 208071,
+    "name": "Perl",
+    "state_id": 3020,
+    "state_code": "SL",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.47340600",
+    "longitude": "6.38620800",
+    "county_id": 3753,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Perl",
+    "timezone": "Europe/Berlin",
+    "population": 9405,
     "population_year": 2025
   },
   {

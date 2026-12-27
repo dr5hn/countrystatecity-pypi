@@ -731,6 +731,23 @@
     "population_year": 2025
   },
   {
+    "id": 204368,
+    "name": "Briar Chapel",
+    "state_id": 1447,
+    "state_code": "NC",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "35.82416100",
+    "longitude": "-79.11683200",
+    "county_id": 433,
+    "wikiDataId": "Q108166814",
+    "type": "locality",
+    "native": "Briar Chapel",
+    "timezone": "America/New_York",
+    "population": 5108,
+    "population_year": 2020
+  },
+  {
     "id": 112753,
     "name": "Brices Creek",
     "state_id": 1447,
@@ -1560,7 +1577,7 @@
     "type": "locality",
     "native": "Currituck",
     "timezone": "America/New_York",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -4071,7 +4088,7 @@
     "country_code": "US",
     "latitude": "34.17934000",
     "longitude": "-77.84748000",
-    "county_id": null,
+    "county_id": 1945,
     "wikiDataId": "Q2022737",
     "type": "section",
     "native": "Masonboro",
@@ -5958,7 +5975,7 @@
     "country_code": "US",
     "latitude": "34.20934000",
     "longitude": "-77.84359000",
-    "county_id": null,
+    "county_id": 1945,
     "wikiDataId": "Q2024221",
     "type": "section",
     "native": "Seagate",
@@ -6883,6 +6900,23 @@
     "timezone": "America/New_York",
     "population": 1562,
     "population_year": null
+  },
+  {
+    "id": 204273,
+    "name": "Tryon",
+    "state_id": 1447,
+    "state_code": "NC",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "35.20880800",
+    "longitude": "-82.23790000",
+    "county_id": 2170,
+    "wikiDataId": "Q2029202",
+    "type": "town",
+    "native": "Tryon",
+    "timezone": "America/New_York",
+    "population": 1562,
+    "population_year": 2020
   },
   {
     "id": 127948,

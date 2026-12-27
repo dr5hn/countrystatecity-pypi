@@ -8,13 +8,13 @@
     "country_code": "IN",
     "latitude": "25.03967000",
     "longitude": "86.90247000",
-    "county_id": null,
+    "county_id": 11773,
     "wikiDataId": "Q1609229",
-    "type": "city",
+    "type": "municipality",
     "native": "अमरपुर",
     "timezone": "Asia/Kolkata",
     "population": 25336,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 166854,
@@ -26,12 +26,12 @@
     "latitude": "26.13464590",
     "longitude": "87.46540620",
     "county_id": 10809,
-    "wikiDataId": null,
+    "wikiDataId": "Q4660870",
     "type": "municipality",
     "native": "अररिया",
     "timezone": "Asia/Kolkata",
     "population": 79021,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 164943,
@@ -42,13 +42,13 @@
     "country_code": "IN",
     "latitude": "26.55030000",
     "longitude": "84.68010000",
-    "county_id": null,
+    "county_id": 10829,
     "wikiDataId": "Q582958",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 26014,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57739,
@@ -59,13 +59,13 @@
     "country_code": "IN",
     "latitude": "25.55629000",
     "longitude": "84.66335000",
-    "county_id": null,
+    "county_id": 10812,
     "wikiDataId": "Q588587",
-    "type": "city",
+    "type": "municipality",
     "native": "आरा",
     "timezone": "Asia/Kolkata",
     "population": 261430,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57747,
@@ -77,12 +77,12 @@
     "latitude": "25.25000000",
     "longitude": "84.68000000",
     "county_id": 11116,
-    "wikiDataId": null,
+    "wikiDataId": "Q957719",
     "type": "municipality",
     "native": "अरवल",
     "timezone": "Asia/Kolkata",
     "population": 51849,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57749,
@@ -93,13 +93,13 @@
     "country_code": "IN",
     "latitude": "25.15046000",
     "longitude": "86.68639000",
-    "county_id": null,
+    "county_id": 10825,
     "wikiDataId": "Q589912",
-    "type": "city",
+    "type": "municipality",
     "native": "असरगंज",
     "timezone": "Asia/Kolkata",
     "population": 6327,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57766,
@@ -110,13 +110,13 @@
     "country_code": "IN",
     "latitude": "24.75204000",
     "longitude": "84.37420000",
-    "county_id": null,
+    "county_id": 10810,
     "wikiDataId": "Q590550",
-    "type": "city",
+    "type": "municipality",
     "native": "औरंगाबाद",
     "timezone": "Asia/Kolkata",
     "population": 102244,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57796,
@@ -127,13 +127,13 @@
     "country_code": "IN",
     "latitude": "27.09918000",
     "longitude": "84.09003000",
-    "county_id": null,
+    "county_id": 10827,
     "wikiDataId": "Q590593",
-    "type": "city",
+    "type": "municipality",
     "native": "बगहा",
     "timezone": "Asia/Kolkata",
     "population": 112634,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57809,
@@ -144,13 +144,30 @@
     "country_code": "IN",
     "latitude": "26.26172000",
     "longitude": "87.82443000",
-    "county_id": null,
+    "county_id": 10821,
     "wikiDataId": "Q622603",
-    "type": "city",
+    "type": "municipality",
     "native": "बहादुरगंज",
     "timezone": "Asia/Kolkata",
     "population": 36993,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227281,
+    "name": "Bahadurpur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.11519000",
+    "longitude": "85.90236000",
+    "county_id": 10814,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4406,
+    "population_year": 2011
   },
   {
     "id": 57815,
@@ -162,12 +179,12 @@
     "latitude": "26.74063000",
     "longitude": "85.27323000",
     "county_id": 10836,
-    "wikiDataId": null,
+    "wikiDataId": "Q622827",
     "type": "municipality",
     "native": "बैरागनिया",
     "timezone": "Asia/Kolkata",
     "population": 42895,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57816,
@@ -178,13 +195,30 @@
     "country_code": "IN",
     "latitude": "25.86302000",
     "longitude": "87.74487000",
-    "county_id": null,
+    "county_id": 11778,
     "wikiDataId": "Q4848696",
-    "type": "city",
+    "type": "municipality",
     "native": "बैसी",
     "timezone": "Asia/Kolkata",
     "population": 1319,
     "population_year": null
+  },
+  {
+    "id": 226415,
+    "name": "Bakhri",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.59889000",
+    "longitude": "86.26074000",
+    "county_id": 10811,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 40043,
+    "population_year": 2011
   },
   {
     "id": 57818,
@@ -196,12 +230,29 @@
     "latitude": "25.46179000",
     "longitude": "85.53179000",
     "county_id": 10828,
-    "wikiDataId": null,
+    "wikiDataId": "Q622834",
     "type": "municipality",
     "native": "बख्तियारपुर",
     "timezone": "Asia/Kolkata",
     "population": 34533,
     "population_year": null
+  },
+  {
+    "id": 226414,
+    "name": "Balia",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.42139000",
+    "longitude": "86.31445000",
+    "county_id": 10811,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 47550,
+    "population_year": 2011
   },
   {
     "id": 57850,
@@ -229,13 +280,13 @@
     "country_code": "IN",
     "latitude": "24.88091000",
     "longitude": "86.92257000",
-    "county_id": null,
-    "wikiDataId": "Q43097",
-    "type": "city",
+    "county_id": 11773,
+    "wikiDataId": "Q1609246",
+    "type": "municipality",
     "native": "बांका",
     "timezone": "Asia/Kolkata",
     "population": 45977,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57855,
@@ -246,9 +297,9 @@
     "country_code": "IN",
     "latitude": "25.88857000",
     "longitude": "87.19421000",
-    "county_id": null,
+    "county_id": 11778,
     "wikiDataId": "Q4856831",
-    "type": "city",
+    "type": "municipality",
     "native": "बनमनखी",
     "timezone": "Asia/Kolkata",
     "population": 26806,
@@ -272,6 +323,23 @@
     "population_year": null
   },
   {
+    "id": 226498,
+    "name": "Bara",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.80579000",
+    "longitude": "84.78991000",
+    "county_id": 10815,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 5185,
+    "population_year": 2011
+  },
+  {
     "id": 57864,
     "name": "Barauli",
     "state_id": 4037,
@@ -280,13 +348,13 @@
     "country_code": "IN",
     "latitude": "26.38109000",
     "longitude": "84.58648000",
-    "county_id": null,
+    "county_id": 10816,
     "wikiDataId": "Q12440787",
-    "type": "city",
+    "type": "municipality",
     "native": "बरौली",
     "timezone": "Asia/Kolkata",
     "population": 41877,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 58141,
@@ -297,13 +365,13 @@
     "country_code": "IN",
     "latitude": "25.48339000",
     "longitude": "85.70928000",
-    "county_id": null,
+    "county_id": 10828,
     "wikiDataId": "Q709313",
-    "type": "city",
+    "type": "municipality",
     "native": "बाढ़",
     "timezone": "Asia/Kolkata",
     "population": 61470,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57873,
@@ -332,7 +400,7 @@
     "latitude": "25.28791000",
     "longitude": "86.57643000",
     "county_id": 10825,
-    "wikiDataId": null,
+    "wikiDataId": "Q15662903",
     "type": "locality",
     "native": "बरियारपुर",
     "timezone": "Asia/Kolkata",
@@ -349,7 +417,7 @@
     "latitude": "25.47509000",
     "longitude": "85.96813000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q4858518",
     "type": "city",
     "native": "बरुनी",
     "timezone": "Asia/Kolkata",
@@ -374,6 +442,23 @@
     "population_year": null
   },
   {
+    "id": 226714,
+    "name": "Behea",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.55707000",
+    "longitude": "84.43078000",
+    "county_id": 10812,
+    "wikiDataId": "Q760347",
+    "type": "municipality",
+    "native": "बिहिया",
+    "timezone": "Asia/Kolkata",
+    "population": 26707,
+    "population_year": 2011
+  },
+  {
     "id": 57927,
     "name": "Belsand",
     "state_id": 4037,
@@ -382,13 +467,30 @@
     "country_code": "IN",
     "latitude": "26.44365000",
     "longitude": "85.40076000",
-    "county_id": null,
+    "county_id": 10836,
     "wikiDataId": "Q721485",
-    "type": "city",
+    "type": "municipality",
     "native": "बेलसंड",
     "timezone": "Asia/Kolkata",
     "population": 20566,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226589,
+    "name": "Benipur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.05509000",
+    "longitude": "86.14557000",
+    "county_id": 10814,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 75317,
+    "population_year": 2011
   },
   {
     "id": 57941,
@@ -399,13 +501,13 @@
     "country_code": "IN",
     "latitude": "26.80229000",
     "longitude": "84.50311000",
-    "county_id": null,
+    "county_id": 10827,
     "wikiDataId": "Q759222",
-    "type": "city",
+    "type": "municipality",
     "native": "बेतिया",
     "timezone": "Asia/Kolkata",
     "population": 132209,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57947,
@@ -416,13 +518,13 @@
     "country_code": "IN",
     "latitude": "25.04049000",
     "longitude": "83.60749000",
-    "county_id": null,
+    "county_id": 11775,
     "wikiDataId": "Q759544",
-    "type": "city",
+    "type": "municipality",
     "native": "भाभुआ",
     "timezone": "Asia/Kolkata",
     "population": 50179,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 58009,
@@ -431,15 +533,15 @@
     "state_code": "BR",
     "country_id": 101,
     "country_code": "IN",
-    "latitude": "25.29023000",
-    "longitude": "87.06665000",
-    "county_id": null,
-    "wikiDataId": "Q49155",
-    "type": "city",
+    "latitude": "25.24446000",
+    "longitude": "86.97183000",
+    "county_id": 11774,
+    "wikiDataId": "Q760714",
+    "type": "municipality",
     "native": "भागलपुर",
     "timezone": "Asia/Kolkata",
     "population": 400146,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 57957,
@@ -489,7 +591,7 @@
     "type": "city",
     "native": "भोजपुर",
     "timezone": "Asia/Kolkata",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -501,13 +603,13 @@
     "country_code": "IN",
     "latitude": "25.20084000",
     "longitude": "85.52389000",
-    "county_id": null,
+    "county_id": 11776,
     "wikiDataId": "Q2308343",
-    "type": "city",
+    "type": "municipality",
     "native": "बिहारशरीफ",
     "timezone": "Asia/Kolkata",
     "population": 297268,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 58030,
@@ -518,13 +620,30 @@
     "country_code": "IN",
     "latitude": "25.73415000",
     "longitude": "86.98837000",
-    "county_id": null,
+    "county_id": 10823,
     "wikiDataId": "Q4907104",
-    "type": "city",
+    "type": "municipality",
     "native": "बिहारीगंज",
     "timezone": "Asia/Kolkata",
     "population": 32805,
     "population_year": null
+  },
+  {
+    "id": 226780,
+    "name": "Bihat",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.42534000",
+    "longitude": "86.02083000",
+    "county_id": 10811,
+    "wikiDataId": "Q15666445",
+    "type": "municipality",
+    "native": "बीहट गाँव",
+    "timezone": "Asia/Kolkata",
+    "population": 67952,
+    "population_year": 2011
   },
   {
     "id": 164873,
@@ -541,7 +660,24 @@
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 47549,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226375,
+    "name": "Bikram",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.44708000",
+    "longitude": "84.86261000",
+    "county_id": 10828,
+    "wikiDataId": "Q4907439",
+    "type": "municipality",
+    "native": "बिक्रम गाँव",
+    "timezone": "Asia/Kolkata",
+    "population": 22486,
+    "population_year": 2011
   },
   {
     "id": 58039,
@@ -552,13 +688,13 @@
     "country_code": "IN",
     "latitude": "25.21073000",
     "longitude": "84.25508000",
-    "county_id": null,
+    "county_id": 10830,
     "wikiDataId": "Q796526",
-    "type": "city",
+    "type": "municipality",
     "native": "बिक्रमगंज",
     "timezone": "Asia/Kolkata",
     "population": 48465,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 58160,
@@ -569,13 +705,13 @@
     "country_code": "IN",
     "latitude": "26.50823000",
     "longitude": "87.01194000",
-    "county_id": null,
+    "county_id": 10838,
     "wikiDataId": "Q858315",
-    "type": "city",
+    "type": "municipality",
     "native": "बीरपुर",
     "timezone": "Asia/Kolkata",
     "population": 19932,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 58089,
@@ -586,13 +722,13 @@
     "country_code": "IN",
     "latitude": "24.69808000",
     "longitude": "84.98690000",
-    "county_id": null,
+    "county_id": 10815,
     "wikiDataId": "Q176767",
-    "type": "city",
+    "type": "municipality",
     "native": "बोधगया",
     "timezone": "Asia/Kolkata",
     "population": 38439,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 166860,
@@ -604,12 +740,12 @@
     "latitude": "25.56049000",
     "longitude": "83.98054000",
     "county_id": 10813,
-    "wikiDataId": null,
+    "wikiDataId": "Q861160",
     "type": "municipality",
     "native": "बक्सर",
     "timezone": "Asia/Kolkata",
     "population": 102861,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131590,
@@ -620,13 +756,47 @@
     "country_code": "IN",
     "latitude": "26.41598000",
     "longitude": "85.04665000",
-    "county_id": null,
+    "county_id": 10829,
     "wikiDataId": "Q1924830",
-    "type": "city",
+    "type": "municipality",
     "native": "चकिया",
     "timezone": "Asia/Kolkata",
     "population": 20686,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226362,
+    "name": "Chanari",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.91560000",
+    "longitude": "83.79684000",
+    "county_id": 10830,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6569,
+    "population_year": 2011
+  },
+  {
+    "id": 227268,
+    "name": "Chanpatia",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.94442000",
+    "longitude": "84.53770000",
+    "county_id": 10827,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 27095,
+    "population_year": 2011
   },
   {
     "id": 131605,
@@ -637,13 +807,13 @@
     "country_code": "IN",
     "latitude": "25.78031000",
     "longitude": "84.74709000",
-    "county_id": null,
+    "county_id": 10833,
     "wikiDataId": "Q1755440",
-    "type": "city",
+    "type": "municipality",
     "native": "छपरा",
     "timezone": "Asia/Kolkata",
     "population": 202352,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131541,
@@ -677,7 +847,7 @@
     "native": "कोलगोंग",
     "timezone": "Asia/Kolkata",
     "population": 33700,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131647,
@@ -689,12 +859,29 @@
     "latitude": "25.66795000",
     "longitude": "85.83636000",
     "county_id": 10832,
-    "wikiDataId": null,
+    "wikiDataId": "Q1192126",
     "type": "municipality",
     "native": "दलसिंह सराय",
     "timezone": "Asia/Kolkata",
     "population": 23862,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227390,
+    "name": "Damodarpur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.13969000",
+    "longitude": "85.35087000",
+    "county_id": 10826,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 13884,
+    "population_year": 2011
   },
   {
     "id": 167525,
@@ -706,12 +893,29 @@
     "latitude": "26.15699900",
     "longitude": "85.89950650",
     "county_id": 10814,
-    "wikiDataId": null,
+    "wikiDataId": "Q1136189",
     "type": "municipality",
     "native": "दरभंगा",
     "timezone": "Asia/Kolkata",
     "population": 296039,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226715,
+    "name": "Dariapur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.38520000",
+    "longitude": "85.96403000",
+    "county_id": 10828,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4851,
+    "population_year": 2011
   },
   {
     "id": 131664,
@@ -722,13 +926,13 @@
     "country_code": "IN",
     "latitude": "25.03473000",
     "longitude": "84.40095000",
-    "county_id": null,
+    "county_id": 10810,
     "wikiDataId": "Q1191619",
-    "type": "city",
+    "type": "municipality",
     "native": "दौडनगर",
     "timezone": "Asia/Kolkata",
     "population": 52364,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131677,
@@ -756,13 +960,13 @@
     "country_code": "IN",
     "latitude": "26.67479000",
     "longitude": "85.16698000",
-    "county_id": null,
+    "county_id": 10829,
     "wikiDataId": "Q1257018",
-    "type": "city",
+    "type": "municipality",
     "native": "ढाका",
     "timezone": "Asia/Kolkata",
     "population": 42063,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131767,
@@ -773,13 +977,13 @@
     "country_code": "IN",
     "latitude": "25.74434000",
     "longitude": "85.01003000",
-    "county_id": null,
+    "county_id": 10833,
     "wikiDataId": "Q1255941",
-    "type": "city",
+    "type": "municipality",
     "native": "दिघवारा",
     "timezone": "Asia/Kolkata",
     "population": 32741,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131773,
@@ -797,6 +1001,23 @@
     "timezone": "Asia/Kolkata",
     "population": 152940,
     "population_year": null
+  },
+  {
+    "id": 227385,
+    "name": "Dumari urf Damodarpur Shahjahan",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.10482000",
+    "longitude": "85.35775000",
+    "county_id": 10826,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6301,
+    "population_year": 2011
   },
   {
     "id": 131798,
@@ -824,13 +1045,30 @@
     "country_code": "IN",
     "latitude": "25.55265000",
     "longitude": "84.15149000",
-    "county_id": null,
+    "county_id": 10813,
     "wikiDataId": "Q1524667",
-    "type": "city",
+    "type": "municipality",
     "native": "दुमरांव",
     "timezone": "Asia/Kolkata",
     "population": 53618,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226318,
+    "name": "Ekangarsarai",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.22340000",
+    "longitude": "85.22978000",
+    "county_id": 11776,
+    "wikiDataId": "Q5350295",
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6672,
+    "population_year": 2011
   },
   {
     "id": 131873,
@@ -847,7 +1085,7 @@
     "native": "फतवा",
     "timezone": "Asia/Kolkata",
     "population": 50961,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131878,
@@ -858,13 +1096,13 @@
     "country_code": "IN",
     "latitude": "26.30253000",
     "longitude": "87.26556000",
-    "county_id": null,
+    "county_id": 10809,
     "wikiDataId": "Q721265",
-    "type": "city",
+    "type": "municipality",
     "native": "फोर्बेस्गंज",
     "timezone": "Asia/Kolkata",
     "population": 50475,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131932,
@@ -875,13 +1113,13 @@
     "country_code": "IN",
     "latitude": "24.79686000",
     "longitude": "85.00385000",
-    "county_id": null,
+    "county_id": 10815,
     "wikiDataId": "Q251329",
-    "type": "city",
+    "type": "municipality",
     "native": "गया",
     "timezone": "Asia/Kolkata",
-    "population": 474093,
-    "population_year": null
+    "population": 468614,
+    "population_year": 2011
   },
   {
     "id": 131943,
@@ -901,6 +1139,23 @@
     "population_year": null
   },
   {
+    "id": 226304,
+    "name": "Ghoghardiha",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.27986000",
+    "longitude": "86.47001000",
+    "county_id": 10824,
+    "wikiDataId": "Q1706849",
+    "type": "municipality",
+    "native": "घोघरडीहा",
+    "timezone": "Asia/Kolkata",
+    "population": 18257,
+    "population_year": 2011
+  },
+  {
     "id": 164894,
     "name": "Gogri Jamalpur",
     "state_id": 4037,
@@ -909,13 +1164,13 @@
     "country_code": "IN",
     "latitude": "25.41117000",
     "longitude": "86.65925000",
-    "county_id": null,
+    "county_id": 10820,
     "wikiDataId": "Q1708379",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 37753,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 167534,
@@ -927,12 +1182,29 @@
     "latitude": "26.47000000",
     "longitude": "84.43000000",
     "county_id": 10816,
-    "wikiDataId": null,
+    "wikiDataId": "Q720133",
     "type": "municipality",
     "native": "गोपालगंज",
     "timezone": "Asia/Kolkata",
     "population": 67339,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227389,
+    "name": "Habibpur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.23828000",
+    "longitude": "86.94676000",
+    "county_id": 11774,
+    "wikiDataId": "Q1706714",
+    "type": "locality",
+    "native": "हबीबपुर",
+    "timezone": "Asia/Kolkata",
+    "population": 12063,
+    "population_year": 2011
   },
   {
     "id": 132138,
@@ -943,13 +1215,64 @@
     "country_code": "IN",
     "latitude": "25.68544000",
     "longitude": "85.20981000",
-    "county_id": null,
+    "county_id": 11779,
     "wikiDataId": "Q1949403",
-    "type": "city",
+    "type": "municipality",
     "native": "हाजीपुर",
     "timezone": "Asia/Kolkata",
     "population": 147688,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226292,
+    "name": "Hanspura",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.05720000",
+    "longitude": "84.54899000",
+    "county_id": 10810,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 7940,
+    "population_year": 2011
+  },
+  {
+    "id": 226710,
+    "name": "Hat Saraiya",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.79460000",
+    "longitude": "84.48534000",
+    "county_id": 10827,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6863,
+    "population_year": 2011
+  },
+  {
+    "id": 226290,
+    "name": "Hathua",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.35535000",
+    "longitude": "84.29759000",
+    "county_id": 10816,
+    "wikiDataId": "Q108607519",
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 7156,
+    "population_year": 2011
   },
   {
     "id": 132095,
@@ -960,13 +1283,13 @@
     "country_code": "IN",
     "latitude": "25.31642000",
     "longitude": "85.28234000",
-    "county_id": null,
+    "county_id": 11776,
     "wikiDataId": "Q2734910",
-    "type": "city",
+    "type": "municipality",
     "native": "हिलसा",
     "timezone": "Asia/Kolkata",
     "population": 51052,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132107,
@@ -977,13 +1300,13 @@
     "country_code": "IN",
     "latitude": "24.83360000",
     "longitude": "85.41729000",
-    "county_id": null,
+    "county_id": 11777,
     "wikiDataId": "Q2317259",
-    "type": "city",
+    "type": "municipality",
     "native": "हिसुआ",
     "timezone": "Asia/Kolkata",
     "population": 32585,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132174,
@@ -994,13 +1317,13 @@
     "country_code": "IN",
     "latitude": "25.14075000",
     "longitude": "85.20587000",
-    "county_id": null,
+    "county_id": 11776,
     "wikiDataId": "Q1747221",
-    "type": "city",
+    "type": "municipality",
     "native": "इस्लामपुर",
     "timezone": "Asia/Kolkata",
     "population": 35641,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132188,
@@ -1011,13 +1334,13 @@
     "country_code": "IN",
     "latitude": "25.46811000",
     "longitude": "84.41939000",
-    "county_id": null,
+    "county_id": 10812,
     "wikiDataId": "Q5475354",
-    "type": "city",
+    "type": "municipality",
     "native": "जगदीशपुर",
     "timezone": "Asia/Kolkata",
     "population": 32447,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132198,
@@ -1034,7 +1357,7 @@
     "native": "जहानाबाद",
     "timezone": "Asia/Kolkata",
     "population": 103202,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132258,
@@ -1045,13 +1368,13 @@
     "country_code": "IN",
     "latitude": "26.59048000",
     "longitude": "86.13791000",
-    "county_id": null,
+    "county_id": 10824,
     "wikiDataId": "Q744260",
-    "type": "city",
+    "type": "municipality",
     "native": "जयनगर",
     "timezone": "Asia/Kolkata",
     "population": 21782,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132234,
@@ -1080,12 +1403,29 @@
     "latitude": "24.92000000",
     "longitude": "86.22000000",
     "county_id": 10817,
-    "wikiDataId": null,
+    "wikiDataId": "Q385987",
     "type": "municipality",
     "native": "जमुई",
     "timezone": "Asia/Kolkata",
     "population": 87357,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226711,
+    "name": "Janpur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.29578000",
+    "longitude": "84.87894000",
+    "county_id": 10828,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 10614,
+    "population_year": 2011
   },
   {
     "id": 132274,
@@ -1096,13 +1436,13 @@
     "country_code": "IN",
     "latitude": "24.77107000",
     "longitude": "86.37888000",
-    "county_id": null,
+    "county_id": 10817,
     "wikiDataId": "Q2287048",
-    "type": "city",
+    "type": "municipality",
     "native": "झा-झा",
     "timezone": "Asia/Kolkata",
     "population": 40646,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132267,
@@ -1113,9 +1453,9 @@
     "country_code": "IN",
     "latitude": "26.26467000",
     "longitude": "86.27993000",
-    "county_id": null,
+    "county_id": 10824,
     "wikiDataId": "Q607709",
-    "type": "city",
+    "type": "municipality",
     "native": "झंझारपुर",
     "timezone": "Asia/Kolkata",
     "population": 31283,
@@ -1130,13 +1470,13 @@
     "country_code": "IN",
     "latitude": "26.39905000",
     "longitude": "87.26525000",
-    "county_id": null,
+    "county_id": 10809,
     "wikiDataId": "Q2286929",
-    "type": "city",
+    "type": "municipality",
     "native": "जोगबनी",
     "timezone": "Asia/Kolkata",
     "population": 39281,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132337,
@@ -1164,13 +1504,13 @@
     "country_code": "IN",
     "latitude": "26.21421000",
     "longitude": "85.29749000",
-    "county_id": null,
+    "county_id": 10826,
     "wikiDataId": "Q720116",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 25051,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132417,
@@ -1181,13 +1521,30 @@
     "country_code": "IN",
     "latitude": "25.85643000",
     "longitude": "87.53836000",
-    "county_id": null,
+    "county_id": 11778,
     "wikiDataId": "Q2231019",
-    "type": "city",
+    "type": "municipality",
     "native": "कस्बा",
     "timezone": "Asia/Kolkata",
     "population": 30421,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227391,
+    "name": "Kataiya",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.56807000",
+    "longitude": "84.08330000",
+    "county_id": 10816,
+    "wikiDataId": "Q2560581",
+    "type": "municipality",
+    "native": "कटेया",
+    "timezone": "Asia/Kolkata",
+    "population": 20193,
+    "population_year": 2011
   },
   {
     "id": 132423,
@@ -1199,12 +1556,29 @@
     "latitude": "25.50000000",
     "longitude": "87.60000000",
     "county_id": 10819,
-    "wikiDataId": null,
+    "wikiDataId": "Q172903",
     "type": "municipality",
     "native": "कटिहार",
     "timezone": "Asia/Kolkata",
     "population": 3071029,
     "population_year": null
+  },
+  {
+    "id": 226240,
+    "name": "Kesaria",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.34992000",
+    "longitude": "84.87086000",
+    "county_id": 10829,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 18984,
+    "population_year": 2011
   },
   {
     "id": 132451,
@@ -1215,9 +1589,9 @@
     "country_code": "IN",
     "latitude": "25.50220000",
     "longitude": "86.46708000",
-    "county_id": null,
+    "county_id": 10820,
     "wikiDataId": "Q2070587",
-    "type": "city",
+    "type": "municipality",
     "native": "खगरिया",
     "timezone": "Asia/Kolkata",
     "population": 49982,
@@ -1232,9 +1606,9 @@
     "country_code": "IN",
     "latitude": "25.57898000",
     "longitude": "85.04564000",
-    "county_id": null,
+    "county_id": 10828,
     "wikiDataId": "Q2120482",
-    "type": "city",
+    "type": "municipality",
     "native": "खगौल",
     "timezone": "Asia/Kolkata",
     "population": 51577,
@@ -1266,13 +1640,13 @@
     "country_code": "IN",
     "latitude": "25.48174000",
     "longitude": "85.38492000",
-    "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "county_id": 10828,
+    "wikiDataId": "Q2231739",
+    "type": "municipality",
     "native": "खुसरोपुर",
     "timezone": "Asia/Kolkata",
     "population": 15731,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132529,
@@ -1288,7 +1662,7 @@
     "type": "municipality",
     "native": "किशनगंज",
     "timezone": "Asia/Kolkata",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -1300,13 +1674,13 @@
     "country_code": "IN",
     "latitude": "25.32643000",
     "longitude": "84.25983000",
-    "county_id": null,
+    "county_id": 10830,
     "wikiDataId": "Q2239138",
-    "type": "city",
+    "type": "municipality",
     "native": "कोआथ",
     "timezone": "Asia/Kolkata",
     "population": 18890,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132548,
@@ -1318,12 +1692,29 @@
     "latitude": "25.58055000",
     "longitude": "84.79751000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q2241472",
     "type": "city",
     "native": "कोइलवर",
     "timezone": "Asia/Kolkata",
     "population": 25494,
     "population_year": null
+  },
+  {
+    "id": 226845,
+    "name": "Kurthaur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.56205000",
+    "longitude": "85.12165000",
+    "county_id": 10828,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 9880,
+    "population_year": 2011
   },
   {
     "id": 132795,
@@ -1334,13 +1725,30 @@
     "country_code": "IN",
     "latitude": "25.86894000",
     "longitude": "85.17394000",
-    "county_id": null,
+    "county_id": 11779,
     "wikiDataId": "Q720183",
-    "type": "city",
+    "type": "municipality",
     "native": "लालगंज",
     "timezone": "Asia/Kolkata",
     "population": 37098,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226781,
+    "name": "Laruara",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.45398000",
+    "longitude": "86.12121000",
+    "county_id": 10811,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 9376,
+    "population_year": 2011
   },
   {
     "id": 132781,
@@ -1374,7 +1782,7 @@
     "native": "मधेपुरा",
     "timezone": "Asia/Kolkata",
     "population": 54472,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132815,
@@ -1385,13 +1793,13 @@
     "country_code": "IN",
     "latitude": "26.35367000",
     "longitude": "86.07169000",
-    "county_id": null,
+    "county_id": 10824,
     "wikiDataId": "Q2767858",
-    "type": "city",
+    "type": "municipality",
     "native": "मधुबनी",
     "timezone": "Asia/Kolkata",
     "population": 75736,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132849,
@@ -1402,13 +1810,13 @@
     "country_code": "IN",
     "latitude": "26.11017000",
     "longitude": "84.50365000",
-    "county_id": null,
+    "county_id": 10837,
     "wikiDataId": "Q2733647",
-    "type": "city",
+    "type": "municipality",
     "native": "महाराजगनी",
     "timezone": "Asia/Kolkata",
     "population": 24282,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 164871,
@@ -1425,7 +1833,7 @@
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 48293,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132859,
@@ -1436,13 +1844,30 @@
     "country_code": "IN",
     "latitude": "26.23218000",
     "longitude": "84.16349000",
-    "county_id": null,
+    "county_id": 10837,
     "wikiDataId": "Q2563828",
-    "type": "city",
+    "type": "municipality",
     "native": "मैरवा",
     "timezone": "Asia/Kolkata",
     "population": 23565,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227386,
+    "name": "Majhauli Khetal",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.11016000",
+    "longitude": "85.36642000",
+    "county_id": 10826,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6820,
+    "population_year": 2011
   },
   {
     "id": 164907,
@@ -1453,13 +1878,13 @@
     "country_code": "IN",
     "latitude": "25.06567000",
     "longitude": "84.97247000",
-    "county_id": null,
+    "county_id": 10818,
     "wikiDataId": "Q2453320",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 31994,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132901,
@@ -1470,13 +1895,13 @@
     "country_code": "IN",
     "latitude": "25.64602000",
     "longitude": "84.87291000",
-    "county_id": null,
+    "county_id": 10828,
     "wikiDataId": "Q2317827",
-    "type": "city",
+    "type": "municipality",
     "native": "मनेर",
     "timezone": "Asia/Kolkata",
     "population": 40068,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132911,
@@ -1487,13 +1912,30 @@
     "country_code": "IN",
     "latitude": "25.33891000",
     "longitude": "87.61998000",
-    "county_id": null,
+    "county_id": 10819,
     "wikiDataId": "Q2453339",
-    "type": "city",
+    "type": "municipality",
     "native": "मनिहारी",
     "timezone": "Asia/Kolkata",
     "population": 26629,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226771,
+    "name": "Mansurchak",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.62314000",
+    "longitude": "85.92076000",
+    "county_id": 10811,
+    "wikiDataId": "Q60050945",
+    "type": "locality",
+    "native": "मंसूरचक",
+    "timezone": "Asia/Kolkata",
+    "population": 5359,
+    "population_year": 2011
   },
   {
     "id": 132935,
@@ -1504,13 +1946,13 @@
     "country_code": "IN",
     "latitude": "25.97349000",
     "longitude": "84.86796000",
-    "county_id": null,
+    "county_id": 10833,
     "wikiDataId": "Q2560728",
-    "type": "city",
+    "type": "municipality",
     "native": "मढ़ौरा",
     "timezone": "Asia/Kolkata",
     "population": 29932,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132938,
@@ -1530,6 +1972,23 @@
     "population_year": null
   },
   {
+    "id": 226177,
+    "name": "Mehsi",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.35574000",
+    "longitude": "85.09251000",
+    "county_id": 10829,
+    "wikiDataId": "Q6809876",
+    "type": "municipality",
+    "native": "मेहसी",
+    "timezone": "Asia/Kolkata",
+    "population": 25995,
+    "population_year": 2011
+  },
+  {
     "id": 164941,
     "name": "Mirganj",
     "state_id": 4037,
@@ -1538,13 +1997,13 @@
     "country_code": "IN",
     "latitude": "26.37345000",
     "longitude": "84.33489000",
-    "county_id": null,
+    "county_id": 10816,
     "wikiDataId": "Q1924859",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 26240,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132984,
@@ -1572,13 +2031,13 @@
     "country_code": "IN",
     "latitude": "25.39662000",
     "longitude": "85.92190000",
-    "county_id": null,
+    "county_id": 10828,
     "wikiDataId": "Q2453482",
-    "type": "city",
+    "type": "municipality",
     "native": "मोकामेह",
     "timezone": "Asia/Kolkata",
     "population": 60678,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133005,
@@ -1589,13 +2048,30 @@
     "country_code": "IN",
     "latitude": "26.64862000",
     "longitude": "84.91656000",
-    "county_id": null,
+    "county_id": 10829,
     "wikiDataId": "Q1774606",
-    "type": "city",
+    "type": "municipality",
     "native": "मोतिहारी",
     "timezone": "Asia/Kolkata",
     "population": 126158,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227276,
+    "name": "Motipur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.25267000",
+    "longitude": "85.16076000",
+    "county_id": 10826,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 28572,
+    "population_year": 2011
   },
   {
     "id": 132991,
@@ -1640,13 +2116,13 @@
     "country_code": "IN",
     "latitude": "25.89690000",
     "longitude": "86.99577000",
-    "county_id": null,
+    "county_id": 10823,
     "wikiDataId": "Q2560591",
-    "type": "city",
+    "type": "municipality",
     "native": "मुरलीगंज",
     "timezone": "Asia/Kolkata",
     "population": 28691,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 167570,
@@ -1658,7 +2134,7 @@
     "latitude": "26.12000000",
     "longitude": "85.38333333",
     "county_id": 10826,
-    "wikiDataId": null,
+    "wikiDataId": "Q1453196",
     "type": "municipality",
     "native": "मुजफ्फरपुर",
     "timezone": "Asia/Kolkata",
@@ -1674,13 +2150,13 @@
     "country_code": "IN",
     "latitude": "24.60681000",
     "longitude": "84.12624000",
-    "county_id": null,
+    "county_id": 10810,
     "wikiDataId": "Q2453472",
-    "type": "city",
+    "type": "municipality",
     "native": "नबीनगर",
     "timezone": "Asia/Kolkata",
     "population": 23984,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133262,
@@ -1708,13 +2184,13 @@
     "country_code": "IN",
     "latitude": "27.10383000",
     "longitude": "84.46185000",
-    "county_id": null,
+    "county_id": 10827,
     "wikiDataId": "Q539905",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 49507,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133279,
@@ -1725,13 +2201,13 @@
     "country_code": "IN",
     "latitude": "25.05140000",
     "longitude": "84.32839000",
-    "county_id": null,
+    "county_id": 10830,
     "wikiDataId": "Q6967322",
-    "type": "city",
+    "type": "municipality",
     "native": "नासरीगंज",
     "timezone": "Asia/Kolkata",
     "population": 23819,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 164952,
@@ -1742,13 +2218,13 @@
     "country_code": "IN",
     "latitude": "25.49856000",
     "longitude": "84.96084000",
-    "county_id": null,
+    "county_id": 10828,
     "wikiDataId": "Q6981069",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 25011,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133182,
@@ -1759,13 +2235,13 @@
     "country_code": "IN",
     "latitude": "25.38807000",
     "longitude": "87.09906000",
-    "county_id": null,
+    "county_id": 11774,
     "wikiDataId": "Q2453298",
-    "type": "city",
+    "type": "municipality",
     "native": "नौगछिया",
     "timezone": "Asia/Kolkata",
     "population": 49069,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133192,
@@ -1774,15 +2250,15 @@
     "state_code": "BR",
     "country_id": 101,
     "country_code": "IN",
-    "latitude": "24.75000000",
-    "longitude": "85.50000000",
-    "county_id": null,
-    "wikiDataId": "Q100067",
-    "type": "city",
+    "latitude": "24.88670000",
+    "longitude": "85.54364000",
+    "county_id": 11777,
+    "wikiDataId": "Q1929549",
+    "type": "municipality",
     "native": "नवादा",
     "timezone": "Asia/Kolkata",
     "population": 98029,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133222,
@@ -1793,13 +2269,13 @@
     "country_code": "IN",
     "latitude": "26.31397000",
     "longitude": "86.58537000",
-    "county_id": null,
+    "county_id": 10838,
     "wikiDataId": "Q545770",
-    "type": "city",
+    "type": "municipality",
     "native": "निर्मली",
     "timezone": "Asia/Kolkata",
     "population": 20189,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 165051,
@@ -1827,13 +2303,115 @@
     "country_code": "IN",
     "latitude": "25.10479000",
     "longitude": "84.11620000",
-    "county_id": null,
+    "county_id": 10830,
     "wikiDataId": "Q3726176",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 27302,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226779,
+    "name": "Nurpur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.42405000",
+    "longitude": "86.04353000",
+    "county_id": 10811,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 7202,
+    "population_year": 2011
+  },
+  {
+    "id": 226148,
+    "name": "Obra",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.89103000",
+    "longitude": "84.37423000",
+    "county_id": 10810,
+    "wikiDataId": "Q7075320",
+    "type": "locality",
+    "native": "ओबरा",
+    "timezone": "Asia/Kolkata",
+    "population": 14786,
+    "population_year": 2011
+  },
+  {
+    "id": 227387,
+    "name": "Padri",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.16448000",
+    "longitude": "85.91243000",
+    "county_id": 10814,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 7566,
+    "population_year": 2011
+  },
+  {
+    "id": 226843,
+    "name": "Paharpur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.75898000",
+    "longitude": "84.96812000",
+    "county_id": 10815,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 1894,
+    "population_year": 2011
+  },
+  {
+    "id": 227275,
+    "name": "Pakri Dayal",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.56271000",
+    "longitude": "85.04520000",
+    "county_id": 10829,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 29582,
+    "population_year": 2011
+  },
+  {
+    "id": 226707,
+    "name": "Pareo",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.55819000",
+    "longitude": "84.80170000",
+    "county_id": 10828,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8435,
+    "population_year": 2011
   },
   {
     "id": 133373,
@@ -1862,12 +2440,29 @@
     "latitude": "25.61000000",
     "longitude": "85.14138889",
     "county_id": 10828,
-    "wikiDataId": null,
+    "wikiDataId": "Q80484",
     "type": "municipality",
     "native": "पटना",
     "timezone": "Asia/Kolkata",
     "population": 1684222,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227392,
+    "name": "Phulwari Sharif",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.57765000",
+    "longitude": "85.07246000",
+    "county_id": 10828,
+    "wikiDataId": "Q2733615",
+    "type": "municipality",
+    "native": "फुलवारीशरीफ",
+    "timezone": "Asia/Kolkata",
+    "population": 81740,
+    "population_year": 2011
   },
   {
     "id": 133459,
@@ -1878,13 +2473,13 @@
     "country_code": "IN",
     "latitude": "25.33218000",
     "longitude": "84.40454000",
-    "county_id": null,
+    "county_id": 10812,
     "wikiDataId": "Q2228653",
-    "type": "city",
+    "type": "municipality",
     "native": "पिरो",
     "timezone": "Asia/Kolkata",
     "population": 33785,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133509,
@@ -1902,6 +2497,23 @@
     "timezone": "Asia/Kolkata",
     "population": 15129,
     "population_year": null
+  },
+  {
+    "id": 226112,
+    "name": "Puraini",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.14257000",
+    "longitude": "86.97967000",
+    "county_id": 11774,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 30829,
+    "population_year": 2011
   },
   {
     "id": 133570,
@@ -1946,13 +2558,13 @@
     "country_code": "IN",
     "latitude": "24.81757000",
     "longitude": "84.63445000",
-    "county_id": null,
+    "county_id": 10810,
     "wikiDataId": "Q2560697",
-    "type": "city",
+    "type": "municipality",
     "native": "रफीगंज",
     "timezone": "Asia/Kolkata",
     "population": 35536,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133582,
@@ -1969,7 +2581,7 @@
     "native": "रघुनाथपुर",
     "timezone": "Asia/Kolkata",
     "population": 6355,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133678,
@@ -1980,13 +2592,30 @@
     "country_code": "IN",
     "latitude": "25.02828000",
     "longitude": "85.42079000",
-    "county_id": null,
+    "county_id": 11776,
     "wikiDataId": "Q863683",
-    "type": "city",
+    "type": "municipality",
     "native": "राजगीर",
     "timezone": "Asia/Kolkata",
     "population": 41587,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226104,
+    "name": "Ramgarh",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.28893000",
+    "longitude": "83.65355000",
+    "county_id": 11775,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8690,
+    "population_year": 2011
   },
   {
     "id": 133701,
@@ -1997,13 +2626,13 @@
     "country_code": "IN",
     "latitude": "27.16371000",
     "longitude": "84.32342000",
-    "county_id": null,
+    "county_id": 10827,
     "wikiDataId": "Q2228976",
-    "type": "city",
+    "type": "municipality",
     "native": "रामनगर",
     "timezone": "Asia/Kolkata",
-    "population": 51244,
-    "population_year": null
+    "population": 48411,
+    "population_year": 2011
   },
   {
     "id": 133621,
@@ -2014,9 +2643,9 @@
     "country_code": "IN",
     "latitude": "26.97982000",
     "longitude": "84.85065000",
-    "county_id": null,
+    "county_id": 10829,
     "wikiDataId": "Q2087576",
-    "type": "city",
+    "type": "municipality",
     "native": "रक्सौल",
     "timezone": "Asia/Kolkata",
     "population": 55536,
@@ -2031,13 +2660,13 @@
     "country_code": "IN",
     "latitude": "25.78976000",
     "longitude": "84.63596000",
-    "county_id": null,
+    "county_id": 10833,
     "wikiDataId": "Q2453460",
-    "type": "city",
+    "type": "municipality",
     "native": "रेवेलगंज",
     "timezone": "Asia/Kolkata",
     "population": 39039,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133656,
@@ -2057,6 +2686,23 @@
     "population_year": null
   },
   {
+    "id": 226099,
+    "name": "Sabour",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.24280000",
+    "longitude": "87.04465000",
+    "county_id": 11774,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 12575,
+    "population_year": 2011
+  },
+  {
     "id": 133748,
     "name": "Sagauli",
     "state_id": 4037,
@@ -2065,13 +2711,13 @@
     "country_code": "IN",
     "latitude": "26.76390000",
     "longitude": "84.74341000",
-    "county_id": null,
+    "county_id": 10829,
     "wikiDataId": "Q7399079",
-    "type": "city",
+    "type": "municipality",
     "native": "सागौली",
     "timezone": "Asia/Kolkata",
     "population": 38815,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133749,
@@ -2082,13 +2728,30 @@
     "country_code": "IN",
     "latitude": "25.87498000",
     "longitude": "86.59611000",
-    "county_id": null,
+    "county_id": 10831,
     "wikiDataId": "Q1949422",
-    "type": "city",
+    "type": "municipality",
     "native": "सहरसा",
     "timezone": "Asia/Kolkata",
     "population": 156540,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226096,
+    "name": "Sahebganj",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.30831000",
+    "longitude": "84.92695000",
+    "county_id": 10826,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 23224,
+    "population_year": 2011
   },
   {
     "id": 133767,
@@ -2097,15 +2760,49 @@
     "state_code": "BR",
     "country_id": 101,
     "country_code": "IN",
-    "latitude": "25.75000000",
-    "longitude": "85.91667000",
+    "latitude": "25.86222000",
+    "longitude": "85.77953000",
     "county_id": 10832,
     "wikiDataId": null,
     "type": "municipality",
     "native": "समस्तीपुर",
     "timezone": "Asia/Kolkata",
-    "population": 67925,
-    "population_year": null
+    "population": 62935,
+    "population_year": 2011
+  },
+  {
+    "id": 226706,
+    "name": "Sanrha",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.79787000",
+    "longitude": "84.75045000",
+    "county_id": 10833,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 11362,
+    "population_year": 2011
+  },
+  {
+    "id": 226712,
+    "name": "Saraiya",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.80118000",
+    "longitude": "84.08160000",
+    "county_id": 10830,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8260,
+    "population_year": 2011
   },
   {
     "id": 164845,
@@ -2116,13 +2813,30 @@
     "country_code": "IN",
     "latitude": "24.94942000",
     "longitude": "84.01645000",
-    "county_id": null,
+    "county_id": 10830,
     "wikiDataId": "Q1949410",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 147408,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226776,
+    "name": "Satghara",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.39772000",
+    "longitude": "86.16784000",
+    "county_id": 10824,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8060,
+    "population_year": 2011
   },
   {
     "id": 133852,
@@ -2142,6 +2856,23 @@
     "population_year": null
   },
   {
+    "id": 227380,
+    "name": "Shahjangi",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.23142000",
+    "longitude": "86.95432000",
+    "county_id": 11774,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 3866,
+    "population_year": 2011
+  },
+  {
     "id": 133902,
     "name": "Shahpur",
     "state_id": 4037,
@@ -2150,13 +2881,13 @@
     "country_code": "IN",
     "latitude": "25.60293000",
     "longitude": "84.40412000",
-    "county_id": null,
+    "county_id": 10812,
     "wikiDataId": "Q1925497",
-    "type": "city",
+    "type": "municipality",
     "native": "शाहपुर",
     "timezone": "Asia/Kolkata",
     "population": 17767,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133858,
@@ -2168,12 +2899,29 @@
     "latitude": "25.13073000",
     "longitude": "85.78176000",
     "county_id": 10834,
-    "wikiDataId": null,
+    "wikiDataId": "Q2341756",
     "type": "municipality",
     "native": "शेखपुरा",
     "timezone": "Asia/Kolkata",
     "population": 62927,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227388,
+    "name": "Shekhpura",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "26.14387000",
+    "longitude": "85.39071000",
+    "county_id": 10826,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 10204,
+    "population_year": 2011
   },
   {
     "id": 133860,
@@ -2201,13 +2949,13 @@
     "country_code": "IN",
     "latitude": "24.55950000",
     "longitude": "84.79162000",
-    "county_id": null,
+    "county_id": 10815,
     "wikiDataId": "Q2560001",
-    "type": "city",
+    "type": "municipality",
     "native": "शेरघाटी",
     "timezone": "Asia/Kolkata",
     "population": 40666,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133933,
@@ -2218,13 +2966,30 @@
     "country_code": "IN",
     "latitude": "25.08358000",
     "longitude": "85.42804000",
-    "county_id": null,
+    "county_id": 11776,
     "wikiDataId": null,
-    "type": "city",
+    "type": "municipality",
     "native": "सिलाओ",
     "timezone": "Asia/Kolkata",
     "population": 25674,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227381,
+    "name": "Singhesar Asthan",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.98245000",
+    "longitude": "86.79450000",
+    "county_id": 10823,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 5298,
+    "population_year": 2011
   },
   {
     "id": 134089,
@@ -2252,13 +3017,47 @@
     "country_code": "IN",
     "latitude": "26.22096000",
     "longitude": "84.35609000",
-    "county_id": null,
+    "county_id": 10837,
     "wikiDataId": "Q2234098",
-    "type": "city",
+    "type": "municipality",
     "native": "सिवान",
     "timezone": "Asia/Kolkata",
     "population": 135066,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226590,
+    "name": "Sonepur",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.69608000",
+    "longitude": "85.16669000",
+    "county_id": 10833,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 37776,
+    "population_year": 2011
+  },
+  {
+    "id": 226499,
+    "name": "Sultanganj",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.23831000",
+    "longitude": "86.73559000",
+    "county_id": 11774,
+    "wikiDataId": "Q721917",
+    "type": "municipality",
+    "native": "सुल्तानगंज",
+    "timezone": "Asia/Kolkata",
+    "population": 52892,
+    "population_year": 2011
   },
   {
     "id": 167594,
@@ -2292,7 +3091,7 @@
     "native": "तेघरा",
     "timezone": "Asia/Kolkata",
     "population": 56234,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134127,
@@ -2303,13 +3102,30 @@
     "country_code": "IN",
     "latitude": "24.94253000",
     "longitude": "84.84265000",
-    "county_id": null,
+    "county_id": 10815,
     "wikiDataId": "Q2733597",
-    "type": "city",
+    "type": "municipality",
     "native": "तेकारी",
     "timezone": "Asia/Kolkata",
     "population": 21324,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226713,
+    "name": "Telkap",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.70477000",
+    "longitude": "84.00931000",
+    "county_id": 10830,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4504,
+    "population_year": 2011
   },
   {
     "id": 134163,
@@ -2320,13 +3136,64 @@
     "country_code": "IN",
     "latitude": "26.42742000",
     "longitude": "88.13112000",
-    "county_id": null,
+    "county_id": 10821,
     "wikiDataId": "Q720796",
-    "type": "city",
+    "type": "municipality",
     "native": "ठाकुरगंज",
     "timezone": "Asia/Kolkata",
     "population": 18348,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227382,
+    "name": "Tola Baliadih",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.73716000",
+    "longitude": "86.43344000",
+    "county_id": 10817,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 5400,
+    "population_year": 2011
+  },
+  {
+    "id": 227384,
+    "name": "Tola Chain",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.74082000",
+    "longitude": "86.40653000",
+    "county_id": 10817,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6072,
+    "population_year": 2011
+  },
+  {
+    "id": 227383,
+    "name": "Tola Pairamatihana",
+    "state_id": 4037,
+    "state_code": "BR",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "24.67593000",
+    "longitude": "86.34738000",
+    "county_id": 10817,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 5858,
+    "population_year": 2011
   },
   {
     "id": 134314,
@@ -2355,7 +3222,7 @@
     "latitude": "25.01720000",
     "longitude": "85.64047000",
     "county_id": 11777,
-    "wikiDataId": null,
+    "wikiDataId": "Q2560534",
     "type": "municipality",
     "native": "वारिस अलीगंज",
     "timezone": "Asia/Kolkata",

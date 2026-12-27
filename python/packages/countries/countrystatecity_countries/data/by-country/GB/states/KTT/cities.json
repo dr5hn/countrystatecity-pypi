@@ -9,7 +9,7 @@
     "latitude": "51.36240000",
     "longitude": "-0.30427000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q2220767",
     "type": "city",
     "native": "Chessington",
     "timezone": "Europe/London",
@@ -44,7 +44,7 @@
     "longitude": "-0.30650000",
     "county_id": null,
     "wikiDataId": "Q15224991",
-    "type": "city",
+    "type": "section",
     "native": "Hook",
     "timezone": "Europe/London",
     "population": 18973,
@@ -64,8 +64,8 @@
     "type": "adm3",
     "native": "Kingston upon Thames",
     "timezone": "Europe/London",
-    "population": 10001,
-    "population_year": null
+    "population": 163883,
+    "population_year": 2011
   },
   {
     "id": 50689,
@@ -85,6 +85,23 @@
     "population_year": null
   },
   {
+    "id": 223111,
+    "name": "Norbiton",
+    "state_id": 2481,
+    "state_code": "KTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.41187000",
+    "longitude": "-0.28423000",
+    "county_id": null,
+    "wikiDataId": "Q7050427",
+    "type": "section",
+    "native": "Norbiton",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 51514,
     "name": "Surbiton",
     "state_id": 2481,
@@ -94,11 +111,28 @@
     "latitude": "51.39148000",
     "longitude": "-0.29825000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q2453259",
     "type": "city",
     "native": "Surbiton",
     "timezone": "Europe/London",
     "population": 45132,
+    "population_year": null
+  },
+  {
+    "id": 223101,
+    "name": "Tolworth",
+    "state_id": 2481,
+    "state_code": "KTT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.38044000",
+    "longitude": "-0.28141000",
+    "county_id": null,
+    "wikiDataId": "Q2144907",
+    "type": "section",
+    "native": "Tolworth",
+    "timezone": "Europe/London",
+    "population": null,
     "population_year": null
   },
   {

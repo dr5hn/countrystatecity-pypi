@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Alejal",
     "timezone": "Asia/Manila",
-    "population": 8075,
-    "population_year": null
+    "population": 8366,
+    "population_year": 2024
   },
   {
     "id": 81271,
@@ -30,8 +30,8 @@
     "type": "section",
     "native": "Anibongan",
     "timezone": "Asia/Manila",
-    "population": 2468,
-    "population_year": null
+    "population": 3293,
+    "population_year": 2024
   },
   {
     "id": 144116,
@@ -44,11 +44,11 @@
     "longitude": "125.64255040",
     "county_id": null,
     "wikiDataId": "Q314393",
-    "type": "city",
+    "type": "municipality",
     "native": "Asuncion",
     "timezone": "Asia/Manila",
-    "population": 2936,
-    "population_year": null
+    "population": 62929,
+    "population_year": 2024
   },
   {
     "id": 81330,
@@ -64,8 +64,8 @@
     "type": "section",
     "native": "Aumbay",
     "timezone": "Asia/Manila",
-    "population": 3397,
-    "population_year": null
+    "population": 2281,
+    "population_year": 2024
   },
   {
     "id": 154532,
@@ -81,8 +81,8 @@
     "type": "municipality",
     "native": "Braulio E. Dujali",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 36092,
+    "population_year": 2024
   },
   {
     "id": 81825,
@@ -98,8 +98,8 @@
     "type": "section",
     "native": "Buclad",
     "timezone": "Asia/Manila",
-    "population": 2620,
-    "population_year": null
+    "population": 2611,
+    "population_year": 2024
   },
   {
     "id": 82097,
@@ -115,8 +115,8 @@
     "type": "section",
     "native": "Cauddmud",
     "timezone": "Asia/Manila",
-    "population": 2189,
-    "population_year": null
+    "population": 2799,
+    "population_year": 2024
   },
   {
     "id": 144151,
@@ -196,12 +196,12 @@
     "latitude": "7.39980000",
     "longitude": "125.77270000",
     "county_id": null,
-    "wikiDataId": "Q31553231",
+    "wikiDataId": null,
     "type": "section",
-    "native": "Corocotan",
+    "native": "Canocotan",
     "timezone": "Asia/Manila",
-    "population": 9025,
-    "population_year": null
+    "population": 9510,
+    "population_year": 2024
   },
   {
     "id": 82411,
@@ -217,8 +217,8 @@
     "type": "section",
     "native": "Del Pilar",
     "timezone": "Asia/Manila",
-    "population": 4062,
-    "population_year": null
+    "population": 4955,
+    "population_year": 2024
   },
   {
     "id": 144171,
@@ -231,11 +231,11 @@
     "longitude": "125.73500000",
     "county_id": null,
     "wikiDataId": "Q31579147",
-    "type": "city",
+    "type": "section",
     "native": "Esperanza",
     "timezone": "Asia/Manila",
-    "population": 2723,
-    "population_year": null
+    "population": 2945,
+    "population_year": 2024
   },
   {
     "id": 82550,
@@ -251,8 +251,8 @@
     "type": "section",
     "native": "Labuyan",
     "timezone": "Asia/Manila",
-    "population": 4402,
-    "population_year": null
+    "population": 5565,
+    "population_year": 2024
   },
   {
     "id": 82657,
@@ -268,8 +268,8 @@
     "type": "section",
     "native": "Gupitan",
     "timezone": "Asia/Manila",
-    "population": 8235,
-    "population_year": null
+    "population": 15800,
+    "population_year": 2024
   },
   {
     "id": 144955,
@@ -333,11 +333,11 @@
     "longitude": "125.64722222",
     "county_id": null,
     "wikiDataId": "Q31811704",
-    "type": "city",
+    "type": "section",
     "native": "La Libertad",
     "timezone": "Asia/Manila",
-    "population": 5324,
-    "population_year": null
+    "population": 6235,
+    "population_year": 2024
   },
   {
     "id": 144198,
@@ -366,12 +366,12 @@
     "latitude": "7.34880000",
     "longitude": "125.77820000",
     "county_id": null,
-    "wikiDataId": "Q31811871",
+    "wikiDataId": null,
     "type": "section",
-    "native": "Libuganon",
+    "native": "Liboganon",
     "timezone": "Asia/Manila",
-    "population": 2338,
-    "population_year": null
+    "population": 3035,
+    "population_year": 2024
   },
   {
     "id": 83116,
@@ -387,8 +387,8 @@
     "type": "section",
     "native": "Limao",
     "timezone": "Asia/Manila",
-    "population": 2123,
-    "population_year": null
+    "population": 2858,
+    "population_year": 2024
   },
   {
     "id": 83119,
@@ -408,6 +408,23 @@
     "population_year": null
   },
   {
+    "id": 221574,
+    "name": "Luna",
+    "state_id": 1319,
+    "state_code": "DAV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.57639000",
+    "longitude": "125.66722000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Luna",
+    "timezone": "Asia/Manila",
+    "population": 3958,
+    "population_year": 2024
+  },
+  {
     "id": 83239,
     "name": "Lungaog",
     "state_id": 1319,
@@ -421,8 +438,8 @@
     "type": "section",
     "native": "Lungaog",
     "timezone": "Asia/Manila",
-    "population": 3203,
-    "population_year": null
+    "population": 3648,
+    "population_year": 2024
   },
   {
     "id": 83328,
@@ -438,8 +455,25 @@
     "type": "section",
     "native": "Magatos",
     "timezone": "Asia/Manila",
-    "population": 5770,
-    "population_year": null
+    "population": 7258,
+    "population_year": 2024
+  },
+  {
+    "id": 221568,
+    "name": "Magsaysay",
+    "state_id": 1319,
+    "state_code": "DAV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.39667000",
+    "longitude": "125.63500000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Magsaysay",
+    "timezone": "Asia/Manila",
+    "population": 4346,
+    "population_year": 2024
   },
   {
     "id": 83471,
@@ -453,10 +487,10 @@
     "county_id": null,
     "wikiDataId": "Q31812207",
     "type": "section",
-    "native": "Mambaw",
+    "native": "Mambago-B",
     "timezone": "Asia/Manila",
-    "population": 2913,
-    "population_year": null
+    "population": 3039,
+    "population_year": 2024
   },
   {
     "id": 83487,
@@ -470,10 +504,10 @@
     "county_id": null,
     "wikiDataId": "Q31812221",
     "type": "section",
-    "native": "Manaloal",
+    "native": "Mangalcal",
     "timezone": "Asia/Manila",
-    "population": 3446,
-    "population_year": null
+    "population": 4563,
+    "population_year": 2024
   },
   {
     "id": 83775,
@@ -489,8 +523,8 @@
     "type": "section",
     "native": "Nanyo",
     "timezone": "Asia/Manila",
-    "population": 3236,
-    "population_year": null
+    "population": 4687,
+    "population_year": 2024
   },
   {
     "id": 83803,
@@ -506,8 +540,8 @@
     "type": "section",
     "native": "New Bool",
     "timezone": "Asia/Manila",
-    "population": 3749,
-    "population_year": null
+    "population": 2326,
+    "population_year": 2024
   },
   {
     "id": 144257,
@@ -540,8 +574,8 @@
     "type": "section",
     "native": "Pag-asa",
     "timezone": "Asia/Manila",
-    "population": 3507,
-    "population_year": null
+    "population": 3730,
+    "population_year": 2024
   },
   {
     "id": 83894,
@@ -557,8 +591,8 @@
     "type": "section",
     "native": "Pagsabangan",
     "timezone": "Asia/Manila",
-    "population": 4284,
-    "population_year": null
+    "population": 5332,
+    "population_year": 2024
   },
   {
     "id": 83926,
@@ -574,8 +608,8 @@
     "type": "section",
     "native": "Palma Gil",
     "timezone": "Asia/Manila",
-    "population": 4894,
-    "population_year": null
+    "population": 7919,
+    "population_year": 2024
   },
   {
     "id": 144266,
@@ -608,8 +642,8 @@
     "type": "city",
     "native": "Samal",
     "timezone": "Asia/Manila",
-    "population": 2356,
-    "population_year": null
+    "population": 119701,
+    "population_year": 2024
   },
   {
     "id": 84434,
@@ -625,8 +659,25 @@
     "type": "section",
     "native": "Sampao",
     "timezone": "Asia/Manila",
-    "population": 8648,
-    "population_year": null
+    "population": 5913,
+    "population_year": 2024
+  },
+  {
+    "id": 221516,
+    "name": "San Antonio",
+    "state_id": 1319,
+    "state_code": "DAV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.12000000",
+    "longitude": "125.73972000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Antonio",
+    "timezone": "Asia/Manila",
+    "population": 2330,
+    "population_year": 2024
   },
   {
     "id": 154534,
@@ -642,8 +693,59 @@
     "type": "city",
     "native": "San Isidro",
     "timezone": "Asia/Manila",
-    "population": 8813,
+    "population": null,
     "population_year": null
+  },
+  {
+    "id": 221473,
+    "name": "San Miguel",
+    "state_id": 1319,
+    "state_code": "DAV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.48500000",
+    "longitude": "125.67639000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Miguel",
+    "timezone": "Asia/Manila",
+    "population": 3354,
+    "population_year": 2024
+  },
+  {
+    "id": 221683,
+    "name": "San Remigio",
+    "state_id": 1319,
+    "state_code": "DAV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.92306000",
+    "longitude": "125.77583000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Remigio",
+    "timezone": "Asia/Manila",
+    "population": 2454,
+    "population_year": 2024
+  },
+  {
+    "id": 221432,
+    "name": "Santo Niño",
+    "state_id": 1319,
+    "state_code": "DAV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.62361000",
+    "longitude": "125.62528000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Santo Niño",
+    "timezone": "Asia/Manila",
+    "population": 14426,
+    "population_year": 2024
   },
   {
     "id": 154535,
@@ -741,11 +843,11 @@
     "longitude": "125.64472222",
     "county_id": null,
     "wikiDataId": "Q31562475",
-    "type": "city",
+    "type": "section",
     "native": "Tubod",
     "timezone": "Asia/Manila",
-    "population": 7871,
-    "population_year": null
+    "population": 11235,
+    "population_year": 2024
   },
   {
     "id": 85206,
@@ -761,7 +863,7 @@
     "type": "section",
     "native": "Tuganay",
     "timezone": "Asia/Manila",
-    "population": 4054,
-    "population_year": null
+    "population": 5038,
+    "population_year": 2024
   }
 ]

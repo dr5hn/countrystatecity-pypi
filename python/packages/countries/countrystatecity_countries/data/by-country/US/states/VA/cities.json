@@ -731,6 +731,23 @@
     "population_year": 2025
   },
   {
+    "id": 204315,
+    "name": "Bristow",
+    "state_id": 1427,
+    "state_code": "VA",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "38.72289460",
+    "longitude": "-77.53610050",
+    "county_id": 2210,
+    "wikiDataId": "Q4969135",
+    "type": "locality",
+    "native": "Bristow",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 112824,
     "name": "Broadlands",
     "state_id": 1427,
@@ -829,7 +846,7 @@
     "type": "locality",
     "native": "Buckingham",
     "timezone": "America/New_York",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -2252,7 +2269,7 @@
     "country_code": "US",
     "latitude": "37.03737000",
     "longitude": "-76.33161000",
-    "county_id": null,
+    "county_id": 14078,
     "wikiDataId": "Q49349434",
     "type": "section",
     "native": "East Hampton",
@@ -3618,6 +3635,23 @@
     "native": "Lake Monticello",
     "timezone": "America/New_York",
     "population": 10126,
+    "population_year": 2020
+  },
+  {
+    "id": 204307,
+    "name": "Lake of the Woods",
+    "state_id": 1427,
+    "state_code": "VA",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "38.33376500",
+    "longitude": "-77.75646500",
+    "county_id": 2022,
+    "wikiDataId": "Q5969581",
+    "type": "locality",
+    "native": "Lake of the Woods",
+    "timezone": "America/New_York",
+    "population": 8081,
     "population_year": 2020
   },
   {
@@ -6373,6 +6407,23 @@
     "timezone": "America/New_York",
     "population": 1250,
     "population_year": null
+  },
+  {
+    "id": 204277,
+    "name": "Weber City",
+    "state_id": 1427,
+    "state_code": "VA",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "36.62372100",
+    "longitude": "-82.56335100",
+    "county_id": 2436,
+    "wikiDataId": "Q1376608",
+    "type": "town",
+    "native": "Weber City",
+    "timezone": "America/New_York",
+    "population": 1250,
+    "population_year": 2020
   },
   {
     "id": 119167,

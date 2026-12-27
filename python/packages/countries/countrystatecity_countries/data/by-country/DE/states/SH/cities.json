@@ -112,11 +112,11 @@
     "longitude": "10.83333000",
     "county_id": 3441,
     "wikiDataId": "Q437358",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Altenkrempe",
     "timezone": "Europe/Berlin",
-    "population": 1157,
-    "population_year": null
+    "population": 1078,
+    "population_year": 2025
   },
   {
     "id": 23640,
@@ -605,11 +605,11 @@
     "longitude": "10.48333000",
     "county_id": 3443,
     "wikiDataId": "Q669091",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Bösdorf",
     "timezone": "Europe/Berlin",
-    "population": 1350,
-    "population_year": null
+    "population": 1255,
+    "population_year": 2025
   },
   {
     "id": 24265,
@@ -627,6 +627,23 @@
     "timezone": "Europe/Berlin",
     "population": 1097,
     "population_year": 2025
+  },
+  {
+    "id": 208331,
+    "name": "Brachenfeld-Ruthenberg",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.06276110",
+    "longitude": "10.00346845",
+    "county_id": 3437,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Brachenfeld-Ruthenberg",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 24279,
@@ -1173,6 +1190,23 @@
     "population_year": 2025
   },
   {
+    "id": 208235,
+    "name": "Einfeld",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.13032549",
+    "longitude": "9.98772104",
+    "county_id": 3437,
+    "wikiDataId": "Q1307318",
+    "type": "section",
+    "native": "Einfeld",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24948,
     "name": "Ellerau",
     "state_id": 3005,
@@ -1181,13 +1215,13 @@
     "country_code": "DE",
     "latitude": "53.75000000",
     "longitude": "9.91667000",
-    "county_id": null,
+    "county_id": 3446,
     "wikiDataId": "Q554129",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Ellerau",
     "timezone": "Europe/Berlin",
-    "population": 6276,
-    "population_year": null
+    "population": 6042,
+    "population_year": 2025
   },
   {
     "id": 24949,
@@ -1239,6 +1273,23 @@
     "timezone": "Europe/Berlin",
     "population": 2821,
     "population_year": 2025
+  },
+  {
+    "id": 208233,
+    "name": "Elmschenhagen",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.29215787",
+    "longitude": "10.18547445",
+    "county_id": 3435,
+    "wikiDataId": "Q1333074",
+    "type": "section",
+    "native": "Elmschenhagen",
+    "timezone": "Europe/Berlin",
+    "population": 17220,
+    "population_year": 2017
   },
   {
     "id": 24960,
@@ -1394,6 +1445,23 @@
     "population_year": 2025
   },
   {
+    "id": 208329,
+    "name": "Faldera",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.05969272",
+    "longitude": "9.95027637",
+    "county_id": 3437,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Faldera",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25148,
     "name": "Fehmarn",
     "state_id": 3005,
@@ -1547,6 +1615,23 @@
     "population_year": 2025
   },
   {
+    "id": 208226,
+    "name": "Friedrichsort",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.39681148",
+    "longitude": "10.17144003",
+    "county_id": 3435,
+    "wikiDataId": "Q14523737",
+    "type": "section",
+    "native": "Friedrichsort",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25293,
     "name": "Friedrichstadt",
     "state_id": 3005,
@@ -1564,6 +1649,23 @@
     "population_year": 2025
   },
   {
+    "id": 208224,
+    "name": "Gadeland",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.05293990",
+    "longitude": "10.02073826",
+    "county_id": 3437,
+    "wikiDataId": "Q1490846",
+    "type": "section",
+    "native": "Gadeland",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25365,
     "name": "Garding",
     "state_id": 3005,
@@ -1579,6 +1681,23 @@
     "timezone": "Europe/Berlin",
     "population": 2882,
     "population_year": 2025
+  },
+  {
+    "id": 208330,
+    "name": "Gartenstadt",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.09198536",
+    "longitude": "9.96792657",
+    "county_id": 3437,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Gartenstadt",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 25390,
@@ -2065,13 +2184,13 @@
     "country_code": "DE",
     "latitude": "53.83333000",
     "longitude": "10.58333000",
-    "county_id": null,
+    "county_id": 3448,
     "wikiDataId": "Q118546",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Hamberge",
     "timezone": "Europe/Berlin",
-    "population": 1357,
-    "population_year": null
+    "population": 1834,
+    "population_year": 2025
   },
   {
     "id": 25871,
@@ -2227,6 +2346,23 @@
     "population_year": 2025
   },
   {
+    "id": 208214,
+    "name": "Hasseldieksdamm",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.31944475",
+    "longitude": "10.07542457",
+    "county_id": 3435,
+    "wikiDataId": "Q1588652",
+    "type": "section",
+    "native": "Hasseldieksdamm",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25942,
     "name": "Hattstedt",
     "state_id": 3005,
@@ -2237,11 +2373,11 @@
     "longitude": "9.03333000",
     "county_id": 3440,
     "wikiDataId": "Q21135",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Hattstedt",
     "timezone": "Europe/Berlin",
-    "population": 162,
-    "population_year": null
+    "population": 2646,
+    "population_year": 2025
   },
   {
     "id": 25980,
@@ -2932,7 +3068,7 @@
     "country_code": "DE",
     "latitude": "54.89333000",
     "longitude": "8.37083000",
-    "county_id": null,
+    "county_id": 3440,
     "wikiDataId": "Q20767",
     "type": "section",
     "native": "Keitum",
@@ -3034,7 +3170,7 @@
     "country_code": "DE",
     "latitude": "54.30899000",
     "longitude": "10.21372000",
-    "county_id": null,
+    "county_id": 3443,
     "wikiDataId": "Q690151",
     "type": "section",
     "native": "Klausdorf",
@@ -3087,11 +3223,11 @@
     "longitude": "10.31667000",
     "county_id": 3446,
     "wikiDataId": "Q554166",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Klein Rönnau",
     "timezone": "Europe/Berlin",
-    "population": 1929,
-    "population_year": null
+    "population": 1897,
+    "population_year": 2025
   },
   {
     "id": 26714,
@@ -3808,6 +3944,23 @@
     "population_year": 2025
   },
   {
+    "id": 207001,
+    "name": "Mittelangeln",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.69245500",
+    "longitude": "9.60375000",
+    "county_id": 3445,
+    "wikiDataId": "Q6883479",
+    "type": "municipality",
+    "native": "Mittelangeln",
+    "timezone": "Europe/Berlin",
+    "population": 5276,
+    "population_year": 2025
+  },
+  {
     "id": 27502,
     "name": "Mohrkirch",
     "state_id": 3005,
@@ -3891,6 +4044,23 @@
     "timezone": "Europe/Berlin",
     "population": 4633,
     "population_year": 2025
+  },
+  {
+    "id": 208178,
+    "name": "Morsum",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.87048536",
+    "longitude": "8.43194597",
+    "county_id": 3440,
+    "wikiDataId": "Q20629",
+    "type": "section",
+    "native": "Morsum",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 27541,
@@ -4003,13 +4173,30 @@
     "country_code": "DE",
     "latitude": "54.21465000",
     "longitude": "10.55381000",
-    "county_id": null,
+    "county_id": 3441,
     "wikiDataId": "Q32182796",
     "type": "section",
     "native": "Neukirchen",
     "timezone": "Europe/Berlin",
     "population": 1140,
     "population_year": null
+  },
+  {
+    "id": 208015,
+    "name": "Neukirchen, Nordfriesland",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.86890500",
+    "longitude": "8.73388000",
+    "county_id": 3440,
+    "wikiDataId": "Q524034",
+    "type": "municipality",
+    "native": "Neukirchen",
+    "timezone": "Europe/Berlin",
+    "population": 1117,
+    "population_year": 2025
   },
   {
     "id": 27774,
@@ -4615,7 +4802,7 @@
     "country_code": "DE",
     "latitude": "54.28127000",
     "longitude": "10.24915000",
-    "county_id": null,
+    "county_id": 3443,
     "wikiDataId": "Q682215",
     "type": "section",
     "native": "RAISDORF",
@@ -4719,11 +4906,11 @@
     "longitude": "9.81667000",
     "county_id": 3442,
     "wikiDataId": "Q542849",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Rellingen",
     "timezone": "Europe/Berlin",
-    "population": 14840,
-    "population_year": null
+    "population": 15135,
+    "population_year": 2025
   },
   {
     "id": 28579,
@@ -5083,6 +5270,23 @@
     "population_year": 2025
   },
   {
+    "id": 208156,
+    "name": "Schilksee",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.41673556",
+    "longitude": "10.16947061",
+    "county_id": 3435,
+    "wikiDataId": "Q896582",
+    "type": "section",
+    "native": "Schilksee",
+    "timezone": "Europe/Berlin",
+    "population": 4905,
+    "population_year": 2019
+  },
+  {
     "id": 28972,
     "name": "Schleswig",
     "state_id": 3005,
@@ -5253,6 +5457,23 @@
     "population_year": 2025
   },
   {
+    "id": 207100,
+    "name": "Schwentinental",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.28241100",
+    "longitude": "10.23822300",
+    "county_id": 3443,
+    "wikiDataId": "Q640402",
+    "type": "city",
+    "native": "Schwentinental",
+    "timezone": "Europe/Berlin",
+    "population": 14037,
+    "population_year": 2025
+  },
+  {
     "id": 29149,
     "name": "Seedorf",
     "state_id": 3005,
@@ -5420,6 +5641,23 @@
     "native": "Stadum",
     "timezone": "Europe/Berlin",
     "population": 919,
+    "population_year": 2025
+  },
+  {
+    "id": 207101,
+    "name": "Stapel",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.34936800",
+    "longitude": "9.21899700",
+    "county_id": 3445,
+    "wikiDataId": "Q44333754",
+    "type": "municipality",
+    "native": "Stapel",
+    "timezone": "Europe/Berlin",
+    "population": 1967,
     "population_year": 2025
   },
   {
@@ -5601,7 +5839,7 @@
     "country_code": "DE",
     "latitude": "54.34967000",
     "longitude": "9.21907000",
-    "county_id": null,
+    "county_id": 3445,
     "wikiDataId": "Q556021",
     "type": "section",
     "native": "Süderstapel",
@@ -5644,6 +5882,23 @@
     "population_year": 2025
   },
   {
+    "id": 207000,
+    "name": "Sylt",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.90786000",
+    "longitude": "8.30875000",
+    "county_id": 3440,
+    "wikiDataId": "Q21008",
+    "type": "municipality",
+    "native": "Sylt",
+    "timezone": "Europe/Berlin",
+    "population": 14106,
+    "population_year": 2025
+  },
+  {
     "id": 29487,
     "name": "Sylt-Ost",
     "state_id": 3005,
@@ -5675,6 +5930,23 @@
     "native": "Tangstedt",
     "timezone": "Europe/Berlin",
     "population": 6456,
+    "population_year": 2025
+  },
+  {
+    "id": 208058,
+    "name": "Tangstedt, Pinneberg",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "53.67927200",
+    "longitude": "9.85015400",
+    "county_id": 3442,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Tangstedt",
+    "timezone": "Europe/Berlin",
+    "population": 2274,
     "population_year": 2025
   },
   {
@@ -5771,7 +6043,7 @@
     "country_code": "DE",
     "latitude": "54.89932000",
     "longitude": "8.33476000",
-    "county_id": null,
+    "county_id": 3440,
     "wikiDataId": "Q20646",
     "type": "section",
     "native": "Tinnum",
@@ -5907,13 +6179,13 @@
     "country_code": "DE",
     "latitude": "53.96304000",
     "longitude": "10.87090000",
-    "county_id": null,
+    "county_id": 3436,
     "wikiDataId": "Q321792",
     "type": "section",
     "native": "Travemünde",
     "timezone": "Europe/Berlin",
-    "population": 13903,
-    "population_year": null
+    "population": 13913,
+    "population_year": 2025
   },
   {
     "id": 29657,
@@ -5965,6 +6237,23 @@
     "timezone": "Europe/Berlin",
     "population": 9057,
     "population_year": 2025
+  },
+  {
+    "id": 208141,
+    "name": "Tungendorf",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.09911279",
+    "longitude": "9.99560912",
+    "county_id": 3437,
+    "wikiDataId": "Q1446654",
+    "type": "section",
+    "native": "Tungendorf",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 29710,
@@ -6453,10 +6742,27 @@
     "longitude": "9.81667000",
     "county_id": 3444,
     "wikiDataId": "Q552810",
-    "type": "city",
+    "type": "municipality",
     "native": "Windeby",
     "timezone": "Europe/Berlin",
-    "population": 1024,
+    "population": 981,
+    "population_year": 2025
+  },
+  {
+    "id": 208122,
+    "name": "Wittorf",
+    "state_id": 3005,
+    "state_code": "SH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.05301511",
+    "longitude": "9.97039555",
+    "county_id": 3437,
+    "wikiDataId": "Q2586898",
+    "type": "section",
+    "native": "Wittorf",
+    "timezone": "Europe/Berlin",
+    "population": null,
     "population_year": null
   },
   {

@@ -578,20 +578,20 @@
     "population_year": 2020
   },
   {
-    "id": 69230,
-    "name": "Coatlán del Río",
+    "id": 205528,
+    "name": "Coatetelco Centro",
     "state_id": 3465,
     "state_code": "MOR",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "18.74423000",
-    "longitude": "-99.43324000",
+    "latitude": "18.73048500",
+    "longitude": "-99.32705700",
     "county_id": null,
-    "wikiDataId": "Q17625623",
+    "wikiDataId": "Q20235612",
     "type": "locality",
-    "native": "Coatlán del Río",
+    "native": "Coatetelco Centro",
     "timezone": "America/Mexico_City",
-    "population": 1907,
+    "population": 9672,
     "population_year": 2020
   },
   {
@@ -609,6 +609,23 @@
     "native": "Coatlán del Río",
     "timezone": "America/Mexico_City",
     "population": 10520,
+    "population_year": 2020
+  },
+  {
+    "id": 69230,
+    "name": "Coatlán del Río",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.74423000",
+    "longitude": "-99.43324000",
+    "county_id": null,
+    "wikiDataId": "Q17625623",
+    "type": "locality",
+    "native": "Coatlán del Río",
+    "timezone": "America/Mexico_City",
+    "population": 1907,
     "population_year": 2020
   },
   {
@@ -881,6 +898,23 @@
     "native": "Cuernavaca",
     "timezone": "America/Mexico_City",
     "population": 378476,
+    "population_year": 2020
+  },
+  {
+    "id": 205172,
+    "name": "Cuernavaca",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.92178200",
+    "longitude": "-99.23489700",
+    "county_id": null,
+    "wikiDataId": "Q204245",
+    "type": "locality",
+    "native": "Cuernavaca",
+    "timezone": "America/Mexico_City",
+    "population": 341029,
     "population_year": 2020
   },
   {
@@ -1544,6 +1578,23 @@
     "native": "La Joya",
     "timezone": "America/Mexico_City",
     "population": 165,
+    "population_year": 2020
+  },
+  {
+    "id": 205512,
+    "name": "La Joya",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.89088100",
+    "longitude": "-99.12547800",
+    "county_id": null,
+    "wikiDataId": "Q5963961",
+    "type": "locality",
+    "native": "La Joya",
+    "timezone": "America/Mexico_City",
+    "population": 14126,
     "population_year": 2020
   },
   {
@@ -2465,6 +2516,23 @@
     "population_year": 2020
   },
   {
+    "id": 205048,
+    "name": "Tepalcingo",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.59473600",
+    "longitude": "-98.84435600",
+    "county_id": null,
+    "wikiDataId": "Q20236581",
+    "type": "locality",
+    "native": "Tepalcingo",
+    "timezone": "America/Mexico_City",
+    "population": 13403,
+    "population_year": 2020
+  },
+  {
     "id": 75432,
     "name": "Tepetzingo",
     "state_id": 3465,
@@ -3009,6 +3077,23 @@
     "population_year": 2020
   },
   {
+    "id": 205555,
+    "name": "Unidad Habitacional José María Morelos y Pavón",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.61663000",
+    "longitude": "-99.21558100",
+    "county_id": null,
+    "wikiDataId": "Q20264892",
+    "type": "locality",
+    "native": "Unidad Habitacional José María Morelos y Pavón",
+    "timezone": "America/Mexico_City",
+    "population": 3244,
+    "population_year": 2020
+  },
+  {
     "id": 75872,
     "name": "Unidad Habitacional José María Morelos y Pavón",
     "state_id": 3465,
@@ -3213,23 +3298,6 @@
     "population_year": 2020
   },
   {
-    "id": 76221,
-    "name": "Yautepec",
-    "state_id": 3465,
-    "state_code": "MOR",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "18.88188000",
-    "longitude": "-99.06715000",
-    "county_id": null,
-    "wikiDataId": "Q20264964",
-    "type": "locality",
-    "native": "Yautepec",
-    "timezone": "America/Mexico_City",
-    "population": 44353,
-    "population_year": 2020
-  },
-  {
     "id": 169373,
     "name": "Yautepec",
     "state_id": 3465,
@@ -3244,6 +3312,23 @@
     "native": "Yautepec",
     "timezone": "America/Mexico_City",
     "population": 105780,
+    "population_year": 2020
+  },
+  {
+    "id": 76221,
+    "name": "Yautepec",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.88188000",
+    "longitude": "-99.06715000",
+    "county_id": null,
+    "wikiDataId": "Q20264964",
+    "type": "locality",
+    "native": "Yautepec",
+    "timezone": "America/Mexico_City",
+    "population": 44353,
     "population_year": 2020
   },
   {
@@ -3264,23 +3349,6 @@
     "population_year": 2020
   },
   {
-    "id": 76229,
-    "name": "Yecapixtla",
-    "state_id": 3465,
-    "state_code": "MOR",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "18.88333000",
-    "longitude": "-98.86500000",
-    "county_id": null,
-    "wikiDataId": "Q20264967",
-    "type": "locality",
-    "native": "Yecapixtla",
-    "timezone": "America/Mexico_City",
-    "population": 19104,
-    "population_year": 2020
-  },
-  {
     "id": 169374,
     "name": "Yecapixtla",
     "state_id": 3465,
@@ -3295,6 +3363,23 @@
     "native": "Yecapixtla",
     "timezone": "America/Mexico_City",
     "population": 56083,
+    "population_year": 2020
+  },
+  {
+    "id": 76229,
+    "name": "Yecapixtla",
+    "state_id": 3465,
+    "state_code": "MOR",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.88333000",
+    "longitude": "-98.86500000",
+    "county_id": null,
+    "wikiDataId": "Q20264967",
+    "type": "locality",
+    "native": "Yecapixtla",
+    "timezone": "America/Mexico_City",
+    "population": 19104,
     "population_year": 2020
   },
   {

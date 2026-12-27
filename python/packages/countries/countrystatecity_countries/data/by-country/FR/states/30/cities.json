@@ -187,6 +187,23 @@
     "population_year": 2023
   },
   {
+    "id": 204100,
+    "name": "Barjac",
+    "state_id": 4998,
+    "state_code": "30",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "44.30791434",
+    "longitude": "4.34617068",
+    "county_id": 3181,
+    "wikiDataId": "Q274188",
+    "type": "municipality",
+    "native": "Barjac",
+    "timezone": "Europe/Paris",
+    "population": 1608,
+    "population_year": 2023
+  },
+  {
     "id": 39836,
     "name": "Beaucaire",
     "state_id": 4998,
@@ -969,6 +986,23 @@
     "population_year": 2023
   },
   {
+    "id": 204038,
+    "name": "Mons",
+    "state_id": 4998,
+    "state_code": "30",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "44.11503963",
+    "longitude": "4.17424777",
+    "county_id": 3181,
+    "wikiDataId": "Q860024",
+    "type": "municipality",
+    "native": "Mons",
+    "timezone": "Europe/Paris",
+    "population": 1813,
+    "population_year": 2023
+  },
+  {
     "id": 44178,
     "name": "Montaren-et-Saint-Médiers",
     "state_id": 4998,
@@ -1445,6 +1479,23 @@
     "population_year": 2023
   },
   {
+    "id": 203989,
+    "name": "Saint-Gilles",
+    "state_id": 4998,
+    "state_code": "30",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "43.67701801",
+    "longitude": "4.43362531",
+    "county_id": 3182,
+    "wikiDataId": "Q243024",
+    "type": "municipality",
+    "native": "Saint-Gilles",
+    "timezone": "Europe/Paris",
+    "population": 14734,
+    "population_year": 2023
+  },
+  {
     "id": 46054,
     "name": "Saint-Hilaire-de-Brethmas",
     "state_id": 4998,
@@ -1595,6 +1646,23 @@
     "native": "Saint-Martin-de-Valgalgues",
     "timezone": "Europe/Paris",
     "population": 4840,
+    "population_year": 2023
+  },
+  {
+    "id": 203968,
+    "name": "Saint-Nazaire",
+    "state_id": 4998,
+    "state_code": "30",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "44.19522900",
+    "longitude": "4.62459451",
+    "county_id": 3182,
+    "wikiDataId": "Q1072978",
+    "type": "municipality",
+    "native": "Saint-Nazaire",
+    "timezone": "Europe/Paris",
+    "population": 1312,
     "population_year": 2023
   },
   {
@@ -1895,7 +1963,7 @@
     "country_code": "FR",
     "latitude": "44.08130000",
     "longitude": "3.64154000",
-    "county_id": null,
+    "county_id": 3183,
     "wikiDataId": "Q322688",
     "type": "locality",
     "native": "Valleraugue",

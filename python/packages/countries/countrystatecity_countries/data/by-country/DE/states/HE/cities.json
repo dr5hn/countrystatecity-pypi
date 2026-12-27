@@ -1,5 +1,39 @@
 [
   {
+    "id": 208409,
+    "name": "Aarbergen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.24602000",
+    "longitude": "8.07676600",
+    "county_id": 3562,
+    "wikiDataId": "Q301056",
+    "type": "municipality",
+    "native": "Aarbergen",
+    "timezone": "Europe/Berlin",
+    "population": 6220,
+    "population_year": 2025
+  },
+  {
+    "id": 207110,
+    "name": "Abtsteinach",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.54405100",
+    "longitude": "8.78623700",
+    "county_id": 3554,
+    "wikiDataId": "Q334649",
+    "type": "municipality",
+    "native": "Abtsteinach",
+    "timezone": "Europe/Berlin",
+    "population": 2393,
+    "population_year": 2025
+  },
+  {
     "id": 23540,
     "name": "Albshausen",
     "state_id": 3018,
@@ -51,6 +85,23 @@
     "population_year": 2025
   },
   {
+    "id": 208269,
+    "name": "Allendorf",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.75012577",
+    "longitude": "8.18149655",
+    "county_id": 3565,
+    "wikiDataId": "Q2648419",
+    "type": "section",
+    "native": "Allendorf",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 23556,
     "name": "Allendorf an der Lahn",
     "state_id": 3018,
@@ -66,6 +117,23 @@
     "timezone": "Europe/Berlin",
     "population": 4170,
     "population_year": null
+  },
+  {
+    "id": 208042,
+    "name": "Allendorf, Giessen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.67770500",
+    "longitude": "8.82278300",
+    "county_id": 3564,
+    "wikiDataId": "Q488153",
+    "type": "city",
+    "native": "Allendorf (Lumda)",
+    "timezone": "Europe/Berlin",
+    "population": 3838,
+    "population_year": 2025
   },
   {
     "id": 23567,
@@ -110,9 +178,9 @@
     "country_code": "DE",
     "latitude": "50.62218000",
     "longitude": "8.75322000",
-    "county_id": null,
+    "county_id": 3564,
     "wikiDataId": "Q31877196",
-    "type": "city",
+    "type": "section",
     "native": "Alten Buseck",
     "timezone": "Europe/Berlin",
     "population": 4075,
@@ -153,6 +221,23 @@
     "population_year": 2025
   },
   {
+    "id": 208044,
+    "name": "Antrifttal",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.79585800",
+    "longitude": "9.18462500",
+    "county_id": 3568,
+    "wikiDataId": "Q427672",
+    "type": "municipality",
+    "native": "Antrifttal",
+    "timezone": "Europe/Berlin",
+    "population": 1722,
+    "population_year": 2025
+  },
+  {
     "id": 23748,
     "name": "Aßlar",
     "state_id": 3018,
@@ -168,6 +253,40 @@
     "timezone": "Europe/Berlin",
     "population": 14381,
     "population_year": 2025
+  },
+  {
+    "id": 208266,
+    "name": "Astheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.93545945",
+    "longitude": "8.38261873",
+    "county_id": 3556,
+    "wikiDataId": "Q749125",
+    "type": "section",
+    "native": "Astheim",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208265,
+    "name": "Aulhausen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.99486008",
+    "longitude": "7.89431650",
+    "county_id": 3562,
+    "wikiDataId": "Q771899",
+    "type": "section",
+    "native": "Aulhausen",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 23753,
@@ -518,9 +637,9 @@
     "country_code": "DE",
     "latitude": "49.56858000",
     "longitude": "8.97444000",
-    "county_id": null,
+    "county_id": 3560,
     "wikiDataId": "Q552508",
-    "type": "city",
+    "type": "section",
     "native": "Beerfelden",
     "timezone": "Europe/Berlin",
     "population": 6399,
@@ -544,6 +663,23 @@
     "population_year": 2025
   },
   {
+    "id": 208260,
+    "name": "Berkach",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.89896328",
+    "longitude": "8.48025096",
+    "county_id": 3556,
+    "wikiDataId": "Q820782",
+    "type": "section",
+    "native": "Berkach",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24074,
     "name": "Berstadt",
     "state_id": 3018,
@@ -557,8 +693,8 @@
     "type": "section",
     "native": "Berstadt",
     "timezone": "Europe/Berlin",
-    "population": 1740,
-    "population_year": null
+    "population": 1610,
+    "population_year": 2026
   },
   {
     "id": 24086,
@@ -748,6 +884,23 @@
     "population_year": 2025
   },
   {
+    "id": 208255,
+    "name": "Braunshardt",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.91376672",
+    "longitude": "8.56935258",
+    "county_id": 3555,
+    "wikiDataId": "Q902106",
+    "type": "section",
+    "native": "Braunshardt",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24300,
     "name": "Breidenbach",
     "state_id": 3018,
@@ -779,6 +932,23 @@
     "native": "Breitenbach",
     "timezone": "Europe/Berlin",
     "population": 1955,
+    "population_year": null
+  },
+  {
+    "id": 208441,
+    "name": "Breitenborn",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.26316121",
+    "longitude": "9.18681632",
+    "county_id": 3558,
+    "wikiDataId": "Q906231",
+    "type": "section",
+    "native": "Breitenborn",
+    "timezone": "Europe/Berlin",
+    "population": null,
     "population_year": null
   },
   {
@@ -935,6 +1105,23 @@
     "population_year": 2025
   },
   {
+    "id": 213204,
+    "name": "Buseck",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.60896800",
+    "longitude": "8.78829400",
+    "county_id": 3564,
+    "wikiDataId": "Q180961",
+    "type": "municipality",
+    "native": "Buseck",
+    "timezone": "Europe/Berlin",
+    "population": 12550,
+    "population_year": 2025
+  },
+  {
     "id": 24507,
     "name": "Büttelborn",
     "state_id": 3018,
@@ -1020,6 +1207,23 @@
     "population_year": 2025
   },
   {
+    "id": 208249,
+    "name": "Crumstadt",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.80935457",
+    "longitude": "8.51481842",
+    "county_id": 3556,
+    "wikiDataId": "Q1142023",
+    "type": "section",
+    "native": "Crumstadt",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24597,
     "name": "Darmstadt",
     "state_id": 3018,
@@ -1051,7 +1255,7 @@
     "native": "Dehrn",
     "timezone": "Europe/Berlin",
     "population": 2192,
-    "population_year": null
+    "population_year": 2023
   },
   {
     "id": 24665,
@@ -1122,6 +1326,40 @@
     "population_year": 2025
   },
   {
+    "id": 208408,
+    "name": "Dornburg",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.50391900",
+    "longitude": "8.02418100",
+    "county_id": 3566,
+    "wikiDataId": "Q625104",
+    "type": "municipality",
+    "native": "Dornburg",
+    "timezone": "Europe/Berlin",
+    "population": 8405,
+    "population_year": 2025
+  },
+  {
+    "id": 208241,
+    "name": "Dornheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.87713513",
+    "longitude": "8.48213999",
+    "county_id": 3556,
+    "wikiDataId": "Q1245764",
+    "type": "section",
+    "native": "Dornheim",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24760,
     "name": "Dreieich",
     "state_id": 3018,
@@ -1170,6 +1408,23 @@
     "native": "Echzell",
     "timezone": "Europe/Berlin",
     "population": 5484,
+    "population_year": 2025
+  },
+  {
+    "id": 208050,
+    "name": "Edertal",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.15506600",
+    "longitude": "9.12140500",
+    "county_id": 3574,
+    "wikiDataId": "Q624727",
+    "type": "municipality",
+    "native": "Edertal",
+    "timezone": "Europe/Berlin",
+    "population": 6113,
     "population_year": 2025
   },
   {
@@ -1343,6 +1598,23 @@
     "population_year": 2025
   },
   {
+    "id": 208232,
+    "name": "Erfelden",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.83516237",
+    "longitude": "8.46974191",
+    "county_id": 3556,
+    "wikiDataId": "Q661669",
+    "type": "section",
+    "native": "Erfelden",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25060,
     "name": "Erlensee",
     "state_id": 3018,
@@ -1394,6 +1666,23 @@
     "population_year": 2025
   },
   {
+    "id": 208231,
+    "name": "Eschollbrücken",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.80901936",
+    "longitude": "8.56475865",
+    "county_id": 3555,
+    "wikiDataId": "Q1367123",
+    "type": "section",
+    "native": "Eschollbrücken",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25084,
     "name": "Eschwege",
     "state_id": 3018,
@@ -1426,6 +1715,23 @@
     "timezone": "Europe/Berlin",
     "population": 5053,
     "population_year": 2025
+  },
+  {
+    "id": 208230,
+    "name": "Fellerdilln",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.79402017",
+    "longitude": "8.20487017",
+    "county_id": 3565,
+    "wikiDataId": "Q1404045",
+    "type": "section",
+    "native": "Fellerdilln",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 25162,
@@ -1708,13 +2014,13 @@
     "country_code": "DE",
     "latitude": "51.38333000",
     "longitude": "9.56667000",
-    "county_id": null,
+    "county_id": 3572,
     "wikiDataId": "Q625894",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Fuldatal",
     "timezone": "Europe/Berlin",
-    "population": 13016,
-    "population_year": null
+    "population": 12714,
+    "population_year": 2025
   },
   {
     "id": 25336,
@@ -1747,8 +2053,8 @@
     "type": "section",
     "native": "Gallus",
     "timezone": "Europe/Berlin",
-    "population": 42012,
-    "population_year": null
+    "population": 44854,
+    "population_year": 2024
   },
   {
     "id": 25388,
@@ -1766,6 +2072,23 @@
     "timezone": "Europe/Berlin",
     "population": 6657,
     "population_year": 2025
+  },
+  {
+    "id": 208311,
+    "name": "Geinsheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.88115635",
+    "longitude": "8.39608500",
+    "county_id": 3556,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Geinsheim",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 25403,
@@ -1953,6 +2276,40 @@
     "timezone": "Europe/Berlin",
     "population": 2989,
     "population_year": 2025
+  },
+  {
+    "id": 208220,
+    "name": "Goddelau",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.83541904",
+    "longitude": "8.49790890",
+    "county_id": 3556,
+    "wikiDataId": "Q1533662",
+    "type": "section",
+    "native": "Goddelau",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208219,
+    "name": "Gräfenhausen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.93068053",
+    "longitude": "8.59947727",
+    "county_id": 3555,
+    "wikiDataId": "Q835442",
+    "type": "section",
+    "native": "Gräfenhausen",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 25726,
@@ -2210,6 +2567,23 @@
     "population_year": 2025
   },
   {
+    "id": 208410,
+    "name": "Gründau",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.20901500",
+    "longitude": "9.13763600",
+    "county_id": 3558,
+    "wikiDataId": "Q627426",
+    "type": "municipality",
+    "native": "Gründau",
+    "timezone": "Europe/Berlin",
+    "population": 14535,
+    "population_year": 2025
+  },
+  {
     "id": 25749,
     "name": "Gudensberg",
     "state_id": 3018,
@@ -2261,6 +2635,23 @@
     "population_year": 2025
   },
   {
+    "id": 208216,
+    "name": "Hahn",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.79491058",
+    "longitude": "8.55544752",
+    "county_id": 3555,
+    "wikiDataId": "Q1568826",
+    "type": "section",
+    "native": "Hahn",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 25830,
     "name": "Haiger",
     "state_id": 3018,
@@ -2286,7 +2677,7 @@
     "country_code": "DE",
     "latitude": "50.24284000",
     "longitude": "9.14287000",
-    "county_id": null,
+    "county_id": 3558,
     "wikiDataId": "Q1569331",
     "type": "section",
     "native": "Hain-grundau",
@@ -2359,8 +2750,8 @@
     "type": "city",
     "native": "Hattersheim",
     "timezone": "Europe/Berlin",
-    "population": null,
-    "population_year": null
+    "population": 28820,
+    "population_year": 2025
   },
   {
     "id": 25944,
@@ -2378,6 +2769,23 @@
     "timezone": "Europe/Berlin",
     "population": 2838,
     "population_year": 2025
+  },
+  {
+    "id": 208432,
+    "name": "Heiligenrode",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.30810785",
+    "longitude": "9.57866129",
+    "county_id": 3572,
+    "wikiDataId": "Q1595213",
+    "type": "section",
+    "native": "Heiligenrode",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 26034,
@@ -2577,11 +2985,11 @@
     "longitude": "9.13333000",
     "county_id": 3563,
     "wikiDataId": "Q628421",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Hirzenhain",
     "timezone": "Europe/Berlin",
-    "population": 2960,
-    "population_year": null
+    "population": 2741,
+    "population_year": 2025
   },
   {
     "id": 26176,
@@ -2703,6 +3111,23 @@
     "population_year": 2025
   },
   {
+    "id": 208028,
+    "name": "Homberg (Efze)",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.03297400",
+    "longitude": "9.40711900",
+    "county_id": 3573,
+    "wikiDataId": "Q558616",
+    "type": "city",
+    "native": "Homberg (Efze)",
+    "timezone": "Europe/Berlin",
+    "population": 14562,
+    "population_year": 2025
+  },
+  {
     "id": 26319,
     "name": "Hörnsheim",
     "state_id": 3018,
@@ -2711,7 +3136,7 @@
     "country_code": "DE",
     "latitude": "50.51828000",
     "longitude": "8.62976000",
-    "county_id": null,
+    "county_id": 3565,
     "wikiDataId": "Q33447148",
     "type": "section",
     "native": "Hörnsheim",
@@ -2771,6 +3196,23 @@
     "population_year": 2025
   },
   {
+    "id": 207111,
+    "name": "Hüttenberg",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.52045900",
+    "longitude": "8.57712000",
+    "county_id": 3565,
+    "wikiDataId": "Q625792",
+    "type": "municipality",
+    "native": "Hüttenberg",
+    "timezone": "Europe/Berlin",
+    "population": 10512,
+    "population_year": 2025
+  },
+  {
     "id": 26351,
     "name": "Idstein",
     "state_id": 3018,
@@ -2786,6 +3228,23 @@
     "timezone": "Europe/Berlin",
     "population": 25724,
     "population_year": 2025
+  },
+  {
+    "id": 208205,
+    "name": "Igstadt",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.08262013",
+    "longitude": "8.33112815",
+    "county_id": 3552,
+    "wikiDataId": "Q316754",
+    "type": "section",
+    "native": "Igstadt",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 26381,
@@ -2992,6 +3451,57 @@
     "population_year": 2025
   },
   {
+    "id": 208306,
+    "name": "Klarenthal",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.09048146",
+    "longitude": "8.19904611",
+    "county_id": 3552,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Klarenthal",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208199,
+    "name": "Klein-Gerau",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.91796488",
+    "longitude": "8.51929442",
+    "county_id": 3556,
+    "wikiDataId": "Q1727587",
+    "type": "section",
+    "native": "Klein-Gerau",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208196,
+    "name": "Königstädten",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.96820671",
+    "longitude": "8.44897463",
+    "county_id": 3556,
+    "wikiDataId": "Q1796502",
+    "type": "section",
+    "native": "Königstädten",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 26836,
     "name": "Königstein im Taunus",
     "state_id": 3018,
@@ -3141,7 +3651,41 @@
     "type": "city",
     "native": "Langen",
     "timezone": "Europe/Berlin",
-    "population": 40009,
+    "population": 39009,
+    "population_year": 2025
+  },
+  {
+    "id": 208194,
+    "name": "Langenaubach",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.71536707",
+    "longitude": "8.18212444",
+    "county_id": 3565,
+    "wikiDataId": "Q324569",
+    "type": "section",
+    "native": "Langenaubach",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208430,
+    "name": "Langendernbach",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.53953712",
+    "longitude": "8.04837588",
+    "county_id": 3566,
+    "wikiDataId": "Q261336",
+    "type": "section",
+    "native": "Langendernbach",
+    "timezone": "Europe/Berlin",
+    "population": null,
     "population_year": null
   },
   {
@@ -3204,7 +3748,7 @@
     "country_code": "DE",
     "latitude": "50.51605000",
     "longitude": "8.45982000",
-    "county_id": null,
+    "county_id": 3565,
     "wikiDataId": "Q1807393",
     "type": "section",
     "native": "Laufdorf",
@@ -3226,8 +3770,8 @@
     "type": "city",
     "native": "Lauterbach",
     "timezone": "Europe/Berlin",
-    "population": 14487,
-    "population_year": null
+    "population": 13027,
+    "population_year": 2025
   },
   {
     "id": 26988,
@@ -3245,6 +3789,23 @@
     "timezone": "Europe/Berlin",
     "population": 2219,
     "population_year": 2025
+  },
+  {
+    "id": 208193,
+    "name": "Leeheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.85747068",
+    "longitude": "8.44301994",
+    "county_id": 3556,
+    "wikiDataId": "Q1352584",
+    "type": "section",
+    "native": "Leeheim",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 27061,
@@ -3296,6 +3857,23 @@
     "timezone": "Europe/Berlin",
     "population": 2891,
     "population_year": 2025
+  },
+  {
+    "id": 208429,
+    "name": "Lieblos",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.20805030",
+    "longitude": "9.14415291",
+    "county_id": 3558,
+    "wikiDataId": "Q1823992",
+    "type": "section",
+    "native": "Lieblos",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 27092,
@@ -3510,7 +4088,7 @@
     "country_code": "DE",
     "latitude": "51.28688000",
     "longitude": "9.28611000",
-    "county_id": null,
+    "county_id": 3572,
     "wikiDataId": "Q1905587",
     "type": "section",
     "native": "Martinhagen",
@@ -3532,8 +4110,8 @@
     "type": "section",
     "native": "Melbach",
     "timezone": "Europe/Berlin",
-    "population": 1250,
-    "population_year": null
+    "population": 1204,
+    "population_year": 2026
   },
   {
     "id": 27400,
@@ -3621,6 +4199,23 @@
     "population_year": 2025
   },
   {
+    "id": 208428,
+    "name": "Michelbach",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.22970676",
+    "longitude": "8.05969588",
+    "county_id": 3562,
+    "wikiDataId": "Q1474846",
+    "type": "section",
+    "native": "Michelbach",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 27455,
     "name": "Michelstadt",
     "state_id": 3018,
@@ -3636,6 +4231,23 @@
     "timezone": "Europe/Berlin",
     "population": 15197,
     "population_year": 2025
+  },
+  {
+    "id": 208427,
+    "name": "Mittel-Gründau",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.22890137",
+    "longitude": "9.11187760",
+    "county_id": 3558,
+    "wikiDataId": "Q994901",
+    "type": "section",
+    "native": "Mittel-Gründau",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 27487,
@@ -3754,6 +4366,23 @@
     "native": "Münzenberg",
     "timezone": "Europe/Berlin",
     "population": 5662,
+    "population_year": 2025
+  },
+  {
+    "id": 208018,
+    "name": "Nauheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.94533700",
+    "longitude": "8.45223700",
+    "county_id": 3556,
+    "wikiDataId": "Q628431",
+    "type": "municipality",
+    "native": "Nauheim",
+    "timezone": "Europe/Berlin",
+    "population": 10490,
     "population_year": 2025
   },
   {
@@ -3961,6 +4590,23 @@
     "population_year": 2025
   },
   {
+    "id": 208172,
+    "name": "Nieder-Florstadt",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.31866856",
+    "longitude": "8.86141654",
+    "county_id": 3563,
+    "wikiDataId": "Q1724281",
+    "type": "section",
+    "native": "Nieder-Florstadt",
+    "timezone": "Europe/Berlin",
+    "population": 3697,
+    "population_year": 2026
+  },
+  {
     "id": 27826,
     "name": "Nieder-Gründau",
     "state_id": 3018,
@@ -4076,8 +4722,25 @@
     "type": "section",
     "native": "Niederrad",
     "timezone": "Europe/Berlin",
-    "population": 22370,
-    "population_year": null
+    "population": 30655,
+    "population_year": 2024
+  },
+  {
+    "id": 208407,
+    "name": "Niestetal",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.32036800",
+    "longitude": "9.54662500",
+    "county_id": 3572,
+    "wikiDataId": "Q560111",
+    "type": "municipality",
+    "native": "Niestetal",
+    "timezone": "Europe/Berlin",
+    "population": 11111,
+    "population_year": 2025
   },
   {
     "id": 27958,
@@ -4182,6 +4845,23 @@
     "population_year": 2025
   },
   {
+    "id": 208048,
+    "name": "Oberzent",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.56746100",
+    "longitude": "8.97350000",
+    "county_id": 3560,
+    "wikiDataId": "Q1682542",
+    "type": "city",
+    "native": "Oberzent",
+    "timezone": "Europe/Berlin",
+    "population": 9378,
+    "population_year": 2025
+  },
+  {
     "id": 28086,
     "name": "Offenbach",
     "state_id": 3018,
@@ -4230,6 +4910,23 @@
     "native": "Ottrau",
     "timezone": "Europe/Berlin",
     "population": 2201,
+    "population_year": 2025
+  },
+  {
+    "id": 208001,
+    "name": "Petersberg",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.55787800",
+    "longitude": "9.71184600",
+    "county_id": 3570,
+    "wikiDataId": "Q285935",
+    "type": "municipality",
+    "native": "Petersberg",
+    "timezone": "Europe/Berlin",
+    "population": 16080,
     "population_year": 2025
   },
   {
@@ -4435,6 +5132,23 @@
     "timezone": "Europe/Berlin",
     "population": 9036,
     "population_year": null
+  },
+  {
+    "id": 208011,
+    "name": "Reichelsheim (Wetterau)",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.35844700",
+    "longitude": "8.87468900",
+    "county_id": 3563,
+    "wikiDataId": "Q628635",
+    "type": "city",
+    "native": "Reichelsheim (Wetterau)",
+    "timezone": "Europe/Berlin",
+    "population": 6913,
+    "population_year": 2025
   },
   {
     "id": 28558,
@@ -4683,12 +5397,29 @@
     "country_code": "DE",
     "latitude": "49.49917000",
     "longitude": "8.91917000",
-    "county_id": null,
+    "county_id": 3560,
     "wikiDataId": "Q634743",
-    "type": "adm4",
+    "type": "section",
     "native": "Rothenberg",
     "timezone": "Europe/Berlin",
     "population": 2515,
+    "population_year": null
+  },
+  {
+    "id": 208423,
+    "name": "Rothenbergen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.19990255",
+    "longitude": "9.11153891",
+    "county_id": 3558,
+    "wikiDataId": "Q1115183",
+    "type": "section",
+    "native": "Rothenbergen",
+    "timezone": "Europe/Berlin",
+    "population": null,
     "population_year": null
   },
   {
@@ -4777,6 +5508,23 @@
     "population_year": 2025
   },
   {
+    "id": 207112,
+    "name": "Schauenburg",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.28292100",
+    "longitude": "9.34286900",
+    "county_id": 3572,
+    "wikiDataId": "Q175419",
+    "type": "municipality",
+    "native": "Schauenburg",
+    "timezone": "Europe/Berlin",
+    "population": 10309,
+    "population_year": 2025
+  },
+  {
     "id": 28931,
     "name": "Schenklengsfeld",
     "state_id": 3018,
@@ -4860,6 +5608,23 @@
     "timezone": "Europe/Berlin",
     "population": 9361,
     "population_year": 2025
+  },
+  {
+    "id": 208155,
+    "name": "Schneppenhausen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.92834440",
+    "longitude": "8.57985720",
+    "county_id": 3555,
+    "wikiDataId": "Q1741533",
+    "type": "section",
+    "native": "Schneppenhausen",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 29099,
@@ -4998,6 +5763,23 @@
     "population_year": null
   },
   {
+    "id": 208154,
+    "name": "Sechshelden",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.74786506",
+    "longitude": "8.25251696",
+    "county_id": 3565,
+    "wikiDataId": "Q2263635",
+    "type": "section",
+    "native": "Sechshelden",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 29155,
     "name": "Seeheim-Jugenheim",
     "state_id": 3018,
@@ -5013,6 +5795,23 @@
     "timezone": "Europe/Berlin",
     "population": 16376,
     "population_year": 2025
+  },
+  {
+    "id": 208215,
+    "name": "Seelbach",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.76428564",
+    "longitude": "8.17994768",
+    "county_id": 3565,
+    "wikiDataId": "Q2265178",
+    "type": "section",
+    "native": "Seelbach",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 29179,
@@ -5079,8 +5878,8 @@
     "type": "section",
     "native": "Södel",
     "timezone": "Europe/Berlin",
-    "population": 2380,
-    "population_year": null
+    "population": 2452,
+    "population_year": 2026
   },
   {
     "id": 29260,
@@ -5363,7 +6162,7 @@
     "country_code": "DE",
     "latitude": "49.52711000",
     "longitude": "8.78679000",
-    "county_id": null,
+    "county_id": 3554,
     "wikiDataId": "Q1666816",
     "type": "section",
     "native": "UNTER-ABTSTEINACH",
@@ -5593,6 +6392,23 @@
     "population_year": 2025
   },
   {
+    "id": 208132,
+    "name": "Wallerstädten",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.90452968",
+    "longitude": "8.45127940",
+    "county_id": 3556,
+    "wikiDataId": "Q1782295",
+    "type": "section",
+    "native": "Wallerstädten",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 29988,
     "name": "Walluf",
     "state_id": 3018,
@@ -5625,6 +6441,23 @@
     "timezone": "Europe/Berlin",
     "population": 4039,
     "population_year": 2025
+  },
+  {
+    "id": 208129,
+    "name": "Wehrda",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.83760711",
+    "longitude": "8.76006135",
+    "county_id": 3567,
+    "wikiDataId": "Q2554544",
+    "type": "section",
+    "native": "Wehrda",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 30062,
@@ -5763,6 +6596,74 @@
     "population_year": 2025
   },
   {
+    "id": 208229,
+    "name": "Wiesbaden-Frauenstein",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.06430045",
+    "longitude": "8.15388590",
+    "county_id": 3552,
+    "wikiDataId": "Q478097",
+    "type": "section",
+    "native": "Frauenstein",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208198,
+    "name": "Wiesbaden-Kloppenheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.09503974",
+    "longitude": "8.30744321",
+    "county_id": 3552,
+    "wikiDataId": "Q328923",
+    "type": "section",
+    "native": "Kloppenheim",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208169,
+    "name": "Wiesbaden-Nordenstadt",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.06438082",
+    "longitude": "8.34618501",
+    "county_id": 3552,
+    "wikiDataId": "Q466578",
+    "type": "section",
+    "native": "Nordenstadt",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208150,
+    "name": "Wiesbaden-Sonnenberg",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.10244227",
+    "longitude": "8.26395430",
+    "county_id": 3552,
+    "wikiDataId": "Q478103",
+    "type": "section",
+    "native": "Sonnenberg",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 30295,
     "name": "Willingen",
     "state_id": 3018,
@@ -5814,6 +6715,23 @@
     "population_year": 2025
   },
   {
+    "id": 208121,
+    "name": "Wixhausen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.92825086",
+    "longitude": "8.65143710",
+    "county_id": 3549,
+    "wikiDataId": "Q1166448",
+    "type": "section",
+    "native": "Wixhausen",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 30372,
     "name": "Wohnbach",
     "state_id": 3018,
@@ -5827,8 +6745,8 @@
     "type": "section",
     "native": "Wohnbach",
     "timezone": "Europe/Berlin",
-    "population": 1050,
-    "population_year": null
+    "population": 787,
+    "population_year": 2026
   },
   {
     "id": 30439,
@@ -5863,6 +6781,40 @@
     "timezone": "Europe/Berlin",
     "population": 12576,
     "population_year": 2025
+  },
+  {
+    "id": 208120,
+    "name": "Wolfskehlen",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.85314248",
+    "longitude": "8.49905546",
+    "county_id": 3556,
+    "wikiDataId": "Q1799797",
+    "type": "section",
+    "native": "Wolfskehlen",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 208117,
+    "name": "Zeppelinheim",
+    "state_id": 3018,
+    "state_code": "HE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.03487332",
+    "longitude": "8.61189514",
+    "county_id": 3561,
+    "wikiDataId": "Q6067337",
+    "type": "section",
+    "native": "Zeppelinheim",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 30503,

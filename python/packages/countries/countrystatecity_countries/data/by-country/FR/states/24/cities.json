@@ -212,7 +212,7 @@
     "country_code": "FR",
     "latitude": "45.36091000",
     "longitude": "0.65398000",
-    "county_id": null,
+    "county_id": 3156,
     "wikiDataId": "Q177352",
     "type": "section",
     "native": "Brantôme",
@@ -728,6 +728,23 @@
     "native": "Lembras",
     "timezone": "Europe/Paris",
     "population": 1259,
+    "population_year": 2023
+  },
+  {
+    "id": 204046,
+    "name": "Mareuil",
+    "state_id": 4990,
+    "state_code": "24",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.45055556",
+    "longitude": "0.45222222",
+    "county_id": 3156,
+    "wikiDataId": "Q471987",
+    "type": "section",
+    "native": "Mareuil",
+    "timezone": "Europe/Paris",
+    "population": 1059,
     "population_year": 2023
   },
   {

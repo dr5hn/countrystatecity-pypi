@@ -68,6 +68,23 @@
     "population_year": 2021
   },
   {
+    "id": 206266,
+    "name": "Białowieża",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.70111111",
+    "longitude": "23.86944444",
+    "county_id": 4053,
+    "wikiDataId": "Q2293678",
+    "type": "municipality",
+    "native": "Białowieża",
+    "timezone": "Europe/Warsaw",
+    "population": 1911,
+    "population_year": 2026
+  },
+  {
     "id": 85850,
     "name": "Białystok",
     "state_id": 1632,
@@ -153,6 +170,23 @@
     "population_year": 2026
   },
   {
+    "id": 206263,
+    "name": "Choroszcz",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.13333333",
+    "longitude": "22.98333333",
+    "county_id": 4050,
+    "wikiDataId": "Q1827092",
+    "type": "municipality",
+    "native": "Choroszcz",
+    "timezone": "Europe/Warsaw",
+    "population": 19384,
+    "population_year": 2026
+  },
+  {
     "id": 86076,
     "name": "Ciechanowiec",
     "state_id": 1632,
@@ -221,6 +255,23 @@
     "population_year": 2021
   },
   {
+    "id": 206267,
+    "name": "Czeremcha",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.51861111",
+    "longitude": "23.34805556",
+    "county_id": 4053,
+    "wikiDataId": "Q2293662",
+    "type": "municipality",
+    "native": "Czeremcha",
+    "timezone": "Europe/Warsaw",
+    "population": 2542,
+    "population_year": 2026
+  },
+  {
     "id": 86148,
     "name": "Czyżew",
     "state_id": 1632,
@@ -252,6 +303,40 @@
     "native": "Dąbrowa Białostocka",
     "timezone": "Europe/Warsaw",
     "population": 4851,
+    "population_year": 2026
+  },
+  {
+    "id": 206268,
+    "name": "Dąbrowa Białostocka",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.65000000",
+    "longitude": "23.35000000",
+    "county_id": 4059,
+    "wikiDataId": "Q967439",
+    "type": "municipality",
+    "native": "Dąbrowa Białostocka",
+    "timezone": "Europe/Warsaw",
+    "population": 9756,
+    "population_year": 2026
+  },
+  {
+    "id": 206264,
+    "name": "Dobrzyniewo Duże",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.20000000",
+    "longitude": "23.01666667",
+    "county_id": 4050,
+    "wikiDataId": "Q613745",
+    "type": "municipality",
+    "native": "Dobrzyniewo Duże",
+    "timezone": "Europe/Warsaw",
+    "population": 10881,
     "population_year": 2026
   },
   {
@@ -525,6 +610,23 @@
     "timezone": "Europe/Warsaw",
     "population": 18294,
     "population_year": 2026
+  },
+  {
+    "id": 206026,
+    "name": "Jabłoń-Dąbrowa",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "52.91080879",
+    "longitude": "22.69682569",
+    "county_id": 4061,
+    "wikiDataId": "Q5746969",
+    "type": "village",
+    "native": "Jabłoń-Dąbrowa",
+    "timezone": "Europe/Warsaw",
+    "population": 140,
+    "population_year": 2021
   },
   {
     "id": 172897,
@@ -1258,6 +1360,23 @@
     "population_year": 2026
   },
   {
+    "id": 206265,
+    "name": "Michałowo",
+    "state_id": 1632,
+    "state_code": "20",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "53.03666667",
+    "longitude": "23.60361111",
+    "county_id": 4050,
+    "wikiDataId": "Q615338",
+    "type": "municipality",
+    "native": "Michałowo",
+    "timezone": "Europe/Warsaw",
+    "population": 5675,
+    "population_year": 2026
+  },
+  {
     "id": 172894,
     "name": "Mielnik",
     "state_id": 1632,
@@ -1674,13 +1793,13 @@
     "country_code": "PL",
     "latitude": "53.19657000",
     "longitude": "22.09591000",
-    "county_id": null,
+    "county_id": 4055,
     "wikiDataId": "Q1872162",
-    "type": "city",
+    "type": "village",
     "native": "Piątnica",
     "timezone": "Europe/Warsaw",
-    "population": 1800,
-    "population_year": null
+    "population": 1743,
+    "population_year": 2021
   },
   {
     "id": 172878,

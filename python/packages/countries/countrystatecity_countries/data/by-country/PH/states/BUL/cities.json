@@ -85,6 +85,23 @@
     "population_year": 2024
   },
   {
+    "id": 221665,
+    "name": "Balite",
+    "state_id": 1278,
+    "state_code": "BUL",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.89524000",
+    "longitude": "120.78721000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Balite",
+    "timezone": "Asia/Manila",
+    "population": 5983,
+    "population_year": 2024
+  },
+  {
     "id": 145375,
     "name": "Baliuag",
     "state_id": 1278,
@@ -95,11 +112,11 @@
     "longitude": "120.90000000",
     "county_id": null,
     "wikiDataId": "Q54554",
-    "type": "adm3",
+    "type": "city",
     "native": "Baliuag",
     "timezone": "Asia/Manila",
-    "population": 135679,
-    "population_year": null
+    "population": 174194,
+    "population_year": 2024
   },
   {
     "id": 81758,
@@ -179,12 +196,12 @@
     "latitude": "14.95351780",
     "longitude": "120.91884330",
     "county_id": null,
-    "wikiDataId": "Q31520491",
-    "type": "adm3",
-    "native": "BUSTOS",
+    "wikiDataId": "Q54560",
+    "type": "municipality",
+    "native": "Bustos",
     "timezone": "Asia/Manila",
     "population": 80565,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82072,
@@ -253,23 +270,6 @@
     "timezone": "Asia/Manila",
     "population": null,
     "population_year": null
-  },
-  {
-    "id": 83454,
-    "name": "City of Malolos",
-    "state_id": 1278,
-    "state_code": "BUL",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "14.84430000",
-    "longitude": "120.81039000",
-    "county_id": null,
-    "wikiDataId": "Q2180",
-    "type": "city",
-    "native": "City of Malolos",
-    "timezone": "Asia/Manila",
-    "population": 269809,
-    "population_year": 2024
   },
   {
     "id": 83664,
@@ -353,8 +353,8 @@
     "type": "municipality",
     "native": "Doña Remedios Trinidad",
     "timezone": "Asia/Manila",
-    "population": 2335,
-    "population_year": null
+    "population": 30064,
+    "population_year": 2024
   },
   {
     "id": 82620,
@@ -388,6 +388,23 @@
     "native": "Guyong",
     "timezone": "Asia/Manila",
     "population": 17779,
+    "population_year": 2024
+  },
+  {
+    "id": 230028,
+    "name": "Hagonoy",
+    "state_id": 1278,
+    "state_code": "BUL",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.83333333",
+    "longitude": "120.73333333",
+    "county_id": null,
+    "wikiDataId": "Q54592",
+    "type": "municipality",
+    "native": "Hagonoy",
+    "timezone": "Asia/Manila",
+    "population": 136673,
     "population_year": 2024
   },
   {
@@ -438,8 +455,8 @@
     "type": "section",
     "native": "Loma de Gato",
     "timezone": "Asia/Manila",
-    "population": 21990,
-    "population_year": null
+    "population": 74133,
+    "population_year": 2024
   },
   {
     "id": 83351,
@@ -456,6 +473,23 @@
     "native": "Maguinao",
     "timezone": "Asia/Manila",
     "population": 5190,
+    "population_year": 2024
+  },
+  {
+    "id": 83454,
+    "name": "Malolos",
+    "state_id": 1278,
+    "state_code": "BUL",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.84430000",
+    "longitude": "120.81039000",
+    "county_id": null,
+    "wikiDataId": "Q2180",
+    "type": "city",
+    "native": "City of Malolos",
+    "timezone": "Asia/Manila",
+    "population": 269809,
     "population_year": 2024
   },
   {
@@ -520,11 +554,11 @@
     "longitude": "120.95000000",
     "county_id": null,
     "wikiDataId": "Q2187",
-    "type": "adm3",
+    "type": "city",
     "native": "Meycauayan",
     "timezone": "Asia/Manila",
-    "population": 83276,
-    "population_year": null
+    "population": 228023,
+    "population_year": 2024
   },
   {
     "id": 83819,
@@ -558,7 +592,7 @@
     "native": "Norzagaray",
     "timezone": "Asia/Manila",
     "population": 140697,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83835,
@@ -646,6 +680,23 @@
     "population_year": 2024
   },
   {
+    "id": 216302,
+    "name": "Plaridel, Bulacan",
+    "state_id": 1278,
+    "state_code": "BUL",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.88694444",
+    "longitude": "120.85694444",
+    "county_id": null,
+    "wikiDataId": "Q54760",
+    "type": "municipality",
+    "native": "Plaridel",
+    "timezone": "Asia/Manila",
+    "population": 120939,
+    "population_year": 2024
+  },
+  {
     "id": 84263,
     "name": "Pulilan",
     "state_id": 1278,
@@ -714,6 +765,23 @@
     "population_year": 2024
   },
   {
+    "id": 216303,
+    "name": "San Ildefonso, Bulacan",
+    "state_id": 1278,
+    "state_code": "BUL",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.07888900",
+    "longitude": "120.94194400",
+    "county_id": null,
+    "wikiDataId": "Q54762",
+    "type": "municipality",
+    "native": "San Ildefonso",
+    "timezone": "Asia/Manila",
+    "population": 123140,
+    "population_year": 2024
+  },
+  {
     "id": 144492,
     "name": "San Isidro",
     "state_id": 1278,
@@ -727,7 +795,7 @@
     "type": "adm3",
     "native": "San Isidro",
     "timezone": "Asia/Manila",
-    "population": 8813,
+    "population": null,
     "population_year": null
   },
   {
@@ -775,11 +843,11 @@
     "longitude": "120.96666667",
     "county_id": null,
     "wikiDataId": "Q54765",
-    "type": "adm3",
+    "type": "municipality",
     "native": "San Rafael",
     "timezone": "Asia/Manila",
-    "population": 0,
-    "population_year": null
+    "population": 108256,
+    "population_year": 2024
   },
   {
     "id": 145699,
@@ -796,6 +864,23 @@
     "native": "San Roque",
     "timezone": "Asia/Manila",
     "population": 9873,
+    "population_year": 2024
+  },
+  {
+    "id": 221441,
+    "name": "Santa Lucia",
+    "state_id": 1278,
+    "state_code": "BUL",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.20970000",
+    "longitude": "121.00610000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Santa Lucia",
+    "timezone": "Asia/Manila",
+    "population": 4196,
     "population_year": 2024
   },
   {
@@ -863,8 +948,8 @@
     "type": "section",
     "native": "Tartaro",
     "timezone": "Asia/Manila",
-    "population": 5231,
-    "population_year": null
+    "population": 6073,
+    "population_year": 2024
   },
   {
     "id": 85264,

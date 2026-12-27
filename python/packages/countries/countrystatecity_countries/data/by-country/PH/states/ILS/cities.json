@@ -112,7 +112,7 @@
     "longitude": "120.45555556",
     "county_id": null,
     "wikiDataId": "Q12832",
-    "type": "city",
+    "type": "municipality",
     "native": "Cabugao",
     "timezone": "Asia/Manila",
     "population": 38981,
@@ -133,6 +133,23 @@
     "native": "Calongbuyan",
     "timezone": "Asia/Manila",
     "population": 2927,
+    "population_year": 2024
+  },
+  {
+    "id": 145881,
+    "name": "Candon",
+    "state_id": 1321,
+    "state_code": "ILS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.19583333",
+    "longitude": "120.44888889",
+    "county_id": null,
+    "wikiDataId": "Q205956",
+    "type": "city",
+    "native": "City of Candon",
+    "timezone": "Asia/Manila",
+    "population": 61315,
     "population_year": 2024
   },
   {
@@ -184,23 +201,6 @@
     "native": "Cervantes",
     "timezone": "Asia/Manila",
     "population": 20065,
-    "population_year": 2024
-  },
-  {
-    "id": 145881,
-    "name": "City of Candon",
-    "state_id": 1321,
-    "state_code": "ILS",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "17.19583333",
-    "longitude": "120.44888889",
-    "county_id": null,
-    "wikiDataId": "Q205956",
-    "type": "city",
-    "native": "City of Candon",
-    "timezone": "Asia/Manila",
-    "population": 61315,
     "population_year": 2024
   },
   {
@@ -319,8 +319,8 @@
     "type": "municipality",
     "native": "Lidlidda",
     "timezone": "Asia/Manila",
-    "population": 2219,
-    "population_year": null
+    "population": 4846,
+    "population_year": 2024
   },
   {
     "id": 83240,
@@ -453,10 +453,10 @@
     "county_id": null,
     "wikiDataId": "Q31479091",
     "type": "section",
-    "native": "Pudoc",
+    "native": "Pudoc West",
     "timezone": "Asia/Manila",
-    "population": 2815,
-    "population_year": null
+    "population": 1595,
+    "population_year": 2024
   },
   {
     "id": 84256,
@@ -468,12 +468,12 @@
     "latitude": "17.60960000",
     "longitude": "120.36852000",
     "county_id": null,
-    "wikiDataId": "Q31479112",
+    "wikiDataId": null,
     "type": "section",
-    "native": "Pudoc North",
+    "native": "Pudoc",
     "timezone": "Asia/Manila",
-    "population": 2455,
-    "population_year": null
+    "population": 2221,
+    "population_year": 2024
   },
   {
     "id": 84287,
@@ -487,10 +487,10 @@
     "county_id": null,
     "wikiDataId": "Q31480697",
     "type": "section",
-    "native": "Puro Pinget",
+    "native": "Puro",
     "timezone": "Asia/Manila",
-    "population": 4034,
-    "population_year": null
+    "population": 5037,
+    "population_year": 2024
   },
   {
     "id": 84309,
@@ -612,6 +612,23 @@
     "population_year": 2024
   },
   {
+    "id": 221450,
+    "name": "San Sebastian",
+    "state_id": 1321,
+    "state_code": "ILS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "17.62327000",
+    "longitude": "120.36352000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Sebastian",
+    "timezone": "Asia/Manila",
+    "population": 3479,
+    "population_year": 2024
+  },
+  {
     "id": 146073,
     "name": "San Vicente",
     "state_id": 1321,
@@ -622,11 +639,11 @@
     "longitude": "120.34633580",
     "county_id": null,
     "wikiDataId": "Q12868",
-    "type": "adm3",
+    "type": "municipality",
     "native": "San Vicente",
     "timezone": "Asia/Manila",
-    "population": 11774,
-    "population_year": null
+    "population": 13074,
+    "population_year": 2024
   },
   {
     "id": 146075,
@@ -779,7 +796,7 @@
     "native": "Sinait",
     "timezone": "Asia/Manila",
     "population": 26059,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 146097,
@@ -864,7 +881,7 @@
     "native": "Tagudin",
     "timezone": "Asia/Manila",
     "population": 41606,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 85020,
@@ -897,7 +914,7 @@
     "type": "city",
     "native": "Vigan",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 54498,
+    "population_year": 2024
   }
 ]

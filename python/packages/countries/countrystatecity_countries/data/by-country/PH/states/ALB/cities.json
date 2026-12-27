@@ -11,10 +11,10 @@
     "county_id": null,
     "wikiDataId": "Q31460799",
     "type": "section",
-    "native": "Aanislag",
+    "native": "Anislag",
     "timezone": "Asia/Manila",
-    "population": 4061,
-    "population_year": null
+    "population": 13215,
+    "population_year": 2024
   },
   {
     "id": 81287,
@@ -28,10 +28,10 @@
     "county_id": null,
     "wikiDataId": "Q31467435",
     "type": "section",
-    "native": "Anuling",
+    "native": "Anoling",
     "timezone": "Asia/Manila",
-    "population": 2670,
-    "population_year": null
+    "population": 1095,
+    "population_year": 2024
   },
   {
     "id": 81299,
@@ -68,6 +68,23 @@
     "population_year": 2024
   },
   {
+    "id": 221670,
+    "name": "Badian",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.03167000",
+    "longitude": "123.30778000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Badian",
+    "timezone": "Asia/Manila",
+    "population": 2828,
+    "population_year": 2024
+  },
+  {
     "id": 81411,
     "name": "Bagumbayan",
     "state_id": 1337,
@@ -78,11 +95,11 @@
     "longitude": "123.66667000",
     "county_id": null,
     "wikiDataId": "Q31475993",
-    "type": "city",
+    "type": "section",
     "native": "Bagumbayan",
     "timezone": "Asia/Manila",
-    "population": 2990,
-    "population_year": null
+    "population": 2750,
+    "population_year": 2024
   },
   {
     "id": 81432,
@@ -232,10 +249,10 @@
     "county_id": null,
     "wikiDataId": "Q31488439",
     "type": "section",
-    "native": "Bascaron",
+    "native": "Bascaran",
     "timezone": "Asia/Manila",
-    "population": 3261,
-    "population_year": null
+    "population": 4946,
+    "population_year": 2024
   },
   {
     "id": 81604,
@@ -266,10 +283,27 @@
     "county_id": null,
     "wikiDataId": "Q31489877",
     "type": "section",
-    "native": "Batana",
+    "native": "Batang",
     "timezone": "Asia/Manila",
-    "population": 3017,
-    "population_year": null
+    "population": 3560,
+    "population_year": 2024
+  },
+  {
+    "id": 221654,
+    "name": "Baybay",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.40830000",
+    "longitude": "123.71350000",
+    "county_id": null,
+    "wikiDataId": "Q31492565",
+    "type": "section",
+    "native": "Baybay",
+    "timezone": "Asia/Manila",
+    "population": 2033,
+    "population_year": 2024
   },
   {
     "id": 81694,
@@ -320,6 +354,23 @@
     "native": "Binodegahan",
     "timezone": "Asia/Manila",
     "population": 2600,
+    "population_year": 2024
+  },
+  {
+    "id": 221649,
+    "name": "Bonga",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.21667000",
+    "longitude": "123.55000000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Bonga",
+    "timezone": "Asia/Manila",
+    "population": 3944,
     "population_year": 2024
   },
   {
@@ -503,11 +554,11 @@
     "longitude": "123.67960000",
     "county_id": null,
     "wikiDataId": "Q31579376",
-    "type": "city",
+    "type": "section",
     "native": "Estancia",
     "timezone": "Asia/Manila",
-    "population": 3708,
-    "population_year": null
+    "population": 4864,
+    "population_year": 2024
   },
   {
     "id": 82638,
@@ -660,23 +711,6 @@
     "native": "Legazpi",
     "timezone": "Asia/Manila",
     "population": 179481,
-    "population_year": null
-  },
-  {
-    "id": 83093,
-    "name": "Libog",
-    "state_id": 1337,
-    "state_code": "ALB",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "13.23490000",
-    "longitude": "123.77780000",
-    "county_id": null,
-    "wikiDataId": "Q31811866",
-    "type": "city",
-    "native": "Libog",
-    "timezone": "Asia/Manila",
-    "population": 11692,
     "population_year": null
   },
   {
@@ -878,10 +912,10 @@
     "county_id": null,
     "wikiDataId": "Q31812318",
     "type": "section",
-    "native": "Masaraway",
+    "native": "Masarawag",
     "timezone": "Asia/Manila",
-    "population": 3725,
-    "population_year": null
+    "population": 3534,
+    "population_year": 2024
   },
   {
     "id": 83606,
@@ -963,10 +997,10 @@
     "county_id": null,
     "wikiDataId": "Q31812506",
     "type": "section",
-    "native": "Muladbucad",
+    "native": "Muladbucad Grande",
     "timezone": "Asia/Manila",
-    "population": 3988,
-    "population_year": null
+    "population": 2698,
+    "population_year": 2024
   },
   {
     "id": 83732,
@@ -978,12 +1012,29 @@
     "latitude": "13.43570000",
     "longitude": "123.67810000",
     "county_id": null,
-    "wikiDataId": "Q31812520",
+    "wikiDataId": null,
     "type": "section",
-    "native": "Naagas",
+    "native": "Nagas",
     "timezone": "Asia/Manila",
-    "population": 2785,
-    "population_year": null
+    "population": 3302,
+    "population_year": 2024
+  },
+  {
+    "id": 230007,
+    "name": "Oas",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.25888889",
+    "longitude": "123.49527778",
+    "county_id": null,
+    "wikiDataId": "Q493246",
+    "type": "municipality",
+    "native": "Oas",
+    "timezone": "Asia/Manila",
+    "population": 64890,
+    "population_year": 2024
   },
   {
     "id": 83877,
@@ -1020,6 +1071,23 @@
     "population_year": 2024
   },
   {
+    "id": 221544,
+    "name": "Paulba",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.17875000",
+    "longitude": "123.46252000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Paulba",
+    "timezone": "Asia/Manila",
+    "population": 2602,
+    "population_year": 2024
+  },
+  {
     "id": 84060,
     "name": "Pawa",
     "state_id": 1337,
@@ -1035,6 +1103,23 @@
     "timezone": "Asia/Manila",
     "population": 3486,
     "population_year": null
+  },
+  {
+    "id": 221543,
+    "name": "Pawa",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.13350000",
+    "longitude": "123.89150000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Pawa",
+    "timezone": "Asia/Manila",
+    "population": 3595,
+    "population_year": 2024
   },
   {
     "id": 84119,
@@ -1183,11 +1268,11 @@
     "longitude": "123.77950000",
     "county_id": null,
     "wikiDataId": "Q31501647",
-    "type": "city",
+    "type": "section",
     "native": "San Andres",
     "timezone": "Asia/Manila",
-    "population": 2250,
-    "population_year": null
+    "population": 4369,
+    "population_year": 2024
   },
   {
     "id": 84446,
@@ -1205,6 +1290,40 @@
     "timezone": "Asia/Manila",
     "population": 4374,
     "population_year": null
+  },
+  {
+    "id": 221499,
+    "name": "San Francisco",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.31667000",
+    "longitude": "123.75000000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Francisco",
+    "timezone": "Asia/Manila",
+    "population": 1523,
+    "population_year": 2024
+  },
+  {
+    "id": 221487,
+    "name": "San Jose",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.24629000",
+    "longitude": "123.37136000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Jose",
+    "timezone": "Asia/Manila",
+    "population": 2670,
+    "population_year": 2024
   },
   {
     "id": 84595,
@@ -1239,6 +1358,40 @@
     "timezone": "Asia/Manila",
     "population": 2265,
     "population_year": 2024
+  },
+  {
+    "id": 221430,
+    "name": "San Vicente",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.26150000",
+    "longitude": "123.43340000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Vicente",
+    "timezone": "Asia/Manila",
+    "population": 2866,
+    "population_year": 2024
+  },
+  {
+    "id": 83093,
+    "name": "Santo Domingo",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.23490000",
+    "longitude": "123.77780000",
+    "county_id": null,
+    "wikiDataId": "Q493409",
+    "type": "city",
+    "native": "Santo Domingo",
+    "timezone": "Asia/Manila",
+    "population": 11692,
+    "population_year": null
   },
   {
     "id": 84860,
@@ -1306,6 +1459,23 @@
     "native": "Tagoyto",
     "timezone": "Asia/Manila",
     "population": 2458,
+    "population_year": 2024
+  },
+  {
+    "id": 221416,
+    "name": "Tambo",
+    "state_id": 1337,
+    "state_code": "ALB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.25530000",
+    "longitude": "123.29060000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Tambo",
+    "timezone": "Asia/Manila",
+    "population": 970,
     "population_year": 2024
   },
   {

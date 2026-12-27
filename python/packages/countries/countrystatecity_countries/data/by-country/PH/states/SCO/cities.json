@@ -14,7 +14,7 @@
     "native": "Banga",
     "timezone": "Asia/Manila",
     "population": 91536,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81823,
@@ -47,8 +47,8 @@
     "type": "section",
     "native": "Bukay Pait",
     "timezone": "Asia/Manila",
-    "population": 3356,
-    "population_year": null
+    "population": 4669,
+    "population_year": 2024
   },
   {
     "id": 82179,
@@ -64,8 +64,8 @@
     "type": "section",
     "native": "Carpenter Hill",
     "timezone": "Asia/Manila",
-    "population": 5344,
-    "population_year": null
+    "population": 7962,
+    "population_year": 2024
   },
   {
     "id": 82239,
@@ -81,24 +81,7 @@
     "type": "section",
     "native": "Cebuano",
     "timezone": "Asia/Manila",
-    "population": 5430,
-    "population_year": null
-  },
-  {
-    "id": 143972,
-    "name": "City of Koronadal",
-    "state_id": 1280,
-    "state_code": "SCO",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "6.49162000",
-    "longitude": "124.88840000",
-    "county_id": null,
-    "wikiDataId": "Q542154",
-    "type": "city",
-    "native": "City of Koronadal",
-    "timezone": "Asia/Manila",
-    "population": 201844,
+    "population": 6928,
     "population_year": 2024
   },
   {
@@ -132,8 +115,8 @@
     "type": "section",
     "native": "Colongulo",
     "timezone": "Asia/Manila",
-    "population": 4651,
-    "population_year": null
+    "population": 6978,
+    "population_year": 2024
   },
   {
     "id": 82279,
@@ -149,8 +132,25 @@
     "type": "section",
     "native": "Conel",
     "timezone": "Asia/Manila",
-    "population": 8519,
-    "population_year": null
+    "population": 17555,
+    "population_year": 2024
+  },
+  {
+    "id": 221687,
+    "name": "Esperanza",
+    "state_id": 1280,
+    "state_code": "SCO",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.49804000",
+    "longitude": "124.66741000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Esperanza",
+    "timezone": "Asia/Manila",
+    "population": 2543,
+    "population_year": 2024
   },
   {
     "id": 143945,
@@ -159,8 +159,8 @@
     "state_code": "SCO",
     "country_id": 174,
     "country_code": "PH",
-    "latitude": "6.13742790",
-    "longitude": "124.99270490",
+    "latitude": "6.11278000",
+    "longitude": "125.17167000",
     "county_id": null,
     "wikiDataId": "Q594275",
     "type": "city",
@@ -215,10 +215,10 @@
     "county_id": null,
     "wikiDataId": "Q31811566",
     "type": "section",
-    "native": "Cabal",
+    "native": "Kablon",
     "timezone": "Asia/Manila",
-    "population": 4852,
-    "population_year": null
+    "population": 6275,
+    "population_year": 2024
   },
   {
     "id": 82876,
@@ -234,8 +234,8 @@
     "type": "section",
     "native": "Katakawan",
     "timezone": "Asia/Manila",
-    "population": 8476,
-    "population_year": null
+    "population": 18047,
+    "population_year": 2024
   },
   {
     "id": 82911,
@@ -272,6 +272,40 @@
     "population_year": null
   },
   {
+    "id": 143972,
+    "name": "Koronadal",
+    "state_id": 1280,
+    "state_code": "SCO",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.49162000",
+    "longitude": "124.88840000",
+    "county_id": null,
+    "wikiDataId": "Q542154",
+    "type": "city",
+    "native": "City of Koronadal",
+    "timezone": "Asia/Manila",
+    "population": 201844,
+    "population_year": 2024
+  },
+  {
+    "id": 221588,
+    "name": "Koronadal Proper",
+    "state_id": 1280,
+    "state_code": "SCO",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.24501000",
+    "longitude": "124.98743000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Koronadal Proper",
+    "timezone": "Asia/Manila",
+    "population": 4138,
+    "population_year": 2024
+  },
+  {
     "id": 82986,
     "name": "Lake Sebu",
     "state_id": 1280,
@@ -302,8 +336,8 @@
     "type": "section",
     "native": "Lamba",
     "timezone": "Asia/Manila",
-    "population": 6408,
-    "population_year": null
+    "population": 7946,
+    "population_year": 2024
   },
   {
     "id": 82997,
@@ -408,6 +442,23 @@
     "population_year": 2024
   },
   {
+    "id": 221580,
+    "name": "Liberty",
+    "state_id": 1280,
+    "state_code": "SCO",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.45521000",
+    "longitude": "124.98217000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Liberty",
+    "timezone": "Asia/Manila",
+    "population": 2463,
+    "population_year": 2024
+  },
+  {
     "id": 83089,
     "name": "Liberty",
     "state_id": 1280,
@@ -459,6 +510,23 @@
     "population_year": 2024
   },
   {
+    "id": 221566,
+    "name": "Maibo",
+    "state_id": 1280,
+    "state_code": "SCO",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.57000000",
+    "longitude": "124.79361000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Maibo",
+    "timezone": "Asia/Manila",
+    "population": 3355,
+    "population_year": 2024
+  },
+  {
     "id": 83456,
     "name": "Maltana",
     "state_id": 1280,
@@ -489,8 +557,8 @@
     "type": "section",
     "native": "Manuel Roxas",
     "timezone": "Asia/Manila",
-    "population": 4482,
-    "population_year": null
+    "population": 4766,
+    "population_year": 2024
   },
   {
     "id": 83806,
@@ -523,8 +591,8 @@
     "type": "municipality",
     "native": "Norala",
     "timezone": "Asia/Manila",
-    "population": 4003,
-    "population_year": null
+    "population": 48499,
+    "population_year": 2024
   },
   {
     "id": 83923,
@@ -608,8 +676,8 @@
     "type": "municipality",
     "native": "Polomolok",
     "timezone": "Asia/Manila",
-    "population": 4352,
-    "population_year": null
+    "population": 176671,
+    "population_year": 2024
   },
   {
     "id": 84360,
@@ -625,8 +693,8 @@
     "type": "section",
     "native": "Rotunda",
     "timezone": "Asia/Manila",
-    "population": 2712,
-    "population_year": null
+    "population": 4841,
+    "population_year": 2024
   },
   {
     "id": 144078,
@@ -656,11 +724,11 @@
     "longitude": "124.78005000",
     "county_id": null,
     "wikiDataId": "Q31508632",
-    "type": "city",
+    "type": "section",
     "native": "San Vicente",
     "timezone": "Asia/Manila",
-    "population": 3247,
-    "population_year": null
+    "population": 7188,
+    "population_year": 2024
   },
   {
     "id": 144080,
@@ -762,24 +830,7 @@
     "native": "Surallah",
     "timezone": "Asia/Manila",
     "population": 91412,
-    "population_year": null
-  },
-  {
-    "id": 144090,
-    "name": "T'boli",
-    "state_id": 1280,
-    "state_code": "SCO",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "6.15000000",
-    "longitude": "124.78333000",
-    "county_id": null,
-    "wikiDataId": "Q31540611",
-    "type": "adm3",
-    "native": "T'boli",
-    "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 154806,
@@ -799,6 +850,23 @@
     "population_year": 2024
   },
   {
+    "id": 144090,
+    "name": "T'boli",
+    "state_id": 1280,
+    "state_code": "SCO",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "6.15000000",
+    "longitude": "124.78333000",
+    "county_id": null,
+    "wikiDataId": "Q31540611",
+    "type": "adm3",
+    "native": "T'boli",
+    "timezone": "Asia/Manila",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 144097,
     "name": "Tampakan",
     "state_id": 1280,
@@ -812,8 +880,8 @@
     "type": "municipality",
     "native": "Tampakan",
     "timezone": "Asia/Manila",
-    "population": 5344,
-    "population_year": null
+    "population": 42304,
+    "population_year": 2024
   },
   {
     "id": 144098,
@@ -829,8 +897,8 @@
     "type": "municipality",
     "native": "Challenge",
     "timezone": "Asia/Manila",
-    "population": 3785,
-    "population_year": null
+    "population": 48570,
+    "population_year": 2024
   },
   {
     "id": 85090,
@@ -863,8 +931,8 @@
     "type": "section",
     "native": "Tinagacan",
     "timezone": "Asia/Manila",
-    "population": 4808,
-    "population_year": null
+    "population": 8465,
+    "population_year": 2024
   },
   {
     "id": 144107,
@@ -880,8 +948,8 @@
     "type": "municipality",
     "native": "Tupi",
     "timezone": "Asia/Manila",
-    "population": 6408,
-    "population_year": null
+    "population": 78599,
+    "population_year": 2024
   },
   {
     "id": 85265,

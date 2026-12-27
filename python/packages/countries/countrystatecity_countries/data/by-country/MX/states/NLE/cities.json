@@ -17,6 +17,23 @@
     "population_year": 2020
   },
   {
+    "id": 205463,
+    "name": "Abasolo",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "25.94533700",
+    "longitude": "-100.39998800",
+    "county_id": null,
+    "wikiDataId": "Q129672718",
+    "type": "locality",
+    "native": "Abasolo",
+    "timezone": "America/Monterrey",
+    "population": 1992,
+    "population_year": 2020
+  },
+  {
     "id": 169400,
     "name": "Agualeguas",
     "state_id": 3452,
@@ -948,7 +965,7 @@
     "type": "adm1",
     "native": "Colonia Independencia (Monterrey)",
     "timezone": "America/Monterrey",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -1989,6 +2006,23 @@
     "population_year": 2020
   },
   {
+    "id": 205005,
+    "name": "General Zaragoza",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "23.97326000",
+    "longitude": "-99.77239100",
+    "county_id": null,
+    "wikiDataId": "Q61284060",
+    "type": "locality",
+    "native": "General Zaragoza",
+    "timezone": "America/Monterrey",
+    "population": 2986,
+    "population_year": 2020
+  },
+  {
     "id": 169418,
     "name": "General Zuazua",
     "state_id": 3452,
@@ -2176,6 +2210,23 @@
     "population_year": 2020
   },
   {
+    "id": 211206,
+    "name": "Higueras",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "25.96195600",
+    "longitude": "-100.01435000",
+    "county_id": null,
+    "wikiDataId": "Q116908714",
+    "type": "locality",
+    "native": "Higueras",
+    "timezone": "America/Monterrey",
+    "population": 1287,
+    "population_year": 2020
+  },
+  {
     "id": 149743,
     "name": "Higueras Nuevo León",
     "state_id": 3452,
@@ -2186,11 +2237,11 @@
     "longitude": "-100.01435000",
     "county_id": null,
     "wikiDataId": "Q3311824",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Higueras Nuevo León",
     "timezone": "America/Monterrey",
-    "population": 1462,
-    "population_year": null
+    "population": 1386,
+    "population_year": 2020
   },
   {
     "id": 169420,
@@ -2318,8 +2369,8 @@
     "state_code": "NLE",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "25.63905070",
-    "longitude": "-100.18684250",
+    "latitude": "25.63489100",
+    "longitude": "-100.18120700",
     "county_id": null,
     "wikiDataId": "Q20148675",
     "type": "locality",
@@ -3054,7 +3105,7 @@
     "county_id": null,
     "wikiDataId": "Q20234582",
     "type": "locality",
-    "native": "Ladrillera",
+    "native": "Ladrillera (Entronque Pesquería)",
     "timezone": "America/Monterrey",
     "population": 10178,
     "population_year": 2020
@@ -3311,7 +3362,7 @@
     "type": "adm2",
     "native": "Los Aldamas",
     "timezone": "America/Monterrey",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -3519,23 +3570,6 @@
     "population_year": 2020
   },
   {
-    "id": 72045,
-    "name": "Mazatlan",
-    "state_id": 3452,
-    "state_code": "NLE",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "25.18909000",
-    "longitude": "-99.82865000",
-    "county_id": null,
-    "wikiDataId": "Q765472",
-    "type": "city",
-    "native": "Mazatlán",
-    "timezone": "America/Monterrey",
-    "population": 54467,
-    "population_year": 2020
-  },
-  {
     "id": 149805,
     "name": "Melchor Ocampo Nuevo León",
     "state_id": 3452,
@@ -3584,6 +3618,23 @@
     "native": "Mier y Noriega",
     "timezone": "America/Monterrey",
     "population": 7652,
+    "population_year": 2020
+  },
+  {
+    "id": 205388,
+    "name": "Mier y Noriega",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "23.42311900",
+    "longitude": "-100.11966900",
+    "county_id": null,
+    "wikiDataId": "Q61278023",
+    "type": "locality",
+    "native": "Mier y Noriega",
+    "timezone": "America/Monterrey",
+    "population": 1180,
     "population_year": 2020
   },
   {
@@ -3686,6 +3737,23 @@
     "native": "Monte Kristal",
     "timezone": "America/Monterrey",
     "population": 9118,
+    "population_year": 2020
+  },
+  {
+    "id": 72045,
+    "name": "Montemorelos",
+    "state_id": 3452,
+    "state_code": "NLE",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "25.18909000",
+    "longitude": "-99.82865000",
+    "county_id": null,
+    "wikiDataId": "Q765472",
+    "type": "city",
+    "native": "Montemorelos",
+    "timezone": "America/Monterrey",
+    "population": 54467,
     "population_year": 2020
   },
   {
@@ -4501,7 +4569,7 @@
     "type": "adm2",
     "native": "Valle Alto",
     "timezone": "America/Monterrey",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {

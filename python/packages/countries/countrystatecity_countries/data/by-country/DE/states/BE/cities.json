@@ -272,6 +272,23 @@
     "population_year": null
   },
   {
+    "id": 207203,
+    "name": "Charlottenburg-Wilmersdorf",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.50000000",
+    "longitude": "13.28333333",
+    "county_id": null,
+    "wikiDataId": "Q158095",
+    "type": "section",
+    "native": "Charlottenburg-Wilmersdorf",
+    "timezone": "Europe/Berlin",
+    "population": 342638,
+    "population_year": 2026
+  },
+  {
     "id": 24578,
     "name": "Dahlem",
     "state_id": 3010,
@@ -422,6 +439,23 @@
     "native": "Friedrichshain",
     "timezone": "Europe/Berlin",
     "population": 141967,
+    "population_year": 2026
+  },
+  {
+    "id": 207201,
+    "name": "Friedrichshain-Kreuzberg",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.50000000",
+    "longitude": "13.45000000",
+    "county_id": null,
+    "wikiDataId": "Q158893",
+    "type": "section",
+    "native": "Friedrichshain-Kreuzberg",
+    "timezone": "Europe/Berlin",
+    "population": 292066,
     "population_year": 2026
   },
   {
@@ -795,8 +829,8 @@
     "type": "section",
     "native": "Kreuzberg",
     "timezone": "Europe/Berlin",
-    "population": 153887,
-    "population_year": null
+    "population": 150099,
+    "population_year": 2026
   },
   {
     "id": 26948,
@@ -830,6 +864,23 @@
     "native": "Lichtenberg",
     "timezone": "Europe/Berlin",
     "population": 45422,
+    "population_year": 2026
+  },
+  {
+    "id": 207210,
+    "name": "Lichtenberg, Berlin",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.53333333",
+    "longitude": "13.50000000",
+    "county_id": null,
+    "wikiDataId": "Q329609",
+    "type": "section",
+    "native": "Lichtenberg",
+    "timezone": "Europe/Berlin",
+    "population": 318905,
     "population_year": 2026
   },
   {
@@ -969,6 +1020,23 @@
     "population_year": 2026
   },
   {
+    "id": 207209,
+    "name": "Marzahn-Hellersdorf",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.53333333",
+    "longitude": "13.58333333",
+    "county_id": null,
+    "wikiDataId": "Q119284",
+    "type": "section",
+    "native": "Marzahn-Hellersdorf",
+    "timezone": "Europe/Berlin",
+    "population": 297570,
+    "population_year": 2026
+  },
+  {
     "id": 27478,
     "name": "Mitte",
     "state_id": 3010,
@@ -983,6 +1051,23 @@
     "native": "Mitte",
     "timezone": "Europe/Berlin",
     "population": 109323,
+    "population_year": 2026
+  },
+  {
+    "id": 207200,
+    "name": "Mitte",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.51666667",
+    "longitude": "13.36666667",
+    "county_id": null,
+    "wikiDataId": "Q163966",
+    "type": "section",
+    "native": "Mitte",
+    "timezone": "Europe/Berlin",
+    "population": 398505,
     "population_year": 2026
   },
   {
@@ -1051,6 +1136,23 @@
     "native": "Neukölln",
     "timezone": "Europe/Berlin",
     "population": 162886,
+    "population_year": 2026
+  },
+  {
+    "id": 207207,
+    "name": "Neukölln",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.48333333",
+    "longitude": "13.45000000",
+    "county_id": null,
+    "wikiDataId": "Q4071168",
+    "type": "section",
+    "native": "Neukölln",
+    "timezone": "Europe/Berlin",
+    "population": 331744,
     "population_year": 2026
   },
   {
@@ -1139,6 +1241,23 @@
     "population_year": 2026
   },
   {
+    "id": 207202,
+    "name": "Pankow",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.56666667",
+    "longitude": "13.40000000",
+    "county_id": null,
+    "wikiDataId": "Q163012",
+    "type": "section",
+    "native": "Pankow",
+    "timezone": "Europe/Berlin",
+    "population": 428973,
+    "population_year": 2026
+  },
+  {
     "id": 28330,
     "name": "Plänterwald",
     "state_id": 3010,
@@ -1204,6 +1323,23 @@
     "native": "Reinickendorf",
     "timezone": "Europe/Berlin",
     "population": 86136,
+    "population_year": 2026
+  },
+  {
+    "id": 207211,
+    "name": "Reinickendorf",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.56666667",
+    "longitude": "13.33333333",
+    "county_id": null,
+    "wikiDataId": "Q158876",
+    "type": "section",
+    "native": "Reinickendorf",
+    "timezone": "Europe/Berlin",
+    "population": 270735,
     "population_year": 2026
   },
   {
@@ -1343,6 +1479,23 @@
     "population_year": 2026
   },
   {
+    "id": 207204,
+    "name": "Spandau",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.55000000",
+    "longitude": "13.20000000",
+    "county_id": null,
+    "wikiDataId": "Q158083",
+    "type": "section",
+    "native": "Spandau",
+    "timezone": "Europe/Berlin",
+    "population": 263683,
+    "population_year": 2026
+  },
+  {
     "id": 29313,
     "name": "Staaken",
     "state_id": 3010,
@@ -1394,6 +1547,23 @@
     "population_year": 2026
   },
   {
+    "id": 207205,
+    "name": "Steglitz-Zehlendorf",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.43333333",
+    "longitude": "13.25000000",
+    "county_id": null,
+    "wikiDataId": "Q158064",
+    "type": "section",
+    "native": "Steglitz-Zehlendorf",
+    "timezone": "Europe/Berlin",
+    "population": 309084,
+    "population_year": 2026
+  },
+  {
     "id": 29543,
     "name": "Tegel",
     "state_id": 3010,
@@ -1428,6 +1598,23 @@
     "population_year": 2026
   },
   {
+    "id": 207206,
+    "name": "Tempelhof-Schöneberg",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.46666667",
+    "longitude": "13.38333333",
+    "county_id": null,
+    "wikiDataId": "Q158106",
+    "type": "section",
+    "native": "Tempelhof-Schöneberg",
+    "timezone": "Europe/Berlin",
+    "population": 358125,
+    "population_year": 2026
+  },
+  {
     "id": 29612,
     "name": "Tiergarten",
     "state_id": 3010,
@@ -1442,6 +1629,23 @@
     "native": "Tiergarten",
     "timezone": "Europe/Berlin",
     "population": 16200,
+    "population_year": 2026
+  },
+  {
+    "id": 207208,
+    "name": "Treptow-Köpenick",
+    "state_id": 3010,
+    "state_code": "BE",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.45000000",
+    "longitude": "13.56666667",
+    "county_id": null,
+    "wikiDataId": "Q158089",
+    "type": "section",
+    "native": "Treptow-Köpenick",
+    "timezone": "Europe/Berlin",
+    "population": 305168,
     "population_year": 2026
   },
   {

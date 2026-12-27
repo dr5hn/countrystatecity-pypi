@@ -8,13 +8,13 @@
     "country_code": "DE",
     "latitude": "49.78333000",
     "longitude": "6.60000000",
-    "county_id": null,
+    "county_id": 3591,
     "wikiDataId": "Q300691",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Aach",
     "timezone": "Europe/Berlin",
-    "population": 1104,
-    "population_year": null
+    "population": 1034,
+    "population_year": 2025
   },
   {
     "id": 23486,
@@ -235,6 +235,23 @@
     "native": "Altenkirchen",
     "timezone": "Europe/Berlin",
     "population": 6797,
+    "population_year": 2025
+  },
+  {
+    "id": 208109,
+    "name": "Altenkirchen, Kusel",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.44240100",
+    "longitude": "7.32051400",
+    "county_id": 3607,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Altenkirchen",
+    "timezone": "Europe/Berlin",
+    "population": 1281,
     "population_year": 2025
   },
   {
@@ -646,6 +663,23 @@
     "population_year": 2025
   },
   {
+    "id": 208008,
+    "name": "Bad Sobernheim",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.78380000",
+    "longitude": "7.65416400",
+    "county_id": 3579,
+    "wikiDataId": "Q520075",
+    "type": "city",
+    "native": "Bad Sobernheim",
+    "timezone": "Europe/Berlin",
+    "population": 6536,
+    "population_year": 2025
+  },
+  {
     "id": 23894,
     "name": "Badem",
     "state_id": 3019,
@@ -816,6 +850,23 @@
     "population_year": null
   },
   {
+    "id": 208105,
+    "name": "Bell, Mayen-Koblenz",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.38748600",
+    "longitude": "7.23289600",
+    "county_id": 3582,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Bell",
+    "timezone": "Europe/Berlin",
+    "population": 1340,
+    "population_year": 2025
+  },
+  {
     "id": 24003,
     "name": "Bellheim",
     "state_id": 3019,
@@ -881,6 +932,23 @@
     "native": "Berg",
     "timezone": "Europe/Berlin",
     "population": 1935,
+    "population_year": 2025
+  },
+  {
+    "id": 208103,
+    "name": "Berg, Ahrweiler",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.55643200",
+    "longitude": "6.94879900",
+    "county_id": 3577,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Berg",
+    "timezone": "Europe/Berlin",
+    "population": 1282,
     "population_year": 2025
   },
   {
@@ -1496,6 +1564,23 @@
     "population_year": 2025
   },
   {
+    "id": 208096,
+    "name": "Brücken, Birkenfeld",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.63772300",
+    "longitude": "7.11132300",
+    "county_id": 3580,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Brücken",
+    "timezone": "Europe/Berlin",
+    "population": 1225,
+    "population_year": 2025
+  },
+  {
     "id": 24363,
     "name": "Bruttig-Fankel",
     "state_id": 3019,
@@ -1938,6 +2023,23 @@
     "population_year": null
   },
   {
+    "id": 208095,
+    "name": "Dernbach, Neuwied",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.54469200",
+    "longitude": "7.59815800",
+    "county_id": 3583,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Dernbach",
+    "timezone": "Europe/Berlin",
+    "population": 1114,
+    "population_year": 2025
+  },
+  {
     "id": 24640,
     "name": "Derschen",
     "state_id": 3019,
@@ -2312,6 +2414,23 @@
     "population_year": 2025
   },
   {
+    "id": 208238,
+    "name": "Ehrang",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.81015545",
+    "longitude": "6.68385189",
+    "county_id": 3587,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Ehrang",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24927,
     "name": "Eisenberg",
     "state_id": 3019,
@@ -2645,11 +2764,11 @@
     "longitude": "7.68333000",
     "county_id": 3585,
     "wikiDataId": "Q573466",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Fachbach",
     "timezone": "Europe/Berlin",
-    "population": 982,
-    "population_year": null
+    "population": 1293,
+    "population_year": 2025
   },
   {
     "id": 25130,
@@ -3051,7 +3170,7 @@
     "country_code": "DE",
     "latitude": "49.45937000",
     "longitude": "8.40377000",
-    "county_id": null,
+    "county_id": 3595,
     "wikiDataId": "Q1875415",
     "type": "section",
     "native": "Gartenstadt",
@@ -4088,13 +4207,13 @@
     "country_code": "DE",
     "latitude": "49.95000000",
     "longitude": "6.70000000",
-    "county_id": null,
+    "county_id": 3589,
     "wikiDataId": "Q182947",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Herforst",
     "timezone": "Europe/Berlin",
-    "population": 1009,
-    "population_year": null
+    "population": 1222,
+    "population_year": 2025
   },
   {
     "id": 26077,
@@ -4583,11 +4702,11 @@
     "longitude": "7.80000000",
     "county_id": 3579,
     "wikiDataId": "Q561282",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Hüffelsheim",
     "timezone": "Europe/Berlin",
-    "population": 1294,
-    "population_year": null
+    "population": 1281,
+    "population_year": 2025
   },
   {
     "id": 26288,
@@ -4758,6 +4877,23 @@
     "timezone": "Europe/Berlin",
     "population": 2400,
     "population_year": null
+  },
+  {
+    "id": 208082,
+    "name": "Irsch",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.60385600",
+    "longitude": "6.59358000",
+    "county_id": 3591,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Irsch",
+    "timezone": "Europe/Berlin",
+    "population": 1645,
+    "population_year": 2025
   },
   {
     "id": 26453,
@@ -5365,11 +5501,11 @@
     "longitude": "7.25000000",
     "county_id": 3580,
     "wikiDataId": "Q377642",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Kirschweiler",
     "timezone": "Europe/Berlin",
-    "population": 1050,
-    "population_year": null
+    "population": 1024,
+    "population_year": 2025
   },
   {
     "id": 26657,
@@ -6145,13 +6281,13 @@
     "country_code": "DE",
     "latitude": "49.38028000",
     "longitude": "8.09861000",
-    "county_id": null,
+    "county_id": 3603,
     "wikiDataId": "Q685210",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Lindenberg",
     "timezone": "Europe/Berlin",
-    "population": 1178,
-    "population_year": null
+    "population": 1186,
+    "population_year": 2025
   },
   {
     "id": 27115,
@@ -7335,7 +7471,7 @@
     "country_code": "DE",
     "latitude": "50.00102000",
     "longitude": "6.94828000",
-    "county_id": null,
+    "county_id": 3588,
     "wikiDataId": "Q32180851",
     "type": "section",
     "native": "Neuerburg",
@@ -7728,11 +7864,11 @@
     "longitude": "7.61667000",
     "county_id": 3582,
     "wikiDataId": "Q652134",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Niederwerth",
     "timezone": "Europe/Berlin",
-    "population": 1305,
-    "population_year": null
+    "population": 1256,
+    "population_year": 2025
   },
   {
     "id": 27887,
@@ -8051,11 +8187,11 @@
     "longitude": "7.27535000",
     "county_id": 3583,
     "wikiDataId": "Q651767",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Ockenfels",
     "timezone": "Europe/Berlin",
-    "population": 1044,
-    "population_year": null
+    "population": 1037,
+    "population_year": 2025
   },
   {
     "id": 28067,
@@ -9003,11 +9139,11 @@
     "longitude": "7.50000000",
     "county_id": 3611,
     "wikiDataId": "Q22985",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Rieschweiler-Mühlbach",
     "timezone": "Europe/Berlin",
-    "population": 2069,
-    "population_year": null
+    "population": 1985,
+    "population_year": 2025
   },
   {
     "id": 28658,
@@ -9377,11 +9513,11 @@
     "longitude": "7.51667000",
     "county_id": 3607,
     "wikiDataId": "Q653875",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Skt Julian",
     "timezone": "Europe/Berlin",
-    "population": 1093,
-    "population_year": null
+    "population": 1040,
+    "population_year": 2025
   },
   {
     "id": 28872,
@@ -9809,6 +9945,23 @@
     "population_year": 2025
   },
   {
+    "id": 208063,
+    "name": "Simmern, Westerwaldkreis",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.38996900",
+    "longitude": "7.67309400",
+    "county_id": 3586,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Simmern",
+    "timezone": "Europe/Berlin",
+    "population": 1507,
+    "population_year": 2025
+  },
+  {
     "id": 29237,
     "name": "Simmertal",
     "state_id": 3019,
@@ -10166,6 +10319,23 @@
     "population_year": null
   },
   {
+    "id": 208060,
+    "name": "Stromberg (Hunsrück)",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.94368000",
+    "longitude": "7.77392900",
+    "county_id": 3579,
+    "wikiDataId": null,
+    "type": "city",
+    "native": "Stromberg",
+    "timezone": "Europe/Berlin",
+    "population": 3500,
+    "population_year": 2025
+  },
+  {
     "id": 29480,
     "name": "Sulzheim",
     "state_id": 3019,
@@ -10181,6 +10351,23 @@
     "timezone": "Europe/Berlin",
     "population": 1276,
     "population_year": 2025
+  },
+  {
+    "id": 208146,
+    "name": "Tarforst",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "49.74160664",
+    "longitude": "6.69991130",
+    "county_id": 3587,
+    "wikiDataId": "Q328287",
+    "type": "section",
+    "native": "Tarforst",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 29541,
@@ -10701,7 +10888,7 @@
     "country_code": "DE",
     "latitude": "49.97444000",
     "longitude": "8.11667000",
-    "county_id": null,
+    "county_id": 3610,
     "wikiDataId": "Q654323",
     "type": "section",
     "native": "Wackernheim",
@@ -11081,6 +11268,23 @@
     "native": "Weinsheim",
     "timezone": "Europe/Berlin",
     "population": 1734,
+    "population_year": 2025
+  },
+  {
+    "id": 208053,
+    "name": "Weinsheim, Bitburg-Prüm",
+    "state_id": 3019,
+    "state_code": "RP",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "50.22998400",
+    "longitude": "6.47101500",
+    "county_id": 3589,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Weinsheim",
+    "timezone": "Europe/Berlin",
+    "population": 1042,
     "population_year": 2025
   },
   {
@@ -11621,11 +11825,11 @@
     "longitude": "7.01667000",
     "county_id": 3588,
     "wikiDataId": "Q189241",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Zeltingen-Rachtig",
     "timezone": "Europe/Berlin",
-    "population": 2192,
-    "population_year": null
+    "population": 2113,
+    "population_year": 2025
   },
   {
     "id": 30492,

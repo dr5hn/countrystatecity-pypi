@@ -146,11 +146,11 @@
     "longitude": "122.95530000",
     "county_id": null,
     "wikiDataId": "Q356655",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Daet",
     "timezone": "Asia/Manila",
-    "population": 78142,
-    "population_year": null
+    "population": 106465,
+    "population_year": 2024
   },
   {
     "id": 82336,
@@ -181,10 +181,10 @@
     "county_id": null,
     "wikiDataId": "Q31572087",
     "type": "section",
-    "native": "Dugongan",
+    "native": "Dogongan",
     "timezone": "Asia/Manila",
-    "population": 2144,
-    "population_year": null
+    "population": 4580,
+    "population_year": 2024
   },
   {
     "id": 82629,
@@ -198,10 +198,10 @@
     "county_id": null,
     "wikiDataId": "Q31811363",
     "type": "section",
-    "native": "Guinacotan",
+    "native": "Guinacutan",
     "timezone": "Asia/Manila",
-    "population": 2861,
-    "population_year": null
+    "population": 2905,
+    "population_year": 2024
   },
   {
     "id": 82655,
@@ -221,25 +221,8 @@
     "population_year": null
   },
   {
-    "id": 82736,
-    "name": "Imelda",
-    "state_id": 1283,
-    "state_code": "CAN",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "14.03333000",
-    "longitude": "122.88333000",
-    "county_id": null,
-    "wikiDataId": null,
-    "type": "municipality",
-    "native": "Imelda",
-    "timezone": "Asia/Manila",
-    "population": 3466,
-    "population_year": null
-  },
-  {
     "id": 82812,
-    "name": "Jose Pañganiban",
+    "name": "Jose Panganiban",
     "state_id": 1283,
     "state_code": "CAN",
     "country_id": 174,
@@ -248,11 +231,11 @@
     "longitude": "122.69170000",
     "county_id": null,
     "wikiDataId": "Q356681",
-    "type": "city",
-    "native": "Jose Pañganiban",
+    "type": "municipality",
+    "native": "Jose Panganiban",
     "timezone": "Asia/Manila",
-    "population": 21236,
-    "population_year": null
+    "population": 60626,
+    "population_year": 2024
   },
   {
     "id": 82962,
@@ -370,8 +353,25 @@
     "type": "section",
     "native": "Mampurog",
     "timezone": "Asia/Manila",
-    "population": 2310,
-    "population_year": null
+    "population": 2757,
+    "population_year": 2024
+  },
+  {
+    "id": 221560,
+    "name": "Matnog",
+    "state_id": 1283,
+    "state_code": "CAN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.06667000",
+    "longitude": "122.93333000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Matnog",
+    "timezone": "Asia/Manila",
+    "population": 3672,
+    "population_year": 2024
   },
   {
     "id": 83659,
@@ -459,6 +459,23 @@
     "population_year": null
   },
   {
+    "id": 82736,
+    "name": "San Lorenzo Ruiz",
+    "state_id": 1283,
+    "state_code": "CAN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.03333000",
+    "longitude": "122.88333000",
+    "county_id": null,
+    "wikiDataId": "Q356803",
+    "type": "municipality",
+    "native": "San Lorenzo Ruiz",
+    "timezone": "Asia/Manila",
+    "population": 15072,
+    "population_year": 2024
+  },
+  {
     "id": 84623,
     "name": "San Vicente",
     "state_id": 1283,
@@ -506,8 +523,8 @@
     "type": "section",
     "native": "Santa Rosa Sur",
     "timezone": "Asia/Manila",
-    "population": 2295,
-    "population_year": null
+    "population": 2911,
+    "population_year": 2024
   },
   {
     "id": 84980,
@@ -538,10 +555,10 @@
     "county_id": null,
     "wikiDataId": "Q31544543",
     "type": "section",
-    "native": "Talubatib",
+    "native": "Talobatib",
     "timezone": "Asia/Manila",
-    "population": 3459,
-    "population_year": null
+    "population": 4167,
+    "population_year": 2024
   },
   {
     "id": 85107,

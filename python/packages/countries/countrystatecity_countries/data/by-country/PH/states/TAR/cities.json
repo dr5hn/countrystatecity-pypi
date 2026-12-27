@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Almendras",
     "timezone": "Asia/Manila",
-    "population": 2626,
-    "population_year": null
+    "population": 2923,
+    "population_year": 2024
   },
   {
     "id": 81238,
@@ -79,10 +79,10 @@
     "county_id": null,
     "wikiDataId": "Q31468884",
     "type": "section",
-    "native": "Arminia",
+    "native": "Armenia",
     "timezone": "Asia/Manila",
-    "population": 3468,
-    "population_year": null
+    "population": 5852,
+    "population_year": 2024
   },
   {
     "id": 81351,
@@ -130,10 +130,10 @@
     "county_id": null,
     "wikiDataId": "Q31477373",
     "type": "section",
-    "native": "bakulóng",
+    "native": "Baculong",
     "timezone": "Asia/Manila",
-    "population": 3655,
-    "population_year": null
+    "population": 4501,
+    "population_year": 2024
   },
   {
     "id": 81447,
@@ -323,6 +323,23 @@
     "population_year": null
   },
   {
+    "id": 221636,
+    "name": "Burgos",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.49465000",
+    "longitude": "120.40453000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Burgos",
+    "timezone": "Asia/Manila",
+    "population": 3400,
+    "population_year": 2024
+  },
+  {
     "id": 81962,
     "name": "Cabayaoasan",
     "state_id": 1295,
@@ -404,8 +421,8 @@
     "type": "section",
     "native": "Calingcuan",
     "timezone": "Asia/Manila",
-    "population": 3208,
-    "population_year": null
+    "population": 4537,
+    "population_year": 2024
   },
   {
     "id": 82089,
@@ -439,6 +456,23 @@
     "native": "Layers",
     "timezone": "Asia/Manila",
     "population": 162724,
+    "population_year": 2024
+  },
+  {
+    "id": 221624,
+    "name": "Cardona",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.57220000",
+    "longitude": "120.58970000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Cardona",
+    "timezone": "Asia/Manila",
+    "population": 2924,
     "population_year": 2024
   },
   {
@@ -506,8 +540,8 @@
     "type": "section",
     "native": "Dumarais",
     "timezone": "Asia/Manila",
-    "population": 3587,
-    "population_year": null
+    "population": 4916,
+    "population_year": 2024
   },
   {
     "id": 82530,
@@ -541,7 +575,24 @@
     "native": "GERONA",
     "timezone": "Asia/Manila",
     "population": 97937,
-    "population_year": null
+    "population_year": 2024
+  },
+  {
+    "id": 221597,
+    "name": "Iba",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.45392000",
+    "longitude": "120.41048000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Iba",
+    "timezone": "Asia/Manila",
+    "population": 5848,
+    "population_year": 2024
   },
   {
     "id": 145501,
@@ -571,11 +622,11 @@
     "longitude": "120.63415970",
     "county_id": null,
     "wikiDataId": "Q28733",
-    "type": "city",
+    "type": "municipality",
     "native": "La Paz",
     "timezone": "Asia/Manila",
-    "population": 3655,
-    "population_year": null
+    "population": 71978,
+    "population_year": 2024
   },
   {
     "id": 83010,
@@ -745,7 +796,7 @@
     "native": "Mayantoc",
     "timezone": "Asia/Manila",
     "population": 34091,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83699,
@@ -761,8 +812,8 @@
     "type": "municipality",
     "native": "Moncada",
     "timezone": "Asia/Manila",
-    "population": 3176,
-    "population_year": null
+    "population": 66925,
+    "population_year": 2024
   },
   {
     "id": 83711,
@@ -914,8 +965,8 @@
     "type": "municipality",
     "native": "Pura",
     "timezone": "Asia/Manila",
-    "population": 4360,
-    "population_year": null
+    "population": 27017,
+    "population_year": 2024
   },
   {
     "id": 84325,
@@ -931,8 +982,59 @@
     "type": "municipality",
     "native": "Ramos",
     "timezone": "Asia/Manila",
-    "population": 4351,
-    "population_year": null
+    "population": 23808,
+    "population_year": 2024
+  },
+  {
+    "id": 221525,
+    "name": "Salcedo",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.85722000",
+    "longitude": "120.60000000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Salcedo",
+    "timezone": "Asia/Manila",
+    "population": 2579,
+    "population_year": 2024
+  },
+  {
+    "id": 221558,
+    "name": "San Agustin",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.40425000",
+    "longitude": "120.60903000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Agustin",
+    "timezone": "Asia/Manila",
+    "population": 7590,
+    "population_year": 2024
+  },
+  {
+    "id": 221512,
+    "name": "San Antonio",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.28636000",
+    "longitude": "120.67163000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Antonio",
+    "timezone": "Asia/Manila",
+    "population": 3899,
+    "population_year": 2024
   },
   {
     "id": 84463,
@@ -949,7 +1051,75 @@
     "native": "San Clemente",
     "timezone": "Asia/Manila",
     "population": 13781,
-    "population_year": null
+    "population_year": 2024
+  },
+  {
+    "id": 221505,
+    "name": "San Felipe",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.82608000",
+    "longitude": "120.59755000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Felipe",
+    "timezone": "Asia/Manila",
+    "population": 3119,
+    "population_year": 2024
+  },
+  {
+    "id": 221496,
+    "name": "San Francisco",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.62890000",
+    "longitude": "120.43637000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Francisco",
+    "timezone": "Asia/Manila",
+    "population": 2583,
+    "population_year": 2024
+  },
+  {
+    "id": 221627,
+    "name": "San Isidro",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.44250000",
+    "longitude": "120.72565000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Isidro",
+    "timezone": "Asia/Manila",
+    "population": 3443,
+    "population_year": 2024
+  },
+  {
+    "id": 221491,
+    "name": "San Jacinto",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.54496000",
+    "longitude": "120.66959000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Jacinto",
+    "timezone": "Asia/Manila",
+    "population": 3435,
+    "population_year": 2024
   },
   {
     "id": 154835,
@@ -986,6 +1156,23 @@
     "population_year": 2024
   },
   {
+    "id": 221476,
+    "name": "San Manuel",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.49053000",
+    "longitude": "120.66543000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Manuel",
+    "timezone": "Asia/Manila",
+    "population": 8455,
+    "population_year": 2024
+  },
+  {
     "id": 154836,
     "name": "San Manuel",
     "state_id": 1295,
@@ -1000,7 +1187,7 @@
     "native": "San Manuel",
     "timezone": "Asia/Manila",
     "population": 29693,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 145690,
@@ -1016,8 +1203,25 @@
     "type": "section",
     "native": "San Nicolas",
     "timezone": "Asia/Manila",
-    "population": 9526,
-    "population_year": null
+    "population": 2790,
+    "population_year": 2024
+  },
+  {
+    "id": 221684,
+    "name": "San Pascual",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.50152000",
+    "longitude": "120.66718000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Pascual",
+    "timezone": "Asia/Manila",
+    "population": 3844,
+    "population_year": 2024
   },
   {
     "id": 145703,
@@ -1030,11 +1234,11 @@
     "longitude": "120.65500000",
     "county_id": null,
     "wikiDataId": "Q31508678",
-    "type": "city",
+    "type": "section",
     "native": "San Vicente",
     "timezone": "Asia/Manila",
-    "population": 16116,
-    "population_year": null
+    "population": 2155,
+    "population_year": 2024
   },
   {
     "id": 84672,
@@ -1051,7 +1255,7 @@
     "native": "Santa Ignacia",
     "timezone": "Asia/Manila",
     "population": 53620,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 84673,
@@ -1088,6 +1292,40 @@
     "population_year": 2024
   },
   {
+    "id": 221440,
+    "name": "Santa Lucia",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.36806000",
+    "longitude": "120.48643000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Santa Lucia",
+    "timezone": "Asia/Manila",
+    "population": 11536,
+    "population_year": 2024
+  },
+  {
+    "id": 221437,
+    "name": "Santa Rosa",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.36756000",
+    "longitude": "120.61703000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Santa Rosa",
+    "timezone": "Asia/Manila",
+    "population": 6347,
+    "population_year": 2024
+  },
+  {
     "id": 145736,
     "name": "Santo Niño",
     "state_id": 1295,
@@ -1120,6 +1358,23 @@
     "timezone": "Asia/Manila",
     "population": 11373,
     "population_year": null
+  },
+  {
+    "id": 221426,
+    "name": "Sinait",
+    "state_id": 1295,
+    "state_code": "TAR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.53670000",
+    "longitude": "120.58510000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Sinait",
+    "timezone": "Asia/Manila",
+    "population": 2547,
+    "population_year": 2024
   },
   {
     "id": 84815,

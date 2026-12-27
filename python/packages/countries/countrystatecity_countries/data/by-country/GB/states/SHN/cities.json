@@ -17,6 +17,23 @@
     "population_year": 2021
   },
   {
+    "id": 223148,
+    "name": "Garswood",
+    "state_id": 2290,
+    "state_code": "SHN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.48878000",
+    "longitude": "-2.67224000",
+    "county_id": null,
+    "wikiDataId": "Q5524315",
+    "type": "village",
+    "native": "Garswood",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 49859,
     "name": "Haydock",
     "state_id": 2290,
@@ -68,6 +85,23 @@
     "population_year": 2021
   },
   {
+    "id": 223042,
+    "name": "Rainhill",
+    "state_id": 2290,
+    "state_code": "SHN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.41567000",
+    "longitude": "-2.76607000",
+    "county_id": null,
+    "wikiDataId": "Q2429969",
+    "type": "section",
+    "native": "Rainhill",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 51397,
     "name": "St Helens",
     "state_id": 2290,
@@ -81,7 +115,7 @@
     "type": "town",
     "native": "St Helens",
     "timezone": "Europe/London",
-    "population": 183248,
-    "population_year": null
+    "population": 107680,
+    "population_year": 2021
   }
 ]

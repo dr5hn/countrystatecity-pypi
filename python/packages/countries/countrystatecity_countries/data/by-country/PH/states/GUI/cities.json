@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Avila",
     "timezone": "Asia/Manila",
-    "population": 2349,
-    "population_year": null
+    "population": 2805,
+    "population_year": 2024
   },
   {
     "id": 81828,
@@ -30,8 +30,8 @@
     "type": "municipality",
     "native": "Buenavista",
     "timezone": "Asia/Manila",
-    "population": 70691,
-    "population_year": null
+    "population": 54352,
+    "population_year": 2024
   },
   {
     "id": 81952,
@@ -47,8 +47,8 @@
     "type": "section",
     "native": "Caban",
     "timezone": "Asia/Manila",
-    "population": 5812,
-    "population_year": null
+    "population": 5880,
+    "population_year": 2024
   },
   {
     "id": 82043,
@@ -98,8 +98,8 @@
     "type": "section",
     "native": "Constancia",
     "timezone": "Asia/Manila",
-    "population": 2713,
-    "population_year": null
+    "population": 4068,
+    "population_year": 2024
   },
   {
     "id": 82499,
@@ -115,8 +115,8 @@
     "type": "section",
     "native": "East Valencia",
     "timezone": "Asia/Manila",
-    "population": 2444,
-    "population_year": null
+    "population": 2389,
+    "population_year": 2024
   },
   {
     "id": 82586,
@@ -132,8 +132,8 @@
     "type": "section",
     "native": "Getulio",
     "timezone": "Asia/Manila",
-    "population": 2063,
-    "population_year": null
+    "population": 2233,
+    "population_year": 2024
   },
   {
     "id": 82810,
@@ -163,11 +163,11 @@
     "longitude": "122.51620000",
     "county_id": null,
     "wikiDataId": "Q31811709",
-    "type": "city",
+    "type": "section",
     "native": "La Paz",
     "timezone": "Asia/Manila",
-    "population": 2024,
-    "population_year": null
+    "population": 2208,
+    "population_year": 2024
   },
   {
     "id": 83161,
@@ -181,10 +181,10 @@
     "county_id": null,
     "wikiDataId": "Q31811933",
     "type": "section",
-    "native": "Locmayan",
+    "native": "Lucmayan",
     "timezone": "Asia/Manila",
-    "population": 2024,
-    "population_year": null
+    "population": 2448,
+    "population_year": 2024
   },
   {
     "id": 83712,
@@ -200,8 +200,8 @@
     "type": "section",
     "native": "Morobuan",
     "timezone": "Asia/Manila",
-    "population": 2442,
-    "population_year": null
+    "population": 2708,
+    "population_year": 2024
   },
   {
     "id": 83827,
@@ -217,8 +217,8 @@
     "type": "municipality",
     "native": "New Valencia",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 43822,
+    "population_year": 2024
   },
   {
     "id": 83856,
@@ -251,8 +251,8 @@
     "type": "section",
     "native": "Piña",
     "timezone": "Asia/Manila",
-    "population": 2054,
-    "population_year": null
+    "population": 2278,
+    "population_year": 2024
   },
   {
     "id": 84417,
@@ -272,6 +272,23 @@
     "population_year": null
   },
   {
+    "id": 221523,
+    "name": "Salvacion",
+    "state_id": 1303,
+    "state_code": "GUI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.44410000",
+    "longitude": "122.53320000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Salvacion",
+    "timezone": "Asia/Manila",
+    "population": 2811,
+    "population_year": 2024
+  },
+  {
     "id": 146066,
     "name": "San Lorenzo",
     "state_id": 1303,
@@ -282,11 +299,28 @@
     "longitude": "122.58412170",
     "county_id": null,
     "wikiDataId": "Q313825",
-    "type": "city",
+    "type": "municipality",
     "native": "San Lorenzo",
     "timezone": "Asia/Manila",
-    "population": 4455,
-    "population_year": null
+    "population": 30266,
+    "population_year": 2024
+  },
+  {
+    "id": 221468,
+    "name": "San Miguel",
+    "state_id": 1303,
+    "state_code": "GUI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.59606000",
+    "longitude": "122.58990000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Miguel",
+    "timezone": "Asia/Manila",
+    "population": 8021,
+    "population_year": 2024
   },
   {
     "id": 84703,
@@ -302,8 +336,8 @@
     "type": "section",
     "native": "Santa Teresa",
     "timezone": "Asia/Manila",
-    "population": 4000,
-    "population_year": null
+    "population": 5633,
+    "population_year": 2024
   },
   {
     "id": 154540,

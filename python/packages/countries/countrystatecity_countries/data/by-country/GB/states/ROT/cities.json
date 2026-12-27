@@ -30,8 +30,8 @@
     "type": "town",
     "native": "Dinnington",
     "timezone": "Europe/London",
-    "population": 19860,
-    "population_year": null
+    "population": 10960,
+    "population_year": 2021
   },
   {
     "id": 49820,
@@ -99,6 +99,23 @@
     "native": "Maltby",
     "timezone": "Europe/London",
     "population": 16470,
+    "population_year": null
+  },
+  {
+    "id": 223017,
+    "name": "North Anston",
+    "state_id": 2308,
+    "state_code": "ROT",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.35479000",
+    "longitude": "-1.22312000",
+    "county_id": null,
+    "wikiDataId": "Q23932673",
+    "type": "village",
+    "native": "North Anston",
+    "timezone": "Europe/London",
+    "population": null,
     "population_year": null
   },
   {

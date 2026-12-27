@@ -2295,6 +2295,23 @@
     "population_year": 2025
   },
   {
+    "id": 204146,
+    "name": "Huerta del Rey",
+    "state_id": 1146,
+    "state_code": "BU",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.83937877",
+    "longitude": "-3.34722173",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Huerta del Rey",
+    "timezone": "Europe/Madrid",
+    "population": 644,
+    "population_year": 2025
+  },
+  {
     "id": 34699,
     "name": "Humada",
     "state_id": 1146,
@@ -2533,23 +2550,6 @@
     "population_year": 2025
   },
   {
-    "id": 152306,
-    "name": "La Cueva de Roa",
-    "state_id": 1146,
-    "state_code": "BU",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "41.66779890",
-    "longitude": "-3.94002980",
-    "county_id": null,
-    "wikiDataId": "Q120171991",
-    "type": "locality",
-    "native": "La Cueva de Roa",
-    "timezone": "Europe/Madrid",
-    "population": 88,
-    "population_year": 2025
-  },
-  {
     "id": 203163,
     "name": "La Cueva de Roa",
     "state_id": 1146,
@@ -2564,6 +2564,23 @@
     "native": "La Cueva de Roa",
     "timezone": "Europe/Madrid",
     "population": 89,
+    "population_year": 2025
+  },
+  {
+    "id": 152306,
+    "name": "La Cueva de Roa",
+    "state_id": 1146,
+    "state_code": "BU",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.66779890",
+    "longitude": "-3.94002980",
+    "county_id": null,
+    "wikiDataId": "Q120171991",
+    "type": "locality",
+    "native": "La Cueva de Roa",
+    "timezone": "Europe/Madrid",
+    "population": 88,
     "population_year": 2025
   },
   {
@@ -2703,23 +2720,6 @@
     "population_year": 2025
   },
   {
-    "id": 203172,
-    "name": "La Vid de Bureba",
-    "state_id": 1146,
-    "state_code": "BU",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "42.63083300",
-    "longitude": "-3.30055600",
-    "county_id": null,
-    "wikiDataId": "Q1643756",
-    "type": "municipality",
-    "native": "La Vid de Bureba",
-    "timezone": "Europe/Madrid",
-    "population": 26,
-    "population_year": 2025
-  },
-  {
     "id": 152354,
     "name": "La Vid de Bureba",
     "state_id": 1146,
@@ -2737,20 +2737,20 @@
     "population_year": 2025
   },
   {
-    "id": 203171,
-    "name": "La Vid y Barrios",
+    "id": 203172,
+    "name": "La Vid de Bureba",
     "state_id": 1146,
     "state_code": "BU",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "41.62944400",
-    "longitude": "-3.49027800",
+    "latitude": "42.63083300",
+    "longitude": "-3.30055600",
     "county_id": null,
-    "wikiDataId": "Q1643567",
+    "wikiDataId": "Q1643756",
     "type": "municipality",
-    "native": "La Vid y Barrios",
+    "native": "La Vid de Bureba",
     "timezone": "Europe/Madrid",
-    "population": 237,
+    "population": 26,
     "population_year": 2025
   },
   {
@@ -2769,6 +2769,23 @@
     "timezone": "Europe/Madrid",
     "population": 245,
     "population_year": null
+  },
+  {
+    "id": 203171,
+    "name": "La Vid y Barrios",
+    "state_id": 1146,
+    "state_code": "BU",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "41.62944400",
+    "longitude": "-3.49027800",
+    "county_id": null,
+    "wikiDataId": "Q1643567",
+    "type": "municipality",
+    "native": "La Vid y Barrios",
+    "timezone": "Europe/Madrid",
+    "population": 237,
+    "population_year": 2025
   },
   {
     "id": 203166,

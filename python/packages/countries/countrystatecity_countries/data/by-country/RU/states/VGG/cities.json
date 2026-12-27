@@ -30,7 +30,7 @@
     "type": "village",
     "native": "Алимов-Любимовский",
     "timezone": "Europe/Volgograd",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -144,9 +144,9 @@
     "country_code": "RU",
     "latitude": "49.48820000",
     "longitude": "42.75470000",
-    "county_id": null,
+    "county_id": 9036,
     "wikiDataId": "Q24565403",
-    "type": "city",
+    "type": "village",
     "native": "Бобровский 2-й",
     "timezone": "Europe/Volgograd",
     "population": 526,
@@ -166,7 +166,7 @@
     "type": "village",
     "native": "Бурнацкий",
     "timezone": "Europe/Volgograd",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -188,7 +188,7 @@
   },
   {
     "id": 146870,
-    "name": "Bykovo Volgograd",
+    "name": "Bykovo",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -197,8 +197,8 @@
     "longitude": "45.39138889",
     "county_id": null,
     "wikiDataId": "Q3647862",
-    "type": "oblast",
-    "native": "Быково Волгоградской области",
+    "type": "town",
+    "native": "Быково",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null
@@ -256,7 +256,7 @@
   },
   {
     "id": 146874,
-    "name": "Danilovka Volgograd",
+    "name": "Danilovka",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -265,8 +265,8 @@
     "longitude": "44.11666667",
     "county_id": null,
     "wikiDataId": "Q3702213",
-    "type": "oblast",
-    "native": "Даниловка Волгоградская область",
+    "type": "town",
+    "native": "Даниловка",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null
@@ -348,9 +348,9 @@
     "country_code": "RU",
     "latitude": "49.46330000",
     "longitude": "42.90550000",
-    "county_id": null,
+    "county_id": 9036,
     "wikiDataId": "Q24565397",
-    "type": "city",
+    "type": "village",
     "native": "Глубоковский",
     "timezone": "Europe/Volgograd",
     "population": 2,
@@ -391,8 +391,25 @@
     "population_year": null
   },
   {
+    "id": 220439,
+    "name": "Gorny Balykley",
+    "state_id": 4916,
+    "state_code": "VGG",
+    "country_id": 182,
+    "country_code": "RU",
+    "latitude": "49.55138889",
+    "longitude": "45.06722222",
+    "county_id": 9015,
+    "wikiDataId": "Q23957635",
+    "type": "village",
+    "native": "Горный Балыклей",
+    "timezone": "Europe/Volgograd",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 146882,
-    "name": "Gorodishche Volgograd",
+    "name": "Gorodishche",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -401,8 +418,8 @@
     "longitude": "44.48333333",
     "county_id": null,
     "wikiDataId": "Q1538386",
-    "type": "oblast",
-    "native": "Городище Волгоградской области",
+    "type": "town",
+    "native": "Городище",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null
@@ -506,7 +523,7 @@
     "type": "village",
     "native": "Колоцкий",
     "timezone": "Europe/Volgograd",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -562,7 +579,7 @@
   },
   {
     "id": 146892,
-    "name": "Krasny Yar Volgograd",
+    "name": "Krasny Yar",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -571,8 +588,8 @@
     "longitude": "44.72805556",
     "county_id": null,
     "wikiDataId": "Q4239650",
-    "type": "oblast",
-    "native": "Красный Яр Волгоградская область",
+    "type": "town",
+    "native": "Красный Яр",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null
@@ -608,8 +625,8 @@
     "type": "city",
     "native": "Ленинск",
     "timezone": "Europe/Volgograd",
-    "population": 1862,
-    "population_year": null
+    "population": 15426,
+    "population_year": 2015
   },
   {
     "id": 146895,
@@ -676,7 +693,7 @@
     "type": "city",
     "native": "Миткин",
     "timezone": "Europe/Volgograd",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -749,7 +766,7 @@
   },
   {
     "id": 146904,
-    "name": "Novonikolayevsky Volgograd",
+    "name": "Novonikolayevsky",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -758,8 +775,8 @@
     "longitude": "42.36666670",
     "county_id": null,
     "wikiDataId": "Q3896827",
-    "type": "oblast",
-    "native": "Новониколаевский Волгоградская область",
+    "type": "town",
+    "native": "Новониколаевский",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null
@@ -914,12 +931,12 @@
     "type": "village",
     "native": "Поповский",
     "timezone": "Europe/Volgograd",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
     "id": 146914,
-    "name": "Preobrazhenskaya Volgograd",
+    "name": "Preobrazhenskaya",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -928,8 +945,8 @@
     "longitude": "43.05194444",
     "county_id": null,
     "wikiDataId": "Q3910813",
-    "type": "oblast",
-    "native": "Преображенская Волгоградская область",
+    "type": "village",
+    "native": "Преображенская",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null
@@ -1004,7 +1021,7 @@
   },
   {
     "id": 146919,
-    "name": "Rudnya Volgograd",
+    "name": "Rudnya",
     "state_id": 4916,
     "state_code": "VGG",
     "country_id": 182,
@@ -1013,8 +1030,8 @@
     "longitude": "44.56000000",
     "county_id": null,
     "wikiDataId": "Q3916266",
-    "type": "oblast",
-    "native": "Рудня Волгоградская область",
+    "type": "town",
+    "native": "Рудня",
     "timezone": "Europe/Volgograd",
     "population": null,
     "population_year": null

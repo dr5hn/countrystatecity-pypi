@@ -204,6 +204,23 @@
     "population_year": 2023
   },
   {
+    "id": 204069,
+    "name": "Dampierre",
+    "state_id": 5007,
+    "state_code": "39",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "47.15487667",
+    "longitude": "5.74108275",
+    "county_id": 3213,
+    "wikiDataId": "Q1163772",
+    "type": "municipality",
+    "native": "Dampierre",
+    "timezone": "Europe/Paris",
+    "population": 1314,
+    "population_year": 2023
+  },
+  {
     "id": 41504,
     "name": "Dole",
     "state_id": 5007,
@@ -654,7 +671,7 @@
     "country_code": "FR",
     "latitude": "46.43758000",
     "longitude": "5.85513000",
-    "county_id": null,
+    "county_id": 3215,
     "wikiDataId": "Q49369833",
     "type": "locality",
     "native": "Valfin-lès-Saint-Claude",

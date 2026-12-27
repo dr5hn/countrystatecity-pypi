@@ -306,6 +306,40 @@
     "population_year": 2026
   },
   {
+    "id": 206297,
+    "name": "Busko-Zdrój",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.46666667",
+    "longitude": "20.71666667",
+    "county_id": 4122,
+    "wikiDataId": "Q553526",
+    "type": "municipality",
+    "native": "Busko-Zdrój",
+    "timezone": "Europe/Warsaw",
+    "population": 29985,
+    "population_year": 2026
+  },
+  {
+    "id": 206298,
+    "name": "Chęciny",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.80277778",
+    "longitude": "20.46722222",
+    "county_id": 4125,
+    "wikiDataId": "Q553434",
+    "type": "municipality",
+    "native": "Chęciny",
+    "timezone": "Europe/Warsaw",
+    "population": 14678,
+    "population_year": 2026
+  },
+  {
     "id": 86073,
     "name": "Chęciny",
     "state_id": 1630,
@@ -337,6 +371,23 @@
     "native": "Chmielnik",
     "timezone": "Europe/Warsaw",
     "population": 3271,
+    "population_year": 2026
+  },
+  {
+    "id": 206299,
+    "name": "Chmielnik",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.61166667",
+    "longitude": "20.74972222",
+    "county_id": 4125,
+    "wikiDataId": "Q553644",
+    "type": "municipality",
+    "native": "Chmielnik",
+    "timezone": "Europe/Warsaw",
+    "population": 10488,
     "population_year": 2026
   },
   {
@@ -406,6 +457,23 @@
     "timezone": "Europe/Warsaw",
     "population": 338,
     "population_year": 2021
+  },
+  {
+    "id": 206300,
+    "name": "Daleszyce",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.80361111",
+    "longitude": "20.80750000",
+    "county_id": 4125,
+    "wikiDataId": "Q555561",
+    "type": "municipality",
+    "native": "Daleszyce",
+    "timezone": "Europe/Warsaw",
+    "population": 16342,
+    "population_year": 2026
   },
   {
     "id": 86154,
@@ -490,6 +558,23 @@
     "native": "Działoszyce",
     "timezone": "Europe/Warsaw",
     "population": 801,
+    "population_year": 2026
+  },
+  {
+    "id": 206301,
+    "name": "Działoszyce",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.36666667",
+    "longitude": "20.35000000",
+    "county_id": 4129,
+    "wikiDataId": "Q554342",
+    "type": "municipality",
+    "native": "Działoszyce",
+    "timezone": "Europe/Warsaw",
+    "population": 4368,
     "population_year": 2026
   },
   {
@@ -1530,23 +1615,6 @@
     "population_year": 2026
   },
   {
-    "id": 202636,
-    "name": "Moskorzew",
-    "state_id": 1630,
-    "state_code": "26",
-    "country_id": 176,
-    "country_code": "PL",
-    "latitude": "50.64638889",
-    "longitude": "19.93055556",
-    "county_id": 4134,
-    "wikiDataId": "Q3080233",
-    "type": "village",
-    "native": "Moskorzew",
-    "timezone": "Europe/Warsaw",
-    "population": null,
-    "population_year": null
-  },
-  {
     "id": 173137,
     "name": "Moskorzew",
     "state_id": 1630,
@@ -1562,6 +1630,23 @@
     "timezone": "Europe/Warsaw",
     "population": 2460,
     "population_year": 2026
+  },
+  {
+    "id": 202636,
+    "name": "Moskorzew",
+    "state_id": 1630,
+    "state_code": "26",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.64638889",
+    "longitude": "19.93055556",
+    "county_id": 4134,
+    "wikiDataId": "Q3080233",
+    "type": "village",
+    "native": "Moskorzew",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 87132,
@@ -1861,13 +1946,13 @@
     "country_code": "PL",
     "latitude": "50.81770000",
     "longitude": "20.54117000",
-    "county_id": null,
+    "county_id": 4125,
     "wikiDataId": "Q3357232",
-    "type": "adm3",
+    "type": "village",
     "native": "Osiedle-Nowiny",
     "timezone": "Europe/Warsaw",
-    "population": 2492,
-    "population_year": null
+    "population": 2091,
+    "population_year": 2021
   },
   {
     "id": 87283,

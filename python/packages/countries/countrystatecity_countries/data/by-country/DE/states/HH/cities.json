@@ -217,8 +217,8 @@
     "type": "section",
     "native": "Hamburg-Altstadt",
     "timezone": "Europe/Berlin",
-    "population": 2257,
-    "population_year": null
+    "population": 2567,
+    "population_year": 2025
   },
   {
     "id": 25868,
@@ -561,6 +561,23 @@
     "population_year": 2025
   },
   {
+    "id": 208327,
+    "name": "Sülldorf",
+    "state_id": 3016,
+    "state_code": "HH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "53.57976858",
+    "longitude": "9.79712108",
+    "county_id": null,
+    "wikiDataId": "Q1593",
+    "type": "section",
+    "native": "Sülldorf",
+    "timezone": "Europe/Berlin",
+    "population": 9259,
+    "population_year": 2025
+  },
+  {
     "id": 30000,
     "name": "Wandsbek",
     "state_id": 3016,
@@ -576,6 +593,23 @@
     "timezone": "Europe/Berlin",
     "population": 38706,
     "population_year": 2025
+  },
+  {
+    "id": 207212,
+    "name": "Wandsbek",
+    "state_id": 3016,
+    "state_code": "HH",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "53.58333333",
+    "longitude": "10.08333333",
+    "county_id": null,
+    "wikiDataId": "Q1633",
+    "type": "section",
+    "native": "Wandsbek",
+    "timezone": "Europe/Berlin",
+    "population": 434199,
+    "population_year": 2026
   },
   {
     "id": 30145,

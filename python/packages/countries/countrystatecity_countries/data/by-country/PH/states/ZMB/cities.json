@@ -11,10 +11,27 @@
     "county_id": null,
     "wikiDataId": "Q31465795",
     "type": "section",
-    "native": "Amuñgan",
+    "native": "Amungan",
     "timezone": "Asia/Manila",
-    "population": 12357,
-    "population_year": null
+    "population": 11649,
+    "population_year": 2024
+  },
+  {
+    "id": 221660,
+    "name": "Bani",
+    "state_id": 1297,
+    "state_code": "ZMB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.58230000",
+    "longitude": "119.93350000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Bani",
+    "timezone": "Asia/Manila",
+    "population": 5210,
+    "population_year": 2024
   },
   {
     "id": 81674,
@@ -82,7 +99,7 @@
     "native": "Botolan",
     "timezone": "Asia/Manila",
     "population": 70340,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81872,
@@ -96,10 +113,10 @@
     "county_id": null,
     "wikiDataId": "Q31517537",
     "type": "section",
-    "native": "Bulawin",
+    "native": "Bulawen",
     "timezone": "Asia/Manila",
-    "population": 3612,
-    "population_year": null
+    "population": 5827,
+    "population_year": 2024
   },
   {
     "id": 81949,
@@ -129,11 +146,11 @@
     "longitude": "119.91914590",
     "county_id": null,
     "wikiDataId": "Q56538",
-    "type": "city",
+    "type": "municipality",
     "native": "Candelaria",
     "timezone": "Asia/Manila",
-    "population": 137933,
-    "population_year": null
+    "population": 32182,
+    "population_year": 2024
   },
   {
     "id": 82197,
@@ -184,7 +201,7 @@
     "native": "Iba",
     "timezone": "Asia/Manila",
     "population": 59580,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83145,
@@ -337,7 +354,7 @@
     "native": "Palauig",
     "timezone": "Asia/Manila",
     "population": 43250,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 145592,
@@ -476,6 +493,23 @@
     "population_year": 2024
   },
   {
+    "id": 221480,
+    "name": "San Juan",
+    "state_id": 1297,
+    "state_code": "ZMB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "15.28970000",
+    "longitude": "120.06480000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Juan",
+    "timezone": "Asia/Manila",
+    "population": 10352,
+    "population_year": 2024
+  },
+  {
     "id": 145679,
     "name": "San Lorenzo",
     "state_id": 1297,
@@ -486,11 +520,11 @@
     "longitude": "119.96222222",
     "county_id": null,
     "wikiDataId": "Q31505849",
-    "type": "city",
+    "type": "section",
     "native": "San Lorenzo",
     "timezone": "Asia/Manila",
-    "population": 2498,
-    "population_year": null
+    "population": 3502,
+    "population_year": 2024
   },
   {
     "id": 84547,
@@ -527,6 +561,23 @@
     "population_year": 2024
   },
   {
+    "id": 221463,
+    "name": "San Nicolas",
+    "state_id": 1297,
+    "state_code": "ZMB",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.94909000",
+    "longitude": "120.07703000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Nicolas",
+    "timezone": "Asia/Manila",
+    "population": 3231,
+    "population_year": 2024
+  },
+  {
     "id": 145709,
     "name": "Santa Cruz",
     "state_id": 1297,
@@ -554,11 +605,11 @@
     "longitude": "120.21027778",
     "county_id": null,
     "wikiDataId": "Q31510946",
-    "type": "city",
+    "type": "section",
     "native": "Santa Fe",
     "timezone": "Asia/Manila",
-    "population": 2231,
-    "population_year": null
+    "population": 2501,
+    "population_year": 2024
   },
   {
     "id": 84854,

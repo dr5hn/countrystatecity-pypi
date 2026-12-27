@@ -51,6 +51,23 @@
     "population_year": null
   },
   {
+    "id": 209112,
+    "name": "Dobcross",
+    "state_id": 2477,
+    "state_code": "OLD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.55700000",
+    "longitude": "-2.01400000",
+    "county_id": null,
+    "wikiDataId": "Q5286554",
+    "type": "village",
+    "native": "Dobcross",
+    "timezone": "Europe/London",
+    "population": 1570,
+    "population_year": 2021
+  },
+  {
     "id": 49515,
     "name": "Failsworth",
     "state_id": 2477,
@@ -68,6 +85,40 @@
     "population_year": 2021
   },
   {
+    "id": 223061,
+    "name": "Hollinwood",
+    "state_id": 2477,
+    "state_code": "OLD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.51667000",
+    "longitude": "-2.13333000",
+    "county_id": null,
+    "wikiDataId": "Q4499107",
+    "type": null,
+    "native": "Hollinwood",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 209048,
+    "name": "Lees",
+    "state_id": 2477,
+    "state_code": "OLD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.53890000",
+    "longitude": "-2.06960000",
+    "county_id": null,
+    "wikiDataId": "Q6516401",
+    "type": "village",
+    "native": "Lees",
+    "timezone": "Europe/London",
+    "population": 13062,
+    "population_year": 2011
+  },
+  {
     "id": 50807,
     "name": "Oldham",
     "state_id": 2477,
@@ -81,8 +132,8 @@
     "type": "town",
     "native": "Oldham",
     "timezone": "Europe/London",
-    "population": 237110,
-    "population_year": null
+    "population": 110720,
+    "population_year": 2021
   },
   {
     "id": 51135,
@@ -102,6 +153,23 @@
     "population_year": 2021
   },
   {
+    "id": 216208,
+    "name": "Saddleworth",
+    "state_id": 2477,
+    "state_code": "OLD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.55000000",
+    "longitude": "-2.00000000",
+    "county_id": null,
+    "wikiDataId": "Q1880083",
+    "type": "village",
+    "native": "Saddleworth",
+    "timezone": "Europe/London",
+    "population": 25446,
+    "population_year": 2021
+  },
+  {
     "id": 51252,
     "name": "Shaw",
     "state_id": 2477,
@@ -117,5 +185,22 @@
     "timezone": "Europe/London",
     "population": 1001,
     "population_year": null
+  },
+  {
+    "id": 209113,
+    "name": "Uppermill",
+    "state_id": 2477,
+    "state_code": "OLD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.54861111",
+    "longitude": "-2.00527778",
+    "county_id": null,
+    "wikiDataId": "Q7899068",
+    "type": "village",
+    "native": "Uppermill",
+    "timezone": "Europe/London",
+    "population": 11200,
+    "population_year": 2021
   }
 ]

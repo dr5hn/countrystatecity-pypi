@@ -901,6 +901,23 @@
     "population_year": 2025
   },
   {
+    "id": 204192,
+    "name": "Ceduna",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-32.12660000",
+    "longitude": "133.67271000",
+    "county_id": 4601,
+    "wikiDataId": "Q200777",
+    "type": "locality",
+    "native": "Ceduna",
+    "timezone": "Australia/Adelaide",
+    "population": 1955,
+    "population_year": 2021
+  },
+  {
     "id": 4664,
     "name": "Charles Sturt",
     "state_id": 3904,
@@ -1105,6 +1122,23 @@
     "population_year": 2025
   },
   {
+    "id": 204191,
+    "name": "Cleve",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.70000000",
+    "longitude": "136.50000000",
+    "county_id": 4604,
+    "wikiDataId": "Q2030490",
+    "type": "locality",
+    "native": "Cleve",
+    "timezone": "Australia/Adelaide",
+    "population": 953,
+    "population_year": 2021
+  },
+  {
     "id": 4747,
     "name": "Clovelly Park",
     "state_id": 3904,
@@ -1249,7 +1283,7 @@
     "country_code": "AU",
     "latitude": "-34.98900000",
     "longitude": "138.71600000",
-    "county_id": null,
+    "county_id": 4592,
     "wikiDataId": "Q5180517",
     "type": "locality",
     "native": "Crafers",
@@ -2881,7 +2915,7 @@
     "country_code": "AU",
     "latitude": "-34.84300000",
     "longitude": "138.70200000",
-    "county_id": null,
+    "county_id": 4648,
     "wikiDataId": "Q5899571",
     "type": "locality",
     "native": "Hope Valley",
@@ -3245,6 +3279,23 @@
     "timezone": "Australia/Adelaide",
     "population": 2420,
     "population_year": 2025
+  },
+  {
+    "id": 204221,
+    "name": "Kingston On Murray",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-34.23333000",
+    "longitude": "140.35000000",
+    "county_id": 4620,
+    "wikiDataId": "Q1609730",
+    "type": "locality",
+    "native": "Kingston On Murray",
+    "timezone": "Australia/Adelaide",
+    "population": 312,
+    "population_year": 2021
   },
   {
     "id": 5888,
@@ -4309,7 +4360,7 @@
     "country_code": "AU",
     "latitude": "-34.65900000",
     "longitude": "138.66600000",
-    "county_id": null,
+    "county_id": 4635,
     "wikiDataId": "Q6936804",
     "type": "locality",
     "native": "Munno Para West",
@@ -4332,6 +4383,23 @@
     "native": "Murray Bridge",
     "timezone": "Australia/Adelaide",
     "population": 21644,
+    "population_year": 2021
+  },
+  {
+    "id": 204179,
+    "name": "Murray Bridge",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-35.11986000",
+    "longitude": "139.27345000",
+    "county_id": 4628,
+    "wikiDataId": "Q1641083",
+    "type": "locality",
+    "native": "Murray Bridge",
+    "timezone": "Australia/Adelaide",
+    "population": 15043,
     "population_year": 2021
   },
   {
@@ -5185,6 +5253,23 @@
     "population_year": 2025
   },
   {
+    "id": 204177,
+    "name": "Peterborough",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-32.97205000",
+    "longitude": "138.84073000",
+    "county_id": 4634,
+    "wikiDataId": "Q3900971",
+    "type": "locality",
+    "native": "Peterborough",
+    "timezone": "Australia/Adelaide",
+    "population": 1490,
+    "population_year": 2021
+  },
+  {
     "id": 6843,
     "name": "Peterhead",
     "state_id": 3904,
@@ -5319,6 +5404,23 @@
     "timezone": "Australia/Adelaide",
     "population": 14469,
     "population_year": 2025
+  },
+  {
+    "id": 204176,
+    "name": "Port Augusta",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-32.49597000",
+    "longitude": "137.77281000",
+    "county_id": 4637,
+    "wikiDataId": "Q606288",
+    "type": "locality",
+    "native": "Port Augusta",
+    "timezone": "Australia/Adelaide",
+    "population": 6437,
+    "population_year": 2021
   },
   {
     "id": 6885,
@@ -5521,8 +5623,8 @@
     "type": "municipality",
     "native": "Prospect",
     "timezone": "Australia/Adelaide",
-    "population": 5187,
-    "population_year": null
+    "population": 22272,
+    "population_year": 2021
   },
   {
     "id": 6944,
@@ -5780,6 +5882,23 @@
     "population_year": 2025
   },
   {
+    "id": 204174,
+    "name": "Robe",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-37.16387000",
+    "longitude": "139.76026000",
+    "county_id": 4642,
+    "wikiDataId": "Q3938189",
+    "type": "locality",
+    "native": "Robe",
+    "timezone": "Australia/Adelaide",
+    "population": 1252,
+    "population_year": 2021
+  },
+  {
     "id": 7060,
     "name": "Rose Park",
     "state_id": 3904,
@@ -5912,8 +6031,8 @@
     "type": "municipality",
     "native": "Salisbury",
     "timezone": "Australia/Adelaide",
-    "population": 6790,
-    "population_year": null
+    "population": 145806,
+    "population_year": 2021
   },
   {
     "id": 7121,
@@ -6562,6 +6681,23 @@
     "population_year": 2025
   },
   {
+    "id": 204173,
+    "name": "Streaky Bay",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-32.79554000",
+    "longitude": "134.20928000",
+    "county_id": 4646,
+    "wikiDataId": "Q918732",
+    "type": "locality",
+    "native": "Streaky Bay",
+    "timezone": "Australia/Adelaide",
+    "population": 1436,
+    "population_year": 2021
+  },
+  {
     "id": 7370,
     "name": "Sturt",
     "state_id": 3904,
@@ -6851,6 +6987,23 @@
     "population_year": 2021
   },
   {
+    "id": 204171,
+    "name": "Tumby Bay",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-34.37730000",
+    "longitude": "136.10065000",
+    "county_id": 4650,
+    "wikiDataId": "Q2219899",
+    "type": "locality",
+    "native": "Tumby Bay",
+    "timezone": "Australia/Adelaide",
+    "population": 1781,
+    "population_year": 2021
+  },
+  {
     "id": 7588,
     "name": "Tusmore",
     "state_id": 3904,
@@ -6985,6 +7138,23 @@
     "timezone": "Australia/Adelaide",
     "population": 17457,
     "population_year": 2025
+  },
+  {
+    "id": 204170,
+    "name": "Victor Harbor",
+    "state_id": 3904,
+    "state_code": "SA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-35.55042000",
+    "longitude": "138.62154000",
+    "county_id": 4652,
+    "wikiDataId": "Q1015796",
+    "type": "locality",
+    "native": "Victor Harbor",
+    "timezone": "Australia/Adelaide",
+    "population": 4520,
+    "population_year": 2021
   },
   {
     "id": 7642,

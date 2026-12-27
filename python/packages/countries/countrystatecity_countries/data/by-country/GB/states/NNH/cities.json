@@ -34,6 +34,23 @@
     "population_year": 2021
   },
   {
+    "id": 209083,
+    "name": "Broughton",
+    "state_id": 5461,
+    "state_code": "NNH",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.37120000",
+    "longitude": "-0.77500000",
+    "county_id": null,
+    "wikiDataId": "Q2993171",
+    "type": "village",
+    "native": "Broughton",
+    "timezone": "Europe/London",
+    "population": 2306,
+    "population_year": 2021
+  },
+  {
     "id": 48790,
     "name": "Burton Latimer",
     "state_id": 5461,
@@ -251,8 +268,8 @@
     "type": "adm3",
     "native": "Northamptonshire",
     "timezone": "Europe/London",
-    "population": null,
-    "population_year": null
+    "population": 691952,
+    "population_year": 2011
   },
   {
     "id": 50830,

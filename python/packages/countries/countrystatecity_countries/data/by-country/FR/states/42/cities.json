@@ -348,7 +348,7 @@
     "country_code": "FR",
     "latitude": "46.00086000",
     "longitude": "4.05794000",
-    "county_id": null,
+    "county_id": 3222,
     "wikiDataId": "Q124457511",
     "type": "locality",
     "native": "Commelle",
@@ -1241,6 +1241,23 @@
     "population_year": 2023
   },
   {
+    "id": 204005,
+    "name": "Saint-Cyprien",
+    "state_id": 5010,
+    "state_code": "42",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.53777983",
+    "longitude": "4.23604466",
+    "county_id": 3221,
+    "wikiDataId": "Q1116219",
+    "type": "municipality",
+    "native": "Saint-Cyprien",
+    "timezone": "Europe/Paris",
+    "population": 2415,
+    "population_year": 2023
+  },
+  {
     "id": 45895,
     "name": "Saint-Denis-de-Cabanne",
     "state_id": 5010,
@@ -1411,6 +1428,23 @@
     "population_year": 2023
   },
   {
+    "id": 203984,
+    "name": "Saint-Joseph",
+    "state_id": 5010,
+    "state_code": "42",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.55581175",
+    "longitude": "4.61815107",
+    "county_id": 3223,
+    "wikiDataId": "Q1106446",
+    "type": "municipality",
+    "native": "Saint-Joseph",
+    "timezone": "Europe/Paris",
+    "population": 1996,
+    "population_year": 2023
+  },
+  {
     "id": 46138,
     "name": "Saint-Julien-Molin-Molette",
     "state_id": 5010,
@@ -1561,6 +1595,23 @@
     "native": "Saint-Nizier-sous-Charlieu",
     "timezone": "Europe/Paris",
     "population": 1686,
+    "population_year": 2023
+  },
+  {
+    "id": 203964,
+    "name": "Saint-Paul-en-Cornillon",
+    "state_id": 5010,
+    "state_code": "42",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "45.39724902",
+    "longitude": "4.24166407",
+    "county_id": 3223,
+    "wikiDataId": "Q1105554",
+    "type": "municipality",
+    "native": "Saint-Paul-en-Cornillon",
+    "timezone": "Europe/Paris",
+    "population": 1352,
     "population_year": 2023
   },
   {

@@ -3281,6 +3281,23 @@
     "population_year": null
   },
   {
+    "id": 204276,
+    "name": "Cooper",
+    "state_id": 1407,
+    "state_code": "TX",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "33.37198700",
+    "longitude": "-95.69070200",
+    "county_id": 722,
+    "wikiDataId": "Q974249",
+    "type": "city",
+    "native": "Cooper",
+    "timezone": "America/Chicago",
+    "population": 1911,
+    "population_year": 2020
+  },
+  {
     "id": 114619,
     "name": "Coppell",
     "state_id": 1407,
@@ -11075,7 +11092,7 @@
     "country_code": "US",
     "latitude": "31.63655000",
     "longitude": "-97.09972000",
-    "county_id": null,
+    "county_id": 1762,
     "wikiDataId": "Q7057783",
     "type": "section",
     "native": "Northcrest",

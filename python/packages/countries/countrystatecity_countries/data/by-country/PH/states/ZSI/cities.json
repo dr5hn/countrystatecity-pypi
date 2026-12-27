@@ -30,8 +30,8 @@
     "type": "section",
     "native": "Batu",
     "timezone": "Asia/Manila",
-    "population": 2966,
-    "population_year": null
+    "population": 3681,
+    "population_year": 2024
   },
   {
     "id": 81928,
@@ -47,8 +47,8 @@
     "type": "municipality",
     "native": "Buug",
     "timezone": "Asia/Manila",
-    "population": 8558,
-    "population_year": null
+    "population": 38730,
+    "population_year": 2024
   },
   {
     "id": 82344,
@@ -64,8 +64,8 @@
     "type": "section",
     "native": "Dalangin",
     "timezone": "Asia/Manila",
-    "population": 3140,
-    "population_year": null
+    "population": 2791,
+    "population_year": 2024
   },
   {
     "id": 82398,
@@ -81,8 +81,8 @@
     "type": "section",
     "native": "Dawa-Dawa",
     "timezone": "Asia/Manila",
-    "population": 2299,
-    "population_year": null
+    "population": 3022,
+    "population_year": 2024
   },
   {
     "id": 82408,
@@ -98,8 +98,8 @@
     "type": "section",
     "native": "Del Monte",
     "timezone": "Asia/Manila",
-    "population": 2213,
-    "population_year": null
+    "population": 2833,
+    "population_year": 2024
   },
   {
     "id": 82442,
@@ -147,10 +147,10 @@
     "county_id": null,
     "wikiDataId": "Q31588666",
     "type": "section",
-    "native": "Ganyan",
+    "native": "Gandiangan",
     "timezone": "Asia/Manila",
-    "population": 2169,
-    "population_year": null
+    "population": 2363,
+    "population_year": 2024
   },
   {
     "id": 82735,
@@ -166,8 +166,8 @@
     "type": "municipality",
     "native": "Imelda",
     "timezone": "Asia/Manila",
-    "population": 5640,
-    "population_year": null
+    "population": 29652,
+    "population_year": 2024
   },
   {
     "id": 82756,
@@ -180,11 +180,11 @@
     "longitude": "122.58611000",
     "county_id": null,
     "wikiDataId": "Q131850",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Ipil",
     "timezone": "Asia/Manila",
-    "population": 19195,
-    "population_year": null
+    "population": 96363,
+    "population_year": 2024
   },
   {
     "id": 82826,
@@ -204,6 +204,23 @@
     "population_year": 2024
   },
   {
+    "id": 221682,
+    "name": "Katipunan",
+    "state_id": 1362,
+    "state_code": "ZSI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.58250000",
+    "longitude": "122.83056000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Katipunan",
+    "timezone": "Asia/Manila",
+    "population": 1722,
+    "population_year": 2024
+  },
+  {
     "id": 82887,
     "name": "Kawayan",
     "state_id": 1362,
@@ -217,8 +234,8 @@
     "type": "section",
     "native": "Kawayan",
     "timezone": "Asia/Manila",
-    "population": 2154,
-    "population_year": null
+    "population": 2040,
+    "population_year": 2024
   },
   {
     "id": 82939,
@@ -234,8 +251,8 @@
     "type": "section",
     "native": "La Dicha",
     "timezone": "Asia/Manila",
-    "population": 2725,
-    "population_year": null
+    "population": 3264,
+    "population_year": 2024
   },
   {
     "id": 83029,
@@ -251,8 +268,8 @@
     "type": "section",
     "native": "Laparay",
     "timezone": "Asia/Manila",
-    "population": 2140,
-    "population_year": null
+    "population": 1805,
+    "population_year": 2024
   },
   {
     "id": 83288,
@@ -302,8 +319,25 @@
     "type": "section",
     "native": "Monching",
     "timezone": "Asia/Manila",
-    "population": 4393,
-    "population_year": null
+    "population": 4373,
+    "population_year": 2024
+  },
+  {
+    "id": 230037,
+    "name": "Naga",
+    "state_id": 1362,
+    "state_code": "ZSI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.79777778",
+    "longitude": "122.69444444",
+    "county_id": null,
+    "wikiDataId": "Q131917",
+    "type": "municipality",
+    "native": "Naga",
+    "timezone": "Asia/Manila",
+    "population": 42270,
+    "population_year": 2024
   },
   {
     "id": 83853,
@@ -336,8 +370,8 @@
     "type": "section",
     "native": "Palomocy",
     "timezone": "Asia/Manila",
-    "population": 2147,
-    "population_year": null
+    "population": 4153,
+    "population_year": 2024
   },
   {
     "id": 84066,
@@ -354,6 +388,23 @@
     "native": "Payao",
     "timezone": "Asia/Manila",
     "population": 33156,
+    "population_year": 2024
+  },
+  {
+    "id": 230038,
+    "name": "Roseller Lim",
+    "state_id": 1362,
+    "state_code": "ZSI",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.65833333",
+    "longitude": "122.46388889",
+    "county_id": null,
+    "wikiDataId": "Q131954",
+    "type": "municipality",
+    "native": "Roseller Lim",
+    "timezone": "Asia/Manila",
+    "population": 44735,
     "population_year": 2024
   },
   {
@@ -387,8 +438,8 @@
     "type": "municipality",
     "native": "Siay",
     "timezone": "Asia/Manila",
-    "population": 2351,
-    "population_year": null
+    "population": 43233,
+    "population_year": 2024
   },
   {
     "id": 84951,
@@ -438,8 +489,8 @@
     "type": "section",
     "native": "Tigpalay",
     "timezone": "Asia/Manila",
-    "population": 5480,
-    "population_year": null
+    "population": 2010,
+    "population_year": 2024
   },
   {
     "id": 85148,

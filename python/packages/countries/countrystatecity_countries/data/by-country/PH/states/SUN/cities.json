@@ -64,8 +64,8 @@
     "type": "section",
     "native": "Capalayan",
     "timezone": "Asia/Manila",
-    "population": 2151,
-    "population_year": null
+    "population": 2677,
+    "population_year": 2024
   },
   {
     "id": 144415,
@@ -289,6 +289,23 @@
     "population_year": 2024
   },
   {
+    "id": 221531,
+    "name": "Rizal",
+    "state_id": 1286,
+    "state_code": "SUN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.78040000",
+    "longitude": "125.46430000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Rizal",
+    "timezone": "Asia/Manila",
+    "population": 8262,
+    "population_year": 2024
+  },
+  {
     "id": 144487,
     "name": "San Benito",
     "state_id": 1286,
@@ -303,7 +320,7 @@
     "native": "San Benito",
     "timezone": "Asia/Manila",
     "population": 5880,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 154826,
@@ -367,11 +384,11 @@
     "longitude": "126.00211050",
     "county_id": null,
     "wikiDataId": "Q28958",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Santa Monica",
     "timezone": "Asia/Manila",
-    "population": 2334,
-    "population_year": null
+    "population": 9757,
+    "population_year": 2024
   },
   {
     "id": 154828,
@@ -418,11 +435,11 @@
     "longitude": "125.85619520",
     "county_id": null,
     "wikiDataId": "Q155917",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Socorro",
     "timezone": "Asia/Manila",
-    "population": 41612,
-    "population_year": null
+    "population": 28436,
+    "population_year": 2024
   },
   {
     "id": 144509,
@@ -435,11 +452,11 @@
     "longitude": "125.41917610",
     "county_id": null,
     "wikiDataId": "Q1019949",
-    "type": "adm2",
+    "type": "city",
     "native": "Surigao City",
     "timezone": "Asia/Manila",
     "population": 177333,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 144510,
@@ -456,7 +473,7 @@
     "native": "Tanana-an",
     "timezone": "Asia/Manila",
     "population": 18158,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 144516,

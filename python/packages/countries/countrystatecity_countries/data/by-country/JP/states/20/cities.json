@@ -28,7 +28,7 @@
     "county_id": null,
     "wikiDataId": "Q374859",
     "type": "town",
-    "native": "上松",
+    "native": "上松町",
     "timezone": "Asia/Tokyo",
     "population": 4131,
     "population_year": 2020
@@ -62,7 +62,7 @@
     "county_id": null,
     "wikiDataId": "Q615719",
     "type": "village",
-    "native": "青木",
+    "native": "青木村",
     "timezone": "Asia/Tokyo",
     "population": 4121,
     "population_year": 2020
@@ -79,7 +79,7 @@
     "county_id": null,
     "wikiDataId": "Q720461",
     "type": "village",
-    "native": "朝日",
+    "native": "朝日村",
     "timezone": "Asia/Tokyo",
     "population": 4279,
     "population_year": 2020
@@ -113,14 +113,14 @@
     "county_id": null,
     "wikiDataId": "Q1072656",
     "type": "village",
-    "native": "筑北",
+    "native": "筑北村",
     "timezone": "Asia/Tokyo",
     "population": 4149,
     "population_year": 2020
   },
   {
     "id": 63299,
-    "name": "Chikuma Shi",
+    "name": "Chikuma",
     "state_id": 843,
     "state_code": "20",
     "country_id": 109,
@@ -164,7 +164,7 @@
     "county_id": null,
     "wikiDataId": "Q1204145",
     "type": "town",
-    "native": "富士見",
+    "native": "富士見町",
     "timezone": "Asia/Tokyo",
     "population": 14084,
     "population_year": 2020
@@ -181,7 +181,7 @@
     "county_id": null,
     "wikiDataId": "Q1011157",
     "type": "village",
-    "native": "白馬",
+    "native": "白馬村",
     "timezone": "Asia/Tokyo",
     "population": 8575,
     "population_year": 2020
@@ -198,7 +198,7 @@
     "county_id": null,
     "wikiDataId": "Q1203041",
     "type": "village",
-    "native": "原",
+    "native": "原村",
     "timezone": "Asia/Tokyo",
     "population": 7680,
     "population_year": 2020
@@ -215,7 +215,7 @@
     "county_id": null,
     "wikiDataId": "Q1346768",
     "type": "village",
-    "native": "平谷",
+    "native": "平谷村",
     "timezone": "Asia/Tokyo",
     "population": 387,
     "population_year": 2020
@@ -231,11 +231,11 @@
     "longitude": "137.88254000",
     "county_id": null,
     "wikiDataId": null,
-    "type": "city",
+    "type": "section",
     "native": "穂高",
     "timezone": "Asia/Tokyo",
-    "population": 33195,
-    "population_year": null
+    "population": 11023,
+    "population_year": 2025
   },
   {
     "id": 63547,
@@ -266,7 +266,7 @@
     "county_id": null,
     "wikiDataId": "Q522462",
     "type": "town",
-    "native": "飯島",
+    "native": "飯島町",
     "timezone": "Asia/Tokyo",
     "population": 9004,
     "population_year": 2020
@@ -283,7 +283,7 @@
     "county_id": null,
     "wikiDataId": "Q851097",
     "type": "city",
-    "native": "飯山",
+    "native": "飯山市",
     "timezone": "Asia/Tokyo",
     "population": 19539,
     "population_year": 2020
@@ -300,7 +300,7 @@
     "county_id": null,
     "wikiDataId": "Q772034",
     "type": "town",
-    "native": "飯綱",
+    "native": "飯綱町",
     "timezone": "Asia/Tokyo",
     "population": 10296,
     "population_year": 2020
@@ -317,7 +317,7 @@
     "county_id": null,
     "wikiDataId": "Q1204048",
     "type": "town",
-    "native": "池田",
+    "native": "池田町",
     "timezone": "Asia/Tokyo",
     "population": 9382,
     "population_year": 2020
@@ -334,7 +334,7 @@
     "county_id": null,
     "wikiDataId": "Q1347517",
     "type": "village",
-    "native": "生坂",
+    "native": "生坂村",
     "timezone": "Asia/Tokyo",
     "population": 1639,
     "population_year": 2020
@@ -366,12 +366,12 @@
     "latitude": "36.31865000",
     "longitude": "138.27329000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q49355963",
+    "type": "section",
     "native": "上丸子",
     "timezone": "Asia/Tokyo",
-    "population": 25403,
-    "population_year": null
+    "population": 2243,
+    "population_year": 2025
   },
   {
     "id": 148237,
@@ -385,7 +385,7 @@
     "county_id": null,
     "wikiDataId": "Q1012064",
     "type": "town",
-    "native": "軽井沢",
+    "native": "軽井沢町",
     "timezone": "Asia/Tokyo",
     "population": 19188,
     "population_year": 2020
@@ -402,7 +402,7 @@
     "county_id": null,
     "wikiDataId": "Q588091",
     "type": "village",
-    "native": "川上",
+    "native": "川上村",
     "timezone": "Asia/Tokyo",
     "population": 4344,
     "population_year": 2020
@@ -419,7 +419,7 @@
     "county_id": null,
     "wikiDataId": "Q1204471",
     "type": "village",
-    "native": "木島平",
+    "native": "木島平村",
     "timezone": "Asia/Tokyo",
     "population": 4375,
     "population_year": 2020
@@ -435,11 +435,28 @@
     "longitude": "137.78305556",
     "county_id": null,
     "wikiDataId": "Q1743742",
-    "type": "city",
-    "native": "木曽",
+    "type": "village",
+    "native": "木祖村",
     "timezone": "Asia/Tokyo",
     "population": 10429,
     "population_year": null
+  },
+  {
+    "id": 220330,
+    "name": "Kiso, Nagano (town)",
+    "state_id": 843,
+    "state_code": "20",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "35.84036000",
+    "longitude": "137.69028000",
+    "county_id": null,
+    "wikiDataId": "Q1347536",
+    "type": "town",
+    "native": "木曽町",
+    "timezone": "Asia/Tokyo",
+    "population": 10584,
+    "population_year": 2020
   },
   {
     "id": 148281,
@@ -453,7 +470,7 @@
     "county_id": null,
     "wikiDataId": "Q1202620",
     "type": "village",
-    "native": "北相木",
+    "native": "北相木村",
     "timezone": "Asia/Tokyo",
     "population": 752,
     "population_year": 2020
@@ -470,7 +487,7 @@
     "county_id": null,
     "wikiDataId": "Q838684",
     "type": "city",
-    "native": "駒ヶ根",
+    "native": "駒ヶ根市",
     "timezone": "Asia/Tokyo",
     "population": 32202,
     "population_year": 2020
@@ -487,7 +504,7 @@
     "county_id": null,
     "wikiDataId": "Q838657",
     "type": "city",
-    "native": "小諸",
+    "native": "小諸市",
     "timezone": "Asia/Tokyo",
     "population": 40991,
     "population_year": 2020
@@ -504,7 +521,7 @@
     "county_id": null,
     "wikiDataId": "Q222825",
     "type": "town",
-    "native": "松川",
+    "native": "松川町",
     "timezone": "Asia/Tokyo",
     "population": 12530,
     "population_year": 2020
@@ -538,7 +555,7 @@
     "county_id": null,
     "wikiDataId": "Q763885",
     "type": "village",
-    "native": "南相木",
+    "native": "南相木村",
     "timezone": "Asia/Tokyo",
     "population": 962,
     "population_year": 2020
@@ -555,7 +572,7 @@
     "county_id": null,
     "wikiDataId": "Q1203240",
     "type": "village",
-    "native": "南牧",
+    "native": "南牧村",
     "timezone": "Asia/Tokyo",
     "population": 3242,
     "population_year": 2020
@@ -572,7 +589,7 @@
     "county_id": null,
     "wikiDataId": "Q1347404",
     "type": "village",
-    "native": "南箕輪",
+    "native": "南箕輪村",
     "timezone": "Asia/Tokyo",
     "population": 15797,
     "population_year": 2020
@@ -589,7 +606,7 @@
     "county_id": null,
     "wikiDataId": "Q1346975",
     "type": "town",
-    "native": "箕輪",
+    "native": "箕輪町",
     "timezone": "Asia/Tokyo",
     "population": 24989,
     "population_year": 2020
@@ -623,7 +640,7 @@
     "county_id": null,
     "wikiDataId": "Q959501",
     "type": "village",
-    "native": "宮田",
+    "native": "宮田村",
     "timezone": "Asia/Tokyo",
     "population": 8569,
     "population_year": 2020
@@ -691,7 +708,7 @@
     "county_id": null,
     "wikiDataId": "Q1310803",
     "type": "town",
-    "native": "南木曽",
+    "native": "南木曽町",
     "timezone": "Asia/Tokyo",
     "population": 3915,
     "population_year": 2020
@@ -708,7 +725,7 @@
     "county_id": null,
     "wikiDataId": "Q1194229",
     "type": "village",
-    "native": "中川",
+    "native": "中川村",
     "timezone": "Asia/Tokyo",
     "population": 4651,
     "population_year": 2020
@@ -723,12 +740,12 @@
     "latitude": "36.61222222",
     "longitude": "138.03652778",
     "county_id": null,
-    "wikiDataId": "Q854747",
-    "type": "city",
+    "wikiDataId": null,
+    "type": "section",
     "native": "中条",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 405,
+    "population_year": 2020
   },
   {
     "id": 64086,
@@ -776,7 +793,7 @@
     "county_id": null,
     "wikiDataId": "Q1354760",
     "type": "village",
-    "native": "野沢温泉",
+    "native": "野沢温泉村",
     "timezone": "Asia/Tokyo",
     "population": 3279,
     "population_year": 2020
@@ -793,7 +810,7 @@
     "county_id": null,
     "wikiDataId": "Q1348977",
     "type": "town",
-    "native": "小布施",
+    "native": "小布施町",
     "timezone": "Asia/Tokyo",
     "population": 10660,
     "population_year": 2020
@@ -810,7 +827,7 @@
     "county_id": null,
     "wikiDataId": "Q1348971",
     "type": "village",
-    "native": "小川",
+    "native": "小川村",
     "timezone": "Asia/Tokyo",
     "population": 2215,
     "population_year": 2020
@@ -827,7 +844,7 @@
     "county_id": null,
     "wikiDataId": "Q838672",
     "type": "city",
-    "native": "岡谷",
+    "native": "岡谷市",
     "timezone": "Asia/Tokyo",
     "population": 47790,
     "population_year": 2020
@@ -844,27 +861,10 @@
     "county_id": null,
     "wikiDataId": "Q1204461",
     "type": "village",
-    "native": "大桑",
+    "native": "大桑村",
     "timezone": "Asia/Tokyo",
     "population": 3439,
     "population_year": 2020
-  },
-  {
-    "id": 64734,
-    "name": "Ōmachi",
-    "state_id": 843,
-    "state_code": "20",
-    "country_id": 109,
-    "country_code": "JP",
-    "latitude": "36.50000000",
-    "longitude": "137.86667000",
-    "county_id": null,
-    "wikiDataId": null,
-    "type": "adm2",
-    "native": "大町",
-    "timezone": "Asia/Tokyo",
-    "population": 27559,
-    "population_year": null
   },
   {
     "id": 64735,
@@ -882,6 +882,23 @@
     "timezone": "Asia/Tokyo",
     "population": 26029,
     "population_year": 2020
+  },
+  {
+    "id": 64734,
+    "name": "Ōmachi, Nagano",
+    "state_id": 843,
+    "state_code": "20",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "36.50000000",
+    "longitude": "137.86667000",
+    "county_id": null,
+    "wikiDataId": "Q385375",
+    "type": "city",
+    "native": "大町市",
+    "timezone": "Asia/Tokyo",
+    "population": 27559,
+    "population_year": null
   },
   {
     "id": 148241,
@@ -912,7 +929,7 @@
     "county_id": null,
     "wikiDataId": "Q1203751",
     "type": "village",
-    "native": "大鹿",
+    "native": "大鹿村",
     "timezone": "Asia/Tokyo",
     "population": 1023,
     "population_year": 2020
@@ -946,7 +963,7 @@
     "county_id": null,
     "wikiDataId": "Q1204497",
     "type": "village",
-    "native": "小谷",
+    "native": "小谷村",
     "timezone": "Asia/Tokyo",
     "population": 2647,
     "population_year": 2020
@@ -963,7 +980,7 @@
     "county_id": null,
     "wikiDataId": "Q1204286",
     "type": "village",
-    "native": "栄",
+    "native": "栄村",
     "timezone": "Asia/Tokyo",
     "population": 1660,
     "population_year": 2020
@@ -1014,7 +1031,7 @@
     "county_id": null,
     "wikiDataId": "Q1203700",
     "type": "town",
-    "native": "佐久穂",
+    "native": "佐久穂町",
     "timezone": "Asia/Tokyo",
     "population": 10218,
     "population_year": 2020
@@ -1033,8 +1050,8 @@
     "type": "city",
     "native": "真田",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 8537,
+    "population_year": 2025
   },
   {
     "id": 148277,
@@ -1047,11 +1064,11 @@
     "longitude": "137.78611111",
     "county_id": null,
     "wikiDataId": "Q1203050",
-    "type": "city",
-    "native": "下条",
+    "type": "village",
+    "native": "下條村",
     "timezone": "Asia/Tokyo",
     "population": 3545,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 148272,
@@ -1065,7 +1082,7 @@
     "county_id": null,
     "wikiDataId": "Q1204211",
     "type": "town",
-    "native": "下諏訪",
+    "native": "下諏訪町",
     "timezone": "Asia/Tokyo",
     "population": 19155,
     "population_year": 2020
@@ -1082,7 +1099,7 @@
     "county_id": null,
     "wikiDataId": "Q1349050",
     "type": "town",
-    "native": "信濃",
+    "native": "信濃町",
     "timezone": "Asia/Tokyo",
     "population": 7739,
     "population_year": 2020
@@ -1099,7 +1116,7 @@
     "county_id": null,
     "wikiDataId": "Q857272",
     "type": "city",
-    "native": "塩尻",
+    "native": "塩尻市",
     "timezone": "Asia/Tokyo",
     "population": 67241,
     "population_year": 2020
@@ -1116,7 +1133,7 @@
     "county_id": null,
     "wikiDataId": "Q846338",
     "type": "city",
-    "native": "諏訪",
+    "native": "諏訪市",
     "timezone": "Asia/Tokyo",
     "population": 48729,
     "population_year": 2020
@@ -1131,12 +1148,12 @@
     "latitude": "35.97386000",
     "longitude": "138.21961060",
     "county_id": null,
-    "wikiDataId": "Q387158",
-    "type": "city",
-    "native": "ハント",
+    "wikiDataId": "Q1131473",
+    "type": "county",
+    "native": "諏訪郡",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 42295,
+    "population_year": 2015
   },
   {
     "id": 64392,
@@ -1150,7 +1167,7 @@
     "county_id": null,
     "wikiDataId": "Q850461",
     "type": "city",
-    "native": "須坂",
+    "native": "須坂市",
     "timezone": "Asia/Tokyo",
     "population": 49559,
     "population_year": 2020
@@ -1184,7 +1201,7 @@
     "county_id": null,
     "wikiDataId": "Q1203136",
     "type": "town",
-    "native": "高森",
+    "native": "高森町",
     "timezone": "Asia/Tokyo",
     "population": 12811,
     "population_year": 2020
@@ -1201,7 +1218,7 @@
     "county_id": null,
     "wikiDataId": "Q1349115",
     "type": "village",
-    "native": "高山",
+    "native": "高山村",
     "timezone": "Asia/Tokyo",
     "population": 6617,
     "population_year": 2020
@@ -1235,9 +1252,26 @@
     "county_id": null,
     "wikiDataId": "Q1347504",
     "type": "town",
-    "native": "辰野",
+    "native": "辰野町",
     "timezone": "Asia/Tokyo",
     "population": 18555,
+    "population_year": 2020
+  },
+  {
+    "id": 222442,
+    "name": "Tenryū",
+    "state_id": 843,
+    "state_code": "20",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "35.27636111",
+    "longitude": "137.85422222",
+    "county_id": null,
+    "wikiDataId": "Q1203975",
+    "type": "village",
+    "native": "天龍村",
+    "timezone": "Asia/Tokyo",
+    "population": 1178,
     "population_year": 2020
   },
   {
@@ -1254,7 +1288,7 @@
     "type": "adm2",
     "native": "戸狩",
     "timezone": "Asia/Tokyo",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -1301,12 +1335,12 @@
     "latitude": "36.29991000",
     "longitude": "137.90108000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q49369302",
+    "type": "section",
     "native": "豊科",
     "timezone": "Asia/Tokyo",
-    "population": 27834,
-    "population_year": null
+    "population": 12691,
+    "population_year": 2025
   },
   {
     "id": 64578,
@@ -1320,7 +1354,7 @@
     "county_id": null,
     "wikiDataId": "Q844852",
     "type": "city",
-    "native": "上田",
+    "native": "上田市",
     "timezone": "Asia/Tokyo",
     "population": 154055,
     "population_year": 2020
@@ -1354,7 +1388,7 @@
     "county_id": null,
     "wikiDataId": "Q1348998",
     "type": "village",
-    "native": "山形",
+    "native": "山形村",
     "timezone": "Asia/Tokyo",
     "population": 8400,
     "population_year": 2020
@@ -1371,7 +1405,7 @@
     "county_id": null,
     "wikiDataId": "Q1204468",
     "type": "town",
-    "native": "山ノ内",
+    "native": "山ノ内町",
     "timezone": "Asia/Tokyo",
     "population": 11352,
     "population_year": 2020
@@ -1404,10 +1438,10 @@
     "longitude": "138.10000000",
     "county_id": null,
     "wikiDataId": "Q104658420",
-    "type": "city",
-    "native": "八幡",
+    "type": "section",
+    "native": "大字八幡",
     "timezone": "Asia/Tokyo",
-    "population": 70373,
-    "population_year": null
+    "population": 4674,
+    "population_year": 2025
   }
 ]

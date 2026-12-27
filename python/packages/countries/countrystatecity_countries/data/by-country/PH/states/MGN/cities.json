@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Awang",
     "timezone": "Asia/Manila",
-    "population": 8417,
-    "population_year": null
+    "population": 17041,
+    "population_year": 2024
   },
   {
     "id": 81424,
@@ -47,8 +47,8 @@
     "type": "municipality",
     "native": "They cry",
     "timezone": "Asia/Manila",
-    "population": 45676,
-    "population_year": null
+    "population": 43301,
+    "population_year": 2024
   },
   {
     "id": 81751,
@@ -62,10 +62,10 @@
     "county_id": null,
     "wikiDataId": "Q31505825",
     "type": "section",
-    "native": "Blinish",
+    "native": "Blensong",
     "timezone": "Asia/Manila",
-    "population": 4151,
-    "population_year": null
+    "population": 5291,
+    "population_year": 2024
   },
   {
     "id": 144649,
@@ -94,12 +94,12 @@
     "latitude": "7.44083000",
     "longitude": "124.25917000",
     "county_id": null,
-    "wikiDataId": "Q31516465",
-    "type": "city",
-    "native": "Bugasan",
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Bugasan Sur",
     "timezone": "Asia/Manila",
-    "population": 7754,
-    "population_year": null
+    "population": 9530,
+    "population_year": 2024
   },
   {
     "id": 144669,
@@ -115,8 +115,8 @@
     "type": "municipality",
     "native": "Buldon",
     "timezone": "Asia/Manila",
-    "population": 5087,
-    "population_year": null
+    "population": 45676,
+    "population_year": 2024
   },
   {
     "id": 143933,
@@ -183,8 +183,8 @@
     "type": "municipality",
     "native": "Datu Blah T. Sinsuat",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 32088,
+    "population_year": 2024
   },
   {
     "id": 144685,
@@ -268,8 +268,8 @@
     "type": "section",
     "native": "Katidtuan",
     "timezone": "Asia/Manila",
-    "population": 4710,
-    "population_year": null
+    "population": 3804,
+    "population_year": 2024
   },
   {
     "id": 82882,
@@ -319,8 +319,8 @@
     "type": "section",
     "native": "Labungan",
     "timezone": "Asia/Manila",
-    "population": 2397,
-    "population_year": null
+    "population": 4586,
+    "population_year": 2024
   },
   {
     "id": 144567,
@@ -333,11 +333,11 @@
     "longitude": "124.03472222",
     "county_id": null,
     "wikiDataId": "Q31811921",
-    "type": "city",
-    "native": "Litayan",
+    "type": "section",
+    "native": "Bongo Island",
     "timezone": "Asia/Manila",
-    "population": 5294,
-    "population_year": null
+    "population": 5263,
+    "population_year": 2024
   },
   {
     "id": 83378,
@@ -401,11 +401,11 @@
     "longitude": "124.35171190",
     "county_id": null,
     "wikiDataId": "Q212684",
-    "type": "city",
+    "type": "municipality",
     "native": "Northern Kabuntalan",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 30332,
+    "population_year": 2024
   },
   {
     "id": 83833,
@@ -425,6 +425,23 @@
     "population_year": null
   },
   {
+    "id": 221553,
+    "name": "Pagalungan",
+    "state_id": 1330,
+    "state_code": "MGN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "7.14167000",
+    "longitude": "124.38056000",
+    "county_id": null,
+    "wikiDataId": "Q31457627",
+    "type": "section",
+    "native": "Pagalungan",
+    "timezone": "Asia/Manila",
+    "population": 1467,
+    "population_year": 2024
+  },
+  {
     "id": 144663,
     "name": "Parang",
     "state_id": 1330,
@@ -435,11 +452,11 @@
     "longitude": "124.26856111",
     "county_id": null,
     "wikiDataId": "Q212748",
-    "type": "city",
+    "type": "municipality",
     "native": "Parang",
     "timezone": "Asia/Manila",
     "population": 123209,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 84107,
@@ -455,8 +472,8 @@
     "type": "section",
     "native": "Pinaring",
     "timezone": "Asia/Manila",
-    "population": 2247,
-    "population_year": null
+    "population": 3869,
+    "population_year": 2024
   },
   {
     "id": 84337,
@@ -520,11 +537,11 @@
     "longitude": "124.25000000",
     "county_id": null,
     "wikiDataId": "Q212791",
-    "type": "city",
+    "type": "municipality",
     "native": "Sultan Kudarat",
     "timezone": "Asia/Manila",
     "population": 124965,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 154685,
@@ -588,11 +605,11 @@
     "longitude": "124.26611000",
     "county_id": null,
     "wikiDataId": "Q31546273",
-    "type": "city",
+    "type": "section",
     "native": "Tapayan",
     "timezone": "Asia/Manila",
-    "population": 3240,
-    "population_year": null
+    "population": 5713,
+    "population_year": 2024
   },
   {
     "id": 85064,
@@ -608,8 +625,8 @@
     "type": "section",
     "native": "Taviran",
     "timezone": "Asia/Manila",
-    "population": 2851,
-    "population_year": null
+    "population": 4211,
+    "population_year": 2024
   },
   {
     "id": 144761,
@@ -622,10 +639,10 @@
     "longitude": "124.07477920",
     "county_id": null,
     "wikiDataId": "Q212843",
-    "type": "city",
+    "type": "municipality",
     "native": "Upi",
     "timezone": "Asia/Manila",
     "population": 65363,
-    "population_year": null
+    "population_year": 2024
   }
 ]

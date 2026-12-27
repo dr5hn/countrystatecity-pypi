@@ -1,5 +1,22 @@
 [
   {
+    "id": 205222,
+    "name": "Abejones",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.43575200",
+    "longitude": "-96.60817400",
+    "county_id": null,
+    "wikiDataId": "Q49840239",
+    "type": "locality",
+    "native": "Abejones",
+    "timezone": "America/Mexico_City",
+    "population": 841,
+    "population_year": 2020
+  },
+  {
     "id": 169437,
     "name": "Acatlán de Pérez Figueroa",
     "state_id": 3448,
@@ -935,6 +952,23 @@
     "population_year": 2020
   },
   {
+    "id": 205183,
+    "name": "Chiquihuitlán de Benito Juárez",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.99543900",
+    "longitude": "-96.74544700",
+    "county_id": null,
+    "wikiDataId": "Q2448246",
+    "type": "locality",
+    "native": "Chiquihuitlán de Benito Juárez",
+    "timezone": "America/Mexico_City",
+    "population": 1462,
+    "population_year": 2020
+  },
+  {
     "id": 69200,
     "name": "Ciénega de Zimatlán",
     "state_id": 3448,
@@ -1564,6 +1598,23 @@
     "population_year": 2020
   },
   {
+    "id": 205226,
+    "name": "El Barrio de la Soledad",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.80393500",
+    "longitude": "-95.11219000",
+    "county_id": null,
+    "wikiDataId": "Q10917484",
+    "type": "locality",
+    "native": "El Barrio de la Soledad",
+    "timezone": "America/Mexico_City",
+    "population": 2399,
+    "population_year": 2020
+  },
+  {
     "id": 69856,
     "name": "El Camalote",
     "state_id": 3448,
@@ -1714,6 +1765,23 @@
     "native": "El Espinal",
     "timezone": "America/Mexico_City",
     "population": 8730,
+    "population_year": 2020
+  },
+  {
+    "id": 205161,
+    "name": "El Espinal",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.48570900",
+    "longitude": "-95.04283600",
+    "county_id": null,
+    "wikiDataId": "Q5821891",
+    "type": "locality",
+    "native": "El Espinal",
+    "timezone": "America/Mexico_City",
+    "population": 8125,
     "population_year": 2020
   },
   {
@@ -2040,23 +2108,6 @@
     "population_year": 2020
   },
   {
-    "id": 194236,
-    "name": "Guadalupe Etla",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.17907000",
-    "longitude": "-96.79750000",
-    "county_id": null,
-    "wikiDataId": "Q1658602",
-    "type": "municipality",
-    "native": "Guadalupe Etla",
-    "timezone": "America/Mexico_City",
-    "population": 2929,
-    "population_year": 2020
-  },
-  {
     "id": 70582,
     "name": "Guadalupe Etla",
     "state_id": 3448,
@@ -2071,6 +2122,23 @@
     "native": "Guadalupe etla",
     "timezone": "America/Mexico_City",
     "population": 2017,
+    "population_year": 2020
+  },
+  {
+    "id": 194236,
+    "name": "Guadalupe Etla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.17907000",
+    "longitude": "-96.79750000",
+    "county_id": null,
+    "wikiDataId": "Q1658602",
+    "type": "municipality",
+    "native": "Guadalupe Etla",
+    "timezone": "America/Mexico_City",
+    "population": 2929,
     "population_year": 2020
   },
   {
@@ -2546,7 +2614,7 @@
     "type": "city",
     "native": "Jalapa",
     "timezone": "America/Mexico_City",
-    "population": 5001,
+    "population": null,
     "population_year": null
   },
   {
@@ -2890,6 +2958,23 @@
     "population_year": 2020
   },
   {
+    "id": 205511,
+    "name": "La Reforma",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.30465300",
+    "longitude": "-96.31553100",
+    "county_id": null,
+    "wikiDataId": "Q61276935",
+    "type": "locality",
+    "native": "La Reforma",
+    "timezone": "America/Mexico_City",
+    "population": 1119,
+    "population_year": 2020
+  },
+  {
     "id": 75115,
     "name": "La Soledad Salinas",
     "state_id": 3448,
@@ -2988,7 +3073,7 @@
     "type": "locality",
     "native": "Las Amilpas",
     "timezone": "America/Mexico_City",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -3468,23 +3553,6 @@
     "population_year": 2020
   },
   {
-    "id": 169472,
-    "name": "Magdalena Zahuatlán",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.38333333",
-    "longitude": "-97.21666667",
-    "county_id": null,
-    "wikiDataId": "Q3891472",
-    "type": "municipality",
-    "native": "Magdalena Zahuatlán",
-    "timezone": "America/Mexico_City",
-    "population": 404,
-    "population_year": 2020
-  },
-  {
     "id": 71932,
     "name": "Magdalena Zahuatlán",
     "state_id": 3448,
@@ -3499,6 +3567,23 @@
     "native": "Magdalena Zahuatlán",
     "timezone": "America/Mexico_City",
     "population": 381,
+    "population_year": 2020
+  },
+  {
+    "id": 169472,
+    "name": "Magdalena Zahuatlán",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.38333333",
+    "longitude": "-97.21666667",
+    "county_id": null,
+    "wikiDataId": "Q3891472",
+    "type": "municipality",
+    "native": "Magdalena Zahuatlán",
+    "timezone": "America/Mexico_City",
+    "population": 404,
     "population_year": 2020
   },
   {
@@ -3621,23 +3706,6 @@
     "population_year": 2020
   },
   {
-    "id": 169474,
-    "name": "Mazatlán Villa de Flores",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "18.01666667",
-    "longitude": "-96.91666667",
-    "county_id": null,
-    "wikiDataId": "Q3891812",
-    "type": "municipality",
-    "native": "Mazatlán Villa de Flores",
-    "timezone": "America/Mexico_City",
-    "population": 12722,
-    "population_year": 2020
-  },
-  {
     "id": 72048,
     "name": "Mazatlán Villa de Flores",
     "state_id": 3448,
@@ -3652,6 +3720,23 @@
     "native": "Mazatlán Villa de Flores",
     "timezone": "America/Mexico_City",
     "population": 1026,
+    "population_year": 2020
+  },
+  {
+    "id": 169474,
+    "name": "Mazatlán Villa de Flores",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.01666667",
+    "longitude": "-96.91666667",
+    "county_id": null,
+    "wikiDataId": "Q3891812",
+    "type": "municipality",
+    "native": "Mazatlán Villa de Flores",
+    "timezone": "America/Mexico_City",
+    "population": 12722,
     "population_year": 2020
   },
   {
@@ -4454,23 +4539,6 @@
     "population_year": 2020
   },
   {
-    "id": 194241,
-    "name": "Reyes Etla",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.21451000",
-    "longitude": "-96.81507000",
-    "county_id": null,
-    "wikiDataId": "Q1658623",
-    "type": "municipality",
-    "native": "Reyes Etla",
-    "timezone": "America/Mexico_City",
-    "population": 4370,
-    "population_year": 2020
-  },
-  {
     "id": 73102,
     "name": "Reyes Etla",
     "state_id": 3448,
@@ -4485,6 +4553,23 @@
     "native": "Reyes Etla",
     "timezone": "America/Mexico_City",
     "population": 2367,
+    "population_year": 2020
+  },
+  {
+    "id": 194241,
+    "name": "Reyes Etla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.21451000",
+    "longitude": "-96.81507000",
+    "county_id": null,
+    "wikiDataId": "Q1658623",
+    "type": "municipality",
+    "native": "Reyes Etla",
+    "timezone": "America/Mexico_City",
+    "population": 4370,
     "population_year": 2020
   },
   {
@@ -4879,6 +4964,23 @@
     "population_year": 2020
   },
   {
+    "id": 205010,
+    "name": "San Agustín Yatareni",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.08121100",
+    "longitude": "-96.66811700",
+    "county_id": null,
+    "wikiDataId": "Q20286980",
+    "type": "locality",
+    "native": "San Agustín Yatareni",
+    "timezone": "America/Mexico_City",
+    "population": 4897,
+    "population_year": 2020
+  },
+  {
     "id": 169495,
     "name": "San Andrés Cabecera Nueva",
     "state_id": 3448,
@@ -5168,23 +5270,6 @@
     "population_year": 2020
   },
   {
-    "id": 169503,
-    "name": "San Andrés Solaga",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.26666667",
-    "longitude": "-96.23333333",
-    "county_id": null,
-    "wikiDataId": "Q3889498",
-    "type": "municipality",
-    "native": "San Andrés Solaga",
-    "timezone": "America/Mexico_City",
-    "population": 1771,
-    "population_year": 2020
-  },
-  {
     "id": 73294,
     "name": "San Andrés Solaga",
     "state_id": 3448,
@@ -5199,6 +5284,23 @@
     "native": "San Andrés Solaga",
     "timezone": "America/Mexico_City",
     "population": 668,
+    "population_year": 2020
+  },
+  {
+    "id": 169503,
+    "name": "San Andrés Solaga",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.26666667",
+    "longitude": "-96.23333333",
+    "county_id": null,
+    "wikiDataId": "Q3889498",
+    "type": "municipality",
+    "native": "San Andrés Solaga",
+    "timezone": "America/Mexico_City",
+    "population": 1771,
     "population_year": 2020
   },
   {
@@ -5474,23 +5576,6 @@
     "population_year": 2020
   },
   {
-    "id": 194244,
-    "name": "San Antonio Huitepec",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "16.92140000",
-    "longitude": "-97.13504000",
-    "county_id": null,
-    "wikiDataId": "Q1755563",
-    "type": "municipality",
-    "native": "San Antonio Huitepec",
-    "timezone": "America/Mexico_City",
-    "population": 2936,
-    "population_year": 2020
-  },
-  {
     "id": 73336,
     "name": "San Antonio Huitepec",
     "state_id": 3448,
@@ -5505,6 +5590,23 @@
     "native": "San Antonio Huitepec",
     "timezone": "America/Mexico_City",
     "population": 1462,
+    "population_year": 2020
+  },
+  {
+    "id": 194244,
+    "name": "San Antonio Huitepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.92140000",
+    "longitude": "-97.13504000",
+    "county_id": null,
+    "wikiDataId": "Q1755563",
+    "type": "municipality",
+    "native": "San Antonio Huitepec",
+    "timezone": "America/Mexico_City",
+    "population": 2936,
     "population_year": 2020
   },
   {
@@ -5573,6 +5675,23 @@
     "native": "San Antonio Tepetlapa",
     "timezone": "America/Mexico_City",
     "population": 4873,
+    "population_year": 2020
+  },
+  {
+    "id": 205227,
+    "name": "San Antonio Tepetlapa",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.54236100",
+    "longitude": "-98.06622600",
+    "county_id": null,
+    "wikiDataId": "Q61274737",
+    "type": "locality",
+    "native": "San Antonio Tepetlapa",
+    "timezone": "America/Mexico_City",
+    "population": 2900,
     "population_year": 2020
   },
   {
@@ -6018,23 +6137,6 @@
     "population_year": 2020
   },
   {
-    "id": 169521,
-    "name": "San Cristóbal Amatlán",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "16.30000000",
-    "longitude": "-96.38000000",
-    "county_id": null,
-    "wikiDataId": "Q12354858",
-    "type": "municipality",
-    "native": "San Cristóbal Amatlán",
-    "timezone": "America/Mexico_City",
-    "population": 5396,
-    "population_year": 2020
-  },
-  {
     "id": 73475,
     "name": "San Cristóbal Amatlán",
     "state_id": 3448,
@@ -6052,20 +6154,20 @@
     "population_year": 2020
   },
   {
-    "id": 73476,
-    "name": "San Cristóbal Amoltepec",
+    "id": 169521,
+    "name": "San Cristóbal Amatlán",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "17.28428000",
-    "longitude": "-97.57216000",
+    "latitude": "16.30000000",
+    "longitude": "-96.38000000",
     "county_id": null,
-    "wikiDataId": "Q61274086",
-    "type": "locality",
-    "native": "San Cristóbal Amoltepec",
+    "wikiDataId": "Q12354858",
+    "type": "municipality",
+    "native": "San Cristóbal Amatlán",
     "timezone": "America/Mexico_City",
-    "population": 472,
+    "population": 5396,
     "population_year": 2020
   },
   {
@@ -6083,6 +6185,23 @@
     "native": "San Cristóbal Amoltepec",
     "timezone": "America/Mexico_City",
     "population": 1252,
+    "population_year": 2020
+  },
+  {
+    "id": 73476,
+    "name": "San Cristóbal Amoltepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.28428000",
+    "longitude": "-97.57216000",
+    "county_id": null,
+    "wikiDataId": "Q61274086",
+    "type": "locality",
+    "native": "San Cristóbal Amoltepec",
+    "timezone": "America/Mexico_City",
+    "population": 472,
     "population_year": 2020
   },
   {
@@ -7140,23 +7259,6 @@
     "population_year": 2020
   },
   {
-    "id": 169550,
-    "name": "San Jacinto Amilpas",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.09166667",
-    "longitude": "-96.75833333",
-    "county_id": null,
-    "wikiDataId": "Q1193686",
-    "type": "municipality",
-    "native": "San Jacinto Amilpas",
-    "timezone": "America/Mexico_City",
-    "population": 16827,
-    "population_year": 2020
-  },
-  {
     "id": 73695,
     "name": "San Jacinto Amilpas",
     "state_id": 3448,
@@ -7168,6 +7270,23 @@
     "county_id": null,
     "wikiDataId": "Q61275136",
     "type": "locality",
+    "native": "San Jacinto Amilpas",
+    "timezone": "America/Mexico_City",
+    "population": 16827,
+    "population_year": 2020
+  },
+  {
+    "id": 169550,
+    "name": "San Jacinto Amilpas",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.09166667",
+    "longitude": "-96.75833333",
+    "county_id": null,
+    "wikiDataId": "Q1193686",
+    "type": "municipality",
     "native": "San Jacinto Amilpas",
     "timezone": "America/Mexico_City",
     "population": 16827,
@@ -7327,6 +7446,23 @@
     "population_year": 2020
   },
   {
+    "id": 73717,
+    "name": "San Jerónimo Tecóatl",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "18.16633000",
+    "longitude": "-96.91256000",
+    "county_id": null,
+    "wikiDataId": "Q61275497",
+    "type": "locality",
+    "native": "San Jerónimo Tecóatl",
+    "timezone": "America/Mexico_City",
+    "population": 809,
+    "population_year": 2020
+  },
+  {
     "id": 194248,
     "name": "San Jerónimo Tecóatl",
     "state_id": 3448,
@@ -7344,20 +7480,20 @@
     "population_year": 2020
   },
   {
-    "id": 73717,
-    "name": "San Jerónimo Tecóatl",
+    "id": 205038,
+    "name": "San Jerónimo Tlacochahuaya",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "18.16633000",
-    "longitude": "-96.91256000",
+    "latitude": "17.00886700",
+    "longitude": "-96.58107300",
     "county_id": null,
-    "wikiDataId": "Q61275497",
+    "wikiDataId": "Q61292272",
     "type": "locality",
-    "native": "San Jerónimo Tecóatl",
+    "native": "San Jerónimo Tlacochahuaya",
     "timezone": "America/Mexico_City",
-    "population": 809,
+    "population": 2431,
     "population_year": 2020
   },
   {
@@ -7579,6 +7715,23 @@
     "native": "San José del Progreso",
     "timezone": "America/Mexico_City",
     "population": 3583,
+    "population_year": 2020
+  },
+  {
+    "id": 205228,
+    "name": "San José del Progreso",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.09567900",
+    "longitude": "-97.69690800",
+    "county_id": null,
+    "wikiDataId": "Q61277377",
+    "type": "locality",
+    "native": "San José del Progreso",
+    "timezone": "America/Mexico_City",
+    "population": 5029,
     "population_year": 2020
   },
   {
@@ -7837,6 +7990,23 @@
     "population_year": 2020
   },
   {
+    "id": 205099,
+    "name": "San Juan Bautista Coixtlahuaca",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.72464300",
+    "longitude": "-97.32382200",
+    "county_id": null,
+    "wikiDataId": "Q61274779",
+    "type": "locality",
+    "native": "San Juan Bautista Coixtlahuaca",
+    "timezone": "America/Mexico_City",
+    "population": 1209,
+    "population_year": 2020
+  },
+  {
     "id": 169568,
     "name": "San Juan Bautista Cuicatlán",
     "state_id": 3448,
@@ -7868,6 +8038,23 @@
     "native": "San Juan Bautista Guelache",
     "timezone": "America/Mexico_City",
     "population": 6692,
+    "population_year": 2020
+  },
+  {
+    "id": 205144,
+    "name": "San Juan Bautista Jayacatlán",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.42350400",
+    "longitude": "-96.82257000",
+    "county_id": null,
+    "wikiDataId": "Q61274833",
+    "type": "locality",
+    "native": "San Juan Bautista Jayacatlán",
+    "timezone": "America/Mexico_City",
+    "population": 1447,
     "population_year": 2020
   },
   {
@@ -7956,6 +8143,23 @@
     "population_year": 2020
   },
   {
+    "id": 205098,
+    "name": "San Juan Bautista Tlacoatzintepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.85960500",
+    "longitude": "-96.58711200",
+    "county_id": null,
+    "wikiDataId": "Q61274845",
+    "type": "locality",
+    "native": "San Juan Bautista Tlacoatzintepec",
+    "timezone": "America/Mexico_City",
+    "population": 966,
+    "population_year": 2020
+  },
+  {
     "id": 169572,
     "name": "San Juan Bautista Tuxtepec",
     "state_id": 3448,
@@ -7973,23 +8177,6 @@
     "population_year": 2020
   },
   {
-    "id": 75917,
-    "name": "San Juan Bautista Valle Nacional",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.77579000",
-    "longitude": "-96.30174000",
-    "county_id": null,
-    "wikiDataId": "Q20292104",
-    "type": "locality",
-    "native": "San Juan Bautista Valle Nacional",
-    "timezone": "America/Mexico_City",
-    "population": 5812,
-    "population_year": 2020
-  },
-  {
     "id": 169849,
     "name": "San Juan Bautista Valle Nacional",
     "state_id": 3448,
@@ -8004,6 +8191,23 @@
     "native": "San Juan Bautista Valle Nacional",
     "timezone": "America/Mexico_City",
     "population": 23067,
+    "population_year": 2020
+  },
+  {
+    "id": 75917,
+    "name": "San Juan Bautista Valle Nacional",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.77579000",
+    "longitude": "-96.30174000",
+    "county_id": null,
+    "wikiDataId": "Q20292104",
+    "type": "locality",
+    "native": "San Juan Bautista Valle Nacional",
+    "timezone": "America/Mexico_City",
+    "population": 5812,
     "population_year": 2020
   },
   {
@@ -8330,6 +8534,40 @@
     "population_year": 2020
   },
   {
+    "id": 205097,
+    "name": "San Juan del Río",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.88252600",
+    "longitude": "-96.16047000",
+    "county_id": null,
+    "wikiDataId": "Q27825689",
+    "type": "locality",
+    "native": "San Juan del Río",
+    "timezone": "America/Mexico_City",
+    "population": 1370,
+    "population_year": 2020
+  },
+  {
+    "id": 205096,
+    "name": "San Juan Diuxi",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.28150900",
+    "longitude": "-97.37424200",
+    "county_id": null,
+    "wikiDataId": "Q61273104",
+    "type": "locality",
+    "native": "San Juan Diuxi",
+    "timezone": "America/Mexico_City",
+    "population": 1030,
+    "population_year": 2020
+  },
+  {
     "id": 73890,
     "name": "San Juan Diuxi",
     "state_id": 3448,
@@ -8361,6 +8599,23 @@
     "native": "San Juan Evangelista Analco",
     "timezone": "America/Mexico_City",
     "population": 407,
+    "population_year": 2020
+  },
+  {
+    "id": 205095,
+    "name": "San Juan Guelavía",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.95676300",
+    "longitude": "-96.54583200",
+    "county_id": null,
+    "wikiDataId": "Q20235235",
+    "type": "locality",
+    "native": "San Juan Guelavía",
+    "timezone": "America/Mexico_City",
+    "population": 3175,
     "population_year": 2020
   },
   {
@@ -8653,23 +8908,6 @@
     "population_year": 2020
   },
   {
-    "id": 169590,
-    "name": "San Juan Mazatlán",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.14000000",
-    "longitude": "-95.38000000",
-    "county_id": null,
-    "wikiDataId": "Q3888532",
-    "type": "municipality",
-    "native": "San Juan Mazatlán",
-    "timezone": "America/Mexico_City",
-    "population": 19032,
-    "population_year": 2020
-  },
-  {
     "id": 73909,
     "name": "San Juan Mazatlán",
     "state_id": 3448,
@@ -8684,6 +8922,23 @@
     "native": "San Juan Mazatlán",
     "timezone": "America/Mexico_City",
     "population": 1953,
+    "population_year": 2020
+  },
+  {
+    "id": 169590,
+    "name": "San Juan Mazatlán",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.14000000",
+    "longitude": "-95.38000000",
+    "county_id": null,
+    "wikiDataId": "Q3888532",
+    "type": "municipality",
+    "native": "San Juan Mazatlán",
+    "timezone": "America/Mexico_City",
+    "population": 19032,
     "population_year": 2020
   },
   {
@@ -8772,23 +9027,6 @@
     "population_year": 2020
   },
   {
-    "id": 73913,
-    "name": "San Juan Ozolotepec",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "16.13320000",
-    "longitude": "-96.25925000",
-    "county_id": null,
-    "wikiDataId": "Q61272619",
-    "type": "locality",
-    "native": "San Juan Ozolotepec",
-    "timezone": "America/Mexico_City",
-    "population": 557,
-    "population_year": 2020
-  },
-  {
     "id": 194250,
     "name": "San Juan Ozolotepec",
     "state_id": 3448,
@@ -8803,6 +9041,23 @@
     "native": "San Juan Ozolotepec",
     "timezone": "America/Mexico_City",
     "population": 3411,
+    "population_year": 2020
+  },
+  {
+    "id": 73913,
+    "name": "San Juan Ozolotepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.13320000",
+    "longitude": "-96.25925000",
+    "county_id": null,
+    "wikiDataId": "Q61272619",
+    "type": "locality",
+    "native": "San Juan Ozolotepec",
+    "timezone": "America/Mexico_City",
+    "population": 557,
     "population_year": 2020
   },
   {
@@ -8942,6 +9197,23 @@
     "population_year": 2020
   },
   {
+    "id": 205232,
+    "name": "San Juan Tabaá",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.30518600",
+    "longitude": "-96.20710200",
+    "county_id": null,
+    "wikiDataId": "Q61272666",
+    "type": "locality",
+    "native": "San Juan Tabaá",
+    "timezone": "America/Mexico_City",
+    "population": 1233,
+    "population_year": 2020
+  },
+  {
     "id": 169594,
     "name": "San Juan Tamazola",
     "state_id": 3448,
@@ -8973,6 +9245,23 @@
     "native": "San Juan Teita",
     "timezone": "America/Mexico_City",
     "population": 544,
+    "population_year": 2020
+  },
+  {
+    "id": 205052,
+    "name": "San Juan Teitipac",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.93439900",
+    "longitude": "-96.60850900",
+    "county_id": null,
+    "wikiDataId": "Q61272490",
+    "type": "locality",
+    "native": "San Juan Teitipac",
+    "timezone": "America/Mexico_City",
+    "population": 2646,
     "population_year": 2020
   },
   {
@@ -9146,20 +9435,20 @@
     "population_year": 2020
   },
   {
-    "id": 169600,
-    "name": "San Lorenzo Albarradas",
+    "id": 205494,
+    "name": "San Lorenzo",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "16.88000000",
-    "longitude": "-96.23000000",
+    "latitude": "17.58346700",
+    "longitude": "-95.77877500",
     "county_id": null,
-    "wikiDataId": "Q3891401",
-    "type": "municipality",
-    "native": "San Lorenzo Albarradas",
+    "wikiDataId": "Q20145134",
+    "type": "locality",
+    "native": "San Lorenzo",
     "timezone": "America/Mexico_City",
-    "population": 2971,
+    "population": 1148,
     "population_year": 2020
   },
   {
@@ -9177,6 +9466,23 @@
     "native": "San Lorenzo Albarradas",
     "timezone": "America/Mexico_City",
     "population": 1550,
+    "population_year": 2020
+  },
+  {
+    "id": 169600,
+    "name": "San Lorenzo Albarradas",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.88000000",
+    "longitude": "-96.23000000",
+    "county_id": null,
+    "wikiDataId": "Q3891401",
+    "type": "municipality",
+    "native": "San Lorenzo Albarradas",
+    "timezone": "America/Mexico_City",
+    "population": 2971,
     "population_year": 2020
   },
   {
@@ -9330,6 +9636,23 @@
     "native": "San Lucas Quiavini",
     "timezone": "America/Mexico_City",
     "population": 1720,
+    "population_year": 2020
+  },
+  {
+    "id": 205093,
+    "name": "San Lucas Quiaviní",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.89480200",
+    "longitude": "-96.46809400",
+    "county_id": null,
+    "wikiDataId": "Q61273646",
+    "type": "locality",
+    "native": "San Lucas Quiaviní",
+    "timezone": "America/Mexico_City",
+    "population": 1714,
     "population_year": 2020
   },
   {
@@ -9503,23 +9826,6 @@
     "population_year": null
   },
   {
-    "id": 169607,
-    "name": "San Martín Huamelúlpam",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.40000000",
-    "longitude": "-97.60000000",
-    "county_id": null,
-    "wikiDataId": "Q260750",
-    "type": "municipality",
-    "native": "San Martín Huamelúlpam",
-    "timezone": "America/Mexico_City",
-    "population": 1000,
-    "population_year": 2020
-  },
-  {
     "id": 165258,
     "name": "San Martín Huamelúlpam",
     "state_id": 3448,
@@ -9537,20 +9843,20 @@
     "population_year": 2020
   },
   {
-    "id": 74098,
-    "name": "San Martín Itunyoso",
+    "id": 169607,
+    "name": "San Martín Huamelúlpam",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "17.22806000",
-    "longitude": "-97.88083000",
+    "latitude": "17.40000000",
+    "longitude": "-97.60000000",
     "county_id": null,
-    "wikiDataId": "Q20146163",
-    "type": "locality",
-    "native": "San Martín Itunyoso",
+    "wikiDataId": "Q260750",
+    "type": "municipality",
+    "native": "San Martín Huamelúlpam",
     "timezone": "America/Mexico_City",
-    "population": 1404,
+    "population": 1000,
     "population_year": 2020
   },
   {
@@ -9571,6 +9877,23 @@
     "population_year": 2020
   },
   {
+    "id": 74098,
+    "name": "San Martín Itunyoso",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.22806000",
+    "longitude": "-97.88083000",
+    "county_id": null,
+    "wikiDataId": "Q20146163",
+    "type": "locality",
+    "native": "San Martín Itunyoso",
+    "timezone": "America/Mexico_City",
+    "population": 1404,
+    "population_year": 2020
+  },
+  {
     "id": 74099,
     "name": "San Martín Lachila",
     "state_id": 3448,
@@ -9583,6 +9906,23 @@
     "wikiDataId": "Q7414872",
     "type": "municipality",
     "native": "San Martín Lachila",
+    "timezone": "America/Mexico_City",
+    "population": 1034,
+    "population_year": 2020
+  },
+  {
+    "id": 205143,
+    "name": "San Martín Lachilá",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.61086400",
+    "longitude": "-96.84937100",
+    "county_id": null,
+    "wikiDataId": "Q61273902",
+    "type": "locality",
+    "native": "San Martín Lachilá",
     "timezone": "America/Mexico_City",
     "population": 1034,
     "population_year": 2020
@@ -9673,23 +10013,6 @@
     "population_year": 2020
   },
   {
-    "id": 169613,
-    "name": "San Mateo Cajonos",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.15000000",
-    "longitude": "-96.20000000",
-    "county_id": null,
-    "wikiDataId": "Q4967892",
-    "type": "municipality",
-    "native": "San Mateo Cajonos",
-    "timezone": "America/Mexico_City",
-    "population": 611,
-    "population_year": 2020
-  },
-  {
     "id": 74121,
     "name": "San Mateo Cajonos",
     "state_id": 3448,
@@ -9704,6 +10027,23 @@
     "native": "San Mateo Cajonos",
     "timezone": "America/Mexico_City",
     "population": 483,
+    "population_year": 2020
+  },
+  {
+    "id": 169613,
+    "name": "San Mateo Cajonos",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.15000000",
+    "longitude": "-96.20000000",
+    "county_id": null,
+    "wikiDataId": "Q4967892",
+    "type": "municipality",
+    "native": "San Mateo Cajonos",
+    "timezone": "America/Mexico_City",
+    "population": 611,
     "population_year": 2020
   },
   {
@@ -9755,6 +10095,23 @@
     "native": "San Mateo Etlatongo",
     "timezone": "America/Mexico_City",
     "population": 1239,
+    "population_year": 2020
+  },
+  {
+    "id": 205092,
+    "name": "San Mateo Nejápam",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.65558800",
+    "longitude": "-98.41699300",
+    "county_id": null,
+    "wikiDataId": "Q20146589",
+    "type": "locality",
+    "native": "San Mateo Nejápam",
+    "timezone": "America/Mexico_City",
+    "population": 1095,
     "population_year": 2020
   },
   {
@@ -10030,23 +10387,6 @@
     "population_year": 2020
   },
   {
-    "id": 194251,
-    "name": "San Miguel Aloápam",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.40213000",
-    "longitude": "-96.70435000",
-    "county_id": null,
-    "wikiDataId": "Q397659",
-    "type": "municipality",
-    "native": "San Miguel Aloápam",
-    "timezone": "America/Mexico_City",
-    "population": 2191,
-    "population_year": 2020
-  },
-  {
     "id": 74160,
     "name": "San Miguel Aloápam",
     "state_id": 3448,
@@ -10061,6 +10401,23 @@
     "native": "San Miguel Aloápam",
     "timezone": "America/Mexico_City",
     "population": 1605,
+    "population_year": 2020
+  },
+  {
+    "id": 194251,
+    "name": "San Miguel Aloápam",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.40213000",
+    "longitude": "-96.70435000",
+    "county_id": null,
+    "wikiDataId": "Q397659",
+    "type": "municipality",
+    "native": "San Miguel Aloápam",
+    "timezone": "America/Mexico_City",
+    "population": 2191,
     "population_year": 2020
   },
   {
@@ -11118,6 +11475,23 @@
     "population_year": 2020
   },
   {
+    "id": 205088,
+    "name": "San Pablo Yaganiza",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.14533900",
+    "longitude": "-96.22936200",
+    "county_id": null,
+    "wikiDataId": "Q61277169",
+    "type": "locality",
+    "native": "San Pablo Yaganiza",
+    "timezone": "America/Mexico_City",
+    "population": 1125,
+    "population_year": 2020
+  },
+  {
     "id": 74311,
     "name": "San Pedro Amuzgos",
     "state_id": 3448,
@@ -11149,6 +11523,23 @@
     "native": "San Pedro Amuzgos",
     "timezone": "America/Mexico_City",
     "population": 6632,
+    "population_year": 2020
+  },
+  {
+    "id": 205087,
+    "name": "San Pedro Apóstol",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.73514600",
+    "longitude": "-96.72603300",
+    "county_id": null,
+    "wikiDataId": "Q30919343",
+    "type": "locality",
+    "native": "San Pedro Apóstol",
+    "timezone": "America/Mexico_City",
+    "population": 1474,
     "population_year": 2020
   },
   {
@@ -11353,6 +11744,23 @@
     "native": "San Pedro Huilotepec",
     "timezone": "America/Mexico_City",
     "population": 3307,
+    "population_year": 2020
+  },
+  {
+    "id": 205085,
+    "name": "San Pedro Huilotepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.24365700",
+    "longitude": "-95.15293400",
+    "county_id": null,
+    "wikiDataId": "Q61276792",
+    "type": "locality",
+    "native": "San Pedro Huilotepec",
+    "timezone": "America/Mexico_City",
+    "population": 3247,
     "population_year": 2020
   },
   {
@@ -11764,23 +12172,6 @@
     "population_year": 2020
   },
   {
-    "id": 169676,
-    "name": "San Pedro Pochutla",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "15.78333333",
-    "longitude": "-96.40000000",
-    "county_id": null,
-    "wikiDataId": "Q27797839",
-    "type": "municipality",
-    "native": "San Pedro Pochutla",
-    "timezone": "America/Mexico_City",
-    "population": 48204,
-    "population_year": 2020
-  },
-  {
     "id": 74368,
     "name": "San Pedro Pochutla",
     "state_id": 3448,
@@ -11798,20 +12189,20 @@
     "population_year": 2020
   },
   {
-    "id": 74369,
-    "name": "San Pedro Quiatoni",
+    "id": 169676,
+    "name": "San Pedro Pochutla",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "16.78295000",
-    "longitude": "-96.03085000",
+    "latitude": "15.78333333",
+    "longitude": "-96.40000000",
     "county_id": null,
-    "wikiDataId": "Q2449374",
-    "type": "locality",
-    "native": "San Pedro Quiatoni",
+    "wikiDataId": "Q27797839",
+    "type": "municipality",
+    "native": "San Pedro Pochutla",
     "timezone": "America/Mexico_City",
-    "population": 3954,
+    "population": 48204,
     "population_year": 2020
   },
   {
@@ -11832,20 +12223,20 @@
     "population_year": 2020
   },
   {
-    "id": 169678,
-    "name": "San Pedro Sochiápam",
+    "id": 74369,
+    "name": "San Pedro Quiatoni",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "17.80833333",
-    "longitude": "-96.64166667",
+    "latitude": "16.78295000",
+    "longitude": "-96.03085000",
     "county_id": null,
-    "wikiDataId": "Q3892858",
-    "type": "municipality",
-    "native": "San Pedro Sochiápam",
+    "wikiDataId": "Q2449374",
+    "type": "locality",
+    "native": "San Pedro Quiatoni",
     "timezone": "America/Mexico_City",
-    "population": 5052,
+    "population": 3954,
     "population_year": 2020
   },
   {
@@ -11866,20 +12257,20 @@
     "population_year": 2020
   },
   {
-    "id": 74372,
-    "name": "San Pedro Tapanatepec",
+    "id": 169678,
+    "name": "San Pedro Sochiápam",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "16.37107000",
-    "longitude": "-94.19313000",
+    "latitude": "17.80833333",
+    "longitude": "-96.64166667",
     "county_id": null,
-    "wikiDataId": "Q20235381",
-    "type": "locality",
-    "native": "San Pedro Tapanatepec",
+    "wikiDataId": "Q3892858",
+    "type": "municipality",
+    "native": "San Pedro Sochiápam",
     "timezone": "America/Mexico_City",
-    "population": 8154,
+    "population": 5052,
     "population_year": 2020
   },
   {
@@ -11897,6 +12288,23 @@
     "native": "San Pedro Tapanatepec",
     "timezone": "America/Mexico_City",
     "population": 15479,
+    "population_year": 2020
+  },
+  {
+    "id": 74372,
+    "name": "San Pedro Tapanatepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.37107000",
+    "longitude": "-94.19313000",
+    "county_id": null,
+    "wikiDataId": "Q20235381",
+    "type": "locality",
+    "native": "San Pedro Tapanatepec",
+    "timezone": "America/Mexico_City",
+    "population": 8154,
     "population_year": 2020
   },
   {
@@ -12121,6 +12529,23 @@
     "population_year": 2020
   },
   {
+    "id": 205084,
+    "name": "San Pedro y San Pablo Teposcolula",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.51207000",
+    "longitude": "-97.48818800",
+    "county_id": null,
+    "wikiDataId": "Q61277273",
+    "type": "locality",
+    "native": "San Pedro y San Pablo Teposcolula",
+    "timezone": "America/Mexico_City",
+    "population": 2078,
+    "population_year": 2020
+  },
+  {
     "id": 74419,
     "name": "San Pedro y San Pablo Tequistepec",
     "state_id": 3448,
@@ -12308,23 +12733,6 @@
     "population_year": 2020
   },
   {
-    "id": 74462,
-    "name": "San Sebastián Coatlán",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "16.20212000",
-    "longitude": "-96.82645000",
-    "county_id": null,
-    "wikiDataId": "Q7415303",
-    "type": "locality",
-    "native": "San Sebastián Coatlán",
-    "timezone": "America/Mexico_City",
-    "population": 1226,
-    "population_year": 2020
-  },
-  {
     "id": 169691,
     "name": "San Sebastián Coatlán",
     "state_id": 3448,
@@ -12339,6 +12747,23 @@
     "native": "San Sebastián Coatlán",
     "timezone": "America/Mexico_City",
     "population": 2809,
+    "population_year": 2020
+  },
+  {
+    "id": 74462,
+    "name": "San Sebastián Coatlán",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.20212000",
+    "longitude": "-96.82645000",
+    "county_id": null,
+    "wikiDataId": "Q7415303",
+    "type": "locality",
+    "native": "San Sebastián Coatlán",
+    "timezone": "America/Mexico_City",
+    "population": 1226,
     "population_year": 2020
   },
   {
@@ -12407,6 +12832,23 @@
     "native": "San Sebastián Ixcapa",
     "timezone": "America/Mexico_City",
     "population": 4188,
+    "population_year": 2020
+  },
+  {
+    "id": 205230,
+    "name": "San Sebastián Nicananduta",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.51789600",
+    "longitude": "-97.68326800",
+    "county_id": null,
+    "wikiDataId": "Q61277323",
+    "type": "locality",
+    "native": "San Sebastián Nicananduta",
+    "timezone": "America/Mexico_City",
+    "population": 1425,
     "population_year": 2020
   },
   {
@@ -12563,20 +13005,20 @@
     "population_year": 2020
   },
   {
-    "id": 74484,
-    "name": "San Simón Almolongas",
+    "id": 205233,
+    "name": "San Sebastián Tutla",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "16.40659000",
-    "longitude": "-96.71927000",
+    "latitude": "17.05847600",
+    "longitude": "-96.67212000",
     "county_id": null,
-    "wikiDataId": "Q61277568",
+    "wikiDataId": "Q20295435",
     "type": "locality",
-    "native": "San Simón Almolongas",
+    "native": "San Sebastián Tutla",
     "timezone": "America/Mexico_City",
-    "population": 1398,
+    "population": 5748,
     "population_year": 2020
   },
   {
@@ -12594,6 +13036,23 @@
     "native": "San Simón Almolongas",
     "timezone": "America/Mexico_City",
     "population": 2802,
+    "population_year": 2020
+  },
+  {
+    "id": 74484,
+    "name": "San Simón Almolongas",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.40659000",
+    "longitude": "-96.71927000",
+    "county_id": null,
+    "wikiDataId": "Q61277568",
+    "type": "locality",
+    "native": "San Simón Almolongas",
+    "timezone": "America/Mexico_City",
+    "population": 1398,
     "population_year": 2020
   },
   {
@@ -12761,6 +13220,23 @@
     "county_id": null,
     "wikiDataId": "Q3888627",
     "type": "municipality",
+    "native": "Santa Ana",
+    "timezone": "America/Mexico_City",
+    "population": 2406,
+    "population_year": 2020
+  },
+  {
+    "id": 205083,
+    "name": "Santa Ana",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.34063800",
+    "longitude": "-96.71760900",
+    "county_id": null,
+    "wikiDataId": "Q61277539",
+    "type": "locality",
     "native": "Santa Ana",
     "timezone": "America/Mexico_City",
     "population": 2406,
@@ -12954,6 +13430,23 @@
     "population_year": 2020
   },
   {
+    "id": 205082,
+    "name": "Santa Catarina Cuixtla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.30439600",
+    "longitude": "-96.64474400",
+    "county_id": null,
+    "wikiDataId": "Q61277460",
+    "type": "locality",
+    "native": "Santa Catarina Cuixtla",
+    "timezone": "America/Mexico_City",
+    "population": 1392,
+    "population_year": 2020
+  },
+  {
     "id": 169705,
     "name": "Santa Catarina Ixtepeji",
     "state_id": 3448,
@@ -12968,6 +13461,23 @@
     "native": "Santa Catarina Ixtepeji",
     "timezone": "America/Mexico_City",
     "population": 2675,
+    "population_year": 2020
+  },
+  {
+    "id": 205081,
+    "name": "Santa Catarina Juquila",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.23700900",
+    "longitude": "-97.29247200",
+    "county_id": null,
+    "wikiDataId": "Q3890910",
+    "type": "locality",
+    "native": "Santa Catarina Juquila",
+    "timezone": "America/Mexico_City",
+    "population": 8084,
     "population_year": 2020
   },
   {
@@ -13056,6 +13566,40 @@
     "population_year": 2020
   },
   {
+    "id": 205080,
+    "name": "Santa Catarina Mechoacán",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.33443300",
+    "longitude": "-97.83602600",
+    "county_id": null,
+    "wikiDataId": "Q20296277",
+    "type": "locality",
+    "native": "Santa Catarina Mechoacán",
+    "timezone": "America/Mexico_City",
+    "population": 4526,
+    "population_year": 2020
+  },
+  {
+    "id": 205079,
+    "name": "Santa Catarina Minas",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.77918900",
+    "longitude": "-96.61545600",
+    "county_id": null,
+    "wikiDataId": "Q41647257",
+    "type": "locality",
+    "native": "Santa Catarina Minas",
+    "timezone": "America/Mexico_City",
+    "population": 1976,
+    "population_year": 2020
+  },
+  {
     "id": 74586,
     "name": "Santa Catarina Minas",
     "state_id": 3448,
@@ -13087,6 +13631,23 @@
     "native": "Santa Catarina Quiane",
     "timezone": "America/Mexico_City",
     "population": 2193,
+    "population_year": 2020
+  },
+  {
+    "id": 205077,
+    "name": "Santa Catarina Quiané",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.88030500",
+    "longitude": "-96.74074700",
+    "county_id": null,
+    "wikiDataId": "Q61275943",
+    "type": "locality",
+    "native": "Santa Catarina Quiané",
+    "timezone": "America/Mexico_City",
+    "population": 2166,
     "population_year": 2020
   },
   {
@@ -13396,23 +13957,6 @@
     "population_year": 2020
   },
   {
-    "id": 169715,
-    "name": "Santa Cruz Nundaco",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.15400000",
-    "longitude": "-97.71980000",
-    "county_id": null,
-    "wikiDataId": "Q3892662",
-    "type": "municipality",
-    "native": "Santa Cruz Nundaco",
-    "timezone": "America/Mexico_City",
-    "population": 2951,
-    "population_year": 2020
-  },
-  {
     "id": 74631,
     "name": "Santa Cruz Nundaco",
     "state_id": 3448,
@@ -13427,6 +13971,23 @@
     "native": "Santa Cruz Nundaco",
     "timezone": "America/Mexico_City",
     "population": 422,
+    "population_year": 2020
+  },
+  {
+    "id": 169715,
+    "name": "Santa Cruz Nundaco",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.15400000",
+    "longitude": "-97.71980000",
+    "county_id": null,
+    "wikiDataId": "Q3892662",
+    "type": "municipality",
+    "native": "Santa Cruz Nundaco",
+    "timezone": "America/Mexico_City",
+    "population": 2951,
     "population_year": 2020
   },
   {
@@ -13458,6 +14019,23 @@
     "county_id": null,
     "wikiDataId": "Q4967220",
     "type": "municipality",
+    "native": "Santa Cruz Papalutla",
+    "timezone": "America/Mexico_City",
+    "population": 2242,
+    "population_year": 2020
+  },
+  {
+    "id": 205117,
+    "name": "Santa Cruz Papalutla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.95948900",
+    "longitude": "-96.58491100",
+    "county_id": null,
+    "wikiDataId": "Q20296722",
+    "type": "locality",
     "native": "Santa Cruz Papalutla",
     "timezone": "America/Mexico_City",
     "population": 2242,
@@ -13563,6 +14141,23 @@
     "native": "Santa Cruz Xitla",
     "timezone": "America/Mexico_City",
     "population": 4794,
+    "population_year": 2020
+  },
+  {
+    "id": 205075,
+    "name": "Santa Cruz Xitla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.32243600",
+    "longitude": "-96.67312800",
+    "county_id": null,
+    "wikiDataId": "Q20235548",
+    "type": "locality",
+    "native": "Santa Cruz Xitla",
+    "timezone": "America/Mexico_City",
+    "population": 3968,
     "population_year": 2020
   },
   {
@@ -13974,6 +14569,23 @@
     "population_year": 2020
   },
   {
+    "id": 205074,
+    "name": "Santa María Atzompa",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.10286600",
+    "longitude": "-96.77926000",
+    "county_id": null,
+    "wikiDataId": "Q61275725",
+    "type": "locality",
+    "native": "Santa María Atzompa",
+    "timezone": "America/Mexico_City",
+    "population": 28586,
+    "population_year": 2020
+  },
+  {
     "id": 74722,
     "name": "Santa María Camotlán",
     "state_id": 3448,
@@ -14263,6 +14875,23 @@
     "population_year": 2020
   },
   {
+    "id": 205073,
+    "name": "Santa María del Tule",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.04670100",
+    "longitude": "-96.63659200",
+    "county_id": null,
+    "wikiDataId": "Q599375",
+    "type": "locality",
+    "native": "Santa María del Tule",
+    "timezone": "America/Mexico_City",
+    "population": 8268,
+    "population_year": 2020
+  },
+  {
     "id": 74734,
     "name": "Santa María Ecatepec",
     "state_id": 3448,
@@ -14447,6 +15076,23 @@
     "native": "Santa María Ipalapa",
     "timezone": "America/Mexico_City",
     "population": 4878,
+    "population_year": 2020
+  },
+  {
+    "id": 205072,
+    "name": "Santa María Ipalapa",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.63621800",
+    "longitude": "-98.03382400",
+    "county_id": null,
+    "wikiDataId": "Q61276627",
+    "type": "locality",
+    "native": "Santa María Ipalapa",
+    "timezone": "America/Mexico_City",
+    "population": 2055,
     "population_year": 2020
   },
   {
@@ -14651,6 +15297,23 @@
     "native": "Santa María Mixtequilla",
     "timezone": "America/Mexico_City",
     "population": 4690,
+    "population_year": 2020
+  },
+  {
+    "id": 205128,
+    "name": "Santa María Mixtequilla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.37370800",
+    "longitude": "-95.26047300",
+    "county_id": null,
+    "wikiDataId": "Q116222106",
+    "type": "locality",
+    "native": "Santa María Mixtequilla",
+    "timezone": "America/Mexico_City",
+    "population": 3651,
     "population_year": 2020
   },
   {
@@ -15212,6 +15875,23 @@
     "native": "Santa María Xadani",
     "timezone": "America/Mexico_City",
     "population": 9234,
+    "population_year": 2020
+  },
+  {
+    "id": 205018,
+    "name": "Santa María Xadani",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.36030100",
+    "longitude": "-95.01985000",
+    "county_id": null,
+    "wikiDataId": "Q61276295",
+    "type": "locality",
+    "native": "Santa María Xadani",
+    "timezone": "America/Mexico_City",
+    "population": 8632,
     "population_year": 2020
   },
   {
@@ -15827,23 +16507,6 @@
     "population_year": 2020
   },
   {
-    "id": 194259,
-    "name": "Santiago Comaltepec",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.61592000",
-    "longitude": "-96.39464000",
-    "county_id": null,
-    "wikiDataId": "Q985853",
-    "type": "municipality",
-    "native": "Santiago Comaltepec",
-    "timezone": "America/Mexico_City",
-    "population": 1157,
-    "population_year": 2020
-  },
-  {
     "id": 74895,
     "name": "Santiago Comaltepec",
     "state_id": 3448,
@@ -15858,6 +16521,23 @@
     "native": "Santiago comalTepec",
     "timezone": "America/Mexico_City",
     "population": 763,
+    "population_year": 2020
+  },
+  {
+    "id": 194259,
+    "name": "Santiago Comaltepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.61592000",
+    "longitude": "-96.39464000",
+    "county_id": null,
+    "wikiDataId": "Q985853",
+    "type": "municipality",
+    "native": "Santiago Comaltepec",
+    "timezone": "America/Mexico_City",
+    "population": 1157,
     "population_year": 2020
   },
   {
@@ -15912,23 +16592,6 @@
     "population_year": 2020
   },
   {
-    "id": 74901,
-    "name": "Santiago Huajolotitlán",
-    "state_id": 3448,
-    "state_code": "OAX",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "17.82783000",
-    "longitude": "-97.73266000",
-    "county_id": null,
-    "wikiDataId": "Q3845580",
-    "type": "locality",
-    "native": "Santiago Huajolotitlán",
-    "timezone": "America/Mexico_City",
-    "population": 1993,
-    "population_year": 2020
-  },
-  {
     "id": 169778,
     "name": "Santiago Huajolotitlán",
     "state_id": 3448,
@@ -15946,20 +16609,20 @@
     "population_year": 2020
   },
   {
-    "id": 169779,
-    "name": "Santiago Huauclilla",
+    "id": 74901,
+    "name": "Santiago Huajolotitlán",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "17.49166667",
-    "longitude": "-97.04166667",
+    "latitude": "17.82783000",
+    "longitude": "-97.73266000",
     "county_id": null,
-    "wikiDataId": "Q3890929",
-    "type": "municipality",
-    "native": "Santiago Huauclilla",
+    "wikiDataId": "Q3845580",
+    "type": "locality",
+    "native": "Santiago Huajolotitlán",
     "timezone": "America/Mexico_City",
-    "population": 525,
+    "population": 1993,
     "population_year": 2020
   },
   {
@@ -15977,6 +16640,23 @@
     "native": "Santiago Huauclilla",
     "timezone": "America/Mexico_City",
     "population": 174,
+    "population_year": 2020
+  },
+  {
+    "id": 169779,
+    "name": "Santiago Huauclilla",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.49166667",
+    "longitude": "-97.04166667",
+    "county_id": null,
+    "wikiDataId": "Q3890929",
+    "type": "municipality",
+    "native": "Santiago Huauclilla",
+    "timezone": "America/Mexico_City",
+    "population": 525,
     "population_year": 2020
   },
   {
@@ -16028,6 +16708,23 @@
     "native": "Santiago Ixcuintepec",
     "timezone": "America/Mexico_City",
     "population": 1636,
+    "population_year": 2020
+  },
+  {
+    "id": 205069,
+    "name": "Santiago Ixcuintepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.93480600",
+    "longitude": "-95.62310500",
+    "county_id": null,
+    "wikiDataId": "Q61293696",
+    "type": "locality",
+    "native": "Santiago Ixcuintepec",
+    "timezone": "America/Mexico_City",
+    "population": 1469,
     "population_year": 2020
   },
   {
@@ -17034,20 +17731,20 @@
     "population_year": 2020
   },
   {
-    "id": 74978,
-    "name": "Santiago Yosondúa",
+    "id": 205229,
+    "name": "Santiago Yolomécatl",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "16.87601000",
-    "longitude": "-97.57607000",
+    "latitude": "17.47093200",
+    "longitude": "-97.56975000",
     "county_id": null,
-    "wikiDataId": "Q49953814",
+    "wikiDataId": "Q61294012",
     "type": "locality",
-    "native": "Santiago Yosondúa",
+    "native": "Santiago Yolomécatl",
     "timezone": "America/Mexico_City",
-    "population": 1490,
+    "population": 1740,
     "population_year": 2020
   },
   {
@@ -17065,6 +17762,23 @@
     "native": "Santiago Yosondúa",
     "timezone": "America/Mexico_City",
     "population": 7991,
+    "population_year": 2020
+  },
+  {
+    "id": 74978,
+    "name": "Santiago Yosondúa",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.87601000",
+    "longitude": "-97.57607000",
+    "county_id": null,
+    "wikiDataId": "Q49953814",
+    "type": "locality",
+    "native": "Santiago Yosondúa",
+    "timezone": "America/Mexico_City",
+    "population": 1490,
     "population_year": 2020
   },
   {
@@ -17612,6 +18326,23 @@
     "population_year": 2020
   },
   {
+    "id": 205012,
+    "name": "Santo Domingo Yanhuitlán",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.52804200",
+    "longitude": "-97.34230900",
+    "county_id": null,
+    "wikiDataId": "Q56295735",
+    "type": "locality",
+    "native": "Santo Domingo Yanhuitlán",
+    "timezone": "America/Mexico_City",
+    "population": 1085,
+    "population_year": 2020
+  },
+  {
     "id": 75014,
     "name": "Santo Domingo Yanhuitlán",
     "state_id": 3448,
@@ -17731,6 +18462,23 @@
     "population_year": 2020
   },
   {
+    "id": 205067,
+    "name": "Santo Tomás Mazaltepec",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.17352600",
+    "longitude": "-96.87153300",
+    "county_id": null,
+    "wikiDataId": "Q61292654",
+    "type": "locality",
+    "native": "Santo Tomás Mazaltepec",
+    "timezone": "America/Mexico_City",
+    "population": 2612,
+    "population_year": 2020
+  },
+  {
     "id": 75030,
     "name": "Santo Tomás Mazaltepec",
     "state_id": 3448,
@@ -17813,6 +18561,23 @@
     "native": "Santos Reyes Nopala",
     "timezone": "America/Mexico_City",
     "population": 16688,
+    "population_year": 2020
+  },
+  {
+    "id": 205068,
+    "name": "Santos Reyes Pápalo",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.80465700",
+    "longitude": "-96.86087800",
+    "county_id": null,
+    "wikiDataId": "Q61292509",
+    "type": "locality",
+    "native": "Santos Reyes Pápalo",
+    "timezone": "America/Mexico_City",
+    "population": 1923,
     "population_year": 2020
   },
   {
@@ -18472,11 +19237,11 @@
     "longitude": "-97.81068000",
     "county_id": null,
     "wikiDataId": "Q7708627",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Tezoatlán de Segura y Luna",
     "timezone": "America/Mexico_City",
-    "population": 0,
-    "population_year": null
+    "population": 11465,
+    "population_year": 2020
   },
   {
     "id": 75601,
@@ -18598,20 +19363,20 @@
     "population_year": 2020
   },
   {
-    "id": 75757,
-    "name": "Totontepec Villa de Morelos",
+    "id": 205035,
+    "name": "Tlalixtac de Cabrera",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "17.25679000",
-    "longitude": "-96.02786000",
+    "latitude": "17.07448400",
+    "longitude": "-96.64841700",
     "county_id": null,
-    "wikiDataId": "Q3846485",
+    "wikiDataId": "Q20289167",
     "type": "locality",
-    "native": "Totontepec Villa de Morelos",
+    "native": "Tlalixtac de Cabrera",
     "timezone": "America/Mexico_City",
-    "population": 1711,
+    "population": 11400,
     "population_year": 2020
   },
   {
@@ -18629,6 +19394,23 @@
     "native": "Totontepec Villa de Morelos",
     "timezone": "America/Mexico_City",
     "population": 5904,
+    "population_year": 2020
+  },
+  {
+    "id": 75757,
+    "name": "Totontepec Villa de Morelos",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "17.25679000",
+    "longitude": "-96.02786000",
+    "county_id": null,
+    "wikiDataId": "Q3846485",
+    "type": "locality",
+    "native": "Totontepec Villa de Morelos",
+    "timezone": "America/Mexico_City",
+    "population": 1711,
     "population_year": 2020
   },
   {
@@ -18727,10 +19509,10 @@
     "longitude": "-94.82952000",
     "county_id": null,
     "wikiDataId": "Q27767540",
-    "type": "municipality",
+    "type": "locality",
     "native": "Unión Hidalgo",
     "timezone": "America/Mexico_City",
-    "population": 14542,
+    "population": 13949,
     "population_year": 2020
   },
   {
@@ -18863,10 +19645,10 @@
     "longitude": "-96.79890000",
     "county_id": null,
     "wikiDataId": "Q27767937",
-    "type": "municipality",
+    "type": "locality",
     "native": "Villa de Etla",
     "timezone": "America/Mexico_City",
-    "population": 10361,
+    "population": 7997,
     "population_year": 2020
   },
   {
@@ -18955,20 +19737,20 @@
     "population_year": 2020
   },
   {
-    "id": 75999,
-    "name": "Villa Díaz Ordaz",
+    "id": 205008,
+    "name": "Villa de Zaachila",
     "state_id": 3448,
     "state_code": "OAX",
     "country_id": 142,
     "country_code": "MX",
-    "latitude": "16.99578000",
-    "longitude": "-96.43231000",
+    "latitude": "16.95071800",
+    "longitude": "-96.75058800",
     "county_id": null,
-    "wikiDataId": "Q3845666",
+    "wikiDataId": "Q20236396",
     "type": "locality",
-    "native": "Villa Díaz Ordaz",
+    "native": "Villa de Zaachila",
     "timezone": "America/Mexico_City",
-    "population": 2909,
+    "population": 16788,
     "population_year": 2020
   },
   {
@@ -18986,6 +19768,23 @@
     "native": "Villa Díaz Ordaz",
     "timezone": "America/Mexico_City",
     "population": 6467,
+    "population_year": 2020
+  },
+  {
+    "id": 75999,
+    "name": "Villa Díaz Ordaz",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.99578000",
+    "longitude": "-96.43231000",
+    "county_id": null,
+    "wikiDataId": "Q3845666",
+    "type": "locality",
+    "native": "Villa Díaz Ordaz",
+    "timezone": "America/Mexico_City",
+    "population": 2909,
     "population_year": 2020
   },
   {
@@ -19275,6 +20074,23 @@
     "native": "Yetla de Juárez",
     "timezone": "America/Mexico_City",
     "population": 1277,
+    "population_year": 2020
+  },
+  {
+    "id": 205009,
+    "name": "Yogana",
+    "state_id": 3448,
+    "state_code": "OAX",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "16.46121400",
+    "longitude": "-96.78855400",
+    "county_id": null,
+    "wikiDataId": "Q61292328",
+    "type": "locality",
+    "native": "Yogana",
+    "timezone": "America/Mexico_City",
+    "population": 1217,
     "population_year": 2020
   },
   {

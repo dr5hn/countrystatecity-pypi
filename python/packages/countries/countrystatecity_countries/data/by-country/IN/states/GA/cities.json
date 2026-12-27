@@ -17,6 +17,40 @@
     "population_year": null
   },
   {
+    "id": 226430,
+    "name": "Anjuna",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.58005000",
+    "longitude": "73.74487000",
+    "county_id": 11873,
+    "wikiDataId": "Q4765908",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 9636,
+    "population_year": 2011
+  },
+  {
+    "id": 227418,
+    "name": "Aquem",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.25836000",
+    "longitude": "73.98567000",
+    "county_id": 11072,
+    "wikiDataId": "Q583648",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6511,
+    "population_year": 2011
+  },
+  {
     "id": 57727,
     "name": "Arambol",
     "state_id": 4009,
@@ -26,7 +60,7 @@
     "latitude": "15.68681000",
     "longitude": "73.70449000",
     "county_id": 11873,
-    "wikiDataId": null,
+    "wikiDataId": "Q4784002",
     "type": "locality",
     "native": "अरम्बोल",
     "timezone": "Asia/Kolkata",
@@ -99,7 +133,7 @@
     "native": "बेनौलिम",
     "timezone": "Asia/Kolkata",
     "population": 11919,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131764,
@@ -117,6 +151,23 @@
     "timezone": "Asia/Kolkata",
     "population": 16986,
     "population_year": null
+  },
+  {
+    "id": 226368,
+    "name": "Borim",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.36667000",
+    "longitude": "74.00000000",
+    "county_id": 11072,
+    "wikiDataId": "Q4945134",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8257,
+    "population_year": 2011
   },
   {
     "id": 58165,
@@ -145,7 +196,7 @@
     "latitude": "14.99590000",
     "longitude": "74.05056000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5029212",
     "type": "locality",
     "native": "कानाकोना",
     "timezone": "Asia/Kolkata",
@@ -221,6 +272,23 @@
     "population_year": null
   },
   {
+    "id": 227422,
+    "name": "Chimbel",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.49261000",
+    "longitude": "73.87474000",
+    "county_id": 11873,
+    "wikiDataId": "Q1104221",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 15289,
+    "population_year": 2011
+  },
+  {
     "id": 131559,
     "name": "Chinchinim",
     "state_id": 4009,
@@ -286,7 +354,24 @@
     "native": "कोर्टालिम",
     "timezone": "Asia/Kolkata",
     "population": 9080,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227415,
+    "name": "Cumbarjua",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.51598000",
+    "longitude": "73.94678000",
+    "county_id": 11873,
+    "wikiDataId": "Q5193800",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4917,
+    "population_year": 2011
   },
   {
     "id": 131630,
@@ -297,13 +382,13 @@
     "country_code": "IN",
     "latitude": "15.17730000",
     "longitude": "73.99392000",
-    "county_id": null,
+    "county_id": 11072,
     "wikiDataId": "Q1190666",
-    "type": "city",
+    "type": "municipality",
     "native": "कुनकोलिम",
     "timezone": "Asia/Kolkata",
     "population": 16623,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131631,
@@ -314,13 +399,13 @@
     "country_code": "IN",
     "latitude": "15.26349000",
     "longitude": "74.10875000",
-    "county_id": null,
+    "county_id": 11909,
     "wikiDataId": "Q1190690",
-    "type": "city",
+    "type": "municipality",
     "native": "कर्चोरेम",
     "timezone": "Asia/Kolkata",
     "population": 22730,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131632,
@@ -354,7 +439,7 @@
     "native": "दावोरलिम",
     "timezone": "Asia/Kolkata",
     "population": 15350,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 131960,
@@ -433,13 +518,30 @@
     "country_code": "IN",
     "latitude": "15.27501000",
     "longitude": "73.95786000",
-    "county_id": null,
+    "county_id": 11072,
     "wikiDataId": "Q515117",
-    "type": "city",
+    "type": "municipality",
     "native": "मडगांव",
     "timezone": "Asia/Kolkata",
     "population": 87650,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226187,
+    "name": "Mandrem",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.65337000",
+    "longitude": "73.72272000",
+    "county_id": 11873,
+    "wikiDataId": "Q6748193",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8336,
+    "population_year": 2011
   },
   {
     "id": 133086,
@@ -459,6 +561,40 @@
     "population_year": null
   },
   {
+    "id": 227416,
+    "name": "Mercurim",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.42698000",
+    "longitude": "73.89963000",
+    "county_id": 11873,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4970,
+    "population_year": 2011
+  },
+  {
+    "id": 226173,
+    "name": "Moira",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.60256000",
+    "longitude": "73.83902000",
+    "county_id": 11873,
+    "wikiDataId": "Q15254605",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4299,
+    "population_year": 2011
+  },
+  {
     "id": 132997,
     "name": "Morjim",
     "state_id": 4009,
@@ -467,13 +603,13 @@
     "country_code": "IN",
     "latitude": "15.63097000",
     "longitude": "73.73903000",
-    "county_id": null,
+    "county_id": 11873,
     "wikiDataId": "Q6912471",
-    "type": "city",
+    "type": "locality",
     "native": "मोरजिम",
     "timezone": "Asia/Kolkata",
     "population": 6760,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132998,
@@ -484,13 +620,30 @@
     "country_code": "IN",
     "latitude": "15.38914000",
     "longitude": "73.81491000",
-    "county_id": null,
+    "county_id": 11072,
     "wikiDataId": "Q1814480",
-    "type": "city",
+    "type": "municipality",
     "native": "मोरमुगाओ",
     "timezone": "Asia/Kolkata",
     "population": 94393,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227419,
+    "name": "Murda",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.48022000",
+    "longitude": "73.85441000",
+    "county_id": 11873,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 7517,
+    "population_year": 2011
   },
   {
     "id": 133185,
@@ -507,7 +660,24 @@
     "native": "नवेलिम",
     "timezone": "Asia/Kolkata",
     "population": 12323,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 226158,
+    "name": "Nerul",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.51031000",
+    "longitude": "73.78087000",
+    "county_id": 11873,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 5042,
+    "population_year": 2011
   },
   {
     "id": 133238,
@@ -527,6 +697,23 @@
     "population_year": null
   },
   {
+    "id": 226149,
+    "name": "Nuvem",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.31738000",
+    "longitude": "73.93873000",
+    "county_id": 11072,
+    "wikiDataId": "Q7070625",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 9288,
+    "population_year": 2011
+  },
+  {
     "id": 133330,
     "name": "Palle",
     "state_id": 4009,
@@ -541,7 +728,7 @@
     "native": "पल्ले",
     "timezone": "Asia/Kolkata",
     "population": 6043,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133342,
@@ -561,6 +748,40 @@
     "population_year": null
   },
   {
+    "id": 226128,
+    "name": "Parcem",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.67512000",
+    "longitude": "73.77991000",
+    "county_id": 11873,
+    "wikiDataId": "Q628210",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 4627,
+    "population_year": 2011
+  },
+  {
+    "id": 227423,
+    "name": "Penha de França",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.51705000",
+    "longitude": "73.83537000",
+    "county_id": 11873,
+    "wikiDataId": "Q2734539",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 15342,
+    "population_year": 2011
+  },
+  {
     "id": 133422,
     "name": "Pernem",
     "state_id": 4009,
@@ -569,9 +790,9 @@
     "country_code": "IN",
     "latitude": "15.72300000",
     "longitude": "73.79511000",
-    "county_id": null,
+    "county_id": 11873,
     "wikiDataId": "Q2736166",
-    "type": "city",
+    "type": "municipality",
     "native": "पेरनेम",
     "timezone": "Asia/Kolkata",
     "population": 5555,
@@ -586,13 +807,13 @@
     "country_code": "IN",
     "latitude": "15.40341000",
     "longitude": "74.01519000",
-    "county_id": null,
+    "county_id": 11072,
     "wikiDataId": "Q2287007",
-    "type": "city",
+    "type": "municipality",
     "native": "पोंडा",
     "timezone": "Asia/Kolkata",
     "population": 22664,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133572,
@@ -603,13 +824,13 @@
     "country_code": "IN",
     "latitude": "15.21280000",
     "longitude": "74.07720000",
-    "county_id": null,
+    "county_id": 11909,
     "wikiDataId": "Q2561452",
-    "type": "city",
+    "type": "municipality",
     "native": "क्यूपेम",
     "timezone": "Asia/Kolkata",
     "population": 14795,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133573,
@@ -626,7 +847,7 @@
     "native": "क्यूउला",
     "timezone": "Asia/Kolkata",
     "population": 6852,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133585,
@@ -643,7 +864,24 @@
     "native": "राया",
     "timezone": "Asia/Kolkata",
     "population": 10706,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227420,
+    "name": "Reis Magos",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.50761000",
+    "longitude": "73.80972000",
+    "county_id": 11873,
+    "wikiDataId": "Q2248527",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 8053,
+    "population_year": 2011
   },
   {
     "id": 133764,
@@ -660,7 +898,24 @@
     "native": "सालगाँव",
     "timezone": "Asia/Kolkata",
     "population": 6280,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227417,
+    "name": "Salvador do Mundo",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.53036000",
+    "longitude": "73.83629000",
+    "county_id": 11873,
+    "wikiDataId": "Q7406476",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6373,
+    "population_year": 2011
   },
   {
     "id": 133777,
@@ -688,13 +943,13 @@
     "country_code": "IN",
     "latitude": "15.22901000",
     "longitude": "74.15149000",
-    "county_id": null,
+    "county_id": 11909,
     "wikiDataId": "Q614055",
-    "type": "city",
+    "type": "municipality",
     "native": "संगुएम",
     "timezone": "Asia/Kolkata",
     "population": 6444,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133791,
@@ -711,7 +966,7 @@
     "native": "सांक्वेलिम",
     "timezone": "Asia/Kolkata",
     "population": 13651,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133795,
@@ -728,6 +983,23 @@
     "native": "संवोर्देम",
     "timezone": "Asia/Kolkata",
     "population": 5103,
+    "population_year": 2011
+  },
+  {
+    "id": 227421,
+    "name": "São José de Areal",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.25465000",
+    "longitude": "74.01464000",
+    "county_id": 11072,
+    "wikiDataId": "Q2228932",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 10229,
     "population_year": 2011
   },
   {
@@ -762,7 +1034,7 @@
     "native": "सोलिम",
     "timezone": "Asia/Kolkata",
     "population": 10936,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134101,
@@ -780,6 +1052,23 @@
     "timezone": "Asia/Kolkata",
     "population": 17148,
     "population_year": null
+  },
+  {
+    "id": 226016,
+    "name": "Usgao",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.43333000",
+    "longitude": "74.06667000",
+    "county_id": 11072,
+    "wikiDataId": "Q104864770",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 12436,
+    "population_year": 2011
   },
   {
     "id": 134311,
@@ -807,13 +1096,13 @@
     "country_code": "IN",
     "latitude": "15.53239000",
     "longitude": "74.13671000",
-    "county_id": null,
+    "county_id": 11873,
     "wikiDataId": "Q2734533",
-    "type": "city",
+    "type": "municipality",
     "native": "वालपोय",
     "timezone": "Asia/Kolkata",
     "population": 8532,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134329,
@@ -830,7 +1119,7 @@
     "native": "वर्का",
     "timezone": "Asia/Kolkata",
     "population": 5439,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134333,
@@ -848,5 +1137,39 @@
     "timezone": "Asia/Kolkata",
     "population": 100485,
     "population_year": null
+  },
+  {
+    "id": 226009,
+    "name": "Verna",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.35479000",
+    "longitude": "73.92454000",
+    "county_id": 11072,
+    "wikiDataId": "Q6273207",
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6632,
+    "population_year": 2011
+  },
+  {
+    "id": 226002,
+    "name": "Xeldem",
+    "state_id": 4009,
+    "state_code": "GA",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "15.25000000",
+    "longitude": "74.08333000",
+    "county_id": 11909,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 7434,
+    "population_year": 2011
   }
 ]

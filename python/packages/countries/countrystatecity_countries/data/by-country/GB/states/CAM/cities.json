@@ -59,7 +59,7 @@
     "country_code": "GB",
     "latitude": "52.07821000",
     "longitude": "-0.05390000",
-    "county_id": null,
+    "county_id": 7970,
     "wikiDataId": "Q23900657",
     "type": "village",
     "native": "Bassingbourn",
@@ -200,8 +200,8 @@
     "type": "adm4",
     "native": "Cambridgeshire",
     "timezone": "Europe/London",
-    "population": 689109,
-    "population_year": null
+    "population": 678849,
+    "population_year": 2021
   },
   {
     "id": 48934,
@@ -314,9 +314,9 @@
     "country_code": "GB",
     "latitude": "52.21752000",
     "longitude": "-0.28925000",
-    "county_id": null,
+    "county_id": 7969,
     "wikiDataId": "Q1520611",
-    "type": "city",
+    "type": "village",
     "native": "Eaton Socon",
     "timezone": "Europe/London",
     "population": 12712,
@@ -493,6 +493,23 @@
     "population_year": 2021
   },
   {
+    "id": 209061,
+    "name": "Haddenham",
+    "state_id": 2423,
+    "state_code": "CAM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.35800000",
+    "longitude": "0.14900000",
+    "county_id": 7967,
+    "wikiDataId": "Q2537605",
+    "type": "village",
+    "native": "Haddenham",
+    "timezone": "Europe/London",
+    "population": 3443,
+    "population_year": 2021
+  },
+  {
     "id": 49819,
     "name": "Harston",
     "state_id": 2423,
@@ -586,7 +603,7 @@
     "country_code": "GB",
     "latitude": "52.33282000",
     "longitude": "-0.12068000",
-    "county_id": null,
+    "county_id": 7969,
     "wikiDataId": "Q5912898",
     "type": "village",
     "native": "Houghton",
@@ -969,6 +986,23 @@
     "population_year": 2021
   },
   {
+    "id": 209028,
+    "name": "St Ives",
+    "state_id": 2423,
+    "state_code": "CAM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.33500000",
+    "longitude": "-0.08370000",
+    "county_id": 7969,
+    "wikiDataId": "Q2569095",
+    "type": "town",
+    "native": "St Ives",
+    "timezone": "Europe/London",
+    "population": 16934,
+    "population_year": 2021
+  },
+  {
     "id": 51451,
     "name": "Stilton",
     "state_id": 2423,
@@ -1000,6 +1034,23 @@
     "native": "Stretham",
     "timezone": "Europe/London",
     "population": 2070,
+    "population_year": 2021
+  },
+  {
+    "id": 209014,
+    "name": "Sutton-in-the-Isle",
+    "state_id": 2423,
+    "state_code": "CAM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "52.38736944",
+    "longitude": "0.11600000",
+    "county_id": 7967,
+    "wikiDataId": "Q2081463",
+    "type": "village",
+    "native": "Sutton",
+    "timezone": "Europe/London",
+    "population": 4002,
     "population_year": 2021
   },
   {

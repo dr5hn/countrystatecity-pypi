@@ -3706,6 +3706,23 @@
     "population_year": 2020
   },
   {
+    "id": 204272,
+    "name": "Glasgow Village",
+    "state_id": 1451,
+    "state_code": "MO",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "38.75787800",
+    "longitude": "-90.19843700",
+    "county_id": 2366,
+    "wikiDataId": "Q966684",
+    "type": "locality",
+    "native": "Glasgow Village",
+    "timezone": "America/Chicago",
+    "population": 4584,
+    "population_year": 2020
+  },
+  {
     "id": 117280,
     "name": "Glendale",
     "state_id": 1451,
@@ -3770,8 +3787,8 @@
     "type": "city",
     "native": "Goodman",
     "timezone": "America/Chicago",
-    "population": 1258,
-    "population_year": null
+    "population": 1202,
+    "population_year": 2020
   },
   {
     "id": 117423,

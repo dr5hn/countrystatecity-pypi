@@ -374,6 +374,23 @@
     "population_year": 2023
   },
   {
+    "id": 212401,
+    "name": "Montreuil",
+    "state_id": 5061,
+    "state_code": "93",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.86237116",
+    "longitude": "2.44096097",
+    "county_id": 3393,
+    "wikiDataId": "Q193370",
+    "type": "municipality",
+    "native": "Montreuil",
+    "timezone": "Europe/Paris",
+    "population": 111934,
+    "population_year": 2023
+  },
+  {
     "id": 44546,
     "name": "Neuilly-Plaisance",
     "state_id": 5061,
@@ -467,7 +484,7 @@
     "country_code": "FR",
     "latitude": "48.96691000",
     "longitude": "2.36104000",
-    "county_id": null,
+    "county_id": 3395,
     "wikiDataId": "Q253939",
     "type": "section",
     "native": "Pierrefitte-sur-Seine",
@@ -626,6 +643,23 @@
     "native": "Villemomble",
     "timezone": "Europe/Paris",
     "population": 29795,
+    "population_year": 2023
+  },
+  {
+    "id": 203928,
+    "name": "Villepinte",
+    "state_id": 5061,
+    "state_code": "93",
+    "country_id": 75,
+    "country_code": "FR",
+    "latitude": "48.96371159",
+    "longitude": "2.53476444",
+    "county_id": 3394,
+    "wikiDataId": "Q241064",
+    "type": "municipality",
+    "native": "Villepinte",
+    "timezone": "Europe/Paris",
+    "population": 41470,
     "population_year": 2023
   },
   {

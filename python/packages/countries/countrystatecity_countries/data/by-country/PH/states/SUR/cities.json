@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Adlay",
     "timezone": "Asia/Manila",
-    "population": 2548,
-    "population_year": null
+    "population": 7222,
+    "population_year": 2024
   },
   {
     "id": 81240,
@@ -61,11 +61,28 @@
     "longitude": "126.28944444",
     "county_id": null,
     "wikiDataId": "Q31473676",
-    "type": "city",
+    "type": "section",
     "native": "Bacolod",
     "timezone": "Asia/Manila",
-    "population": 2171,
-    "population_year": null
+    "population": 2184,
+    "population_year": 2024
+  },
+  {
+    "id": 221658,
+    "name": "Barcelona",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.15917000",
+    "longitude": "126.43417000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Barcelona",
+    "timezone": "Asia/Manila",
+    "population": 4024,
+    "population_year": 2024
   },
   {
     "id": 144386,
@@ -82,7 +99,24 @@
     "native": "Barobo",
     "timezone": "Asia/Manila",
     "population": 53729,
-    "population_year": null
+    "population_year": 2024
+  },
+  {
+    "id": 81652,
+    "name": "Bayabas",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.97600390",
+    "longitude": "126.22479810",
+    "county_id": null,
+    "wikiDataId": "Q155499",
+    "type": "municipality",
+    "native": "Bayabas",
+    "timezone": "Asia/Manila",
+    "population": 9016,
+    "population_year": 2024
   },
   {
     "id": 144389,
@@ -100,23 +134,6 @@
     "timezone": "Asia/Manila",
     "population": 9016,
     "population_year": 2024
-  },
-  {
-    "id": 81652,
-    "name": "Bayabas",
-    "state_id": 1296,
-    "state_code": "SUR",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "8.97600390",
-    "longitude": "126.22479810",
-    "county_id": null,
-    "wikiDataId": "Q155499",
-    "type": "adm3",
-    "native": "Bayabas",
-    "timezone": "Asia/Manila",
-    "population": 9016,
-    "population_year": null
   },
   {
     "id": 81695,
@@ -170,6 +187,23 @@
     "population_year": null
   },
   {
+    "id": 221645,
+    "name": "Buenavista",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.11500000",
+    "longitude": "126.16083000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Buenavista",
+    "timezone": "Asia/Manila",
+    "population": 3251,
+    "population_year": 2024
+  },
+  {
     "id": 82000,
     "name": "Cagwait",
     "state_id": 1296,
@@ -184,7 +218,7 @@
     "native": "Cagwait",
     "timezone": "Asia/Manila",
     "population": 22305,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82128,
@@ -235,7 +269,7 @@
     "native": "Carrascal",
     "timezone": "Asia/Manila",
     "population": 25672,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82299,
@@ -252,7 +286,24 @@
     "native": "Cortes",
     "timezone": "Asia/Manila",
     "population": 18023,
-    "population_year": null
+    "population_year": 2024
+  },
+  {
+    "id": 221602,
+    "name": "Gamut",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.00444000",
+    "longitude": "126.16972000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Gamut",
+    "timezone": "Asia/Manila",
+    "population": 2657,
+    "population_year": 2024
   },
   {
     "id": 82560,
@@ -289,6 +340,40 @@
     "population_year": 2024
   },
   {
+    "id": 221593,
+    "name": "Javier",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.48889000",
+    "longitude": "126.08500000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Javier",
+    "timezone": "Asia/Manila",
+    "population": 2180,
+    "population_year": 2024
+  },
+  {
+    "id": 221585,
+    "name": "La Paz",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.98471000",
+    "longitude": "126.26299000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "La Paz",
+    "timezone": "Asia/Manila",
+    "population": 2473,
+    "population_year": 2024
+  },
+  {
     "id": 83025,
     "name": "Lanuza",
     "state_id": 1296,
@@ -303,7 +388,7 @@
     "native": "Lanuza",
     "timezone": "Asia/Manila",
     "population": 13750,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83074,
@@ -337,7 +422,7 @@
     "native": "Lingig",
     "timezone": "Asia/Manila",
     "population": 35203,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83189,
@@ -388,7 +473,7 @@
     "native": "Madrid",
     "timezone": "Asia/Manila",
     "population": 16872,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83582,
@@ -405,7 +490,7 @@
     "native": "Marihatag",
     "timezone": "Asia/Manila",
     "population": 19730,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83986,
@@ -422,6 +507,40 @@
     "native": "Panikian",
     "timezone": "Asia/Manila",
     "population": 3107,
+    "population_year": 2024
+  },
+  {
+    "id": 221547,
+    "name": "Parang",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.28149000",
+    "longitude": "125.94208000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Parang",
+    "timezone": "Asia/Manila",
+    "population": 3993,
+    "population_year": 2024
+  },
+  {
+    "id": 221524,
+    "name": "Salvacion",
+    "state_id": 1296,
+    "state_code": "SUR",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.71278000",
+    "longitude": "126.20806000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Salvacion",
+    "timezone": "Asia/Manila",
+    "population": 2608,
     "population_year": 2024
   },
   {
@@ -442,14 +561,14 @@
     "population_year": 2024
   },
   {
-    "id": 144495,
+    "id": 154832,
     "name": "San Miguel",
     "state_id": 1296,
     "state_code": "SUR",
     "country_id": 174,
     "country_code": "PH",
-    "latitude": "8.88333333",
-    "longitude": "126.00000000",
+    "latitude": "8.92630000",
+    "longitude": "126.03380000",
     "county_id": null,
     "wikiDataId": "Q155625",
     "type": "municipality",
@@ -459,14 +578,14 @@
     "population_year": 2024
   },
   {
-    "id": 154832,
+    "id": 144495,
     "name": "San Miguel",
     "state_id": 1296,
     "state_code": "SUR",
     "country_id": 174,
     "country_code": "PH",
-    "latitude": "8.92630000",
-    "longitude": "126.03380000",
+    "latitude": "8.88333333",
+    "longitude": "126.00000000",
     "county_id": null,
     "wikiDataId": "Q155625",
     "type": "municipality",
@@ -490,7 +609,7 @@
     "native": "Tagbina",
     "timezone": "Asia/Manila",
     "population": 41157,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 84944,

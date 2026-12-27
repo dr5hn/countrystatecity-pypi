@@ -51,6 +51,23 @@
     "population_year": 2026
   },
   {
+    "id": 206233,
+    "name": "Biała",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.38390000",
+    "longitude": "17.67030000",
+    "county_id": 4021,
+    "wikiDataId": "Q2724373",
+    "type": "municipality",
+    "native": "Biała",
+    "timezone": "Europe/Warsaw",
+    "population": 9617,
+    "population_year": 2026
+  },
+  {
     "id": 85864,
     "name": "Bierawa",
     "state_id": 1622,
@@ -102,6 +119,23 @@
     "population_year": 2026
   },
   {
+    "id": 206228,
+    "name": "Branice",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.05138889",
+    "longitude": "17.79472222",
+    "county_id": 4013,
+    "wikiDataId": "Q2127384",
+    "type": "municipality",
+    "native": "Branice",
+    "timezone": "Europe/Warsaw",
+    "population": 6049,
+    "population_year": 2026
+  },
+  {
     "id": 85958,
     "name": "Brzeg",
     "state_id": 1622,
@@ -133,6 +167,23 @@
     "native": "Byczyna",
     "timezone": "Europe/Warsaw",
     "population": 3250,
+    "population_year": 2026
+  },
+  {
+    "id": 206229,
+    "name": "Byczyna",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.11666667",
+    "longitude": "18.21666667",
+    "county_id": 4015,
+    "wikiDataId": "Q1944890",
+    "type": "municipality",
+    "native": "Byczyna",
+    "timezone": "Europe/Warsaw",
+    "population": 8312,
     "population_year": 2026
   },
   {
@@ -178,13 +229,30 @@
     "country_code": "PL",
     "latitude": "50.66578000",
     "longitude": "17.81759000",
-    "county_id": null,
+    "county_id": 4020,
     "wikiDataId": "Q5115091",
-    "type": "city",
+    "type": "village",
     "native": "Chrościna",
     "timezone": "Europe/Warsaw",
-    "population": 1585,
-    "population_year": null
+    "population": 1551,
+    "population_year": 2021
+  },
+  {
+    "id": 206057,
+    "name": "Chróścina",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.62323097",
+    "longitude": "17.36701673",
+    "county_id": 4018,
+    "wikiDataId": "Q3885256",
+    "type": "village",
+    "native": "Chróścina",
+    "timezone": "Europe/Warsaw",
+    "population": 1433,
+    "population_year": 2021
   },
   {
     "id": 86064,
@@ -272,6 +340,23 @@
     "population_year": null
   },
   {
+    "id": 206232,
+    "name": "Dąbrowa",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.68166667",
+    "longitude": "17.74638889",
+    "county_id": 4020,
+    "wikiDataId": "Q2606279",
+    "type": "municipality",
+    "native": "Dąbrowa",
+    "timezone": "Europe/Warsaw",
+    "population": 8308,
+    "population_year": 2026
+  },
+  {
     "id": 86153,
     "name": "Dalachów",
     "state_id": 1622,
@@ -323,6 +408,23 @@
     "population_year": 2026
   },
   {
+    "id": 206231,
+    "name": "Dobrodzień",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.72777778",
+    "longitude": "18.44444444",
+    "county_id": 4019,
+    "wikiDataId": "Q2226658",
+    "type": "municipality",
+    "native": "Dobrodzień",
+    "timezone": "Europe/Warsaw",
+    "population": 9027,
+    "population_year": 2026
+  },
+  {
     "id": 86177,
     "name": "Dobrzeń Wielki",
     "state_id": 1622,
@@ -355,6 +457,40 @@
     "timezone": "Europe/Warsaw",
     "population": 1100,
     "population_year": null
+  },
+  {
+    "id": 206230,
+    "name": "Domaszowice",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "51.05000000",
+    "longitude": "17.90000000",
+    "county_id": 4017,
+    "wikiDataId": "Q2461451",
+    "type": "municipality",
+    "native": "Domaszowice",
+    "timezone": "Europe/Warsaw",
+    "population": 3329,
+    "population_year": 2026
+  },
+  {
+    "id": 206052,
+    "name": "Domecko",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.61812041",
+    "longitude": "17.86101519",
+    "county_id": 4020,
+    "wikiDataId": "Q788006",
+    "type": "village",
+    "native": "Domecko",
+    "timezone": "Europe/Warsaw",
+    "population": 1248,
+    "population_year": 2021
   },
   {
     "id": 86221,
@@ -2082,13 +2218,13 @@
     "country_code": "PL",
     "latitude": "50.84584000",
     "longitude": "17.41865000",
-    "county_id": null,
+    "county_id": 4012,
     "wikiDataId": "Q9337662",
-    "type": "adm3",
+    "type": "locality",
     "native": "Skarbimierz Osiedle",
     "timezone": "Europe/Warsaw",
-    "population": 1845,
-    "population_year": null
+    "population": 2556,
+    "population_year": 2021
   },
   {
     "id": 88112,
@@ -2514,6 +2650,23 @@
     "timezone": "Europe/Warsaw",
     "population": 1219,
     "population_year": 2021
+  },
+  {
+    "id": 206034,
+    "name": "Winów",
+    "state_id": 1622,
+    "state_code": "16",
+    "country_id": 176,
+    "country_code": "PL",
+    "latitude": "50.63578902",
+    "longitude": "17.90610386",
+    "county_id": 4023,
+    "wikiDataId": "Q1369557",
+    "type": "section",
+    "native": "Winów",
+    "timezone": "Europe/Warsaw",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 88598,

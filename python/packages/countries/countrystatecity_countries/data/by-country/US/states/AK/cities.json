@@ -442,6 +442,23 @@
     "population_year": 2020
   },
   {
+    "id": 204302,
+    "name": "Funny River",
+    "state_id": 1400,
+    "state_code": "AK",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "60.48431300",
+    "longitude": "-150.78873600",
+    "county_id": 3063,
+    "wikiDataId": "Q2055647",
+    "type": "locality",
+    "native": "Funny River",
+    "timezone": "America/Anchorage",
+    "population": 1103,
+    "population_year": 2020
+  },
+  {
     "id": 117124,
     "name": "Gateway",
     "state_id": 1400,
@@ -994,7 +1011,7 @@
     "country_code": "US",
     "latitude": "59.46852000",
     "longitude": "-135.30596000",
-    "county_id": null,
+    "county_id": 14035,
     "wikiDataId": "Q16302941",
     "type": "locality",
     "native": "Skagway",
@@ -1203,7 +1220,7 @@
     "type": "locality",
     "native": "Y",
     "timezone": "America/Anchorage",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {

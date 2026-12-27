@@ -13,8 +13,8 @@
     "type": "city",
     "native": "Harefield",
     "timezone": "Europe/London",
-    "population": 6573,
-    "population_year": null
+    "population": 4785,
+    "population_year": 2011
   },
   {
     "id": 49861,
@@ -34,6 +34,40 @@
     "population_year": null
   },
   {
+    "id": 209056,
+    "name": "Hillingdon",
+    "state_id": 2376,
+    "state_code": "HIL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.53290000",
+    "longitude": "-0.45500000",
+    "county_id": null,
+    "wikiDataId": "Q1064180",
+    "type": "section",
+    "native": "Hillingdon",
+    "timezone": "Europe/London",
+    "population": 278929,
+    "population_year": 2011
+  },
+  {
+    "id": 223059,
+    "name": "Ickenham",
+    "state_id": 2376,
+    "state_code": "HIL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.56433000",
+    "longitude": "-0.44373000",
+    "county_id": null,
+    "wikiDataId": "Q1951434",
+    "type": "section",
+    "native": "Ickenham",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 50088,
     "name": "Iver Heath",
     "state_id": 2376,
@@ -48,6 +82,23 @@
     "native": "Iver Heath",
     "timezone": "Europe/London",
     "population": 8065,
+    "population_year": 2011
+  },
+  {
+    "id": 223140,
+    "name": "Northwood",
+    "state_id": 2376,
+    "state_code": "HIL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.61162000",
+    "longitude": "-0.42454000",
+    "county_id": null,
+    "wikiDataId": "Q2090609",
+    "type": "town",
+    "native": "Northwood",
+    "timezone": "Europe/London",
+    "population": null,
     "population_year": null
   },
   {
@@ -61,10 +112,27 @@
     "longitude": "-0.42341000",
     "county_id": null,
     "wikiDataId": "Q2379971",
-    "type": "city",
+    "type": "section",
     "native": "Ruislip",
     "timezone": "Europe/London",
     "population": 31000,
+    "population_year": null
+  },
+  {
+    "id": 223015,
+    "name": "South Harefield",
+    "state_id": 2376,
+    "state_code": "HIL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.58975000",
+    "longitude": "-0.48046000",
+    "county_id": null,
+    "wikiDataId": "Q42303956",
+    "type": null,
+    "native": "South Harefield",
+    "timezone": "Europe/London",
+    "population": null,
     "population_year": null
   },
   {
@@ -77,7 +145,7 @@
     "latitude": "51.54850000",
     "longitude": "-0.47960000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q3552816",
     "type": "city",
     "native": "Uxbridge",
     "timezone": "Europe/London",

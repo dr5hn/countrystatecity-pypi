@@ -13,8 +13,8 @@
     "type": "section",
     "native": "Alexandria",
     "timezone": "Europe/London",
-    "population": 6860,
-    "population_year": null
+    "population": 6264,
+    "population_year": 2022
   },
   {
     "id": 48350,
@@ -27,7 +27,7 @@
     "longitude": "-4.58333000",
     "county_id": null,
     "wikiDataId": "Q805302",
-    "type": "city",
+    "type": "town",
     "native": "Balloch",
     "timezone": "Europe/London",
     "population": 1743,
@@ -47,8 +47,8 @@
     "type": "section",
     "native": "Bonhill",
     "timezone": "Europe/London",
-    "population": 9050,
-    "population_year": null
+    "population": 8619,
+    "population_year": 2022
   },
   {
     "id": 49043,
@@ -66,6 +66,23 @@
     "timezone": "Europe/London",
     "population": 25620,
     "population_year": 2020
+  },
+  {
+    "id": 223082,
+    "name": "Dalmuir",
+    "state_id": 2440,
+    "state_code": "WDU",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.91089000",
+    "longitude": "-4.42918000",
+    "county_id": null,
+    "wikiDataId": "Q1158064",
+    "type": "village",
+    "native": "Dalmuir",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 49340,
@@ -95,7 +112,7 @@
     "longitude": "-4.41545000",
     "county_id": null,
     "wikiDataId": "Q5315758",
-    "type": "city",
+    "type": "village",
     "native": "Duntocher",
     "timezone": "Europe/London",
     "population": 6880,
@@ -111,7 +128,7 @@
     "latitude": "55.92853000",
     "longitude": "-4.38509000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5429651",
     "type": "section",
     "native": "Faifley",
     "timezone": "Europe/London",

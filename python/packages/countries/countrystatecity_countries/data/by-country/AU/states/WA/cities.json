@@ -34,6 +34,23 @@
     "population_year": 2021
   },
   {
+    "id": 204196,
+    "name": "Albany",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-35.02692000",
+    "longitude": "117.88369000",
+    "county_id": 4661,
+    "wikiDataId": "Q704257",
+    "type": "locality",
+    "native": "Albany",
+    "timezone": "Australia/Perth",
+    "population": 31128,
+    "population_year": 2021
+  },
+  {
     "id": 3932,
     "name": "Albany city centre",
     "state_id": 3906,
@@ -935,6 +952,23 @@
     "population_year": 2021
   },
   {
+    "id": 204195,
+    "name": "Boddington",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-32.80071000",
+    "longitude": "116.47522000",
+    "county_id": 4669,
+    "wikiDataId": "Q889385",
+    "type": "locality",
+    "native": "Boddington",
+    "timezone": "Australia/Perth",
+    "population": 1178,
+    "population_year": 2021
+  },
+  {
     "id": 4343,
     "name": "Booragoon",
     "state_id": 3906,
@@ -1156,6 +1190,23 @@
     "population_year": 2025
   },
   {
+    "id": 204194,
+    "name": "Broome",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-17.95538000",
+    "longitude": "122.23922000",
+    "county_id": 4673,
+    "wikiDataId": "Q606294",
+    "type": "locality",
+    "native": "Broome",
+    "timezone": "Australia/Perth",
+    "population": 14660,
+    "population_year": 2021
+  },
+  {
     "id": 4433,
     "name": "Broomehill-Tambellup",
     "state_id": 3906,
@@ -1300,7 +1351,7 @@
     "country_code": "AU",
     "latitude": "-31.96300000",
     "longitude": "115.89500000",
-    "county_id": null,
+    "county_id": 4779,
     "wikiDataId": "Q5000668",
     "type": "locality",
     "native": "Burswood",
@@ -1513,6 +1564,23 @@
     "population_year": 2021
   },
   {
+    "id": 204193,
+    "name": "Capel",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.55808000",
+    "longitude": "115.56278000",
+    "county_id": 4680,
+    "wikiDataId": "Q1441026",
+    "type": "locality",
+    "native": "Capel",
+    "timezone": "Australia/Perth",
+    "population": 2606,
+    "population_year": 2021
+  },
+  {
     "id": 4589,
     "name": "Cardup",
     "state_id": 3906,
@@ -1708,7 +1776,7 @@
     "country_code": "AU",
     "latitude": "-30.50000000",
     "longitude": "115.06600000",
-    "county_id": null,
+    "county_id": 4697,
     "wikiDataId": "Q178439",
     "type": "locality",
     "native": "Cervantes",
@@ -1832,7 +1900,7 @@
     "type": "municipality",
     "native": "City of Cockburn",
     "timezone": "Australia/Perth",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -1953,6 +2021,23 @@
     "timezone": "Australia/Perth",
     "population": 177,
     "population_year": null
+  },
+  {
+    "id": 204190,
+    "name": "Collie",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.36206000",
+    "longitude": "116.15617000",
+    "county_id": 4687,
+    "wikiDataId": "Q130685",
+    "type": "locality",
+    "native": "Collie",
+    "timezone": "Australia/Perth",
+    "population": 7599,
+    "population_year": 2021
   },
   {
     "id": 4783,
@@ -2082,7 +2167,7 @@
     "country_code": "AU",
     "latitude": "-32.29386698",
     "longitude": "115.77355868",
-    "county_id": null,
+    "county_id": 4766,
     "wikiDataId": "Q5167527",
     "type": "locality",
     "native": "Cooloongup",
@@ -2189,8 +2274,8 @@
     "type": "municipality",
     "native": "Cranbrook",
     "timezone": "Australia/Perth",
-    "population": 5844,
-    "population_year": null
+    "population": 1100,
+    "population_year": 2021
   },
   {
     "id": 4873,
@@ -2609,7 +2694,7 @@
     "country_code": "AU",
     "latitude": "-29.25000000",
     "longitude": "114.93000000",
-    "county_id": null,
+    "county_id": 4717,
     "wikiDataId": "Q1241302",
     "type": "locality",
     "native": "Dongara",
@@ -3077,6 +3162,23 @@
     "population_year": 2025
   },
   {
+    "id": 204197,
+    "name": "Exmouth",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-21.93063000",
+    "longitude": "114.12091000",
+    "county_id": 4708,
+    "wikiDataId": "Q1383990",
+    "type": "locality",
+    "native": "Exmouth",
+    "timezone": "Australia/Perth",
+    "population": 2806,
+    "population_year": 2021
+  },
+  {
     "id": 5214,
     "name": "Falcon",
     "state_id": 3906,
@@ -3187,7 +3289,7 @@
     "country_code": "AU",
     "latitude": "-32.05165000",
     "longitude": "115.76379000",
-    "county_id": null,
+    "county_id": 4709,
     "wikiDataId": "Q5501469",
     "type": "locality",
     "native": "Fremantle",
@@ -3510,7 +3612,7 @@
     "country_code": "AU",
     "latitude": "-30.05000000",
     "longitude": "114.96700000",
-    "county_id": null,
+    "county_id": 4689,
     "wikiDataId": "Q21896036",
     "type": "locality",
     "native": "Green Head",
@@ -3618,6 +3720,23 @@
     "native": "Halls Creek",
     "timezone": "Australia/Perth",
     "population": 3574,
+    "population_year": 2021
+  },
+  {
+    "id": 204189,
+    "name": "Halls Creek",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-18.22485000",
+    "longitude": "127.66647000",
+    "county_id": 4715,
+    "wikiDataId": "Q992686",
+    "type": "locality",
+    "native": "Halls Creek",
+    "timezone": "Australia/Perth",
+    "population": 1572,
     "population_year": 2021
   },
   {
@@ -3737,6 +3856,23 @@
     "native": "Harvey",
     "timezone": "Australia/Perth",
     "population": 28567,
+    "population_year": 2021
+  },
+  {
+    "id": 204188,
+    "name": "Harvey",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.07863000",
+    "longitude": "115.91512000",
+    "county_id": 4716,
+    "wikiDataId": "Q130624",
+    "type": "locality",
+    "native": "Harvey",
+    "timezone": "Australia/Perth",
+    "population": 3462,
     "population_year": 2021
   },
   {
@@ -4199,6 +4335,23 @@
     "population_year": 2021
   },
   {
+    "id": 204255,
+    "name": "Kalamunda",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-31.97372000",
+    "longitude": "116.05845000",
+    "county_id": 4720,
+    "wikiDataId": "Q3812562",
+    "type": "locality",
+    "native": "Kalamunda",
+    "timezone": "Australia/Perth",
+    "population": 7163,
+    "population_year": 2021
+  },
+  {
     "id": 5757,
     "name": "Kalbarri",
     "state_id": 3906,
@@ -4403,6 +4556,23 @@
     "population_year": 2025
   },
   {
+    "id": 204187,
+    "name": "Katanning",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.68787000",
+    "longitude": "117.55840000",
+    "county_id": 4723,
+    "wikiDataId": "Q984146",
+    "type": "locality",
+    "native": "Katanning",
+    "timezone": "Australia/Perth",
+    "population": 3637,
+    "population_year": 2021
+  },
+  {
     "id": 5814,
     "name": "Kellerberrin",
     "state_id": 3906,
@@ -4553,6 +4723,23 @@
     "native": "Kojonup",
     "timezone": "Australia/Perth",
     "population": 1901,
+    "population_year": 2021
+  },
+  {
+    "id": 204185,
+    "name": "Kojonup",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.83050000",
+    "longitude": "117.15946000",
+    "county_id": 4726,
+    "wikiDataId": "Q984152",
+    "type": "locality",
+    "native": "Kojonup",
+    "timezone": "Australia/Perth",
+    "population": 1157,
     "population_year": 2021
   },
   {
@@ -4717,7 +4904,7 @@
     "country_code": "AU",
     "latitude": "-31.01400000",
     "longitude": "115.33000000",
-    "county_id": null,
+    "county_id": 4710,
     "wikiDataId": "Q991138",
     "type": "locality",
     "native": "Lancelin",
@@ -4792,6 +4979,23 @@
     "timezone": "Australia/Perth",
     "population": 1441,
     "population_year": 2025
+  },
+  {
+    "id": 204184,
+    "name": "Laverton",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-28.62531000",
+    "longitude": "122.39940000",
+    "county_id": 4732,
+    "wikiDataId": "Q1002750",
+    "type": "locality",
+    "native": "Laverton",
+    "timezone": "Australia/Perth",
+    "population": 907,
+    "population_year": 2021
   },
   {
     "id": 5996,
@@ -4894,6 +5098,23 @@
     "timezone": "Australia/Perth",
     "population": 1724,
     "population_year": 2025
+  },
+  {
+    "id": 204183,
+    "name": "Leonora",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-28.88509000",
+    "longitude": "121.33074000",
+    "county_id": 4733,
+    "wikiDataId": "Q985161",
+    "type": "locality",
+    "native": "Leonora",
+    "timezone": "Australia/Perth",
+    "population": 657,
+    "population_year": 2021
   },
   {
     "id": 6012,
@@ -5168,6 +5389,23 @@
     "population_year": 2025
   },
   {
+    "id": 204182,
+    "name": "Manjimup",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-34.24122000",
+    "longitude": "116.14564000",
+    "county_id": 4735,
+    "wikiDataId": "Q1890499",
+    "type": "locality",
+    "native": "Manjimup",
+    "timezone": "Australia/Perth",
+    "population": 4279,
+    "population_year": 2021
+  },
+  {
     "id": 6155,
     "name": "Manning",
     "state_id": 3906,
@@ -5423,6 +5661,23 @@
     "population_year": 2021
   },
   {
+    "id": 204181,
+    "name": "Merredin",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-31.48094000",
+    "longitude": "118.27448000",
+    "county_id": 4739,
+    "wikiDataId": "Q240092",
+    "type": "locality",
+    "native": "Merredin",
+    "timezone": "Australia/Perth",
+    "population": 2604,
+    "population_year": 2021
+  },
+  {
     "id": 6262,
     "name": "Merriwa",
     "state_id": 3906,
@@ -5607,6 +5862,23 @@
     "native": "Moora",
     "timezone": "Australia/Perth",
     "population": 2292,
+    "population_year": 2021
+  },
+  {
+    "id": 204180,
+    "name": "Moora",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-30.64003000",
+    "longitude": "116.00365000",
+    "county_id": 4741,
+    "wikiDataId": "Q1009636",
+    "type": "locality",
+    "native": "Moora",
+    "timezone": "Australia/Perth",
+    "population": 1755,
     "population_year": 2021
   },
   {
@@ -6290,6 +6562,23 @@
     "population_year": null
   },
   {
+    "id": 204178,
+    "name": "Northam",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-31.64932000",
+    "longitude": "116.67423000",
+    "county_id": 4755,
+    "wikiDataId": "Q478147",
+    "type": "locality",
+    "native": "Northam",
+    "timezone": "Australia/Perth",
+    "population": 6679,
+    "population_year": 2021
+  },
+  {
     "id": 6662,
     "name": "Northampton Shire",
     "state_id": 3906,
@@ -6592,7 +6881,7 @@
     "type": "city",
     "native": "Pearce",
     "timezone": "Australia/Perth",
-    "population": 2687,
+    "population": null,
     "population_year": null
   },
   {
@@ -6831,6 +7120,23 @@
     "native": "Port Hedland",
     "timezone": "Australia/Perth",
     "population": 15684,
+    "population_year": 2021
+  },
+  {
+    "id": 204175,
+    "name": "Port Hedland",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-20.31215000",
+    "longitude": "118.61059000",
+    "county_id": 4763,
+    "wikiDataId": "Q550465",
+    "type": "locality",
+    "native": "Port Hedland",
+    "timezone": "Australia/Perth",
+    "population": 4081,
     "population_year": 2021
   },
   {
@@ -7709,7 +8015,7 @@
     "country_code": "AU",
     "latitude": "-31.87940000",
     "longitude": "115.80929000",
-    "county_id": null,
+    "county_id": 4771,
     "wikiDataId": "Q3973610",
     "type": "locality",
     "native": "Stirling",
@@ -8024,6 +8330,23 @@
     "population_year": 2021
   },
   {
+    "id": 204172,
+    "name": "Toodyay",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-31.54977000",
+    "longitude": "116.46743000",
+    "county_id": 4776,
+    "wikiDataId": "Q3531970",
+    "type": "locality",
+    "native": "Toodyay",
+    "timezone": "Australia/Perth",
+    "population": 1362,
+    "population_year": 2021
+  },
+  {
     "id": 7560,
     "name": "Trayning",
     "state_id": 3906,
@@ -8168,7 +8491,7 @@
     "country_code": "AU",
     "latitude": "-31.97651000",
     "longitude": "115.90592000",
-    "county_id": null,
+    "county_id": 4779,
     "wikiDataId": "Q4011294",
     "type": "locality",
     "native": "Victoria Park",
@@ -8259,6 +8582,23 @@
     "native": "Wagin",
     "timezone": "Australia/Perth",
     "population": 1761,
+    "population_year": 2021
+  },
+  {
+    "id": 204169,
+    "name": "Wagin",
+    "state_id": 3906,
+    "state_code": "WA",
+    "country_id": 14,
+    "country_code": "AU",
+    "latitude": "-33.30894000",
+    "longitude": "117.34328000",
+    "county_id": 4782,
+    "wikiDataId": "Q2539195",
+    "type": "locality",
+    "native": "Wagin",
+    "timezone": "Australia/Perth",
+    "population": 1448,
     "population_year": 2021
   },
   {

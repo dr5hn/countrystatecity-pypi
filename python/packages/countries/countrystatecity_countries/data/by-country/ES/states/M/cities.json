@@ -986,23 +986,6 @@
     "population_year": 2025
   },
   {
-    "id": 203377,
-    "name": "El Atazar",
-    "state_id": 1158,
-    "state_code": "M",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "40.93444400",
-    "longitude": "-3.47194400",
-    "county_id": null,
-    "wikiDataId": "Q1772153",
-    "type": "municipality",
-    "native": "El Atazar",
-    "timezone": "Europe/Madrid",
-    "population": 110,
-    "population_year": 2025
-  },
-  {
     "id": 152811,
     "name": "El Atazar",
     "state_id": 1158,
@@ -1020,20 +1003,20 @@
     "population_year": 2025
   },
   {
-    "id": 203378,
-    "name": "El Berrueco",
+    "id": 203377,
+    "name": "El Atazar",
     "state_id": 1158,
     "state_code": "M",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "40.88805600",
-    "longitude": "-3.56055600",
+    "latitude": "40.93444400",
+    "longitude": "-3.47194400",
     "county_id": null,
-    "wikiDataId": "Q645201",
+    "wikiDataId": "Q1772153",
     "type": "municipality",
-    "native": "El Berrueco",
+    "native": "El Atazar",
     "timezone": "Europe/Madrid",
-    "population": 795,
+    "population": 110,
     "population_year": 2025
   },
   {
@@ -1051,6 +1034,23 @@
     "native": "El Berrueco",
     "timezone": "Europe/Madrid",
     "population": 674,
+    "population_year": 2025
+  },
+  {
+    "id": 203378,
+    "name": "El Berrueco",
+    "state_id": 1158,
+    "state_code": "M",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.88805600",
+    "longitude": "-3.56055600",
+    "county_id": null,
+    "wikiDataId": "Q645201",
+    "type": "municipality",
+    "native": "El Berrueco",
+    "timezone": "Europe/Madrid",
+    "population": 795,
     "population_year": 2025
   },
   {
@@ -1289,6 +1289,23 @@
     "native": "Fuente el Saz de Jarama",
     "timezone": "Europe/Madrid",
     "population": 7413,
+    "population_year": 2025
+  },
+  {
+    "id": 204148,
+    "name": "Fuente el Saz de Jarama",
+    "state_id": 1158,
+    "state_code": "M",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.63417163",
+    "longitude": "-3.51387037",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Fuente el Saz de Jarama",
+    "timezone": "Europe/Madrid",
+    "population": 6629,
     "population_year": 2025
   },
   {
@@ -3077,6 +3094,23 @@
     "population_year": 2025
   },
   {
+    "id": 204165,
+    "name": "Soto de Viñuelas",
+    "state_id": 1158,
+    "state_code": "M",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.60968603",
+    "longitude": "-3.68850498",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Soto de Viñuelas",
+    "timezone": "Europe/Madrid",
+    "population": 2511,
+    "population_year": 2025
+  },
+  {
     "id": 152836,
     "name": "Soto del Real",
     "state_id": 1158,
@@ -3298,23 +3332,6 @@
     "population_year": 2025
   },
   {
-    "id": 203398,
-    "name": "Tres Cantos",
-    "state_id": 1158,
-    "state_code": "M",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "40.60658300",
-    "longitude": "-3.70653600",
-    "county_id": null,
-    "wikiDataId": "Q910410",
-    "type": "municipality",
-    "native": "Tres Cantos",
-    "timezone": "Europe/Madrid",
-    "population": 54592,
-    "population_year": 2025
-  },
-  {
     "id": 37629,
     "name": "Tres Cantos",
     "state_id": 1158,
@@ -3329,6 +3346,23 @@
     "native": "Tres Cantos",
     "timezone": "Europe/Madrid",
     "population": 51929,
+    "population_year": 2025
+  },
+  {
+    "id": 203398,
+    "name": "Tres Cantos",
+    "state_id": 1158,
+    "state_code": "M",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.60658300",
+    "longitude": "-3.70653600",
+    "county_id": null,
+    "wikiDataId": "Q910410",
+    "type": "municipality",
+    "native": "Tres Cantos",
+    "timezone": "Europe/Madrid",
+    "population": 54592,
     "population_year": 2025
   },
   {
@@ -3417,23 +3451,6 @@
     "population_year": 2025
   },
   {
-    "id": 37767,
-    "name": "Valdemaqueda",
-    "state_id": 1158,
-    "state_code": "M",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "40.51201000",
-    "longitude": "-4.29722000",
-    "county_id": null,
-    "wikiDataId": "Q24012671",
-    "type": "locality",
-    "native": "Valdemaqueda",
-    "timezone": "Europe/Madrid",
-    "population": 857,
-    "population_year": 2025
-  },
-  {
     "id": 203392,
     "name": "Valdemaqueda",
     "state_id": 1158,
@@ -3448,6 +3465,23 @@
     "native": "Valdemaqueda",
     "timezone": "Europe/Madrid",
     "population": 870,
+    "population_year": 2025
+  },
+  {
+    "id": 37767,
+    "name": "Valdemaqueda",
+    "state_id": 1158,
+    "state_code": "M",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.51201000",
+    "longitude": "-4.29722000",
+    "county_id": null,
+    "wikiDataId": "Q24012671",
+    "type": "locality",
+    "native": "Valdemaqueda",
+    "timezone": "Europe/Madrid",
+    "population": 857,
     "population_year": 2025
   },
   {
@@ -3553,23 +3587,6 @@
     "population_year": 2025
   },
   {
-    "id": 37804,
-    "name": "Valdetorres de Jarama",
-    "state_id": 1158,
-    "state_code": "M",
-    "country_id": 207,
-    "country_code": "ES",
-    "latitude": "40.69366000",
-    "longitude": "-3.51156000",
-    "county_id": null,
-    "wikiDataId": "Q24012666",
-    "type": "locality",
-    "native": "Valdetorres de Jarama",
-    "timezone": "Europe/Madrid",
-    "population": 4038,
-    "population_year": 2025
-  },
-  {
     "id": 203394,
     "name": "Valdetorres de Jarama",
     "state_id": 1158,
@@ -3587,20 +3604,20 @@
     "population_year": 2025
   },
   {
-    "id": 37810,
-    "name": "Valdilecha",
+    "id": 37804,
+    "name": "Valdetorres de Jarama",
     "state_id": 1158,
     "state_code": "M",
     "country_id": 207,
     "country_code": "ES",
-    "latitude": "40.29530000",
-    "longitude": "-3.30233000",
+    "latitude": "40.69366000",
+    "longitude": "-3.51156000",
     "county_id": null,
-    "wikiDataId": "Q24012665",
+    "wikiDataId": "Q24012666",
     "type": "locality",
-    "native": "Valdilecha",
+    "native": "Valdetorres de Jarama",
     "timezone": "Europe/Madrid",
-    "population": 3313,
+    "population": 4038,
     "population_year": 2025
   },
   {
@@ -3618,6 +3635,23 @@
     "native": "Valdilecha",
     "timezone": "Europe/Madrid",
     "population": 3289,
+    "population_year": 2025
+  },
+  {
+    "id": 37810,
+    "name": "Valdilecha",
+    "state_id": 1158,
+    "state_code": "M",
+    "country_id": 207,
+    "country_code": "ES",
+    "latitude": "40.29530000",
+    "longitude": "-3.30233000",
+    "county_id": null,
+    "wikiDataId": "Q24012665",
+    "type": "locality",
+    "native": "Valdilecha",
+    "timezone": "Europe/Madrid",
+    "population": 3313,
     "population_year": 2025
   },
   {
