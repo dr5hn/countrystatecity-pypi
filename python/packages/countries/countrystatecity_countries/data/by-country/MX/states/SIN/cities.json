@@ -1326,6 +1326,23 @@
     "population_year": 2020
   },
   {
+    "id": 205426,
+    "name": "El Castillo",
+    "state_id": 3449,
+    "state_code": "SIN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "23.19470000",
+    "longitude": "-106.33948400",
+    "county_id": null,
+    "wikiDataId": "Q61299741",
+    "type": "locality",
+    "native": "El Castillo",
+    "timezone": "America/Mazatlan",
+    "population": 2613,
+    "population_year": 2020
+  },
+  {
     "id": 69943,
     "name": "El Diez",
     "state_id": 3449,
@@ -1764,7 +1781,7 @@
     "type": "locality",
     "native": "El Dorado",
     "timezone": "America/Mazatlan",
-    "population": 1025,
+    "population": null,
     "population_year": null
   },
   {
@@ -3397,6 +3414,23 @@
     "native": "Primero de Mayo",
     "timezone": "America/Mazatlan",
     "population": 3767,
+    "population_year": 2020
+  },
+  {
+    "id": 205329,
+    "name": "Pueblo Nuevo",
+    "state_id": 3449,
+    "state_code": "SIN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "24.59328500",
+    "longitude": "-107.35279400",
+    "county_id": null,
+    "wikiDataId": "Q20260391",
+    "type": "locality",
+    "native": "Pueblo Nuevo",
+    "timezone": "America/Mazatlan",
+    "population": 1494,
     "population_year": 2020
   },
   {

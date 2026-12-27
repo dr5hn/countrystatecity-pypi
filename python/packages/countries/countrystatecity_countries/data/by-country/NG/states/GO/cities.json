@@ -17,6 +17,23 @@
     "population_year": null
   },
   {
+    "id": 212801,
+    "name": "Akko, Nigeria",
+    "state_id": 310,
+    "state_code": "GO",
+    "country_id": 161,
+    "country_code": "NG",
+    "latitude": "10.09994000",
+    "longitude": "11.04833000",
+    "county_id": null,
+    "wikiDataId": "Q3510455",
+    "type": "municipality",
+    "native": null,
+    "timezone": "Africa/Lagos",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 165311,
     "name": "Bajoga",
     "state_id": 310,
@@ -43,12 +60,12 @@
     "latitude": "9.81600000",
     "longitude": "11.71600000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q4374738",
     "type": "municipality",
     "native": "Balanga",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 315312,
+    "population_year": 2020
   },
   {
     "id": 76794,
@@ -60,7 +77,7 @@
     "latitude": "10.37444000",
     "longitude": "10.72884000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q33423498",
     "type": "city",
     "native": "Bara",
     "timezone": "Africa/Lagos",
@@ -111,7 +128,7 @@
     "latitude": "10.21187000",
     "longitude": "11.38710000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5247803",
     "type": "locality",
     "native": "Deba",
     "timezone": "Africa/Lagos",
@@ -128,12 +145,12 @@
     "latitude": "10.82379000",
     "longitude": "10.77221000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5313235",
     "type": "municipality",
     "native": "Dukku",
     "timezone": "Africa/Lagos",
-    "population": 16961,
-    "population_year": null
+    "population": 250363,
+    "population_year": 2020
   },
   {
     "id": 174373,
@@ -145,12 +162,12 @@
     "latitude": "10.81400000",
     "longitude": "11.44400000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5508725",
     "type": "municipality",
     "native": "Funakaye",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 417857,
+    "population_year": 2020
   },
   {
     "id": 76877,
@@ -180,11 +197,11 @@
     "longitude": "11.16729000",
     "county_id": null,
     "wikiDataId": "Q591598",
-    "type": "adm1",
+    "type": "municipality",
     "native": "Gombe",
     "timezone": "Africa/Lagos",
-    "population": 560000,
-    "population_year": null
+    "population": 387860,
+    "population_year": 2020
   },
   {
     "id": 76903,
@@ -230,12 +247,12 @@
     "latitude": "9.81998000",
     "longitude": "11.30871000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q6354502",
     "type": "municipality",
     "native": "Krtungo",
     "timezone": "Africa/Lagos",
-    "population": 12357,
-    "population_year": null
+    "population": 259456,
+    "population_year": 2020
   },
   {
     "id": 76993,
@@ -247,7 +264,7 @@
     "latitude": "10.04807000",
     "longitude": "11.21055000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q49277778",
     "type": "town",
     "native": "Kumo",
     "timezone": "Africa/Lagos",
@@ -264,12 +281,12 @@
     "latitude": "10.49500000",
     "longitude": "11.18400000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q6450109",
     "type": "municipality",
     "native": "Kwami",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 281975,
+    "population_year": 2020
   },
   {
     "id": 77037,
@@ -285,8 +302,8 @@
     "type": "municipality",
     "native": "Nafada",
     "timezone": "Africa/Lagos",
-    "population": 22920,
-    "population_year": null
+    "population": 246456,
+    "population_year": 2020
   },
   {
     "id": 77088,
@@ -315,12 +332,12 @@
     "latitude": "9.75000000",
     "longitude": "11.24700000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q7500408",
     "type": "municipality",
     "native": "Shongom",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 244178,
+    "population_year": 2020
   },
   {
     "id": 174779,
@@ -336,7 +353,7 @@
     "type": "municipality",
     "native": "Yamaltu/Deba",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 268474,
+    "population_year": 2020
   }
 ]

@@ -13,8 +13,25 @@
     "type": "municipality",
     "native": "Baliguian",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 25585,
+    "population_year": 2024
+  },
+  {
+    "id": 221657,
+    "name": "Barcelona",
+    "state_id": 1302,
+    "state_code": "ZAN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.52750000",
+    "longitude": "123.45870000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Barcelona",
+    "timezone": "Asia/Manila",
+    "population": 2427,
+    "population_year": 2024
   },
   {
     "id": 82147,
@@ -62,10 +79,10 @@
     "county_id": null,
     "wikiDataId": "Q31566526",
     "type": "section",
-    "native": "Dicayong",
+    "native": "Dicoyong",
     "timezone": "Asia/Manila",
-    "population": 2075,
-    "population_year": null
+    "population": 1695,
+    "population_year": 2024
   },
   {
     "id": 82444,
@@ -115,8 +132,8 @@
     "type": "municipality",
     "native": "Hodd",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 18040,
+    "population_year": 2024
   },
   {
     "id": 82660,
@@ -133,7 +150,7 @@
     "native": "Gutalac",
     "timezone": "Asia/Manila",
     "population": 37512,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82726,
@@ -145,12 +162,12 @@
     "latitude": "8.54590000",
     "longitude": "123.43080000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q94618538",
     "type": "section",
     "native": "Ilaya",
     "timezone": "Asia/Manila",
-    "population": 3123,
-    "population_year": null
+    "population": 2887,
+    "population_year": 2024
   },
   {
     "id": 82763,
@@ -180,7 +197,7 @@
     "longitude": "123.02220000",
     "county_id": null,
     "wikiDataId": "Q132520",
-    "type": "city",
+    "type": "municipality",
     "native": "Jose Dalman",
     "timezone": "Asia/Manila",
     "population": 27951,
@@ -248,11 +265,11 @@
     "longitude": "123.49332240",
     "county_id": null,
     "wikiDataId": "Q132532",
-    "type": "city",
+    "type": "municipality",
     "native": "La Libertad",
     "timezone": "Asia/Manila",
     "population": 7874,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82958,
@@ -315,9 +332,9 @@
     "latitude": "8.15510000",
     "longitude": "122.93110000",
     "county_id": null,
-    "wikiDataId": "Q132540",
-    "type": "city",
-    "native": "Leon Postigo",
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Bacungan",
     "timezone": "Asia/Manila",
     "population": 3771,
     "population_year": null
@@ -353,8 +370,8 @@
     "type": "section",
     "native": "Linay",
     "timezone": "Asia/Manila",
-    "population": 2656,
-    "population_year": null
+    "population": 1496,
+    "population_year": 2024
   },
   {
     "id": 83137,
@@ -368,10 +385,10 @@
     "county_id": null,
     "wikiDataId": "Q31811910",
     "type": "section",
-    "native": "Lingasan",
+    "native": "Lingasad",
     "timezone": "Asia/Manila",
-    "population": 2420,
-    "population_year": null
+    "population": 2362,
+    "population_year": 2024
   },
   {
     "id": 83144,
@@ -438,8 +455,8 @@
     "type": "municipality",
     "native": "Manukan",
     "timezone": "Asia/Manila",
-    "population": 6624,
-    "population_year": null
+    "population": 35669,
+    "population_year": 2024
   },
   {
     "id": 154851,
@@ -456,7 +473,7 @@
     "native": "Mutia",
     "timezone": "Asia/Manila",
     "population": 12197,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83851,
@@ -507,7 +524,7 @@
     "native": "Piñan",
     "timezone": "Asia/Manila",
     "population": 19184,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 84142,
@@ -523,25 +540,8 @@
     "type": "municipality",
     "native": "Polanco",
     "timezone": "Asia/Manila",
-    "population": 7806,
-    "population_year": null
-  },
-  {
-    "id": 154853,
-    "name": "President Manuel A. Roxas",
-    "state_id": 1302,
-    "state_code": "ZAN",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "8.44009000",
-    "longitude": "123.13274450",
-    "county_id": null,
-    "wikiDataId": "Q132578",
-    "type": "city",
-    "native": "President Manuel A. Roxas",
-    "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 40485,
+    "population_year": 2024
   },
   {
     "id": 154854,
@@ -557,8 +557,25 @@
     "type": "municipality",
     "native": "Rizal",
     "timezone": "Asia/Manila",
-    "population": 18864,
-    "population_year": null
+    "population": 15347,
+    "population_year": 2024
+  },
+  {
+    "id": 154853,
+    "name": "Roxas",
+    "state_id": 1302,
+    "state_code": "ZAN",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.44009000",
+    "longitude": "123.13274450",
+    "county_id": null,
+    "wikiDataId": "Q132578",
+    "type": "municipality",
+    "native": "Pres. Manuel A. Roxas",
+    "timezone": "Asia/Manila",
+    "population": 38649,
+    "population_year": 2024
   },
   {
     "id": 84415,
@@ -623,10 +640,10 @@
     "county_id": null,
     "wikiDataId": null,
     "type": "section",
-    "native": "Siari",
+    "native": "Siare",
     "timezone": "Asia/Manila",
-    "population": 3531,
-    "population_year": null
+    "population": 4163,
+    "population_year": 2024
   },
   {
     "id": 84767,
@@ -660,7 +677,7 @@
     "native": "Sibuco",
     "timezone": "Asia/Manila",
     "population": 37883,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 154856,
@@ -711,7 +728,7 @@
     "native": "Sindangan",
     "timezone": "Asia/Manila",
     "population": 104514,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 84823,
@@ -741,11 +758,11 @@
     "longitude": "122.13972000",
     "county_id": null,
     "wikiDataId": "Q132613",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Sirawai",
     "timezone": "Asia/Manila",
-    "population": 4126,
-    "population_year": null
+    "population": 39836,
+    "population_year": 2024
   },
   {
     "id": 85025,

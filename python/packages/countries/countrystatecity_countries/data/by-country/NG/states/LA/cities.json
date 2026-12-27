@@ -27,11 +27,11 @@
     "longitude": "3.30029700",
     "county_id": null,
     "wikiDataId": "Q3509545",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Agage",
     "timezone": "Africa/Lagos",
-    "population": 461743,
-    "population_year": null
+    "population": 574109,
+    "population_year": 2020
   },
   {
     "id": 174227,
@@ -43,12 +43,12 @@
     "latitude": "6.45600000",
     "longitude": "3.33700000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q3509013",
     "type": "municipality",
     "native": "Ajeromi-Ifelodun",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 1495682,
+    "population_year": 2020
   },
   {
     "id": 153661,
@@ -94,12 +94,12 @@
     "latitude": "6.44880000",
     "longitude": "3.35901000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q49100758",
     "type": "municipality",
     "native": "Apapa",
     "timezone": "Africa/Lagos",
-    "population": 0,
-    "population_year": null
+    "population": 485523,
+    "population_year": 2020
   },
   {
     "id": 76789,
@@ -115,8 +115,8 @@
     "type": "municipality",
     "native": "Badagry",
     "timezone": "Africa/Lagos",
-    "population": 26383,
-    "population_year": null
+    "population": 431009,
+    "population_year": 2020
   },
   {
     "id": 153677,
@@ -132,7 +132,7 @@
     "type": "adm2",
     "native": "Bariga",
     "timezone": "Africa/Lagos",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -145,7 +145,7 @@
     "latitude": "6.60086000",
     "longitude": "3.48818000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q33434476",
     "type": "locality",
     "native": "Ebute Ikorodu",
     "timezone": "Africa/Lagos",
@@ -166,7 +166,7 @@
     "type": "adm2",
     "native": "Ebute Metta",
     "timezone": "Africa/Lagos",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -179,7 +179,7 @@
     "latitude": "6.61423000",
     "longitude": "3.90019000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q33434763",
     "type": "locality",
     "native": "Ejirin",
     "timezone": "Africa/Lagos",
@@ -204,6 +204,23 @@
     "population_year": null
   },
   {
+    "id": 212802,
+    "name": "Epe, Lagos State",
+    "state_id": 306,
+    "state_code": "LA",
+    "country_id": 161,
+    "country_code": "NG",
+    "latitude": "6.55727000",
+    "longitude": "3.99122000",
+    "county_id": null,
+    "wikiDataId": "Q1023707",
+    "type": "municipality",
+    "native": null,
+    "timezone": "Africa/Lagos",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 153666,
     "name": "Eti-Osa",
     "state_id": 306,
@@ -214,11 +231,11 @@
     "longitude": "3.37093780",
     "county_id": null,
     "wikiDataId": "Q5404527",
-    "type": "adm2",
+    "type": "municipality",
     "native": "ETi",
     "timezone": "Africa/Lagos",
-    "population": 191920,
-    "population_year": null
+    "population": 417180,
+    "population_year": 2020
   },
   {
     "id": 153680,
@@ -248,11 +265,11 @@
     "longitude": "3.62324400",
     "county_id": null,
     "wikiDataId": "Q5983804",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Enable-lekKi",
     "timezone": "Africa/Lagos",
-    "population": 117793,
-    "population_year": null
+    "population": 504499,
+    "population_year": 2020
   },
   {
     "id": 153682,
@@ -282,11 +299,11 @@
     "longitude": "3.22079170",
     "county_id": null,
     "wikiDataId": "Q5991116",
-    "type": "adm2",
+    "type": "municipality",
     "native": "The trip-trip",
     "timezone": "Africa/Lagos",
-    "population": 0,
-    "population_year": null
+    "population": 531822,
+    "population_year": 2020
   },
   {
     "id": 153681,
@@ -336,8 +353,8 @@
     "type": "municipality",
     "native": "Ikeja",
     "timezone": "Africa/Lagos",
-    "population": 313196,
-    "population_year": null
+    "population": 451464,
+    "population_year": 2020
   },
   {
     "id": 153663,
@@ -350,11 +367,11 @@
     "longitude": "3.50690000",
     "county_id": null,
     "wikiDataId": "Q1658159",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Ikorodu",
     "timezone": "Africa/Lagos",
-    "population": 0,
-    "population_year": null
+    "population": 1369683,
+    "population_year": 2020
   },
   {
     "id": 153683,
@@ -370,7 +387,7 @@
     "type": "adm2",
     "native": "Ipaja",
     "timezone": "Africa/Lagos",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -417,12 +434,12 @@
     "latitude": "6.58400000",
     "longitude": "3.41700000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q6433326",
     "type": "municipality",
     "native": "Kosofe",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 875587,
+    "population_year": 2020
   },
   {
     "id": 77002,
@@ -455,8 +472,8 @@
     "type": "municipality",
     "native": "Lagos Island",
     "timezone": "Africa/Lagos",
-    "population": 209437,
-    "population_year": null
+    "population": 248177,
+    "population_year": 2020
   },
   {
     "id": 174550,
@@ -468,12 +485,12 @@
     "latitude": "6.49500000",
     "longitude": "3.38600000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q6472602",
     "type": "municipality",
     "native": "Lagos Mainland",
     "timezone": "Africa/Lagos",
-    "population": null,
-    "population_year": null
+    "population": 345217,
+    "population_year": 2020
   },
   {
     "id": 153673,
@@ -489,7 +506,7 @@
     "type": "adm2",
     "native": "Lekki",
     "timezone": "Africa/Lagos",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -520,11 +537,11 @@
     "longitude": "3.33022530",
     "county_id": null,
     "wikiDataId": "Q3139881",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Mushin",
     "timezone": "Africa/Lagos",
-    "population": 0,
-    "population_year": null
+    "population": 673425,
+    "population_year": 2020
   },
   {
     "id": 153684,
@@ -540,7 +557,7 @@
     "type": "adm2",
     "native": "Ogba",
     "timezone": "Africa/Lagos",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -558,6 +575,23 @@
     "native": "Ojo",
     "timezone": "Africa/Lagos",
     "population": 609173,
+    "population_year": null
+  },
+  {
+    "id": 212810,
+    "name": "Ojo, Lagos",
+    "state_id": 306,
+    "state_code": "LA",
+    "country_id": 161,
+    "country_code": "NG",
+    "latitude": "6.46508000",
+    "longitude": "3.14827000",
+    "county_id": null,
+    "wikiDataId": "Q623249",
+    "type": "municipality",
+    "native": null,
+    "timezone": "Africa/Lagos",
+    "population": null,
     "population_year": null
   },
   {
@@ -622,7 +656,7 @@
     "longitude": "3.36506450",
     "county_id": null,
     "wikiDataId": "Q280585",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Shomolu",
     "timezone": "Africa/Lagos",
     "population": 154390,
@@ -639,11 +673,11 @@
     "longitude": "3.30251430",
     "county_id": null,
     "wikiDataId": "Q994119",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Surulate",
     "timezone": "Africa/Lagos",
-    "population": 504409,
-    "population_year": null
+    "population": 1094546,
+    "population_year": 2020
   },
   {
     "id": 153676,
@@ -676,7 +710,7 @@
     "type": "adm2",
     "native": "Yaba",
     "timezone": "Africa/Lagos",
-    "population": 0,
+    "population": null,
     "population_year": null
   }
 ]

@@ -501,7 +501,7 @@
     "country_code": "DE",
     "latitude": "54.23945000",
     "longitude": "13.16917000",
-    "county_id": null,
+    "county_id": 3780,
     "wikiDataId": "Q651220",
     "type": "section",
     "native": "Brandshagen",
@@ -830,6 +830,23 @@
     "native": "Dobbertin",
     "timezone": "Europe/Berlin",
     "population": 1034,
+    "population_year": 2025
+  },
+  {
+    "id": 207008,
+    "name": "Dobin am See",
+    "state_id": 3007,
+    "state_code": "MV",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "53.72983600",
+    "longitude": "11.50392600",
+    "county_id": 3783,
+    "wikiDataId": "Q558982",
+    "type": "municipality",
+    "native": "Dobin am See",
+    "timezone": "Europe/Berlin",
+    "population": 2015,
     "population_year": 2025
   },
   {
@@ -3621,6 +3638,23 @@
     "population_year": 2025
   },
   {
+    "id": 207117,
+    "name": "Sundhagen",
+    "state_id": 3007,
+    "state_code": "MV",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "54.21398500",
+    "longitude": "13.25146800",
+    "county_id": 3780,
+    "wikiDataId": "Q701014",
+    "type": "municipality",
+    "native": "Sundhagen",
+    "timezone": "Europe/Berlin",
+    "population": 5077,
+    "population_year": 2025
+  },
+  {
     "id": 29530,
     "name": "Tarnow",
     "state_id": 3007,
@@ -3750,11 +3784,11 @@
     "longitude": "13.24814000",
     "county_id": 3782,
     "wikiDataId": "Q655303",
-    "type": "city",
+    "type": "municipality",
     "native": "Tutow",
     "timezone": "Europe/Berlin",
-    "population": 1299,
-    "population_year": null
+    "population": 979,
+    "population_year": 2025
   },
   {
     "id": 29719,
@@ -3901,7 +3935,7 @@
     "country_code": "DE",
     "latitude": "54.17670000",
     "longitude": "12.08402000",
-    "county_id": null,
+    "county_id": 3776,
     "wikiDataId": "Q311849",
     "type": "section",
     "native": "Warnemünde",

@@ -3536,6 +3536,23 @@
     "population_year": 2020
   },
   {
+    "id": 212102,
+    "name": "Lost Mountain",
+    "state_id": 1455,
+    "state_code": "GA",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "33.94065830",
+    "longitude": "-84.70243590",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 120811,
     "name": "Louisville",
     "state_id": 1455,
@@ -3663,7 +3680,7 @@
     "country_code": "US",
     "latitude": "33.81872000",
     "longitude": "-84.58243000",
-    "county_id": null,
+    "county_id": 550,
     "wikiDataId": "Q2656942",
     "type": "city",
     "native": "Mableton",
@@ -5270,6 +5287,23 @@
     "population_year": 2025
   },
   {
+    "id": 204366,
+    "name": "South Fulton",
+    "state_id": 1455,
+    "state_code": "GA",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "33.63572000",
+    "longitude": "-84.58341700",
+    "county_id": 938,
+    "wikiDataId": "Q7567323",
+    "type": "city",
+    "native": "South Fulton",
+    "timezone": "America/New_York",
+    "population": 107436,
+    "population_year": 2020
+  },
+  {
     "id": 126803,
     "name": "Sparks",
     "state_id": 1455,
@@ -5386,6 +5420,23 @@
     "native": "Statham",
     "timezone": "America/New_York",
     "population": 2813,
+    "population_year": 2020
+  },
+  {
+    "id": 204263,
+    "name": "Sterling",
+    "state_id": 1455,
+    "state_code": "GA",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "31.26215300",
+    "longitude": "-81.55308300",
+    "county_id": 994,
+    "wikiDataId": "Q28455710",
+    "type": "locality",
+    "native": "Sterling",
+    "timezone": "America/New_York",
+    "population": 2534,
     "population_year": 2020
   },
   {

@@ -8,7 +8,7 @@
     "country_code": "CN",
     "latitude": "23.44895000",
     "longitude": "116.68092000",
-    "county_id": null,
+    "county_id": 11443,
     "wikiDataId": null,
     "type": "adm3",
     "native": "庵埠",
@@ -25,7 +25,7 @@
     "country_code": "CN",
     "latitude": "23.69824000",
     "longitude": "115.67953000",
-    "county_id": null,
+    "county_id": 11409,
     "wikiDataId": "Q10946960",
     "type": "adm4",
     "native": null,
@@ -43,12 +43,12 @@
     "latitude": "23.16693000",
     "longitude": "113.25987000",
     "county_id": 11319,
-    "wikiDataId": null,
+    "wikiDataId": "Q80946",
     "type": "section",
     "native": "白云",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 3742991,
+    "population_year": 2020
   },
   {
     "id": 157446,
@@ -60,12 +60,12 @@
     "latitude": "22.57233000",
     "longitude": "113.88403000",
     "county_id": 11341,
-    "wikiDataId": null,
+    "wikiDataId": "Q807049",
     "type": "section",
     "native": "宝安",
     "timezone": "Asia/Shanghai",
-    "population": 2301,
-    "population_year": null
+    "population": 4476554,
+    "population_year": 2020
   },
   {
     "id": 157535,
@@ -81,7 +81,7 @@
     "type": "area",
     "native": "滨海",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -91,15 +91,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.33669240",
-    "longitude": "114.32147780",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "23.17067000",
+    "longitude": "114.28010000",
+    "county_id": 11401,
+    "wikiDataId": "Q728269",
     "type": "county",
     "native": "博罗",
     "timezone": "Asia/Shanghai",
     "population": 1210878,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157462,
@@ -110,13 +110,13 @@
     "country_code": "CN",
     "latitude": "23.01201970",
     "longitude": "113.11734380",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11360,
+    "wikiDataId": "Q1061690",
     "type": "district",
     "native": "禅城",
     "timezone": "Asia/Shanghai",
     "population": 1330262,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157542,
@@ -127,13 +127,13 @@
     "country_code": "CN",
     "latitude": "23.46594350",
     "longitude": "116.67298010",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11443,
+    "wikiDataId": "Q1062490",
     "type": "district",
     "native": "潮安",
     "timezone": "Asia/Shanghai",
     "population": 1175150,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157459,
@@ -144,13 +144,13 @@
     "country_code": "CN",
     "latitude": "23.24237080",
     "longitude": "116.43416500",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11356,
+    "wikiDataId": "Q1062513",
     "type": "district",
     "native": "潮南",
     "timezone": "Asia/Shanghai",
     "population": 1231638,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157458,
@@ -162,12 +162,12 @@
     "latitude": "23.26191000",
     "longitude": "116.59778000",
     "county_id": 11355,
-    "wikiDataId": null,
+    "wikiDataId": "Q1062618",
     "type": "section",
     "native": "潮阳区",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 1654276,
+    "population_year": 2020
   },
   {
     "id": 19383,
@@ -178,13 +178,13 @@
     "country_code": "CN",
     "latitude": "23.65659300",
     "longitude": "116.62042230",
-    "county_id": null,
+    "county_id": 11441,
     "wikiDataId": "Q59227",
     "type": "prefecture",
     "native": "潮州",
     "timezone": "Asia/Shanghai",
-    "population": 1750945,
-    "population_year": null
+    "population": 2568387,
+    "population_year": 2020
   },
   {
     "id": 157460,
@@ -195,13 +195,13 @@
     "country_code": "CN",
     "latitude": "23.46940750",
     "longitude": "116.75155850",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11357,
+    "wikiDataId": "Q1028088",
     "type": "district",
     "native": "澄海",
     "timezone": "Asia/Shanghai",
-    "population": 33241,
-    "population_year": null
+    "population": 874444,
+    "population_year": 2020
   },
   {
     "id": 19389,
@@ -212,7 +212,7 @@
     "country_code": "CN",
     "latitude": "23.46132000",
     "longitude": "116.77007000",
-    "county_id": null,
+    "county_id": 11357,
     "wikiDataId": null,
     "type": "adm3",
     "native": "澄华",
@@ -230,12 +230,12 @@
     "latitude": "22.78136000",
     "longitude": "115.36009000",
     "county_id": 11414,
-    "wikiDataId": null,
+    "wikiDataId": "Q1070007",
     "type": "section",
     "native": "城区",
     "timezone": "Asia/Shanghai",
     "population": 450959,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157474,
@@ -247,12 +247,12 @@
     "latitude": "21.26855000",
     "longitude": "110.36133000",
     "county_id": 11374,
-    "wikiDataId": null,
+    "wikiDataId": "Q1072623",
     "type": "section",
     "native": "赤坎",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 414539,
+    "population_year": 2020
   },
   {
     "id": 157431,
@@ -264,12 +264,12 @@
     "latitude": "23.54840000",
     "longitude": "113.58285000",
     "county_id": 11324,
-    "wikiDataId": null,
+    "wikiDataId": "Q1023907",
     "type": "section",
     "native": "从化",
     "timezone": "Asia/Shanghai",
     "population": 717684,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157503,
@@ -280,13 +280,13 @@
     "country_code": "CN",
     "latitude": "24.35055270",
     "longitude": "116.69022160",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11407,
+    "wikiDataId": "Q1156607",
     "type": "county",
     "native": "大埔",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 330948,
+    "population_year": 2020
   },
   {
     "id": 19422,
@@ -297,7 +297,7 @@
     "country_code": "CN",
     "latitude": "22.84067000",
     "longitude": "113.25030000",
-    "county_id": null,
+    "county_id": 11362,
     "wikiDataId": null,
     "type": "adm4",
     "native": "大良",
@@ -314,7 +314,7 @@
     "country_code": "CN",
     "latitude": "22.79840000",
     "longitude": "114.46716000",
-    "county_id": null,
+    "county_id": 11400,
     "wikiDataId": null,
     "type": "adm3",
     "native": "淡水",
@@ -331,7 +331,7 @@
     "country_code": "CN",
     "latitude": "23.11037000",
     "longitude": "113.44180000",
-    "county_id": null,
+    "county_id": 11320,
     "wikiDataId": null,
     "type": "adm4",
     "native": "大沙",
@@ -346,15 +346,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.28685220",
-    "longitude": "111.96958020",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "23.14485000",
+    "longitude": "111.78032000",
+    "county_id": 11396,
+    "wikiDataId": "Q1191993",
     "type": "county",
     "native": "德庆",
     "timezone": "Asia/Shanghai",
     "population": 331438,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157484,
@@ -366,12 +366,12 @@
     "latitude": "21.51015000",
     "longitude": "111.00315000",
     "county_id": 11385,
-    "wikiDataId": null,
+    "wikiDataId": "Q1208952",
     "type": "section",
     "native": "电白",
     "timezone": "Asia/Shanghai",
     "population": 1503737,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157489,
@@ -383,12 +383,12 @@
     "latitude": "23.15906000",
     "longitude": "112.56222000",
     "county_id": 11391,
-    "wikiDataId": null,
+    "wikiDataId": "Q1226421",
     "type": "section",
     "native": "鼎湖",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 209116,
+    "population_year": 2020
   },
   {
     "id": 157539,
@@ -404,7 +404,7 @@
     "type": "area",
     "native": "东北",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -416,13 +416,13 @@
     "country_code": "CN",
     "latitude": "23.01835680",
     "longitude": "113.74523320",
-    "county_id": null,
+    "county_id": 11439,
     "wikiDataId": "Q59218",
     "type": "prefecture",
     "native": "东莞",
     "timezone": "Asia/Shanghai",
-    "population": 9644871,
-    "population_year": null
+    "population": 10466625,
+    "population_year": 2020
   },
   {
     "id": 19468,
@@ -434,7 +434,7 @@
     "latitude": "22.94593000",
     "longitude": "115.64204000",
     "county_id": null,
-    "wikiDataId": "Q1025345",
+    "wikiDataId": "Q10870671",
     "type": "adm3",
     "native": "东海",
     "timezone": "Asia/Shanghai",
@@ -467,13 +467,13 @@
     "country_code": "CN",
     "latitude": "23.96617710",
     "longitude": "114.84283310",
-    "county_id": null,
+    "county_id": 11424,
     "wikiDataId": "Q1241513",
     "type": "county",
     "native": "东源",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 348386,
+    "population_year": 2020
   },
   {
     "id": 157453,
@@ -485,12 +485,12 @@
     "latitude": "22.21186000",
     "longitude": "113.29129000",
     "county_id": 11349,
-    "wikiDataId": null,
+    "wikiDataId": "Q1252689",
     "type": "section",
     "native": "斗门",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 608899,
+    "population_year": 2020
   },
   {
     "id": 157488,
@@ -502,12 +502,12 @@
     "latitude": "23.05461000",
     "longitude": "112.47939000",
     "county_id": 11390,
-    "wikiDataId": null,
+    "wikiDataId": "Q1262720",
     "type": "section",
     "native": "端州",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 602402,
+    "population_year": 2020
   },
   {
     "id": 19483,
@@ -536,7 +536,7 @@
     "latitude": "22.18659000",
     "longitude": "112.30424000",
     "county_id": null,
-    "wikiDataId": "Q1343673",
+    "wikiDataId": "Q11072994",
     "type": "adm3",
     "native": "恩城",
     "timezone": "Asia/Shanghai",
@@ -550,15 +550,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "22.25252110",
-    "longitude": "112.28769640",
+    "latitude": "22.18793000",
+    "longitude": "112.31307000",
     "county_id": 11372,
     "wikiDataId": "Q1343673",
     "type": "city",
     "native": "恩平",
     "timezone": "Asia/Shanghai",
     "population": 483907,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157493,
@@ -567,15 +567,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.52118300",
-    "longitude": "111.69799670",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "23.43932000",
+    "longitude": "111.49809000",
+    "county_id": 11395,
+    "wikiDataId": "Q593266",
     "type": "county",
     "native": "封开",
     "timezone": "Asia/Shanghai",
     "population": 374848,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157504,
@@ -586,13 +586,13 @@
     "country_code": "CN",
     "latitude": "23.89721660",
     "longitude": "116.24760930",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11408,
+    "wikiDataId": "Q1332207",
     "type": "county",
     "native": "丰顺",
     "timezone": "Asia/Shanghai",
     "population": 478731,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157525,
@@ -603,13 +603,13 @@
     "country_code": "CN",
     "latitude": "23.88258020",
     "longitude": "113.52627640",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11433,
+    "wikiDataId": "Q179000",
     "type": "county",
     "native": "佛冈",
     "timezone": "Asia/Shanghai",
     "population": 315502,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19514,
@@ -620,13 +620,13 @@
     "country_code": "CN",
     "latitude": "23.02397880",
     "longitude": "113.11595580",
-    "county_id": null,
+    "county_id": 11359,
     "wikiDataId": "Q34412",
     "type": "prefecture",
     "native": "佛山",
     "timezone": "Asia/Shanghai",
     "population": 9498863,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19515,
@@ -637,7 +637,7 @@
     "country_code": "CN",
     "latitude": "23.02264000",
     "longitude": "112.96302000",
-    "county_id": null,
+    "county_id": 11359,
     "wikiDataId": "Q34412",
     "type": "city",
     "native": "佛山市",
@@ -654,8 +654,8 @@
     "country_code": "CN",
     "latitude": "22.52436320",
     "longitude": "114.04989400",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11339,
+    "wikiDataId": "Q572153",
     "type": "district",
     "native": "福田",
     "timezone": "Asia/Shanghai",
@@ -671,13 +671,13 @@
     "country_code": "CN",
     "latitude": "22.90328670",
     "longitude": "112.88668830",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11364,
+    "wikiDataId": "Q603151",
     "type": "district",
     "native": "高明",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 469038,
+    "population_year": 2020
   },
   {
     "id": 19546,
@@ -688,12 +688,12 @@
     "country_code": "CN",
     "latitude": "23.02432000",
     "longitude": "112.44555000",
-    "county_id": null,
+    "county_id": 11392,
     "wikiDataId": "Q1023913",
     "type": "adm3",
     "native": "高要",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -705,13 +705,13 @@
     "country_code": "CN",
     "latitude": "23.02797830",
     "longitude": "112.45258900",
-    "county_id": null,
+    "county_id": 11392,
     "wikiDataId": null,
     "type": "district",
     "native": "高要",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 741591,
+    "population_year": 2020
   },
   {
     "id": 19550,
@@ -722,12 +722,12 @@
     "country_code": "CN",
     "latitude": "21.93924000",
     "longitude": "110.84607000",
-    "county_id": null,
+    "county_id": 11386,
     "wikiDataId": "Q1209135",
     "type": "adm4",
     "native": "高州",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -739,13 +739,13 @@
     "country_code": "CN",
     "latitude": "22.04614770",
     "longitude": "110.96444470",
-    "county_id": null,
+    "county_id": 11386,
     "wikiDataId": "Q1209135",
     "type": "city",
     "native": "高州",
     "timezone": "Asia/Shanghai",
     "population": 1328657,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157451,
@@ -757,12 +757,12 @@
     "latitude": "22.75168720",
     "longitude": "113.93000610",
     "county_id": 11346,
-    "wikiDataId": null,
+    "wikiDataId": "Q287547",
     "type": "section",
     "native": "光明",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 1095289,
+    "population_year": 2020
   },
   {
     "id": 157491,
@@ -773,13 +773,13 @@
     "country_code": "CN",
     "latitude": "23.63489230",
     "longitude": "112.43179720",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11393,
+    "wikiDataId": "Q991381",
     "type": "county",
     "native": "广宁",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 408112,
+    "population_year": 2020
   },
   {
     "id": 19562,
@@ -790,13 +790,13 @@
     "country_code": "CN",
     "latitude": "23.13019640",
     "longitude": "113.25929450",
-    "county_id": null,
+    "county_id": 11314,
     "wikiDataId": "Q16572",
     "type": "prefecture",
     "native": "广州",
     "timezone": "Asia/Shanghai",
     "population": 18676605,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19563,
@@ -807,7 +807,7 @@
     "country_code": "CN",
     "latitude": "23.37327000",
     "longitude": "113.51219000",
-    "county_id": null,
+    "county_id": 11314,
     "wikiDataId": "Q16572",
     "type": "adm4",
     "native": "广州市",
@@ -822,15 +822,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.02675370",
-    "longitude": "115.34148690",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "22.97284000",
+    "longitude": "115.33201000",
+    "county_id": 11415,
+    "wikiDataId": "Q1355997",
     "type": "county",
     "native": "海丰",
     "timezone": "Asia/Shanghai",
     "population": 802454,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19590,
@@ -841,7 +841,7 @@
     "country_code": "CN",
     "latitude": "23.19346000",
     "longitude": "116.61219000",
-    "county_id": null,
+    "county_id": 11355,
     "wikiDataId": null,
     "type": "adm4",
     "native": "海门",
@@ -859,12 +859,12 @@
     "latitude": "23.09876000",
     "longitude": "113.26606000",
     "county_id": 11317,
-    "wikiDataId": null,
+    "wikiDataId": "Q1022913",
     "type": "section",
     "native": "海珠",
     "timezone": "Asia/Shanghai",
     "population": 1819037,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157457,
@@ -875,13 +875,13 @@
     "country_code": "CN",
     "latitude": "23.28519270",
     "longitude": "116.72180330",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11354,
+    "wikiDataId": "Q285241",
     "type": "district",
     "native": "濠江",
     "timezone": "Asia/Shanghai",
     "population": 269471,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157517,
@@ -892,13 +892,13 @@
     "country_code": "CN",
     "latitude": "24.44004450",
     "longitude": "115.00827840",
-    "county_id": null,
+    "county_id": 11423,
     "wikiDataId": "Q1346610",
     "type": "county",
     "native": "和平",
     "timezone": "Asia/Shanghai",
     "population": 353903,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19617,
@@ -909,7 +909,7 @@
     "country_code": "CN",
     "latitude": "23.43077000",
     "longitude": "115.82991000",
-    "county_id": null,
+    "county_id": 11448,
     "wikiDataId": null,
     "type": "adm3",
     "native": "河婆",
@@ -924,15 +924,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "22.66375700",
-    "longitude": "112.80654630",
+    "latitude": "22.76974000",
+    "longitude": "112.95776000",
     "county_id": 11371,
     "wikiDataId": "Q1023921",
     "type": "city",
     "native": "鹤山",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 530684,
+    "population_year": 2020
   },
   {
     "id": 19620,
@@ -943,13 +943,13 @@
     "country_code": "CN",
     "latitude": "23.74677700",
     "longitude": "114.69544820",
-    "county_id": null,
+    "county_id": 11418,
     "wikiDataId": "Q59205",
     "type": "prefecture",
     "native": "河源",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 2837686,
+    "population_year": 2020
   },
   {
     "id": 157429,
@@ -961,12 +961,12 @@
     "latitude": "23.39444444",
     "longitude": "113.21111111",
     "county_id": 11322,
-    "wikiDataId": null,
+    "wikiDataId": "Q498004",
     "type": "section",
     "native": "花都",
     "timezone": "Asia/Shanghai",
     "population": 1642360,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19637,
@@ -977,7 +977,7 @@
     "country_code": "CN",
     "latitude": "23.91952000",
     "longitude": "112.17629000",
-    "county_id": null,
+    "county_id": 11394,
     "wikiDataId": null,
     "type": "adm3",
     "native": "怀城",
@@ -994,13 +994,13 @@
     "country_code": "CN",
     "latitude": "23.92287470",
     "longitude": "112.16168950",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11394,
+    "wikiDataId": "Q1199561",
     "type": "county",
     "native": "怀集",
     "timezone": "Asia/Shanghai",
     "population": 805177,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19646,
@@ -1011,7 +1011,7 @@
     "country_code": "CN",
     "latitude": "23.67704000",
     "longitude": "116.99961000",
-    "county_id": null,
+    "county_id": 11444,
     "wikiDataId": null,
     "type": "adm3",
     "native": "黄冈",
@@ -1029,12 +1029,12 @@
     "latitude": "23.10444000",
     "longitude": "113.44886000",
     "county_id": 11320,
-    "wikiDataId": null,
+    "wikiDataId": "Q1023890",
     "type": "section",
     "native": "黄埔",
     "timezone": "Asia/Shanghai",
-    "population": 662030,
-    "population_year": null
+    "population": 1264447,
+    "population_year": 2020
   },
   {
     "id": 19669,
@@ -1050,8 +1050,8 @@
     "type": "city",
     "native": "化州",
     "timezone": "Asia/Shanghai",
-    "population": 91701,
-    "population_year": null
+    "population": 1291668,
+    "population_year": 2020
   },
   {
     "id": 157486,
@@ -1062,7 +1062,7 @@
     "country_code": "CN",
     "latitude": "21.83026990",
     "longitude": "110.53001340",
-    "county_id": null,
+    "county_id": 11387,
     "wikiDataId": null,
     "type": "city",
     "native": "化州",
@@ -1079,7 +1079,7 @@
     "country_code": "CN",
     "latitude": "23.03845000",
     "longitude": "116.28988000",
-    "county_id": null,
+    "county_id": 11449,
     "wikiDataId": null,
     "type": "adm3",
     "native": "惠城",
@@ -1097,12 +1097,12 @@
     "latitude": "23.07617000",
     "longitude": "114.40513000",
     "county_id": 11399,
-    "wikiDataId": null,
+    "wikiDataId": "Q1199390",
     "type": "section",
     "native": "惠城",
     "timezone": "Asia/Shanghai",
-    "population": 74349,
-    "population_year": null
+    "population": 2090578,
+    "population_year": 2020
   },
   {
     "id": 157499,
@@ -1111,15 +1111,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.13152130",
-    "longitude": "115.03372060",
-    "county_id": null,
+    "latitude": "22.98176000",
+    "longitude": "114.71871000",
+    "county_id": 11402,
     "wikiDataId": "Q1374972",
     "type": "county",
     "native": "惠东",
     "timezone": "Asia/Shanghai",
     "population": 1018076,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157547,
@@ -1128,15 +1128,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.03259650",
-    "longitude": "116.22574600",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "23.03223000",
+    "longitude": "116.29076000",
+    "county_id": 11449,
+    "wikiDataId": "Q1346650",
     "type": "county",
     "native": "惠来",
     "timezone": "Asia/Shanghai",
     "population": 1040779,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157497,
@@ -1148,12 +1148,12 @@
     "latitude": "22.78997000",
     "longitude": "114.46419000",
     "county_id": 11400,
-    "wikiDataId": null,
+    "wikiDataId": "Q614902",
     "type": "section",
     "native": "惠阳",
     "timezone": "Asia/Shanghai",
     "population": 1404137,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19675,
@@ -1164,13 +1164,13 @@
     "country_code": "CN",
     "latitude": "23.11251530",
     "longitude": "114.41270070",
-    "county_id": null,
+    "county_id": 11398,
     "wikiDataId": "Q59173",
     "type": "prefecture",
     "native": "惠州",
     "timezone": "Asia/Shanghai",
-    "population": 2900113,
-    "population_year": null
+    "population": 6042852,
+    "population_year": 2020
   },
   {
     "id": 157519,
@@ -1182,12 +1182,12 @@
     "latitude": "21.86457000",
     "longitude": "111.95013000",
     "county_id": 11426,
-    "wikiDataId": null,
+    "wikiDataId": "Q1338583",
     "type": "section",
     "native": "江城",
     "timezone": "Asia/Shanghai",
     "population": 814688,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157468,
@@ -1199,12 +1199,12 @@
     "latitude": "22.57231000",
     "longitude": "113.09718000",
     "county_id": 11367,
-    "wikiDataId": null,
+    "wikiDataId": "Q1199783",
     "type": "section",
     "native": "江海",
     "timezone": "Asia/Shanghai",
     "population": 364694,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19699,
@@ -1215,13 +1215,13 @@
     "country_code": "CN",
     "latitude": "22.58166190",
     "longitude": "113.07610730",
-    "county_id": null,
+    "county_id": 11365,
     "wikiDataId": "Q59132",
     "type": "prefecture",
     "native": "江门",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 4798090,
+    "population_year": 2020
   },
   {
     "id": 157507,
@@ -1232,13 +1232,13 @@
     "country_code": "CN",
     "latitude": "24.66135820",
     "longitude": "116.16650920",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11411,
+    "wikiDataId": "Q1356111",
     "type": "county",
     "native": "蕉岭",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 184355,
+    "population_year": 2020
   },
   {
     "id": 19717,
@@ -1266,13 +1266,13 @@
     "country_code": "CN",
     "latitude": "23.56916040",
     "longitude": "116.40716250",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11447,
+    "wikiDataId": "Q1342235",
     "type": "district",
     "native": "揭东",
     "timezone": "Asia/Shanghai",
     "population": 931719,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19720,
@@ -1300,13 +1300,13 @@
     "country_code": "CN",
     "latitude": "23.43379910",
     "longitude": "115.83784540",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11448,
+    "wikiDataId": "Q1342024",
     "type": "county",
     "native": "揭西",
     "timezone": "Asia/Shanghai",
     "population": 674829,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19723,
@@ -1317,13 +1317,13 @@
     "country_code": "CN",
     "latitude": "23.55315600",
     "longitude": "116.36803540",
-    "county_id": null,
+    "county_id": 11445,
     "wikiDataId": "Q26323",
     "type": "prefecture",
     "native": "揭阳",
     "timezone": "Asia/Shanghai",
-    "population": 1899394,
-    "population_year": null
+    "population": 5577814,
+    "population_year": 2020
   },
   {
     "id": 157456,
@@ -1335,12 +1335,12 @@
     "latitude": "23.36860000",
     "longitude": "116.69957000",
     "county_id": 11353,
-    "wikiDataId": null,
+    "wikiDataId": "Q1341949",
     "type": "section",
     "native": "金平",
     "timezone": "Asia/Shanghai",
     "population": 777024,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157454,
@@ -1352,12 +1352,12 @@
     "latitude": "22.06722000",
     "longitude": "113.34417000",
     "county_id": 11350,
-    "wikiDataId": null,
+    "wikiDataId": "Q1351500",
     "type": "section",
     "native": "金湾",
     "timezone": "Asia/Shanghai",
     "population": 446369,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157471,
@@ -1366,15 +1366,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "22.34745680",
-    "longitude": "112.53441740",
+    "latitude": "22.37625000",
+    "longitude": "112.68769000",
     "county_id": 11370,
     "wikiDataId": "Q599514",
     "type": "city",
     "native": "开平",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 748777,
+    "population_year": 2020
   },
   {
     "id": 157441,
@@ -1383,15 +1383,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "25.25463390",
-    "longitude": "113.25668200",
+    "latitude": "25.13067000",
+    "longitude": "113.34724000",
     "county_id": 11335,
     "wikiDataId": "Q1023909",
     "type": "city",
     "native": "乐昌",
     "timezone": "Asia/Shanghai",
     "population": 383498,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19807,
@@ -1403,7 +1403,7 @@
     "latitude": "25.12800000",
     "longitude": "113.35041000",
     "county_id": null,
-    "wikiDataId": "Q1023909",
+    "wikiDataId": "Q10878334",
     "type": "adm3",
     "native": "乐城",
     "timezone": "Asia/Shanghai",
@@ -1417,15 +1417,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "20.76109120",
-    "longitude": "110.02798900",
+    "latitude": "20.91471000",
+    "longitude": "110.08058000",
     "county_id": 11381,
     "wikiDataId": "Q1209167",
     "type": "city",
     "native": "雷州",
     "timezone": "Asia/Shanghai",
     "population": 1321091,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 19821,
@@ -1451,15 +1451,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "21.65679130",
-    "longitude": "110.14810900",
-    "county_id": null,
+    "latitude": "21.61458000",
+    "longitude": "110.27936000",
+    "county_id": 11380,
     "wikiDataId": "Q1374728",
     "type": "city",
     "native": "廉江",
     "timezone": "Asia/Shanghai",
     "population": 1363470,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157528,
@@ -1468,15 +1468,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "24.57796200",
-    "longitude": "112.26431700",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "24.71958000",
+    "longitude": "112.28388000",
+    "county_id": 11436,
+    "wikiDataId": "Q1356011",
     "type": "county",
     "native": "连南",
     "timezone": "Asia/Shanghai",
-    "population": null,
-    "population_year": null
+    "population": 134691,
+    "population_year": 2020
   },
   {
     "id": 157516,
@@ -1487,13 +1487,13 @@
     "country_code": "CN",
     "latitude": "24.37614220",
     "longitude": "114.48851350",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11422,
+    "wikiDataId": "Q164910",
     "type": "county",
     "native": "连平",
     "timezone": "Asia/Shanghai",
     "population": 285224,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157527,
@@ -1504,13 +1504,13 @@
     "country_code": "CN",
     "latitude": "24.57302130",
     "longitude": "112.08852770",
-    "county_id": null,
+    "county_id": 11435,
     "wikiDataId": "Q1023908",
     "type": "county",
     "native": "连山",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 95136,
+    "population_year": 2020
   },
   {
     "id": 157530,
@@ -1519,15 +1519,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "24.93773730",
-    "longitude": "112.48184540",
-    "county_id": null,
+    "latitude": "24.78675000",
+    "longitude": "112.37346000",
+    "county_id": 11438,
     "wikiDataId": "Q1023910",
     "type": "city",
     "native": "连州",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 377220,
+    "population_year": 2020
   },
   {
     "id": 19826,
@@ -1538,7 +1538,7 @@
     "country_code": "CN",
     "latitude": "24.78186000",
     "longitude": "112.37120000",
-    "county_id": null,
+    "county_id": 11438,
     "wikiDataId": "Q1023910",
     "type": "adm3",
     "native": "连州",
@@ -1555,7 +1555,7 @@
     "country_code": "CN",
     "latitude": "23.29549000",
     "longitude": "113.82465000",
-    "county_id": null,
+    "county_id": 11325,
     "wikiDataId": null,
     "type": "adm3",
     "native": "荔城",
@@ -1573,12 +1573,12 @@
     "latitude": "23.12863000",
     "longitude": "113.23882000",
     "county_id": 11315,
-    "wikiDataId": null,
+    "wikiDataId": "Q590891",
     "type": "section",
     "native": "荔湾",
     "timezone": "Asia/Shanghai",
     "population": 1238305,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157515,
@@ -1589,13 +1589,13 @@
     "country_code": "CN",
     "latitude": "24.10447000",
     "longitude": "115.25151000",
-    "county_id": null,
+    "county_id": 11421,
     "wikiDataId": "Q1356029",
     "type": "county",
     "native": "龙川",
     "timezone": "Asia/Shanghai",
-    "population": null,
-    "population_year": null
+    "population": 595471,
+    "population_year": 2020
   },
   {
     "id": 157447,
@@ -1607,12 +1607,12 @@
     "latitude": "22.72275000",
     "longitude": "114.24295000",
     "county_id": 11342,
-    "wikiDataId": null,
+    "wikiDataId": "Q1001406",
     "type": "section",
     "native": "龙岗",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 4135273,
+    "population_year": 2020
   },
   {
     "id": 157455,
@@ -1624,12 +1624,12 @@
     "latitude": "23.37434000",
     "longitude": "116.71193000",
     "county_id": 11352,
-    "wikiDataId": null,
+    "wikiDataId": "Q1338540",
     "type": "section",
     "native": "龙湖",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 630749,
+    "population_year": 2020
   },
   {
     "id": 157449,
@@ -1641,12 +1641,12 @@
     "latitude": "22.65738333",
     "longitude": "114.01624167",
     "county_id": 11344,
-    "wikiDataId": null,
+    "wikiDataId": "Q276983",
     "type": "section",
     "native": "龙华",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 2528872,
+    "population_year": 2020
   },
   {
     "id": 157500,
@@ -1657,13 +1657,13 @@
     "country_code": "CN",
     "latitude": "23.66716760",
     "longitude": "114.13284160",
-    "county_id": null,
+    "county_id": 11403,
     "wikiDataId": "Q924542",
     "type": "county",
     "native": "龙门",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 319183,
+    "population_year": 2020
   },
   {
     "id": 19879,
@@ -1674,7 +1674,7 @@
     "country_code": "CN",
     "latitude": "23.17233000",
     "longitude": "112.28298000",
-    "county_id": null,
+    "county_id": 11392,
     "wikiDataId": null,
     "type": "adm4",
     "native": "禄步",
@@ -1689,15 +1689,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "22.97291590",
-    "longitude": "115.79465250",
+    "latitude": "22.94918000",
+    "longitude": "115.63519000",
     "county_id": 11417,
     "wikiDataId": "Q1025345",
     "type": "city",
     "native": "陆丰",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 1235827,
+    "population_year": 2020
   },
   {
     "id": 157511,
@@ -1708,13 +1708,13 @@
     "country_code": "CN",
     "latitude": "23.28124620",
     "longitude": "115.61533170",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11416,
+    "wikiDataId": "Q1356042",
     "type": "county",
     "native": "陆河",
     "timezone": "Asia/Shanghai",
-    "population": 636400,
-    "population_year": null
+    "population": 249242,
+    "population_year": 2020
   },
   {
     "id": 19881,
@@ -1726,11 +1726,11 @@
     "latitude": "22.76953000",
     "longitude": "111.56882000",
     "county_id": null,
-    "wikiDataId": "Q1022980",
+    "wikiDataId": "Q14454749",
     "type": "adm3",
     "native": "罗城",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -1740,15 +1740,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "22.69258750",
-    "longitude": "111.48513660",
+    "latitude": "22.76449000",
+    "longitude": "111.57454000",
     "county_id": 11456,
     "wikiDataId": "Q1022980",
     "type": "city",
     "native": "罗定",
     "timezone": "Asia/Shanghai",
     "population": 936931,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157443,
@@ -1759,13 +1759,13 @@
     "country_code": "CN",
     "latitude": "22.55063910",
     "longitude": "114.12613890",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11338,
+    "wikiDataId": "Q1001376",
     "type": "district",
     "native": "罗湖",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 1143801,
+    "population_year": 2020
   },
   {
     "id": 19888,
@@ -1776,7 +1776,7 @@
     "country_code": "CN",
     "latitude": "23.16244000",
     "longitude": "114.27342000",
-    "county_id": null,
+    "county_id": 11401,
     "wikiDataId": null,
     "type": "adm3",
     "native": "罗阳",
@@ -1810,13 +1810,13 @@
     "country_code": "CN",
     "latitude": "21.66569610",
     "longitude": "110.92095110",
-    "county_id": null,
+    "county_id": 11383,
     "wikiDataId": "Q38927",
     "type": "prefecture",
     "native": "茂名",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 6174050,
+    "population_year": 2020
   },
   {
     "id": 157483,
@@ -1828,12 +1828,12 @@
     "latitude": "21.64386000",
     "longitude": "110.91429000",
     "county_id": 11384,
-    "wikiDataId": null,
+    "wikiDataId": "Q378776",
     "type": "section",
     "native": "茂南区",
     "timezone": "Asia/Shanghai",
-    "population": 1307802,
-    "population_year": null
+    "population": 1035411,
+    "population_year": 2020
   },
   {
     "id": 157477,
@@ -1845,12 +1845,12 @@
     "latitude": "21.26867000",
     "longitude": "110.32310000",
     "county_id": 11377,
-    "wikiDataId": null,
+    "wikiDataId": "Q1374514",
     "type": "section",
     "native": "麻章",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 525790,
+    "population_year": 2020
   },
   {
     "id": 157501,
@@ -1861,13 +1861,13 @@
     "country_code": "CN",
     "latitude": "24.31320620",
     "longitude": "116.11191220",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11405,
+    "wikiDataId": "Q1342129",
     "type": "district",
     "native": "梅江",
     "timezone": "Asia/Shanghai",
     "population": 435616,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157502,
@@ -1879,12 +1879,12 @@
     "latitude": "24.41462280",
     "longitude": "116.23425580",
     "county_id": 11406,
-    "wikiDataId": null,
+    "wikiDataId": "Q1209086",
     "type": "section",
     "native": "梅县",
     "timezone": "Asia/Shanghai",
-    "population": null,
-    "population_year": null
+    "population": 556735,
+    "population_year": 2020
   },
   {
     "id": 19913,
@@ -1895,13 +1895,13 @@
     "country_code": "CN",
     "latitude": "24.29184140",
     "longitude": "116.11714280",
-    "county_id": null,
+    "county_id": 11404,
     "wikiDataId": "Q59184",
     "type": "prefecture",
     "native": "梅州",
     "timezone": "Asia/Shanghai",
-    "population": 992351,
-    "population_year": null
+    "population": 3873239,
+    "population_year": 2020
   },
   {
     "id": 157461,
@@ -1912,13 +1912,13 @@
     "country_code": "CN",
     "latitude": "23.42401810",
     "longitude": "117.01896540",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11358,
+    "wikiDataId": "Q1374598",
     "type": "county",
     "native": "南澳",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 64429,
+    "population_year": 2020
   },
   {
     "id": 157540,
@@ -1934,7 +1934,7 @@
     "type": "area",
     "native": "南部",
     "timezone": "Asia/Shanghai",
-    "population": 817235,
+    "population": null,
     "population_year": null
   },
   {
@@ -1946,7 +1946,7 @@
     "country_code": "CN",
     "latitude": "23.72695000",
     "longitude": "111.79723000",
-    "county_id": null,
+    "county_id": 11395,
     "wikiDataId": null,
     "type": "adm4",
     "native": "南丰",
@@ -1964,12 +1964,12 @@
     "latitude": "23.03139000",
     "longitude": "113.13732000",
     "county_id": 11361,
-    "wikiDataId": null,
+    "wikiDataId": "Q1023893",
     "type": "section",
     "native": "南海",
     "timezone": "Asia/Shanghai",
     "population": 3667247,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157430,
@@ -1981,12 +1981,12 @@
     "latitude": "22.80475200",
     "longitude": "113.51991000",
     "county_id": 11323,
-    "wikiDataId": null,
+    "wikiDataId": "Q199422",
     "type": "section",
     "native": "南沙",
     "timezone": "Asia/Shanghai",
-    "population": null,
-    "population_year": null
+    "population": 846584,
+    "population_year": 2020
   },
   {
     "id": 157445,
@@ -1998,12 +1998,12 @@
     "latitude": "22.50161100",
     "longitude": "113.90780600",
     "county_id": 11340,
-    "wikiDataId": null,
+    "wikiDataId": "Q533836",
     "type": "section",
     "native": "南山",
     "timezone": "Asia/Shanghai",
-    "population": 9732,
-    "population_year": null
+    "population": 1795826,
+    "population_year": 2020
   },
   {
     "id": 164580,
@@ -2019,8 +2019,8 @@
     "type": "adm4",
     "native": null,
     "timezone": "Asia/Shanghai",
-    "population": 130370,
-    "population_year": null
+    "population": 158234,
+    "population_year": 2020
   },
   {
     "id": 157442,
@@ -2029,15 +2029,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "25.21278030",
-    "longitude": "114.44508230",
+    "latitude": "25.11867000",
+    "longitude": "114.30929000",
     "county_id": 11336,
     "wikiDataId": "Q934465",
     "type": "city",
     "native": "南雄",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 353916,
+    "population_year": 2020
   },
   {
     "id": 157428,
@@ -2048,13 +2048,13 @@
     "country_code": "CN",
     "latitude": "22.93872530",
     "longitude": "113.37854220",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11321,
+    "wikiDataId": "Q948245",
     "type": "district",
     "native": "番禺",
     "timezone": "Asia/Shanghai",
     "population": 2658397,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157467,
@@ -2066,12 +2066,12 @@
     "latitude": "22.59784000",
     "longitude": "113.07301000",
     "county_id": 11366,
-    "wikiDataId": null,
+    "wikiDataId": "Q1338611",
     "type": "section",
     "native": "蓬江",
     "timezone": "Asia/Shanghai",
-    "population": null,
-    "population_year": null
+    "population": 853007,
+    "population_year": 2020
   },
   {
     "id": 19982,
@@ -2082,7 +2082,7 @@
     "country_code": "CN",
     "latitude": "22.99376000",
     "longitude": "114.71311000",
-    "county_id": null,
+    "county_id": 11402,
     "wikiDataId": null,
     "type": "adm3",
     "native": "平山",
@@ -2100,12 +2100,12 @@
     "latitude": "22.68777778",
     "longitude": "114.34805556",
     "county_id": 11345,
-    "wikiDataId": null,
+    "wikiDataId": "Q277067",
     "type": "section",
     "native": "坪山",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 551333,
+    "population_year": 2020
   },
   {
     "id": 157506,
@@ -2114,15 +2114,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "24.66062800",
-    "longitude": "115.91006700",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "24.57293000",
+    "longitude": "115.88865000",
+    "county_id": 11410,
+    "wikiDataId": "Q1355986",
     "type": "county",
     "native": "平远",
     "timezone": "Asia/Shanghai",
-    "population": 94291,
-    "population_year": null
+    "population": 190482,
+    "population_year": 2020
   },
   {
     "id": 157476,
@@ -2134,12 +2134,12 @@
     "latitude": "21.24685000",
     "longitude": "110.45053000",
     "county_id": 11376,
-    "wikiDataId": null,
+    "wikiDataId": "Q919149",
     "type": "section",
     "native": "坡头",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 337723,
+    "population_year": 2020
   },
   {
     "id": 19996,
@@ -2167,13 +2167,13 @@
     "country_code": "CN",
     "latitude": "23.30004530",
     "longitude": "116.16093700",
-    "county_id": null,
+    "county_id": 11450,
     "wikiDataId": "Q1346536",
     "type": "city",
     "native": "普宁",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 1998619,
+    "population_year": 2020
   },
   {
     "id": 157523,
@@ -2185,12 +2185,12 @@
     "latitude": "23.71037000",
     "longitude": "113.02050000",
     "county_id": 11431,
-    "wikiDataId": null,
+    "wikiDataId": "Q1235574",
     "type": "section",
     "native": "清城",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 1119901,
+    "population_year": 2020
   },
   {
     "id": 157524,
@@ -2202,12 +2202,12 @@
     "latitude": "23.73716000",
     "longitude": "113.00605000",
     "county_id": 11432,
-    "wikiDataId": null,
+    "wikiDataId": "Q889471",
     "type": "section",
     "native": "清新",
     "timezone": "Asia/Shanghai",
     "population": 618523,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20027,
@@ -2218,13 +2218,13 @@
     "country_code": "CN",
     "latitude": "23.68329840",
     "longitude": "113.05059940",
-    "county_id": null,
+    "county_id": 11430,
     "wikiDataId": "Q59213",
     "type": "prefecture",
     "native": "清远",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 3969473,
+    "population_year": 2020
   },
   {
     "id": 157435,
@@ -2236,12 +2236,12 @@
     "latitude": "24.68280000",
     "longitude": "113.60027000",
     "county_id": 11329,
-    "wikiDataId": null,
+    "wikiDataId": "Q1346617",
     "type": "section",
     "native": "曲江",
     "timezone": "Asia/Shanghai",
-    "population": 373920,
-    "population_year": null
+    "population": 290455,
+    "population_year": 2020
   },
   {
     "id": 157543,
@@ -2252,13 +2252,13 @@
     "country_code": "CN",
     "latitude": "23.66608860",
     "longitude": "116.99959940",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11444,
+    "wikiDataId": "Q1209160",
     "type": "county",
     "native": "饶平",
     "timezone": "Asia/Shanghai",
-    "population": 225956,
-    "population_year": null
+    "population": 817442,
+    "population_year": 2020
   },
   {
     "id": 157437,
@@ -2267,15 +2267,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "25.14932970",
-    "longitude": "113.79586210",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "25.08951000",
+    "longitude": "113.74476000",
+    "county_id": 11331,
+    "wikiDataId": "Q1111625",
     "type": "county",
     "native": "仁化",
     "timezone": "Asia/Shanghai",
     "population": 186009,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157544,
@@ -2287,12 +2287,12 @@
     "latitude": "23.52732000",
     "longitude": "116.36181000",
     "county_id": 11446,
-    "wikiDataId": null,
+    "wikiDataId": "Q1199826",
     "type": "section",
     "native": "榕城",
     "timezone": "Asia/Shanghai",
-    "population": 1899394,
-    "population_year": null
+    "population": 931868,
+    "population_year": 2020
   },
   {
     "id": 157439,
@@ -2303,13 +2303,13 @@
     "country_code": "CN",
     "latitude": "24.81883610",
     "longitude": "113.17505700",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11333,
+    "wikiDataId": "Q762968",
     "type": "county",
     "native": "乳源",
     "timezone": "Asia/Shanghai",
-    "population": null,
-    "population_year": null
+    "population": 187276,
+    "population_year": 2020
   },
   {
     "id": 20057,
@@ -2338,12 +2338,12 @@
     "latitude": "23.23944400",
     "longitude": "112.89777800",
     "county_id": 11363,
-    "wikiDataId": null,
+    "wikiDataId": "Q769621",
     "type": "section",
     "native": "三水",
     "timezone": "Asia/Shanghai",
     "population": 803226,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20076,
@@ -2354,13 +2354,13 @@
     "country_code": "CN",
     "latitude": "23.35639210",
     "longitude": "116.67758560",
-    "county_id": null,
+    "county_id": 11351,
     "wikiDataId": "Q59100",
     "type": "prefecture",
     "native": "汕头",
     "timezone": "Asia/Shanghai",
-    "population": 3838900,
-    "population_year": null
+    "population": 5502031,
+    "population_year": 2020
   },
   {
     "id": 20077,
@@ -2371,12 +2371,12 @@
     "country_code": "CN",
     "latitude": "23.01236390",
     "longitude": "115.50999370",
-    "county_id": null,
+    "county_id": 11413,
     "wikiDataId": "Q59189",
     "type": "prefecture",
     "native": "汕尾",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -2388,13 +2388,13 @@
     "country_code": "CN",
     "latitude": "24.83094890",
     "longitude": "113.81552630",
-    "county_id": null,
+    "county_id": 11326,
     "wikiDataId": "Q59107",
     "type": "prefecture",
     "native": "韶关",
     "timezone": "Asia/Shanghai",
     "population": 2855131,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20083,
@@ -2422,7 +2422,7 @@
     "country_code": "CN",
     "latitude": "22.54457410",
     "longitude": "114.05454290",
-    "county_id": null,
+    "county_id": 11337,
     "wikiDataId": "Q15174",
     "type": "prefecture",
     "native": "深圳",
@@ -2444,8 +2444,8 @@
     "type": "adm4",
     "native": null,
     "timezone": "Asia/Shanghai",
-    "population": 246960,
-    "population_year": null
+    "population": 282255,
+    "population_year": 2020
   },
   {
     "id": 20101,
@@ -2461,8 +2461,8 @@
     "type": "adm4",
     "native": "石龙",
     "timezone": "Asia/Shanghai",
-    "population": 109733,
-    "population_year": null
+    "population": 144762,
+    "population_year": 2020
   },
   {
     "id": 20103,
@@ -2490,7 +2490,7 @@
     "country_code": "CN",
     "latitude": "22.94640000",
     "longitude": "113.35769000",
-    "county_id": null,
+    "county_id": 11321,
     "wikiDataId": null,
     "type": "adm3",
     "native": "市桥",
@@ -2507,7 +2507,7 @@
     "country_code": "CN",
     "latitude": "23.00107000",
     "longitude": "113.07700000",
-    "county_id": null,
+    "county_id": 11360,
     "wikiDataId": null,
     "type": "adm4",
     "native": "石湾",
@@ -2541,13 +2541,13 @@
     "country_code": "CN",
     "latitude": "24.95635520",
     "longitude": "114.05664680",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11330,
+    "wikiDataId": "Q1346567",
     "type": "county",
     "native": "始兴",
     "timezone": "Asia/Shanghai",
     "population": 198060,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157536,
@@ -2576,12 +2576,12 @@
     "latitude": "22.79570000",
     "longitude": "113.28492000",
     "county_id": 11362,
-    "wikiDataId": null,
+    "wikiDataId": "Q945428",
     "type": "section",
     "native": "顺德",
     "timezone": "Asia/Shanghai",
     "population": 3229090,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157495,
@@ -2598,7 +2598,7 @@
     "native": "四会",
     "timezone": "Asia/Shanghai",
     "population": 640910,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157532,
@@ -2609,7 +2609,7 @@
     "country_code": "CN",
     "latitude": "22.92504910",
     "longitude": "113.88129790",
-    "county_id": null,
+    "county_id": 11439,
     "wikiDataId": null,
     "type": "area",
     "native": "松山湖",
@@ -2624,15 +2624,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "21.28935600",
-    "longitude": "110.00892810",
-    "county_id": null,
+    "latitude": "21.37781000",
+    "longitude": "110.25225000",
+    "county_id": 11378,
     "wikiDataId": "Q1374540",
     "type": "county",
     "native": "遂溪",
     "timezone": "Asia/Shanghai",
-    "population": 932402,
-    "population_year": null
+    "population": 824608,
+    "population_year": 2020
   },
   {
     "id": 20160,
@@ -2643,7 +2643,7 @@
     "country_code": "CN",
     "latitude": "22.25135000",
     "longitude": "112.77990000",
-    "county_id": null,
+    "county_id": 11369,
     "wikiDataId": "Q164904",
     "type": "adm3",
     "native": "台山市",
@@ -2660,13 +2660,13 @@
     "country_code": "CN",
     "latitude": "22.06384750",
     "longitude": "112.71285870",
-    "county_id": null,
+    "county_id": 11369,
     "wikiDataId": null,
     "type": "city",
     "native": "台山",
     "timezone": "Asia/Shanghai",
     "population": 907744,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20170,
@@ -2677,7 +2677,7 @@
     "country_code": "CN",
     "latitude": "22.03177000",
     "longitude": "111.93537000",
-    "county_id": null,
+    "county_id": 11427,
     "wikiDataId": null,
     "type": "adm4",
     "native": "塘坪",
@@ -2700,7 +2700,7 @@
     "native": null,
     "timezone": "Asia/Shanghai",
     "population": 382445,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157425,
@@ -2712,12 +2712,12 @@
     "latitude": "23.12713900",
     "longitude": "113.35608300",
     "county_id": 11318,
-    "wikiDataId": null,
+    "wikiDataId": "Q917049",
     "type": "section",
     "native": "天河",
     "timezone": "Asia/Shanghai",
     "population": 2241826,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157438,
@@ -2728,13 +2728,13 @@
     "country_code": "CN",
     "latitude": "24.41152240",
     "longitude": "114.05402610",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11332,
+    "wikiDataId": "Q1374780",
     "type": "county",
     "native": "翁源",
     "timezone": "Asia/Shanghai",
     "population": 322482,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20230,
@@ -2760,15 +2760,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "21.44132580",
-    "longitude": "110.69422890",
-    "county_id": null,
+    "latitude": "21.42832000",
+    "longitude": "110.77485000",
+    "county_id": 11382,
     "wikiDataId": "Q690255",
     "type": "city",
     "native": "吴川",
     "timezone": "Asia/Shanghai",
     "population": 907354,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157505,
@@ -2779,13 +2779,13 @@
     "country_code": "CN",
     "latitude": "23.79272870",
     "longitude": "115.63419200",
-    "county_id": null,
+    "county_id": 11409,
     "wikiDataId": "Q1374525",
     "type": "county",
     "native": "五华",
     "timezone": "Asia/Shanghai",
-    "population": 1143085,
-    "population_year": null
+    "population": 916961,
+    "population_year": 2020
   },
   {
     "id": 157433,
@@ -2797,12 +2797,12 @@
     "latitude": "24.79549000",
     "longitude": "113.58242000",
     "county_id": 11327,
-    "wikiDataId": null,
+    "wikiDataId": "Q1199787",
     "type": "section",
     "native": "武江",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 373686,
+    "population_year": 2020
   },
   {
     "id": 157541,
@@ -2813,13 +2813,13 @@
     "country_code": "CN",
     "latitude": "23.67752270",
     "longitude": "116.62407310",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11442,
+    "wikiDataId": "Q1342144",
     "type": "district",
     "native": "湘桥",
     "timezone": "Asia/Shanghai",
-    "population": 1750945,
-    "population_year": null
+    "population": 575795,
+    "population_year": 2020
   },
   {
     "id": 157452,
@@ -2831,12 +2831,12 @@
     "latitude": "22.26961000",
     "longitude": "113.53830000",
     "county_id": 11348,
-    "wikiDataId": null,
+    "wikiDataId": "Q1338790",
     "type": "section",
     "native": "香洲",
     "timezone": "Asia/Shanghai",
-    "population": 923235,
-    "population_year": null
+    "population": 1384317,
+    "population_year": 2020
   },
   {
     "id": 157475,
@@ -2847,13 +2847,13 @@
     "country_code": "CN",
     "latitude": "21.19413630",
     "longitude": "110.39335160",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11375,
+    "wikiDataId": "Q1374770",
     "type": "district",
     "native": "霞山",
     "timezone": "Asia/Shanghai",
     "population": 653403,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157538,
@@ -2869,7 +2869,7 @@
     "type": "area",
     "native": "西北",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -2881,13 +2881,13 @@
     "country_code": "CN",
     "latitude": "24.06240630",
     "longitude": "114.20187890",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11334,
+    "wikiDataId": "Q1346606",
     "type": "county",
     "native": "新丰",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 195430,
+    "population_year": 2020
   },
   {
     "id": 20296,
@@ -2898,7 +2898,7 @@
     "country_code": "CN",
     "latitude": "24.14830000",
     "longitude": "115.72272000",
-    "county_id": null,
+    "county_id": 11412,
     "wikiDataId": "Q1023920",
     "type": "adm3",
     "native": "兴宁",
@@ -2915,13 +2915,13 @@
     "country_code": "CN",
     "latitude": "24.25792160",
     "longitude": "115.75315340",
-    "county_id": null,
+    "county_id": 11412,
     "wikiDataId": "Q1023920",
     "type": "city",
     "native": "兴宁",
     "timezone": "Asia/Shanghai",
     "population": 779411,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20299,
@@ -2950,12 +2950,12 @@
     "latitude": "22.51957000",
     "longitude": "113.03476000",
     "county_id": 11368,
-    "wikiDataId": null,
+    "wikiDataId": "Q1023903",
     "type": "section",
     "native": "新会",
     "timezone": "Asia/Shanghai",
     "population": 909277,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157551,
@@ -2964,15 +2964,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "22.63508520",
-    "longitude": "112.19684570",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "22.70027000",
+    "longitude": "112.22515000",
+    "county_id": 11454,
+    "wikiDataId": "Q287273",
     "type": "county",
     "native": "新兴",
     "timezone": "Asia/Shanghai",
     "population": 430831,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20312,
@@ -3000,12 +3000,12 @@
     "country_code": "CN",
     "latitude": "22.35803160",
     "longitude": "110.94229100",
-    "county_id": null,
+    "county_id": 11388,
     "wikiDataId": null,
     "type": "city",
     "native": "信宜",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -3018,7 +3018,7 @@
     "latitude": "25.11667000",
     "longitude": "114.30000000",
     "county_id": null,
-    "wikiDataId": "Q934465",
+    "wikiDataId": "Q14333209",
     "type": "adm3",
     "native": "雄州",
     "timezone": "Asia/Shanghai",
@@ -3034,7 +3034,7 @@
     "country_code": "CN",
     "latitude": "20.32917000",
     "longitude": "110.16712000",
-    "county_id": null,
+    "county_id": 11379,
     "wikiDataId": null,
     "type": "adm3",
     "native": "徐城",
@@ -3049,15 +3049,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "20.44072440",
-    "longitude": "110.22264840",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "20.32919000",
+    "longitude": "110.17138000",
+    "county_id": 11379,
+    "wikiDataId": "Q1374567",
     "type": "county",
     "native": "徐闻",
     "timezone": "Asia/Shanghai",
     "population": 633258,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20341,
@@ -3085,13 +3085,13 @@
     "country_code": "CN",
     "latitude": "22.25184720",
     "longitude": "111.69366090",
-    "county_id": null,
+    "county_id": 11429,
     "wikiDataId": "Q1023923",
     "type": "city",
     "native": "阳春",
     "timezone": "Asia/Shanghai",
     "population": 875896,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157520,
@@ -3103,12 +3103,12 @@
     "latitude": "21.86734000",
     "longitude": "112.00302000",
     "county_id": 11427,
-    "wikiDataId": null,
+    "wikiDataId": "Q1338785",
     "type": "section",
     "native": "阳东",
     "timezone": "Asia/Shanghai",
     "population": 478299,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20344,
@@ -3119,13 +3119,13 @@
     "country_code": "CN",
     "latitude": "22.09582230",
     "longitude": "111.78313930",
-    "county_id": null,
+    "county_id": 11425,
     "wikiDataId": "Q59209",
     "type": "prefecture",
     "native": "阳江",
     "timezone": "Asia/Shanghai",
-    "population": 153547,
-    "population_year": null
+    "population": 2602959,
+    "population_year": 2020
   },
   {
     "id": 157526,
@@ -3136,13 +3136,13 @@
     "country_code": "CN",
     "latitude": "24.46832800",
     "longitude": "112.63607370",
-    "county_id": null,
+    "county_id": 11434,
     "wikiDataId": "Q286151",
     "type": "county",
     "native": "阳山",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 367175,
+    "population_year": 2020
   },
   {
     "id": 157521,
@@ -3151,15 +3151,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "21.69291170",
-    "longitude": "111.60308190",
-    "county_id": null,
+    "latitude": "21.75421000",
+    "longitude": "111.61231000",
+    "county_id": 11428,
     "wikiDataId": "Q1338625",
     "type": "county",
     "native": "阳西",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 434076,
+    "population_year": 2020
   },
   {
     "id": 157448,
@@ -3170,13 +3170,13 @@
     "country_code": "CN",
     "latitude": "22.55905030",
     "longitude": "114.23244070",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11343,
+    "wikiDataId": "Q1001381",
     "type": "district",
     "native": "盐田",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 214225,
+    "population_year": 2020
   },
   {
     "id": 20375,
@@ -3188,11 +3188,11 @@
     "latitude": "24.16588000",
     "longitude": "113.41267000",
     "county_id": null,
-    "wikiDataId": "Q1028091",
+    "wikiDataId": "Q14417716",
     "type": "adm3",
     "native": "英城",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -3209,8 +3209,8 @@
     "type": "city",
     "native": "英德",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 941325,
+    "population_year": 2020
   },
   {
     "id": 157513,
@@ -3222,12 +3222,12 @@
     "latitude": "23.73966000",
     "longitude": "114.69176000",
     "county_id": 11419,
-    "wikiDataId": null,
+    "wikiDataId": "Q1199831",
     "type": "section",
     "native": "源城",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 703607,
+    "population_year": 2020
   },
   {
     "id": 157423,
@@ -3238,13 +3238,13 @@
     "country_code": "CN",
     "latitude": "23.13127820",
     "longitude": "113.26147170",
-    "county_id": null,
-    "wikiDataId": null,
+    "county_id": 11316,
+    "wikiDataId": "Q1022928",
     "type": "district",
     "native": "越秀",
     "timezone": "Asia/Shanghai",
     "population": 1038643,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157550,
@@ -3256,12 +3256,12 @@
     "latitude": "23.07646000",
     "longitude": "112.00009000",
     "county_id": 11453,
-    "wikiDataId": null,
+    "wikiDataId": "Q233441",
     "type": "section",
     "native": "云安",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 235390,
+    "population_year": 2020
   },
   {
     "id": 157552,
@@ -3270,15 +3270,15 @@
     "state_code": "GD",
     "country_id": 45,
     "country_code": "CN",
-    "latitude": "23.04056280",
-    "longitude": "111.59088000",
-    "county_id": null,
-    "wikiDataId": null,
+    "latitude": "23.24021000",
+    "longitude": "111.53048000",
+    "county_id": 11455,
+    "wikiDataId": "Q668241",
     "type": "county",
     "native": "郁南",
     "timezone": "Asia/Shanghai",
     "population": 371661,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157549,
@@ -3290,12 +3290,12 @@
     "latitude": "22.93062000",
     "longitude": "112.03847000",
     "county_id": 11452,
-    "wikiDataId": null,
+    "wikiDataId": "Q1199719",
     "type": "section",
     "native": "云城",
     "timezone": "Asia/Shanghai",
-    "population": 4774508,
-    "population_year": null
+    "population": 408537,
+    "population_year": 2020
   },
   {
     "id": 20401,
@@ -3306,13 +3306,13 @@
     "country_code": "CN",
     "latitude": "22.85466630",
     "longitude": "111.80785860",
-    "county_id": null,
+    "county_id": 11451,
     "wikiDataId": "Q59233",
     "type": "prefecture",
     "native": "云浮",
     "timezone": "Asia/Shanghai",
     "population": 2383350,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 157432,
@@ -3324,12 +3324,12 @@
     "latitude": "23.29300000",
     "longitude": "113.82470000",
     "county_id": 11325,
-    "wikiDataId": null,
+    "wikiDataId": "Q189529",
     "type": "section",
     "native": "增城",
     "timezone": "Asia/Shanghai",
     "population": 1466331,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 20429,
@@ -3340,13 +3340,13 @@
     "country_code": "CN",
     "latitude": "21.27370790",
     "longitude": "110.35483180",
-    "county_id": null,
+    "county_id": 11373,
     "wikiDataId": "Q59144",
     "type": "prefecture",
     "native": "湛江",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 6981236,
+    "population_year": 2020
   },
   {
     "id": 20433,
@@ -3357,13 +3357,13 @@
     "country_code": "CN",
     "latitude": "23.05016610",
     "longitude": "112.46036290",
-    "county_id": null,
+    "county_id": 11389,
     "wikiDataId": "Q59164",
     "type": "prefecture",
     "native": "肇庆",
     "timezone": "Asia/Shanghai",
-    "population": 1553109,
-    "population_year": null
+    "population": 4113594,
+    "population_year": 2020
   },
   {
     "id": 157434,
@@ -3375,12 +3375,12 @@
     "latitude": "24.80752000",
     "longitude": "113.60576000",
     "county_id": 11328,
-    "wikiDataId": null,
+    "wikiDataId": "Q197715",
     "type": "section",
     "native": "浈江",
     "timezone": "Asia/Shanghai",
-    "population": 3210418,
-    "population_year": null
+    "population": 364319,
+    "population_year": 2020
   },
   {
     "id": 20451,
@@ -3391,7 +3391,7 @@
     "country_code": "CN",
     "latitude": "22.51970730",
     "longitude": "113.38723020",
-    "county_id": null,
+    "county_id": 11440,
     "wikiDataId": "Q59223",
     "type": "prefecture",
     "native": "中山",
@@ -3408,13 +3408,13 @@
     "country_code": "CN",
     "latitude": "22.55358000",
     "longitude": "113.37550000",
-    "county_id": null,
+    "county_id": 11440,
     "wikiDataId": "Q59223",
     "type": "prefecture",
     "native": "中山市",
     "timezone": "Asia/Shanghai",
-    "population": 3841873,
-    "population_year": null
+    "population": 4418060,
+    "population_year": 2020
   },
   {
     "id": 157537,
@@ -3430,7 +3430,7 @@
     "type": "area",
     "native": "中信",
     "timezone": "Asia/Shanghai",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -3442,13 +3442,13 @@
     "country_code": "CN",
     "latitude": "22.27373400",
     "longitude": "113.57213270",
-    "county_id": null,
+    "county_id": 11347,
     "wikiDataId": "Q59095",
     "type": "prefecture",
     "native": "珠海",
     "timezone": "Asia/Shanghai",
-    "population": 0,
-    "population_year": null
+    "population": 2439585,
+    "population_year": 2020
   },
   {
     "id": 157514,
@@ -3459,12 +3459,12 @@
     "country_code": "CN",
     "latitude": "23.55391780",
     "longitude": "115.04196030",
-    "county_id": null,
+    "county_id": 11420,
     "wikiDataId": "Q202844",
     "type": "county",
     "native": "紫金",
     "timezone": "Asia/Shanghai",
     "population": 551095,
-    "population_year": null
+    "population_year": 2020
   }
 ]

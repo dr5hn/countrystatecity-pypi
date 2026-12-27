@@ -35,7 +35,7 @@
   },
   {
     "id": 81397,
-    "name": "Bagombong",
+    "name": "Bagumbong",
     "state_id": 1271,
     "state_code": "RIZ",
     "country_id": 174,
@@ -45,10 +45,10 @@
     "county_id": null,
     "wikiDataId": "Q116621491",
     "type": "section",
-    "native": "Bagombong",
+    "native": "Bagumbong",
     "timezone": "Asia/Manila",
-    "population": 2984,
-    "population_year": null
+    "population": 3533,
+    "population_year": 2024
   },
   {
     "id": 81568,
@@ -78,11 +78,11 @@
     "longitude": "121.23194580",
     "county_id": null,
     "wikiDataId": "Q106766",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Baras",
     "timezone": "Asia/Manila",
     "population": 91099,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81712,
@@ -183,8 +183,8 @@
     "type": "municipality",
     "native": "Jalajala",
     "timezone": "Asia/Manila",
-    "population": 2577,
-    "population_year": null
+    "population": 34901,
+    "population_year": 2024
   },
   {
     "id": 83402,
@@ -319,8 +319,8 @@
     "type": "section",
     "native": "Quisao",
     "timezone": "Asia/Manila",
-    "population": 10989,
-    "population_year": null
+    "population": 17361,
+    "population_year": 2024
   },
   {
     "id": 84350,
@@ -337,6 +337,23 @@
     "native": "Rodriguez",
     "timezone": "Asia/Manila",
     "population": 451383,
+    "population_year": 2024
+  },
+  {
+    "id": 221519,
+    "name": "Sampaloc",
+    "state_id": 1271,
+    "state_code": "RIZ",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.54020000",
+    "longitude": "121.36020000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Sampaloc",
+    "timezone": "Asia/Manila",
+    "population": 32624,
     "population_year": 2024
   },
   {

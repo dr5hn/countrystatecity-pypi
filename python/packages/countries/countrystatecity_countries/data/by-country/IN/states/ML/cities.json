@@ -26,7 +26,7 @@
     "latitude": "25.19349167",
     "longitude": "90.63463056",
     "county_id": 10874,
-    "wikiDataId": null,
+    "wikiDataId": "Q2563818",
     "type": "municipality",
     "native": "बाघमारा",
     "timezone": "Asia/Kolkata",
@@ -48,7 +48,7 @@
     "native": "चेरापूंजी",
     "timezone": "Asia/Kolkata",
     "population": 11722,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 164926,
@@ -59,13 +59,13 @@
     "country_code": "IN",
     "latitude": "25.43596000",
     "longitude": "92.19132000",
-    "county_id": null,
+    "county_id": 10873,
     "wikiDataId": "Q2070576",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 28430,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 165081,
@@ -93,13 +93,30 @@
     "country_code": "IN",
     "latitude": "25.56165000",
     "longitude": "91.63602000",
-    "county_id": null,
+    "county_id": 10875,
     "wikiDataId": "Q2606858",
-    "type": "city",
+    "type": "municipality",
     "native": "मैरांग",
     "timezone": "Asia/Kolkata",
     "population": 14363,
-    "population_year": null
+    "population_year": 2011
+  },
+  {
+    "id": 227294,
+    "name": "Mawpat",
+    "state_id": 4006,
+    "state_code": "ML",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "25.59902000",
+    "longitude": "91.92501000",
+    "county_id": 11795,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 6184,
+    "population_year": 2011
   },
   {
     "id": 133232,
@@ -110,13 +127,13 @@
     "country_code": "IN",
     "latitude": "25.90230000",
     "longitude": "91.87694000",
-    "county_id": null,
+    "county_id": 11796,
     "wikiDataId": "Q2483960",
-    "type": "city",
+    "type": "municipality",
     "native": "नोंगपोह",
     "timezone": "Asia/Kolkata",
     "population": 17055,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 133233,
@@ -127,13 +144,13 @@
     "country_code": "IN",
     "latitude": "25.51704000",
     "longitude": "91.26484000",
-    "county_id": null,
+    "county_id": 10875,
     "wikiDataId": "Q2341832",
-    "type": "city",
+    "type": "municipality",
     "native": "नोंगस्टोइन",
     "timezone": "Asia/Kolkata",
     "population": 28742,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 164893,
@@ -144,13 +161,13 @@
     "country_code": "IN",
     "latitude": "25.56370000",
     "longitude": "91.90640000",
-    "county_id": null,
+    "county_id": 11795,
     "wikiDataId": "Q2454723",
-    "type": "city",
+    "type": "locality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 38004,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 165009,
@@ -252,7 +269,7 @@
     "native": "तुरा",
     "timezone": "Asia/Kolkata",
     "population": 74858,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134406,

@@ -238,6 +238,23 @@
     "population_year": 2021
   },
   {
+    "id": 223156,
+    "name": "Cowpen",
+    "state_id": 2365,
+    "state_code": "NBL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.12728000",
+    "longitude": "-1.54033000",
+    "county_id": null,
+    "wikiDataId": "Q5179793",
+    "type": "village",
+    "native": "Cowpen",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 49141,
     "name": "Cramlington",
     "state_id": 2365,
@@ -252,7 +269,7 @@
     "native": "Cramlington",
     "timezone": "Europe/London",
     "population": 30077,
-    "population_year": null
+    "population_year": 2021
   },
   {
     "id": 49237,
@@ -264,11 +281,28 @@
     "latitude": "55.03560000",
     "longitude": "-1.76425000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5224262",
     "type": "section",
     "native": "Darras Hall",
     "timezone": "Europe/London",
     "population": 15000,
+    "population_year": null
+  },
+  {
+    "id": 49390,
+    "name": "East Chevington",
+    "state_id": 2365,
+    "state_code": "NBL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.28333000",
+    "longitude": "-1.58333000",
+    "county_id": null,
+    "wikiDataId": "Q2468021",
+    "type": "adm3",
+    "native": "East Chevington",
+    "timezone": "Europe/London",
+    "population": 1751,
     "population_year": null
   },
   {
@@ -706,7 +740,7 @@
     "latitude": "55.16110000",
     "longitude": "-1.57529000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q576423",
     "type": "section",
     "native": "Stakeford",
     "timezone": "Europe/London",

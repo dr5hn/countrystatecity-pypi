@@ -8,13 +8,13 @@
     "country_code": "IN",
     "latitude": "11.89532000",
     "longitude": "79.80709000",
-    "county_id": null,
+    "county_id": 11110,
     "wikiDataId": "Q2861453",
-    "type": "city",
+    "type": "locality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 29808,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 167556,
@@ -26,12 +26,12 @@
     "latitude": "10.93277778",
     "longitude": "79.83194444",
     "county_id": 11109,
-    "wikiDataId": null,
+    "wikiDataId": "Q277258",
     "type": "municipality",
     "native": "कराईकल",
     "timezone": "Asia/Kolkata",
     "population": 86838,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132830,
@@ -68,6 +68,23 @@
     "population_year": null
   },
   {
+    "id": 227103,
+    "name": "Thirumalairayanpattinam",
+    "state_id": 4011,
+    "state_code": "PY",
+    "country_id": 101,
+    "country_code": "IN",
+    "latitude": "10.87206000",
+    "longitude": "79.83019000",
+    "county_id": 11109,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": null,
+    "timezone": "Asia/Kolkata",
+    "population": 11264,
+    "population_year": 2011
+  },
+  {
     "id": 164902,
     "name": "Villianur",
     "state_id": 4011,
@@ -82,7 +99,7 @@
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 34383,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134425,
@@ -93,12 +110,12 @@
     "country_code": "IN",
     "latitude": "16.73463000",
     "longitude": "82.21773000",
-    "county_id": null,
+    "county_id": 11110,
     "wikiDataId": "Q2126598",
-    "type": "city",
+    "type": "municipality",
     "native": "यानम",
     "timezone": "Asia/Kolkata",
     "population": 55626,
-    "population_year": null
+    "population_year": 2011
   }
 ]

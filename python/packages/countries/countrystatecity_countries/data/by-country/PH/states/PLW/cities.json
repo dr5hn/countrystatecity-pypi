@@ -14,7 +14,7 @@
     "native": "Aborlan",
     "timezone": "Asia/Manila",
     "population": 39972,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81173,
@@ -47,8 +47,8 @@
     "type": "section",
     "native": "Alimanguan",
     "timezone": "Asia/Manila",
-    "population": 3324,
-    "population_year": null
+    "population": 4542,
+    "population_year": 2024
   },
   {
     "id": 81206,
@@ -115,12 +115,12 @@
     "type": "section",
     "native": "Aramaywan",
     "timezone": "Asia/Manila",
-    "population": 3586,
-    "population_year": null
+    "population": 4016,
+    "population_year": 2024
   },
   {
     "id": 81305,
-    "name": "Aramayuan",
+    "name": "Aramaywan",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -128,12 +128,12 @@
     "latitude": "9.17008000",
     "longitude": "118.18720000",
     "county_id": null,
-    "wikiDataId": "Q31468155",
+    "wikiDataId": "Q23956674",
     "type": "section",
-    "native": "Aramaayuan",
+    "native": "Aramaywan",
     "timezone": "Asia/Manila",
-    "population": 3487,
-    "population_year": null
+    "population": 4106,
+    "population_year": 2024
   },
   {
     "id": 81377,
@@ -164,10 +164,10 @@
     "county_id": null,
     "wikiDataId": "Q31476285",
     "type": "section",
-    "native": "Baheli",
+    "native": "Bahile",
     "timezone": "Asia/Manila",
-    "population": 2255,
-    "population_year": null
+    "population": 2699,
+    "population_year": 2024
   },
   {
     "id": 81429,
@@ -183,8 +183,8 @@
     "type": "municipality",
     "native": "Balabac",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
+    "population": 42662,
+    "population_year": 2024
   },
   {
     "id": 81581,
@@ -205,7 +205,7 @@
   },
   {
     "id": 81617,
-    "name": "Batarasa",
+    "name": "Bataraza",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -214,11 +214,11 @@
     "longitude": "117.62795000",
     "county_id": null,
     "wikiDataId": "Q111378",
-    "type": "city",
-    "native": "Batarasa",
+    "type": "municipality",
+    "native": "Bataraza",
     "timezone": "Asia/Manila",
-    "population": 6169,
-    "population_year": null
+    "population": 87384,
+    "population_year": 2024
   },
   {
     "id": 154752,
@@ -235,7 +235,24 @@
     "native": "Brooke's Point",
     "timezone": "Asia/Manila",
     "population": 76715,
-    "population_year": null
+    "population_year": 2024
+  },
+  {
+    "id": 221638,
+    "name": "Bulalacao",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "11.74350000",
+    "longitude": "120.17150000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Bulalacao",
+    "timezone": "Asia/Manila",
+    "population": 3504,
+    "population_year": 2024
   },
   {
     "id": 81888,
@@ -251,8 +268,8 @@
     "type": "section",
     "native": "Buluang",
     "timezone": "Asia/Manila",
-    "population": 2567,
-    "population_year": null
+    "population": 3139,
+    "population_year": 2024
   },
   {
     "id": 81900,
@@ -268,8 +285,8 @@
     "type": "section",
     "native": "Bunog",
     "timezone": "Asia/Manila",
-    "population": 2228,
-    "population_year": null
+    "population": 3165,
+    "population_year": 2024
   },
   {
     "id": 81913,
@@ -285,8 +302,8 @@
     "type": "section",
     "native": "Burirao",
     "timezone": "Asia/Manila",
-    "population": 2987,
-    "population_year": null
+    "population": 3023,
+    "population_year": 2024
   },
   {
     "id": 154753,
@@ -324,7 +341,7 @@
   },
   {
     "id": 82039,
-    "name": "Calatugas",
+    "name": "Calategas",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -332,12 +349,46 @@
     "latitude": "9.16898000",
     "longitude": "118.22350000",
     "county_id": null,
-    "wikiDataId": "Q31527525",
+    "wikiDataId": "Q23956967",
     "type": "section",
-    "native": "Calatugas",
+    "native": "Calategas",
     "timezone": "Asia/Manila",
-    "population": 4542,
-    "population_year": null
+    "population": 5033,
+    "population_year": 2024
+  },
+  {
+    "id": 221628,
+    "name": "Calawag",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.66817000",
+    "longitude": "119.57050000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Calawag",
+    "timezone": "Asia/Manila",
+    "population": 5461,
+    "population_year": 2024
+  },
+  {
+    "id": 82278,
+    "name": "Candawaga",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.86200000",
+    "longitude": "117.48930000",
+    "county_id": null,
+    "wikiDataId": "Q19845690",
+    "type": "section",
+    "native": "Candawaga",
+    "timezone": "Asia/Manila",
+    "population": 7470,
+    "population_year": 2024
   },
   {
     "id": 82149,
@@ -353,8 +404,8 @@
     "type": "section",
     "native": "Caramay",
     "timezone": "Asia/Manila",
-    "population": 2524,
-    "population_year": null
+    "population": 3107,
+    "population_year": 2024
   },
   {
     "id": 82185,
@@ -387,25 +438,8 @@
     "type": "section",
     "native": "Casian",
     "timezone": "Asia/Manila",
-    "population": 2677,
-    "population_year": null
-  },
-  {
-    "id": 82278,
-    "name": "Conduaga",
-    "state_id": 1361,
-    "state_code": "PLW",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "8.86200000",
-    "longitude": "117.48930000",
-    "county_id": null,
-    "wikiDataId": "Q31551178",
-    "type": "section",
-    "native": "Condaga",
-    "timezone": "Asia/Manila",
-    "population": 5164,
-    "population_year": null
+    "population": 4877,
+    "population_year": 2024
   },
   {
     "id": 82295,
@@ -473,7 +507,7 @@
     "native": "Dumaran",
     "timezone": "Asia/Manila",
     "population": 23795,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82505,
@@ -489,25 +523,8 @@
     "type": "municipality",
     "native": "The nest",
     "timezone": "Asia/Manila",
-    "population": null,
-    "population_year": null
-  },
-  {
-    "id": 82511,
-    "name": "Eraan",
-    "state_id": 1361,
-    "state_code": "PLW",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "9.06289000",
-    "longitude": "117.70160000",
-    "county_id": null,
-    "wikiDataId": "Q31578650",
-    "type": "section",
-    "native": "Eraan",
-    "timezone": "Asia/Manila",
-    "population": 5262,
-    "population_year": null
+    "population": 51367,
+    "population_year": 2024
   },
   {
     "id": 82636,
@@ -527,6 +544,23 @@
     "population_year": null
   },
   {
+    "id": 221596,
+    "name": "Inagawan",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.54889000",
+    "longitude": "118.64722000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Inagawan",
+    "timezone": "Asia/Manila",
+    "population": 1853,
+    "population_year": 2024
+  },
+  {
     "id": 82759,
     "name": "Ipilan",
     "state_id": 1361,
@@ -540,8 +574,25 @@
     "type": "section",
     "native": "Ipilan",
     "timezone": "Asia/Manila",
-    "population": 5076,
-    "population_year": null
+    "population": 5751,
+    "population_year": 2024
+  },
+  {
+    "id": 82511,
+    "name": "Iraan",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.06289000",
+    "longitude": "117.70160000",
+    "county_id": null,
+    "wikiDataId": "Q19869108",
+    "type": "section",
+    "native": "Iraan",
+    "timezone": "Asia/Manila",
+    "population": 7653,
+    "population_year": 2024
   },
   {
     "id": 82761,
@@ -555,10 +606,10 @@
     "county_id": null,
     "wikiDataId": "Q31811514",
     "type": "section",
-    "native": "Irahuan",
+    "native": "Irawan",
     "timezone": "Asia/Manila",
-    "population": 4141,
-    "population_year": null
+    "population": 9155,
+    "population_year": 2024
   },
   {
     "id": 82762,
@@ -574,8 +625,8 @@
     "type": "section",
     "native": "Iraray",
     "timezone": "Asia/Manila",
-    "population": 2790,
-    "population_year": null
+    "population": 3194,
+    "population_year": 2024
   },
   {
     "id": 82772,
@@ -591,8 +642,8 @@
     "type": "section",
     "native": "Isugod",
     "timezone": "Asia/Manila",
-    "population": 4464,
-    "population_year": null
+    "population": 4569,
+    "population_year": 2024
   },
   {
     "id": 154755,
@@ -630,7 +681,7 @@
   },
   {
     "id": 83115,
-    "name": "Limanancong",
+    "name": "Liminangcong",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -640,10 +691,10 @@
     "county_id": null,
     "wikiDataId": "Q31811883",
     "type": "section",
-    "native": "Limanancong",
+    "native": "Liminangcong",
     "timezone": "Asia/Manila",
-    "population": 4790,
-    "population_year": null
+    "population": 5876,
+    "population_year": 2024
   },
   {
     "id": 154756,
@@ -660,7 +711,7 @@
     "native": "Linapacan",
     "timezone": "Asia/Manila",
     "population": 16782,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 154757,
@@ -673,11 +724,45 @@
     "longitude": "120.69693690",
     "county_id": null,
     "wikiDataId": "Q111521",
-    "type": "city",
+    "type": "municipality",
     "native": "Magsaysay",
     "timezone": "Asia/Manila",
-    "population": 37084,
-    "population_year": null
+    "population": 13273,
+    "population_year": 2024
+  },
+  {
+    "id": 221565,
+    "name": "Mainit",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.84360000",
+    "longitude": "117.81830000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Mainit",
+    "timezone": "Asia/Manila",
+    "population": 3133,
+    "population_year": 2024
+  },
+  {
+    "id": 221561,
+    "name": "Maoyon",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.00556000",
+    "longitude": "118.89750000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Maoyon",
+    "timezone": "Asia/Manila",
+    "population": 1465,
+    "population_year": 2024
   },
   {
     "id": 83781,
@@ -710,8 +795,8 @@
     "type": "section",
     "native": "New Agutaya",
     "timezone": "Asia/Manila",
-    "population": 2464,
-    "population_year": null
+    "population": 4347,
+    "population_year": 2024
   },
   {
     "id": 83866,
@@ -727,8 +812,8 @@
     "type": "section",
     "native": "Osmeña",
     "timezone": "Asia/Manila",
-    "population": 4866,
-    "population_year": null
+    "population": 930,
+    "population_year": 2024
   },
   {
     "id": 83945,
@@ -744,8 +829,8 @@
     "type": "section",
     "native": "Panacan",
     "timezone": "Asia/Manila",
-    "population": 10526,
-    "population_year": null
+    "population": 4614,
+    "population_year": 2024
   },
   {
     "id": 83948,
@@ -761,8 +846,8 @@
     "type": "section",
     "native": "Panalingaan",
     "timezone": "Asia/Manila",
-    "population": 2973,
-    "population_year": null
+    "population": 3999,
+    "population_year": 2024
   },
   {
     "id": 83957,
@@ -778,12 +863,12 @@
     "type": "section",
     "native": "Pancol",
     "timezone": "Asia/Manila",
-    "population": 2261,
-    "population_year": null
+    "population": 3035,
+    "population_year": 2024
   },
   {
     "id": 84072,
-    "name": "Pañgobilian",
+    "name": "Pangobilian",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -791,12 +876,12 @@
     "latitude": "8.80111000",
     "longitude": "117.85944000",
     "county_id": null,
-    "wikiDataId": "Q31465664",
+    "wikiDataId": "Q20965992",
     "type": "section",
-    "native": "Pañengilian",
+    "native": "Pangobilian",
     "timezone": "Asia/Manila",
-    "population": 7178,
-    "population_year": null
+    "population": 10132,
+    "population_year": 2024
   },
   {
     "id": 83992,
@@ -812,8 +897,8 @@
     "type": "section",
     "native": "Panitian",
     "timezone": "Asia/Manila",
-    "population": 7258,
-    "population_year": null
+    "population": 6540,
+    "population_year": 2024
   },
   {
     "id": 83993,
@@ -829,8 +914,25 @@
     "type": "section",
     "native": "Panlaitan",
     "timezone": "Asia/Manila",
-    "population": 3045,
-    "population_year": null
+    "population": 3161,
+    "population_year": 2024
+  },
+  {
+    "id": 221539,
+    "name": "Plaridel",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.37860000",
+    "longitude": "118.50174000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Plaridel",
+    "timezone": "Asia/Manila",
+    "population": 3491,
+    "population_year": 2024
   },
   {
     "id": 84167,
@@ -846,8 +948,8 @@
     "type": "section",
     "native": "Port Barton",
     "timezone": "Asia/Manila",
-    "population": 4832,
-    "population_year": null
+    "population": 6677,
+    "population_year": 2024
   },
   {
     "id": 84260,
@@ -880,8 +982,8 @@
     "type": "section",
     "native": "Punang",
     "timezone": "Asia/Manila",
-    "population": 3120,
-    "population_year": null
+    "population": 4368,
+    "population_year": 2024
   },
   {
     "id": 154758,
@@ -894,11 +996,11 @@
     "longitude": "117.69698230",
     "county_id": null,
     "wikiDataId": "Q111662",
-    "type": "city",
+    "type": "municipality",
     "native": "Quezon",
     "timezone": "Asia/Manila",
-    "population": 28376,
-    "population_year": null
+    "population": 68532,
+    "population_year": 2024
   },
   {
     "id": 84329,
@@ -914,8 +1016,8 @@
     "type": "section",
     "native": "Ransang",
     "timezone": "Asia/Manila",
-    "population": 3548,
-    "population_year": null
+    "population": 5464,
+    "population_year": 2024
   },
   {
     "id": 84339,
@@ -948,25 +1050,8 @@
     "type": "municipality",
     "native": "Rizal",
     "timezone": "Asia/Manila",
-    "population": 18864,
-    "population_year": null
-  },
-  {
-    "id": 154760,
-    "name": "Roxas",
-    "state_id": 1361,
-    "state_code": "PLW",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "10.29022220",
-    "longitude": "118.98672170",
-    "county_id": null,
-    "wikiDataId": "Q111689",
-    "type": "city",
-    "native": "Roxas",
-    "timezone": "Asia/Manila",
-    "population": 58428,
-    "population_year": null
+    "population": 59040,
+    "population_year": 2024
   },
   {
     "id": 84362,
@@ -977,6 +1062,23 @@
     "country_code": "PH",
     "latitude": "10.32150000",
     "longitude": "119.34510000",
+    "county_id": null,
+    "wikiDataId": "Q111689",
+    "type": "municipality",
+    "native": "Roxas",
+    "timezone": "Asia/Manila",
+    "population": 69729,
+    "population_year": 2024
+  },
+  {
+    "id": 154760,
+    "name": "Roxas",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.29022220",
+    "longitude": "118.98672170",
     "county_id": null,
     "wikiDataId": "Q111689",
     "type": "municipality",
@@ -999,8 +1101,25 @@
     "type": "section",
     "native": "Salvacion",
     "timezone": "Asia/Manila",
-    "population": 2519,
-    "population_year": null
+    "population": 3665,
+    "population_year": 2024
+  },
+  {
+    "id": 221490,
+    "name": "San Jose",
+    "state_id": 1361,
+    "state_code": "PLW",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "9.80056000",
+    "longitude": "118.75694000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Jose",
+    "timezone": "Asia/Manila",
+    "population": 25480,
+    "population_year": 2024
   },
   {
     "id": 84567,
@@ -1047,11 +1166,11 @@
     "longitude": "118.84592290",
     "county_id": null,
     "wikiDataId": "Q111707",
-    "type": "city",
+    "type": "municipality",
     "native": "San Vicente",
     "timezone": "Asia/Manila",
-    "population": 11774,
-    "population_year": null
+    "population": 33768,
+    "population_year": 2024
   },
   {
     "id": 84751,
@@ -1067,8 +1186,8 @@
     "type": "section",
     "native": "Saraza",
     "timezone": "Asia/Manila",
-    "population": 2533,
-    "population_year": null
+    "population": 3981,
+    "population_year": 2024
   },
   {
     "id": 154762,
@@ -1118,12 +1237,12 @@
     "type": "section",
     "native": "Tabon",
     "timezone": "Asia/Manila",
-    "population": 3801,
-    "population_year": null
+    "population": 5553,
+    "population_year": 2024
   },
   {
     "id": 84937,
-    "name": "Tagbita",
+    "name": "Taburi",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -1131,12 +1250,12 @@
     "latitude": "8.71331000",
     "longitude": "117.35046000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q19844959",
     "type": "section",
-    "native": "Tagbita",
+    "native": "Taburi",
     "timezone": "Asia/Manila",
-    "population": 2501,
-    "population_year": null
+    "population": 5595,
+    "population_year": 2024
   },
   {
     "id": 84939,
@@ -1149,11 +1268,11 @@
     "longitude": "118.73194000",
     "county_id": null,
     "wikiDataId": "Q31542263",
-    "type": "city",
+    "type": "section",
     "native": "Tagburos",
     "timezone": "Asia/Manila",
-    "population": 4149,
-    "population_year": null
+    "population": 10118,
+    "population_year": 2024
   },
   {
     "id": 84953,
@@ -1169,8 +1288,8 @@
     "type": "section",
     "native": "Tagusao",
     "timezone": "Asia/Manila",
-    "population": 2961,
-    "population_year": null
+    "population": 3698,
+    "population_year": 2024
   },
   {
     "id": 85062,
@@ -1186,8 +1305,8 @@
     "type": "section",
     "native": "Tarusan",
     "timezone": "Asia/Manila",
-    "population": 3107,
-    "population_year": null
+    "population": 6424,
+    "population_year": 2024
   },
   {
     "id": 85077,
@@ -1204,11 +1323,11 @@
     "native": "Taytay",
     "timezone": "Asia/Manila",
     "population": 85258,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 85137,
-    "name": "Tiniguiban",
+    "name": "Teneguiban",
     "state_id": 1361,
     "state_code": "PLW",
     "country_id": 174,
@@ -1216,12 +1335,12 @@
     "latitude": "11.35740000",
     "longitude": "119.50490000",
     "county_id": null,
-    "wikiDataId": "Q31557092",
+    "wikiDataId": "Q18651019",
     "type": "section",
-    "native": "Tiniguiban",
+    "native": "Teneguiban",
     "timezone": "Asia/Manila",
-    "population": 3267,
-    "population_year": null
+    "population": 5304,
+    "population_year": 2024
   },
   {
     "id": 85221,

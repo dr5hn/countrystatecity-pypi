@@ -9,7 +9,7 @@
     "latitude": "51.36829000",
     "longitude": "-0.16755000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q2220276",
     "type": "city",
     "native": "Carshalton",
     "timezone": "Europe/London",
@@ -64,7 +64,24 @@
     "type": "adm3",
     "native": "Sutton",
     "timezone": "Europe/London",
-    "population": 187600,
+    "population": 211611,
+    "population_year": 2011
+  },
+  {
+    "id": 223126,
+    "name": "Wallington",
+    "state_id": 2313,
+    "state_code": "STN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.36404000",
+    "longitude": "-0.15368000",
+    "county_id": null,
+    "wikiDataId": "Q2509310",
+    "type": "town",
+    "native": "Wallington",
+    "timezone": "Europe/London",
+    "population": null,
     "population_year": null
   }
 ]

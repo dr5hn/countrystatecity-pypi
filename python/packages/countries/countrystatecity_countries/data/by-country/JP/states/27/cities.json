@@ -1,5 +1,39 @@
 [
   {
+    "id": 220357,
+    "name": "Ajiharacho",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.66712000",
+    "longitude": "135.52815000",
+    "county_id": null,
+    "wikiDataId": "Q72929283",
+    "type": "locality",
+    "native": "味原町",
+    "timezone": "Asia/Tokyo",
+    "population": 1334,
+    "population_year": 2020
+  },
+  {
+    "id": 222558,
+    "name": "Chihayaakasaka",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.46455556",
+    "longitude": "135.62250000",
+    "county_id": null,
+    "wikiDataId": "Q1072574",
+    "type": "village",
+    "native": "千早赤阪村",
+    "timezone": "Asia/Tokyo",
+    "population": 4909,
+    "population_year": 2020
+  },
+  {
     "id": 63321,
     "name": "Daitō",
     "state_id": 859,
@@ -10,15 +44,15 @@
     "longitude": "135.62033000",
     "county_id": null,
     "wikiDataId": "Q34799983",
-    "type": "adm2",
+    "type": "city",
     "native": "大東市",
     "timezone": "Asia/Tokyo",
     "population": 119367,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 63320,
-    "name": "Daitō Shi",
+    "name": "Daitō, Osaka",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -35,7 +69,7 @@
   },
   {
     "id": 63343,
-    "name": "Fujiidera-shi",
+    "name": "Fujiidera",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -51,8 +85,25 @@
     "population_year": 2020
   },
   {
+    "id": 213599,
+    "name": "Fuke",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.31581000",
+    "longitude": "135.14713000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "深日",
+    "timezone": "Asia/Tokyo",
+    "population": 4002,
+    "population_year": 2020
+  },
+  {
     "id": 63405,
-    "name": "Habikino-shi",
+    "name": "Habikino",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -79,14 +130,14 @@
     "county_id": null,
     "wikiDataId": "Q819670",
     "type": "city",
-    "native": "阪南",
+    "native": "阪南市",
     "timezone": "Asia/Tokyo",
     "population": 51254,
     "population_year": 2020
   },
   {
     "id": 63471,
-    "name": "Higashiōsaka Shi",
+    "name": "Higashiōsaka",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -128,16 +179,16 @@
     "latitude": "34.81641000",
     "longitude": "135.56828000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "adm2",
-    "native": "茨城",
+    "wikiDataId": "Q502403",
+    "type": "city",
+    "native": "茨木市",
     "timezone": "Asia/Tokyo",
     "population": 287730,
-    "population_year": null
+    "population_year": 2020
   },
   {
     "id": 63534,
-    "name": "Ibaraki Shi",
+    "name": "Ibaraki, Osaka",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -164,7 +215,7 @@
     "county_id": null,
     "wikiDataId": "Q817965",
     "type": "city",
-    "native": "池田",
+    "native": "池田市",
     "timezone": "Asia/Tokyo",
     "population": 104993,
     "population_year": 2020
@@ -179,16 +230,16 @@
     "latitude": "34.48333000",
     "longitude": "135.43333000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "adm2",
-    "native": "泉",
+    "wikiDataId": "Q696412",
+    "type": "city",
+    "native": "和泉市",
     "timezone": "Asia/Tokyo",
     "population": 184615,
     "population_year": null
   },
   {
     "id": 63643,
-    "name": "Izumi Shi",
+    "name": "Izumi, Osaka",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -249,7 +300,7 @@
     "county_id": null,
     "wikiDataId": "Q496080",
     "type": "city",
-    "native": "門真",
+    "native": "門真市",
     "timezone": "Asia/Tokyo",
     "population": 119764,
     "population_year": 2020
@@ -281,7 +332,7 @@
     "latitude": "34.58333000",
     "longitude": "135.61667000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q49356268",
     "type": "adm2",
     "native": "橿原",
     "timezone": "Asia/Tokyo",
@@ -290,7 +341,7 @@
   },
   {
     "id": 63741,
-    "name": "Kashiwara-shi",
+    "name": "Kashiwara",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -307,7 +358,7 @@
   },
   {
     "id": 63753,
-    "name": "Katano Shi",
+    "name": "Katano",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -324,7 +375,7 @@
   },
   {
     "id": 63766,
-    "name": "Kawachi-nagano Shi",
+    "name": "Kawachinagano",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -391,6 +442,23 @@
     "population_year": 2020
   },
   {
+    "id": 222456,
+    "name": "Misaki",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.31694444",
+    "longitude": "135.14213889",
+    "county_id": null,
+    "wikiDataId": "Q1358900",
+    "type": "town",
+    "native": "岬町",
+    "timezone": "Asia/Tokyo",
+    "population": 14741,
+    "population_year": 2020
+  },
+  {
     "id": 63987,
     "name": "Mishima-gun",
     "state_id": 859,
@@ -401,11 +469,11 @@
     "longitude": "135.65325000",
     "county_id": null,
     "wikiDataId": "Q783553",
-    "type": "area",
+    "type": "county",
     "native": "三島郡",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 29983,
+    "population_year": 2015
   },
   {
     "id": 64029,
@@ -419,7 +487,7 @@
     "county_id": null,
     "wikiDataId": "Q694154",
     "type": "city",
-    "native": "守口",
+    "native": "守口市",
     "timezone": "Asia/Tokyo",
     "population": 143096,
     "population_year": 2020
@@ -442,6 +510,23 @@
     "population_year": 2020
   },
   {
+    "id": 222455,
+    "name": "Nose",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.97244444",
+    "longitude": "135.41422222",
+    "county_id": null,
+    "wikiDataId": "Q1203349",
+    "type": "town",
+    "native": "能勢町",
+    "timezone": "Asia/Tokyo",
+    "population": 9079,
+    "population_year": 2020
+  },
+  {
     "id": 64214,
     "name": "Osaka",
     "state_id": 859,
@@ -453,14 +538,14 @@
     "county_id": null,
     "wikiDataId": "Q35765",
     "type": "city",
-    "native": "大阪",
+    "native": "大阪市",
     "timezone": "Asia/Tokyo",
     "population": 2752412,
     "population_year": 2020
   },
   {
     "id": 64751,
-    "name": "Ōsaka-sayama Shi",
+    "name": "Ōsakasayama",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -473,6 +558,23 @@
     "native": "大阪狭山市",
     "timezone": "Asia/Tokyo",
     "population": 58435,
+    "population_year": 2020
+  },
+  {
+    "id": 213627,
+    "name": "Ozato",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.96902000",
+    "longitude": "135.41064000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "大里",
+    "timezone": "Asia/Tokyo",
+    "population": 582,
     "population_year": 2020
   },
   {
@@ -494,7 +596,7 @@
   },
   {
     "id": 64301,
-    "name": "Sennan Shi",
+    "name": "Sennan",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -511,7 +613,7 @@
   },
   {
     "id": 64307,
-    "name": "Settsu Shi",
+    "name": "Settsu",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -528,7 +630,7 @@
   },
   {
     "id": 64319,
-    "name": "Shijonawate Shi",
+    "name": "Shijōnawate",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -541,6 +643,23 @@
     "native": "四條畷市",
     "timezone": "Asia/Tokyo",
     "population": 55177,
+    "population_year": 2020
+  },
+  {
+    "id": 222372,
+    "name": "Suibun",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.46549000",
+    "longitude": "135.62603000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "大字水分",
+    "timezone": "Asia/Tokyo",
+    "population": 574,
     "population_year": 2020
   },
   {
@@ -561,6 +680,40 @@
     "population_year": 2020
   },
   {
+    "id": 222371,
+    "name": "Taishi",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.52020000",
+    "longitude": "135.63563000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "大字太子",
+    "timezone": "Asia/Tokyo",
+    "population": 2128,
+    "population_year": 2020
+  },
+  {
+    "id": 222557,
+    "name": "Taishi, Osaka",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.51872222",
+    "longitude": "135.64763889",
+    "county_id": null,
+    "wikiDataId": "Q1347173",
+    "type": "town",
+    "native": "太子町",
+    "timezone": "Asia/Tokyo",
+    "population": 13009,
+    "population_year": 2020
+  },
+  {
     "id": 64417,
     "name": "Tajiri",
     "state_id": 859,
@@ -572,7 +725,7 @@
     "county_id": null,
     "wikiDataId": "Q1347129",
     "type": "town",
-    "native": "田尻",
+    "native": "田尻町",
     "timezone": "Asia/Tokyo",
     "population": 8434,
     "population_year": 2020
@@ -589,7 +742,7 @@
     "county_id": null,
     "wikiDataId": "Q857218",
     "type": "city",
-    "native": "高石",
+    "native": "高石市",
     "timezone": "Asia/Tokyo",
     "population": 55635,
     "population_year": 2020
@@ -613,7 +766,7 @@
   },
   {
     "id": 64512,
-    "name": "Tondabayashi Shi",
+    "name": "Tondabayashi",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -638,12 +791,12 @@
     "latitude": "34.50065000",
     "longitude": "135.60211000",
     "county_id": null,
-    "wikiDataId": "Q490928",
-    "type": "adm2",
+    "wikiDataId": null,
+    "type": "section",
     "native": "富田林町",
     "timezone": "Asia/Tokyo",
-    "population": 132873,
-    "population_year": null
+    "population": 930,
+    "population_year": 2025
   },
   {
     "id": 64529,
@@ -663,6 +816,23 @@
     "population_year": 2020
   },
   {
+    "id": 222454,
+    "name": "Toyono",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.91888889",
+    "longitude": "135.49411111",
+    "county_id": null,
+    "wikiDataId": "Q1352491",
+    "type": "town",
+    "native": "豊能町",
+    "timezone": "Asia/Tokyo",
+    "population": 18279,
+    "population_year": 2020
+  },
+  {
     "id": 64654,
     "name": "Yao",
     "state_id": 859,
@@ -672,16 +842,16 @@
     "latitude": "34.61667000",
     "longitude": "135.60000000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "adm2",
-    "native": "ヤオ",
+    "wikiDataId": "Q490872",
+    "type": "city",
+    "native": "八尾市",
     "timezone": "Asia/Tokyo",
     "population": 264913,
     "population_year": null
   },
   {
     "id": 64655,
-    "name": "Yao-shi",
+    "name": "Yao, Osaka",
     "state_id": 859,
     "state_code": "27",
     "country_id": 109,
@@ -694,6 +864,23 @@
     "native": "八尾市",
     "timezone": "Asia/Tokyo",
     "population": 264642,
+    "population_year": 2020
+  },
+  {
+    "id": 213626,
+    "name": "Yono",
+    "state_id": 859,
+    "state_code": "27",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.92194000",
+    "longitude": "135.49520000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "余野",
+    "timezone": "Asia/Tokyo",
+    "population": 313,
     "population_year": 2020
   }
 ]

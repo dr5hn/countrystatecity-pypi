@@ -1,5 +1,22 @@
 [
   {
+    "id": 223104,
+    "name": "Clapham Junction",
+    "state_id": 2434,
+    "state_code": "WND",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.46358000",
+    "longitude": "-0.16840000",
+    "county_id": null,
+    "wikiDataId": "Q55950735",
+    "type": "section",
+    "native": "Clapham Junction",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 49380,
     "name": "Earlsfield",
     "state_id": 2434,
@@ -9,7 +26,7 @@
     "latitude": "51.44390000",
     "longitude": "-0.18540000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q3046435",
     "type": "city",
     "native": "Earlsfield",
     "timezone": "Europe/London",

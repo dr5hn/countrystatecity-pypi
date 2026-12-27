@@ -1,7 +1,7 @@
 [
   {
     "id": 63227,
-    "name": "Akaiwa Shi",
+    "name": "Akaiwa",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -11,14 +11,14 @@
     "county_id": null,
     "wikiDataId": "Q415372",
     "type": "city",
-    "native": "赤岩市",
+    "native": "赤磐市",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 42661,
+    "population_year": 2020
   },
   {
     "id": 63262,
-    "name": "Asakuchi Shi",
+    "name": "Asakuchi",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -35,7 +35,7 @@
   },
   {
     "id": 63286,
-    "name": "Bizen Shi",
+    "name": "Bizen",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -62,14 +62,14 @@
     "county_id": null,
     "wikiDataId": "Q863754",
     "type": "city",
-    "native": "井原",
+    "native": "井原市",
     "timezone": "Asia/Tokyo",
     "population": 38384,
     "population_year": 2020
   },
   {
     "id": 63701,
-    "name": "Kamogatachō-kamogata",
+    "name": "Kamogatacho Kamogata",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -96,9 +96,43 @@
     "county_id": null,
     "wikiDataId": "Q863739",
     "type": "city",
-    "native": "笠岡",
+    "native": "笠岡市",
     "timezone": "Asia/Tokyo",
     "population": 46088,
+    "population_year": 2020
+  },
+  {
+    "id": 222694,
+    "name": "Kibichūō",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.86341667",
+    "longitude": "133.69350000",
+    "county_id": null,
+    "wikiDataId": "Q1156219",
+    "type": "town",
+    "native": "吉備中央町",
+    "timezone": "Asia/Tokyo",
+    "population": 10886,
+    "population_year": 2020
+  },
+  {
+    "id": 222466,
+    "name": "Kumenan",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.92922222",
+    "longitude": "133.96083333",
+    "county_id": null,
+    "wikiDataId": "Q1156111",
+    "type": "town",
+    "native": "久米南町",
+    "timezone": "Asia/Tokyo",
+    "population": 4530,
     "population_year": 2020
   },
   {
@@ -113,14 +147,14 @@
     "county_id": null,
     "wikiDataId": "Q467487",
     "type": "city",
-    "native": "倉敷",
+    "native": "倉敷市",
     "timezone": "Asia/Tokyo",
     "population": 474592,
     "population_year": 2020
   },
   {
     "id": 63920,
-    "name": "Maniwa-shi",
+    "name": "Maniwa",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -137,7 +171,7 @@
   },
   {
     "id": 63957,
-    "name": "Mimasaka-shi",
+    "name": "Mimasaka",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -153,6 +187,23 @@
     "population_year": 2020
   },
   {
+    "id": 222693,
+    "name": "Misaki",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.99791667",
+    "longitude": "133.95816667",
+    "county_id": null,
+    "wikiDataId": "Q1156100",
+    "type": "town",
+    "native": "美咲町",
+    "timezone": "Asia/Tokyo",
+    "population": 13053,
+    "population_year": 2020
+  },
+  {
     "id": 64133,
     "name": "Niimi",
     "state_id": 820,
@@ -164,7 +215,7 @@
     "county_id": null,
     "wikiDataId": "Q873596",
     "type": "city",
-    "native": "新見",
+    "native": "新見市",
     "timezone": "Asia/Tokyo",
     "population": 28079,
     "population_year": 2020
@@ -187,8 +238,25 @@
     "population_year": 2020
   },
   {
+    "id": 222611,
+    "name": "Sakai",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.95535000",
+    "longitude": "133.91170000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "境",
+    "timezone": "Asia/Tokyo",
+    "population": 103,
+    "population_year": 2020
+  },
+  {
     "id": 64306,
-    "name": "Setouchi Shi",
+    "name": "Setouchi",
     "state_id": 820,
     "state_code": "33",
     "country_id": 109,
@@ -204,6 +272,40 @@
     "population_year": 2020
   },
   {
+    "id": 222609,
+    "name": "Shimogamo",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.86223000",
+    "longitude": "133.81175000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "下加茂",
+    "timezone": "Asia/Tokyo",
+    "population": 334,
+    "population_year": 2020
+  },
+  {
+    "id": 213581,
+    "name": "Shimoyuge",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.92427000",
+    "longitude": "133.96386000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "下弓削",
+    "timezone": "Asia/Tokyo",
+    "population": 964,
+    "population_year": 2020
+  },
+  {
     "id": 64398,
     "name": "Sōja",
     "state_id": 820,
@@ -215,7 +317,7 @@
     "county_id": null,
     "wikiDataId": "Q873536",
     "type": "city",
-    "native": "総社",
+    "native": "総社市",
     "timezone": "Asia/Tokyo",
     "population": 69030,
     "population_year": 2020
@@ -234,8 +336,8 @@
     "type": "city",
     "native": "総社氏",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 69030,
+    "population_year": 2020
   },
   {
     "id": 64422,
@@ -266,7 +368,7 @@
     "county_id": null,
     "wikiDataId": "Q850335",
     "type": "city",
-    "native": "玉野",
+    "native": "玉野市",
     "timezone": "Asia/Tokyo",
     "population": 56531,
     "population_year": 2020
@@ -286,6 +388,40 @@
     "native": "津山市",
     "timezone": "Asia/Tokyo",
     "population": 99937,
+    "population_year": 2020
+  },
+  {
+    "id": 213550,
+    "name": "Wake",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.80288889",
+    "longitude": "134.15750000",
+    "county_id": null,
+    "wikiDataId": "Q1156120",
+    "type": "town",
+    "native": "和気町",
+    "timezone": "Asia/Tokyo",
+    "population": 13623,
+    "population_year": 2020
+  },
+  {
+    "id": 220236,
+    "name": "Yakage",
+    "state_id": 820,
+    "state_code": "33",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.62849000",
+    "longitude": "133.59237000",
+    "county_id": null,
+    "wikiDataId": "Q1155340",
+    "type": "town",
+    "native": "矢掛町",
+    "timezone": "Asia/Tokyo",
+    "population": 13414,
     "population_year": 2020
   }
 ]

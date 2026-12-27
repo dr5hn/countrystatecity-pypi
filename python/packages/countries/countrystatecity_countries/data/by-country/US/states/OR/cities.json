@@ -1,5 +1,22 @@
 [
   {
+    "id": 204362,
+    "name": "Agate Beach",
+    "state_id": 1415,
+    "state_code": "OR",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "44.67733860",
+    "longitude": "-124.06178360",
+    "county_id": 1588,
+    "wikiDataId": "Q3474114",
+    "type": "section",
+    "native": "Agate Beach",
+    "timezone": "America/Los_Angeles",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 111111,
     "name": "Albany",
     "state_id": 1415,
@@ -506,8 +523,8 @@
     "type": "locality",
     "native": "Cedar Hills",
     "timezone": "America/Los_Angeles",
-    "population": 10019,
-    "population_year": null
+    "population": 8379,
+    "population_year": 2020
   },
   {
     "id": 113618,
@@ -1674,7 +1691,7 @@
     "country_code": "US",
     "latitude": "45.58178000",
     "longitude": "-122.68149000",
-    "county_id": null,
+    "county_id": 1914,
     "wikiDataId": null,
     "type": "section",
     "native": "Kenton",

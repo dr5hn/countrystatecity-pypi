@@ -149,8 +149,8 @@
     "type": "village",
     "native": "Comrie",
     "timezone": "Europe/London",
-    "population": 1920,
-    "population_year": null
+    "population": 1847,
+    "population_year": 2022
   },
   {
     "id": 49124,
@@ -185,6 +185,23 @@
     "timezone": "Europe/London",
     "population": 7280,
     "population_year": 2020
+  },
+  {
+    "id": 209071,
+    "name": "Dunkeld",
+    "state_id": 2325,
+    "state_code": "PKN",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "56.56555556",
+    "longitude": "-3.58611111",
+    "county_id": null,
+    "wikiDataId": "Q1265921",
+    "type": "town",
+    "native": "Dùn Chailleann",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 49482,
@@ -349,7 +366,7 @@
     "latitude": "56.70514000",
     "longitude": "-3.73432000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q1011665",
     "type": "village",
     "native": "Pitlochry",
     "timezone": "Europe/London",

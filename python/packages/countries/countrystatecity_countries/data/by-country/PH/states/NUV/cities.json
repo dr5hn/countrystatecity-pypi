@@ -10,11 +10,11 @@
     "longitude": "121.30250000",
     "county_id": null,
     "wikiDataId": "Q51474",
-    "type": "city",
+    "type": "municipality",
     "native": "Alfonso Castañeda",
     "timezone": "Asia/Manila",
     "population": 8933,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81226,
@@ -48,7 +48,7 @@
     "native": "Ambaguio",
     "timezone": "Asia/Manila",
     "population": 16401,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 145114,
@@ -116,7 +116,7 @@
     "native": "Bambang",
     "timezone": "Asia/Manila",
     "population": 60146,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81528,
@@ -251,8 +251,8 @@
     "type": "municipality",
     "native": "Diadi",
     "timezone": "Asia/Manila",
-    "population": 3845,
-    "population_year": null
+    "population": 20438,
+    "population_year": 2024
   },
   {
     "id": 145187,
@@ -286,7 +286,7 @@
     "native": "Dupax del Sur",
     "timezone": "Asia/Manila",
     "population": 22388,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82711,
@@ -337,7 +337,7 @@
     "native": "Kasibu",
     "timezone": "Asia/Manila",
     "population": 46845,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 145213,
@@ -354,7 +354,7 @@
     "native": "Kayapa",
     "timezone": "Asia/Manila",
     "population": 27865,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 83267,
@@ -404,8 +404,8 @@
     "type": "section",
     "native": "Paitan",
     "timezone": "Asia/Manila",
-    "population": 48199,
-    "population_year": null
+    "population": 2634,
+    "population_year": 2024
   },
   {
     "id": 154749,
@@ -459,6 +459,23 @@
     "population_year": null
   },
   {
+    "id": 221502,
+    "name": "San Fernando",
+    "state_id": 1358,
+    "state_code": "NUV",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "16.38920000",
+    "longitude": "121.13240000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Fernando",
+    "timezone": "Asia/Manila",
+    "population": 3054,
+    "population_year": 2024
+  },
+  {
     "id": 154750,
     "name": "Santa Fe",
     "state_id": 1358,
@@ -490,7 +507,7 @@
     "native": "Solano",
     "timezone": "Asia/Manila",
     "population": 69296,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 85242,

@@ -13,8 +13,8 @@
     "type": "section",
     "native": "ABTSDORF",
     "timezone": "Europe/Berlin",
-    "population": 1457,
-    "population_year": null
+    "population": 1106,
+    "population_year": 2026
   },
   {
     "id": 23506,
@@ -115,8 +115,8 @@
     "type": "section",
     "native": "Angersdorf",
     "timezone": "Europe/Berlin",
-    "population": 1237,
-    "population_year": null
+    "population": 1293,
+    "population_year": 2026
   },
   {
     "id": 23662,
@@ -170,6 +170,23 @@
     "population_year": 2025
   },
   {
+    "id": 207022,
+    "name": "Arnstein",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.69603800",
+    "longitude": "11.45688500",
+    "county_id": 3806,
+    "wikiDataId": "Q697577",
+    "type": "city",
+    "native": "Arnstein",
+    "timezone": "Europe/Berlin",
+    "population": 6046,
+    "population_year": 2025
+  },
+  {
     "id": 23707,
     "name": "Aschersleben",
     "state_id": 3011,
@@ -200,8 +217,8 @@
     "type": "section",
     "native": "Atzendorf",
     "timezone": "Europe/Berlin",
-    "population": 1586,
-    "population_year": null
+    "population": 1230,
+    "population_year": 2026
   },
   {
     "id": 23742,
@@ -234,8 +251,8 @@
     "type": "section",
     "native": "Baalberge",
     "timezone": "Europe/Berlin",
-    "population": 1479,
-    "population_year": null
+    "population": 1206,
+    "population_year": 2026
   },
   {
     "id": 23771,
@@ -336,8 +353,8 @@
     "type": "adm4",
     "native": "Bad Suderode",
     "timezone": "Europe/Berlin",
-    "population": 1791,
-    "population_year": null
+    "population": 1589,
+    "population_year": 2026
   },
   {
     "id": 23912,
@@ -421,8 +438,8 @@
     "type": "section",
     "native": "Beesenlaublingen",
     "timezone": "Europe/Berlin",
-    "population": 1586,
-    "population_year": null
+    "population": 1164,
+    "population_year": 2026
   },
   {
     "id": 23986,
@@ -438,8 +455,8 @@
     "type": "section",
     "native": "Beesenstedt",
     "timezone": "Europe/Berlin",
-    "population": 1287,
-    "population_year": null
+    "population": 1048,
+    "population_year": 2026
   },
   {
     "id": 23989,
@@ -472,8 +489,8 @@
     "type": "section",
     "native": "Belleben",
     "timezone": "Europe/Berlin",
-    "population": 1004,
-    "population_year": null
+    "population": 740,
+    "population_year": 2026
   },
   {
     "id": 24010,
@@ -535,13 +552,13 @@
     "country_code": "DE",
     "latitude": "51.46085000",
     "longitude": "11.11816000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q695574",
     "type": "section",
     "native": "Bennungen",
     "timezone": "Europe/Berlin",
-    "population": 1004,
-    "population_year": null
+    "population": 747,
+    "population_year": 2026
   },
   {
     "id": 24028,
@@ -574,8 +591,8 @@
     "type": "section",
     "native": "Bergwitz",
     "timezone": "Europe/Berlin",
-    "population": 1679,
-    "population_year": null
+    "population": 1393,
+    "population_year": 2026
   },
   {
     "id": 24063,
@@ -637,13 +654,13 @@
     "country_code": "DE",
     "latitude": "51.97431000",
     "longitude": "11.65443000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q699129",
     "type": "section",
     "native": "Biere",
     "timezone": "Europe/Berlin",
-    "population": 2442,
-    "population_year": null
+    "population": 1832,
+    "population_year": 2026
   },
   {
     "id": 24154,
@@ -722,13 +739,64 @@
     "country_code": "DE",
     "latitude": "51.68747000",
     "longitude": "12.27253000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q687880",
     "type": "section",
     "native": "Bobbau",
     "timezone": "Europe/Berlin",
-    "population": 1697,
-    "population_year": null
+    "population": 4414,
+    "population_year": 2026
+  },
+  {
+    "id": 207133,
+    "name": "Börde-Hakel",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.96165600",
+    "longitude": "11.39076300",
+    "county_id": 3808,
+    "wikiDataId": "Q695609",
+    "type": "municipality",
+    "native": "Börde-Hakel",
+    "timezone": "Europe/Berlin",
+    "population": 2847,
+    "population_year": 2025
+  },
+  {
+    "id": 207131,
+    "name": "Bördeaue",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.93196400",
+    "longitude": "11.51290200",
+    "county_id": 3808,
+    "wikiDataId": "Q690259",
+    "type": "municipality",
+    "native": "Bördeaue",
+    "timezone": "Europe/Berlin",
+    "population": 1727,
+    "population_year": 2025
+  },
+  {
+    "id": 207132,
+    "name": "Bördeland",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.00330900",
+    "longitude": "11.63767400",
+    "county_id": 3808,
+    "wikiDataId": "Q550285",
+    "type": "municipality",
+    "native": "Bördeland",
+    "timezone": "Europe/Berlin",
+    "population": 7348,
+    "population_year": 2025
   },
   {
     "id": 24251,
@@ -761,8 +829,8 @@
     "type": "section",
     "native": "Braschwitz",
     "timezone": "Europe/Berlin",
-    "population": 1251,
-    "population_year": null
+    "population": 1193,
+    "population_year": 2026
   },
   {
     "id": 24290,
@@ -790,13 +858,13 @@
     "country_code": "DE",
     "latitude": "51.55790000",
     "longitude": "12.21276000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q119311",
     "type": "section",
     "native": "Brehna",
     "timezone": "Europe/Berlin",
-    "population": 3014,
-    "population_year": null
+    "population": 2858,
+    "population_year": 2026
   },
   {
     "id": 24357,
@@ -812,8 +880,8 @@
     "type": "section",
     "native": "Brumby",
     "timezone": "Europe/Berlin",
-    "population": 1046,
-    "population_year": null
+    "population": 860,
+    "population_year": 2026
   },
   {
     "id": 24410,
@@ -846,8 +914,8 @@
     "type": "section",
     "native": "Burgwerben",
     "timezone": "Europe/Berlin",
-    "population": 1062,
-    "population_year": null
+    "population": 952,
+    "population_year": 2026
   },
   {
     "id": 24514,
@@ -897,8 +965,8 @@
     "type": "section",
     "native": "Cochstedt",
     "timezone": "Europe/Berlin",
-    "population": 1311,
-    "population_year": null
+    "population": 954,
+    "population_year": 2026
   },
   {
     "id": 24548,
@@ -948,8 +1016,8 @@
     "type": "section",
     "native": "DAHLENWARSLEBEN",
     "timezone": "Europe/Berlin",
-    "population": 1424,
-    "population_year": null
+    "population": 1388,
+    "population_year": 2026
   },
   {
     "id": 24596,
@@ -965,8 +1033,8 @@
     "type": "section",
     "native": "Darlingerode",
     "timezone": "Europe/Berlin",
-    "population": 2321,
-    "population_year": null
+    "population": 2391,
+    "population_year": 2026
   },
   {
     "id": 24636,
@@ -982,8 +1050,8 @@
     "type": "section",
     "native": "Derenburg",
     "timezone": "Europe/Berlin",
-    "population": 2716,
-    "population_year": null
+    "population": 2486,
+    "population_year": 2026
   },
   {
     "id": 24643,
@@ -1033,8 +1101,8 @@
     "type": "section",
     "native": "Deuben",
     "timezone": "Europe/Berlin",
-    "population": 1236,
-    "population_year": null
+    "population": 884,
+    "population_year": 2026
   },
   {
     "id": 24674,
@@ -1067,8 +1135,8 @@
     "type": "section",
     "native": "Dieskau",
     "timezone": "Europe/Berlin",
-    "population": 3133,
-    "population_year": null
+    "population": 2834,
+    "population_year": 2026
   },
   {
     "id": 24706,
@@ -1118,8 +1186,8 @@
     "type": "section",
     "native": "Dölbau",
     "timezone": "Europe/Berlin",
-    "population": 1209,
-    "population_year": null
+    "population": 1070,
+    "population_year": 2026
   },
   {
     "id": 24796,
@@ -1135,8 +1203,8 @@
     "type": "section",
     "native": "Döllnitz",
     "timezone": "Europe/Berlin",
-    "population": 1383,
-    "population_year": null
+    "population": 1147,
+    "population_year": 2026
   },
   {
     "id": 24725,
@@ -1147,13 +1215,13 @@
     "country_code": "DE",
     "latitude": "52.09199000",
     "longitude": "11.43757000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q679812",
     "type": "section",
     "native": "Domersleben",
     "timezone": "Europe/Berlin",
-    "population": 1192,
-    "population_year": null
+    "population": 991,
+    "population_year": 2026
   },
   {
     "id": 24772,
@@ -1186,8 +1254,8 @@
     "type": "section",
     "native": "Drübeck",
     "timezone": "Europe/Berlin",
-    "population": 1557,
-    "population_year": null
+    "population": 1483,
+    "population_year": 2026
   },
   {
     "id": 24822,
@@ -1203,8 +1271,8 @@
     "type": "section",
     "native": "Ebendorf",
     "timezone": "Europe/Berlin",
-    "population": 2096,
-    "population_year": null
+    "population": 2001,
+    "population_year": 2026
   },
   {
     "id": 24848,
@@ -1237,8 +1305,8 @@
     "type": "section",
     "native": "Edderitz",
     "timezone": "Europe/Berlin",
-    "population": 1250,
-    "population_year": null
+    "population": 1086,
+    "population_year": 2026
   },
   {
     "id": 24857,
@@ -1283,13 +1351,13 @@
     "country_code": "DE",
     "latitude": "51.97621000",
     "longitude": "11.70971000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q704442",
     "type": "section",
     "native": "Eggersdorf",
     "timezone": "Europe/Berlin",
-    "population": 1224,
-    "population_year": null
+    "population": 966,
+    "population_year": 2026
   },
   {
     "id": 24899,
@@ -1305,8 +1373,8 @@
     "type": "section",
     "native": "Eichenbarleben",
     "timezone": "Europe/Berlin",
-    "population": 1163,
-    "population_year": null
+    "population": 1340,
+    "population_year": 2026
   },
   {
     "id": 24908,
@@ -1317,13 +1385,13 @@
     "country_code": "DE",
     "latitude": "51.94765000",
     "longitude": "11.67538000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q704419",
     "type": "section",
     "native": "Eickendorf",
     "timezone": "Europe/Berlin",
-    "population": 1208,
-    "population_year": null
+    "population": 525,
+    "population_year": 2026
   },
   {
     "id": 24914,
@@ -1356,8 +1424,8 @@
     "type": "city",
     "native": "Eisleben Lutherstadt",
     "timezone": "Europe/Berlin",
-    "population": 22668,
-    "population_year": null
+    "population": 22225,
+    "population_year": 2025
   },
   {
     "id": 24940,
@@ -1407,8 +1475,8 @@
     "type": "section",
     "native": "Erdeborn",
     "timezone": "Europe/Berlin",
-    "population": 1117,
-    "population_year": null
+    "population": 910,
+    "population_year": 2026
   },
   {
     "id": 25062,
@@ -1424,8 +1492,8 @@
     "type": "section",
     "native": "Ermlitz",
     "timezone": "Europe/Berlin",
-    "population": 1468,
-    "population_year": null
+    "population": 1656,
+    "population_year": 2026
   },
   {
     "id": 25072,
@@ -1487,13 +1555,13 @@
     "country_code": "DE",
     "latitude": "52.75996000",
     "longitude": "11.67093000",
-    "county_id": null,
+    "county_id": 3809,
     "wikiDataId": "Q836717",
     "type": "section",
     "native": "Flessau",
     "timezone": "Europe/Berlin",
-    "population": 1048,
-    "population_year": null
+    "population": 756,
+    "population_year": 2026
   },
   {
     "id": 25322,
@@ -1526,8 +1594,8 @@
     "type": "section",
     "native": "Frankleben",
     "timezone": "Europe/Berlin",
-    "population": 1650,
-    "population_year": null
+    "population": 1482,
+    "population_year": 2026
   },
   {
     "id": 25262,
@@ -1555,13 +1623,13 @@
     "country_code": "DE",
     "latitude": "51.64809000",
     "longitude": "12.36555000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q688691",
     "type": "section",
     "native": "Friedersdorf",
     "timezone": "Europe/Berlin",
-    "population": 2028,
-    "population_year": null
+    "population": 1728,
+    "population_year": 2026
   },
   {
     "id": 25285,
@@ -1577,8 +1645,8 @@
     "type": "section",
     "native": "Friedrichsbrunn",
     "timezone": "Europe/Berlin",
-    "population": 1083,
-    "population_year": null
+    "population": 839,
+    "population_year": 2026
   },
   {
     "id": 25292,
@@ -1611,8 +1679,8 @@
     "type": "section",
     "native": "Frose",
     "timezone": "Europe/Berlin",
-    "population": 1549,
-    "population_year": null
+    "population": 1189,
+    "population_year": 2026
   },
   {
     "id": 25364,
@@ -1645,8 +1713,8 @@
     "type": "section",
     "native": "Gatersleben",
     "timezone": "Europe/Berlin",
-    "population": 2589,
-    "population_year": null
+    "population": 2011,
+    "population_year": 2026
   },
   {
     "id": 25428,
@@ -1696,8 +1764,8 @@
     "type": "section",
     "native": "Gernrode",
     "timezone": "Europe/Berlin",
-    "population": 3947,
-    "population_year": null
+    "population": 3303,
+    "population_year": 2026
   },
   {
     "id": 25466,
@@ -1708,13 +1776,13 @@
     "country_code": "DE",
     "latitude": "52.17662000",
     "longitude": "11.73972000",
-    "county_id": null,
+    "county_id": 3805,
     "wikiDataId": "Q702804",
     "type": "section",
     "native": "Gerwisch",
     "timezone": "Europe/Berlin",
-    "population": 2791,
-    "population_year": null
+    "population": 2276,
+    "population_year": 2026
   },
   {
     "id": 25477,
@@ -1730,8 +1798,8 @@
     "type": "section",
     "native": "Geusa",
     "timezone": "Europe/Berlin",
-    "population": 1519,
-    "population_year": null
+    "population": 1483,
+    "population_year": 2026
   },
   {
     "id": 25485,
@@ -1759,13 +1827,13 @@
     "country_code": "DE",
     "latitude": "52.23857000",
     "longitude": "11.68361000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q701275",
     "type": "section",
     "native": "Glindenberg",
     "timezone": "Europe/Berlin",
-    "population": 1346,
-    "population_year": null
+    "population": 1428,
+    "population_year": 2026
   },
   {
     "id": 25517,
@@ -1781,8 +1849,8 @@
     "type": "section",
     "native": "Glöthe",
     "timezone": "Europe/Berlin",
-    "population": 1082,
-    "population_year": null
+    "population": 764,
+    "population_year": 2026
   },
   {
     "id": 25530,
@@ -1832,8 +1900,8 @@
     "type": "section",
     "native": "Görzig",
     "timezone": "Europe/Berlin",
-    "population": 1241,
-    "population_year": null
+    "population": 1087,
+    "population_year": 2026
   },
   {
     "id": 25545,
@@ -1883,8 +1951,8 @@
     "type": "section",
     "native": "Granschütz",
     "timezone": "Europe/Berlin",
-    "population": 1229,
-    "population_year": null
+    "population": 894,
+    "population_year": 2026
   },
   {
     "id": 25600,
@@ -1895,13 +1963,13 @@
     "country_code": "DE",
     "latitude": "51.64682000",
     "longitude": "12.30066000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q649244",
     "type": "section",
     "native": "Greppin",
     "timezone": "Europe/Berlin",
-    "population": 2840,
-    "population_year": null
+    "population": 2168,
+    "population_year": 2026
   },
   {
     "id": 25728,
@@ -1917,8 +1985,8 @@
     "type": "section",
     "native": "Gröbers",
     "timezone": "Europe/Berlin",
-    "population": 2460,
-    "population_year": null
+    "population": 2456,
+    "population_year": 2026
   },
   {
     "id": 25729,
@@ -1968,8 +2036,8 @@
     "type": "section",
     "native": "Groß Ammensleben",
     "timezone": "Europe/Berlin",
-    "population": 1400,
-    "population_year": null
+    "population": 1081,
+    "population_year": 2026
   },
   {
     "id": 25620,
@@ -1985,8 +2053,8 @@
     "type": "section",
     "native": "Groß Börnecke",
     "timezone": "Europe/Berlin",
-    "population": 1763,
-    "population_year": null
+    "population": 1426,
+    "population_year": 2026
   },
   {
     "id": 25635,
@@ -2014,13 +2082,13 @@
     "country_code": "DE",
     "latitude": "52.12139000",
     "longitude": "11.38367000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q688602",
     "type": "section",
     "native": "Groß Rodensleben",
     "timezone": "Europe/Berlin",
-    "population": 1097,
-    "population_year": null
+    "population": 955,
+    "population_year": 2026
   },
   {
     "id": 25638,
@@ -2036,8 +2104,8 @@
     "type": "section",
     "native": "Groß Rosenburg",
     "timezone": "Europe/Berlin",
-    "population": 1811,
-    "population_year": null
+    "population": 1534,
+    "population_year": 2026
   },
   {
     "id": 25639,
@@ -2048,13 +2116,13 @@
     "country_code": "DE",
     "latitude": "52.19143000",
     "longitude": "11.45486000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q688685",
     "type": "section",
     "native": "Groß Santersleben",
     "timezone": "Europe/Berlin",
-    "population": 1126,
-    "population_year": null
+    "population": 773,
+    "population_year": 2026
   },
   {
     "id": 25683,
@@ -2070,8 +2138,8 @@
     "type": "section",
     "native": "Großkayna",
     "timezone": "Europe/Berlin",
-    "population": 1091,
-    "population_year": null
+    "population": 913,
+    "population_year": 2026
   },
   {
     "id": 25685,
@@ -2087,8 +2155,8 @@
     "type": "section",
     "native": "Großkorbetha",
     "timezone": "Europe/Berlin",
-    "population": 2083,
-    "population_year": null
+    "population": 1892,
+    "population_year": 2026
   },
   {
     "id": 25687,
@@ -2104,8 +2172,8 @@
     "type": "section",
     "native": "Großkugel",
     "timezone": "Europe/Berlin",
-    "population": 2272,
-    "population_year": null
+    "population": 2721,
+    "population_year": 2026
   },
   {
     "id": 25715,
@@ -2121,8 +2189,8 @@
     "type": "section",
     "native": "Großörner",
     "timezone": "Europe/Berlin",
-    "population": 2092,
-    "population_year": null
+    "population": 1551,
+    "population_year": 2026
   },
   {
     "id": 25795,
@@ -2138,8 +2206,8 @@
     "type": "section",
     "native": "Günthersdorf",
     "timezone": "Europe/Berlin",
-    "population": 1179,
-    "population_year": null
+    "population": 1294,
+    "population_year": 2026
   },
   {
     "id": 25798,
@@ -2167,13 +2235,13 @@
     "country_code": "DE",
     "latitude": "51.54710000",
     "longitude": "11.97181000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q32048902",
     "type": "section",
     "native": "Gutenberg",
     "timezone": "Europe/Berlin",
-    "population": 1246,
-    "population_year": null
+    "population": 1010,
+    "population_year": 2026
   },
   {
     "id": 25813,
@@ -2184,13 +2252,13 @@
     "country_code": "DE",
     "latitude": "51.99275000",
     "longitude": "11.30283000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q673201",
     "type": "section",
     "native": "Hadmersleben",
     "timezone": "Europe/Berlin",
-    "population": 1953,
-    "population_year": null
+    "population": 1534,
+    "population_year": 2026
   },
   {
     "id": 25844,
@@ -2320,7 +2388,7 @@
     "country_code": "DE",
     "latitude": "51.69051000",
     "longitude": "10.85373000",
-    "county_id": null,
+    "county_id": 3804,
     "wikiDataId": "Q50867",
     "type": "section",
     "native": "Hasselfelde",
@@ -2371,13 +2439,30 @@
     "country_code": "DE",
     "latitude": "51.54891000",
     "longitude": "11.64983000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q701866",
     "type": "section",
     "native": "Hedersleben",
     "timezone": "Europe/Berlin",
-    "population": 1003,
-    "population_year": null
+    "population": 732,
+    "population_year": 2026
+  },
+  {
+    "id": 208030,
+    "name": "Hedersleben, Harz",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.85819800",
+    "longitude": "11.25438400",
+    "county_id": 3804,
+    "wikiDataId": "Q573454",
+    "type": "municipality",
+    "native": "Hedersleben",
+    "timezone": "Europe/Berlin",
+    "population": 1228,
+    "population_year": 2025
   },
   {
     "id": 26020,
@@ -2427,8 +2512,8 @@
     "type": "section",
     "native": "Hermsdorf",
     "timezone": "Europe/Berlin",
-    "population": 1638,
-    "population_year": null
+    "population": 1900,
+    "population_year": 2026
   },
   {
     "id": 26114,
@@ -2461,8 +2546,25 @@
     "type": "section",
     "native": "Heudeber",
     "timezone": "Europe/Berlin",
-    "population": 1252,
-    "population_year": null
+    "population": 1271,
+    "population_year": 2026
+  },
+  {
+    "id": 207018,
+    "name": "Hohe Börde",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.16627200",
+    "longitude": "11.48314200",
+    "county_id": 3802,
+    "wikiDataId": "Q689996",
+    "type": "municipality",
+    "native": "Hohe Börde",
+    "timezone": "Europe/Berlin",
+    "population": 18648,
+    "population_year": 2025
   },
   {
     "id": 26202,
@@ -2473,13 +2575,13 @@
     "country_code": "DE",
     "latitude": "52.10412000",
     "longitude": "11.50473000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q695555",
     "type": "section",
     "native": "Hohendodeleben",
     "timezone": "Europe/Berlin",
-    "population": 1834,
-    "population_year": null
+    "population": 1575,
+    "population_year": 2026
   },
   {
     "id": 26212,
@@ -2512,8 +2614,8 @@
     "type": "section",
     "native": "Hohenthurm",
     "timezone": "Europe/Berlin",
-    "population": 2285,
-    "population_year": null
+    "population": 1697,
+    "population_year": 2026
   },
   {
     "id": 26219,
@@ -2529,8 +2631,8 @@
     "type": "section",
     "native": "Hohenwarsleben",
     "timezone": "Europe/Berlin",
-    "population": 1550,
-    "population_year": null
+    "population": 1855,
+    "population_year": 2026
   },
   {
     "id": 26221,
@@ -2546,8 +2648,8 @@
     "type": "section",
     "native": "Hohenwarthe",
     "timezone": "Europe/Berlin",
-    "population": 1475,
-    "population_year": null
+    "population": 1450,
+    "population_year": 2026
   },
   {
     "id": 26312,
@@ -2558,13 +2660,13 @@
     "country_code": "DE",
     "latitude": "51.50268000",
     "longitude": "11.73844000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q689571",
     "type": "section",
     "native": "Höhnstedt",
     "timezone": "Europe/Berlin",
-    "population": 1645,
-    "population_year": null
+    "population": 1331,
+    "population_year": 2026
   },
   {
     "id": 26230,
@@ -2580,8 +2682,8 @@
     "type": "section",
     "native": "Holleben",
     "timezone": "Europe/Berlin",
-    "population": 1741,
-    "population_year": null
+    "population": 1592,
+    "population_year": 2026
   },
   {
     "id": 26241,
@@ -2592,7 +2694,7 @@
     "country_code": "DE",
     "latitude": "51.77873000",
     "longitude": "13.12756000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q186280",
     "type": "section",
     "native": "Holzdorf",
@@ -2609,13 +2711,13 @@
     "country_code": "DE",
     "latitude": "51.59819000",
     "longitude": "12.30842000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q836702",
     "type": "section",
     "native": "Holzweißig",
     "timezone": "Europe/Berlin",
-    "population": 3250,
-    "population_year": null
+    "population": 2712,
+    "population_year": 2026
   },
   {
     "id": 26269,
@@ -2626,13 +2728,13 @@
     "country_code": "DE",
     "latitude": "52.04510000",
     "longitude": "11.17104000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q585774",
     "type": "section",
     "native": "Hornhausen",
     "timezone": "Europe/Berlin",
-    "population": 1716,
-    "population_year": null
+    "population": 1444,
+    "population_year": 2026
   },
   {
     "id": 26324,
@@ -2665,8 +2767,8 @@
     "type": "section",
     "native": "Hoym",
     "timezone": "Europe/Berlin",
-    "population": 2570,
-    "population_year": null
+    "population": 2186,
+    "population_year": 2026
   },
   {
     "id": 26343,
@@ -2682,8 +2784,25 @@
     "type": "section",
     "native": "Hüttenrode",
     "timezone": "Europe/Berlin",
-    "population": 1204,
-    "population_year": null
+    "population": 881,
+    "population_year": 2026
+  },
+  {
+    "id": 207129,
+    "name": "Huy",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.97588500",
+    "longitude": "10.98033900",
+    "county_id": 3804,
+    "wikiDataId": "Q21170",
+    "type": "municipality",
+    "native": "Huy",
+    "timezone": "Europe/Berlin",
+    "population": 6528,
+    "population_year": 2025
   },
   {
     "id": 26294,
@@ -2699,7 +2818,7 @@
     "type": "section",
     "native": "Huy-neinstedt",
     "timezone": "Europe/Berlin",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -2750,8 +2869,8 @@
     "type": "section",
     "native": "Irxleben",
     "timezone": "Europe/Berlin",
-    "population": 2489,
-    "population_year": null
+    "population": 2399,
+    "population_year": 2026
   },
   {
     "id": 26465,
@@ -2767,8 +2886,8 @@
     "type": "section",
     "native": "Jävenitz",
     "timezone": "Europe/Berlin",
-    "population": 1194,
-    "population_year": null
+    "population": 965,
+    "population_year": 2026
   },
   {
     "id": 26437,
@@ -2818,8 +2937,25 @@
     "type": "section",
     "native": "Jeßnitz",
     "timezone": "Europe/Berlin",
-    "population": 3681,
-    "population_year": null
+    "population": 3089,
+    "population_year": 2026
+  },
+  {
+    "id": 207025,
+    "name": "Kabelsketal",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.42884800",
+    "longitude": "12.11647800",
+    "county_id": 3807,
+    "wikiDataId": "Q630400",
+    "type": "municipality",
+    "native": "Kabelsketal",
+    "timezone": "Europe/Berlin",
+    "population": 8895,
+    "population_year": 2025
   },
   {
     "id": 26486,
@@ -2864,7 +3000,7 @@
     "country_code": "DE",
     "latitude": "50.99414000",
     "longitude": "12.23710000",
-    "county_id": null,
+    "county_id": 3803,
     "wikiDataId": "Q704407",
     "type": "section",
     "native": "Kayna",
@@ -2915,7 +3051,7 @@
     "country_code": "DE",
     "latitude": "52.07005000",
     "longitude": "11.36594000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q688074",
     "type": "section",
     "native": "Klein Wanzleben",
@@ -2932,13 +3068,13 @@
     "country_code": "DE",
     "latitude": "51.88806000",
     "longitude": "12.37070000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q697622",
     "type": "section",
     "native": "Klieken",
     "timezone": "Europe/Berlin",
-    "population": 1111,
-    "population_year": null
+    "population": 936,
+    "population_year": 2026
   },
   {
     "id": 26685,
@@ -3034,13 +3170,13 @@
     "country_code": "DE",
     "latitude": "51.31244000",
     "longitude": "12.13044000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q703831",
     "type": "section",
     "native": "Kötzschau",
     "timezone": "Europe/Berlin",
-    "population": 2057,
-    "population_year": null
+    "population": 1743,
+    "population_year": 2026
   },
   {
     "id": 26753,
@@ -3090,8 +3226,8 @@
     "type": "section",
     "native": "Kropstädt",
     "timezone": "Europe/Berlin",
-    "population": 1364,
-    "population_year": null
+    "population": 1057,
+    "population_year": 2026
   },
   {
     "id": 26781,
@@ -3107,8 +3243,8 @@
     "type": "section",
     "native": "Krumpa",
     "timezone": "Europe/Berlin",
-    "population": 1139,
-    "population_year": null
+    "population": 932,
+    "population_year": 2026
   },
   {
     "id": 26806,
@@ -3158,8 +3294,8 @@
     "type": "section",
     "native": "Langeln",
     "timezone": "Europe/Berlin",
-    "population": 1116,
-    "population_year": null
+    "population": 844,
+    "population_year": 2026
   },
   {
     "id": 26911,
@@ -3175,8 +3311,8 @@
     "type": "section",
     "native": "Langenbogen",
     "timezone": "Europe/Berlin",
-    "population": 1918,
-    "population_year": null
+    "population": 2160,
+    "population_year": 2026
   },
   {
     "id": 26914,
@@ -3192,8 +3328,8 @@
     "type": "section",
     "native": "Langendorf",
     "timezone": "Europe/Berlin",
-    "population": 2568,
-    "population_year": null
+    "population": 2158,
+    "population_year": 2026
   },
   {
     "id": 26915,
@@ -3209,8 +3345,8 @@
     "type": "section",
     "native": "Langeneichstädt",
     "timezone": "Europe/Berlin",
-    "population": 1520,
-    "population_year": null
+    "population": 1159,
+    "population_year": 2026
   },
   {
     "id": 26930,
@@ -3226,8 +3362,8 @@
     "type": "section",
     "native": "Langenstein",
     "timezone": "Europe/Berlin",
-    "population": 1996,
-    "population_year": null
+    "population": 1752,
+    "population_year": 2026
   },
   {
     "id": 26958,
@@ -3260,8 +3396,8 @@
     "type": "section",
     "native": "Leißling",
     "timezone": "Europe/Berlin",
-    "population": 1541,
-    "population_year": null
+    "population": 1413,
+    "population_year": 2026
   },
   {
     "id": 27030,
@@ -3328,8 +3464,8 @@
     "type": "section",
     "native": "Lieskau",
     "timezone": "Europe/Berlin",
-    "population": 2711,
-    "population_year": null
+    "population": 2374,
+    "population_year": 2026
   },
   {
     "id": 27103,
@@ -3340,7 +3476,7 @@
     "country_code": "DE",
     "latitude": "52.03751000",
     "longitude": "12.10788000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q697959",
     "type": "section",
     "native": "Lindau",
@@ -3357,13 +3493,13 @@
     "country_code": "DE",
     "latitude": "51.63533000",
     "longitude": "11.90106000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q708720",
     "type": "section",
     "native": "Löbejün",
     "timezone": "Europe/Berlin",
-    "population": 2247,
-    "population_year": null
+    "population": 1896,
+    "population_year": 2026
   },
   {
     "id": 27187,
@@ -3374,13 +3510,13 @@
     "country_code": "DE",
     "latitude": "51.65393000",
     "longitude": "12.14655000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q1879603",
     "type": "section",
     "native": "Löberitz",
     "timezone": "Europe/Berlin",
-    "population": 1096,
-    "population_year": null
+    "population": 955,
+    "population_year": 2026
   },
   {
     "id": 27126,
@@ -3413,8 +3549,8 @@
     "type": "section",
     "native": "Lochau",
     "timezone": "Europe/Berlin",
-    "population": 1124,
-    "population_year": null
+    "population": 1035,
+    "population_year": 2026
   },
   {
     "id": 27152,
@@ -3430,8 +3566,8 @@
     "type": "section",
     "native": "Lostau",
     "timezone": "Europe/Berlin",
-    "population": 2014,
-    "population_year": null
+    "population": 2043,
+    "population_year": 2026
   },
   {
     "id": 27213,
@@ -3447,8 +3583,8 @@
     "type": "section",
     "native": "Lüderitz",
     "timezone": "Europe/Berlin",
-    "population": 1194,
-    "population_year": null
+    "population": 969,
+    "population_year": 2026
   },
   {
     "id": 27168,
@@ -3527,13 +3663,13 @@
     "country_code": "DE",
     "latitude": "51.72663000",
     "longitude": "11.51264000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q187043",
     "type": "section",
     "native": "Mehringen",
     "timezone": "Europe/Berlin",
-    "population": 1194,
-    "population_year": null
+    "population": 956,
+    "population_year": 2026
   },
   {
     "id": 27387,
@@ -3549,8 +3685,8 @@
     "type": "section",
     "native": "Meitzendorf",
     "timezone": "Europe/Berlin",
-    "population": 1113,
-    "population_year": null
+    "population": 1310,
+    "population_year": 2026
   },
   {
     "id": 27422,
@@ -3617,8 +3753,8 @@
     "type": "section",
     "native": "Möhlau",
     "timezone": "Europe/Berlin",
-    "population": 2225,
-    "population_year": null
+    "population": 1255,
+    "population_year": 2026
   },
   {
     "id": 27578,
@@ -3680,13 +3816,30 @@
     "country_code": "DE",
     "latitude": "51.67192000",
     "longitude": "12.34548000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q695583",
     "type": "section",
     "native": "Muldenstein",
     "timezone": "Europe/Berlin",
-    "population": 2197,
-    "population_year": null
+    "population": 1891,
+    "population_year": 2026
+  },
+  {
+    "id": 207128,
+    "name": "Muldestausee",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.62402900",
+    "longitude": "12.40058700",
+    "county_id": 3801,
+    "wikiDataId": "Q707950",
+    "type": "municipality",
+    "native": "Muldestausee",
+    "timezone": "Europe/Berlin",
+    "population": 11435,
+    "population_year": 2025
   },
   {
     "id": 27548,
@@ -3702,8 +3855,8 @@
     "type": "section",
     "native": "Muschwitz",
     "timezone": "Europe/Berlin",
-    "population": 1176,
-    "population_year": null
+    "population": 972,
+    "population_year": 2026
   },
   {
     "id": 27632,
@@ -3719,8 +3872,8 @@
     "type": "section",
     "native": "Nachterstedt",
     "timezone": "Europe/Berlin",
-    "population": 2232,
-    "population_year": null
+    "population": 1418,
+    "population_year": 2026
   },
   {
     "id": 27648,
@@ -3731,13 +3884,13 @@
     "country_code": "DE",
     "latitude": "51.60178000",
     "longitude": "11.88525000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q32174609",
     "type": "section",
     "native": "Nauendorf",
     "timezone": "Europe/Berlin",
-    "population": 1832,
-    "population_year": null
+    "population": 1563,
+    "population_year": 2026
   },
   {
     "id": 27649,
@@ -3787,8 +3940,8 @@
     "type": "section",
     "native": "NEINSTEDT",
     "timezone": "Europe/Berlin",
-    "population": 2017,
-    "population_year": null
+    "population": 1733,
+    "population_year": 2026
   },
   {
     "id": 27681,
@@ -3804,8 +3957,8 @@
     "type": "section",
     "native": "Nessa",
     "timezone": "Europe/Berlin",
-    "population": 1016,
-    "population_year": null
+    "population": 880,
+    "population_year": 2026
   },
   {
     "id": 27715,
@@ -3838,8 +3991,25 @@
     "type": "section",
     "native": "Neundorf",
     "timezone": "Europe/Berlin",
-    "population": 2315,
-    "population_year": null
+    "population": 1868,
+    "population_year": 2026
+  },
+  {
+    "id": 207019,
+    "name": "Niedere Börde",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.23455000",
+    "longitude": "11.52185300",
+    "county_id": 3802,
+    "wikiDataId": "Q554720",
+    "type": "municipality",
+    "native": "Niedere Börde",
+    "timezone": "Europe/Berlin",
+    "population": 6635,
+    "population_year": 2025
   },
   {
     "id": 27861,
@@ -3855,8 +4025,8 @@
     "type": "section",
     "native": "Niederndodeleben",
     "timezone": "Europe/Berlin",
-    "population": 4307,
-    "population_year": null
+    "population": 4341,
+    "population_year": 2026
   },
   {
     "id": 27890,
@@ -3872,8 +4042,8 @@
     "type": "section",
     "native": "Niemberg",
     "timezone": "Europe/Berlin",
-    "population": 1492,
-    "population_year": null
+    "population": 1321,
+    "population_year": 2026
   },
   {
     "id": 27893,
@@ -3893,6 +4063,23 @@
     "population_year": null
   },
   {
+    "id": 207021,
+    "name": "Nordharz",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.92130900",
+    "longitude": "10.75722100",
+    "county_id": 3804,
+    "wikiDataId": "Q701320",
+    "type": "municipality",
+    "native": "Nordharz",
+    "timezone": "Europe/Berlin",
+    "population": 7550,
+    "population_year": 2025
+  },
+  {
     "id": 27939,
     "name": "Nudersdorf",
     "state_id": 3011,
@@ -3906,8 +4093,25 @@
     "type": "section",
     "native": "Nudersdorf",
     "timezone": "Europe/Berlin",
-    "population": 1049,
-    "population_year": null
+    "population": 860,
+    "population_year": 2026
+  },
+  {
+    "id": 207130,
+    "name": "Oberharz am Brocken",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.76951600",
+    "longitude": "10.80321300",
+    "county_id": 3804,
+    "wikiDataId": "Q703001",
+    "type": "city",
+    "native": "Oberharz am Brocken",
+    "timezone": "Europe/Berlin",
+    "population": 9391,
+    "population_year": 2025
   },
   {
     "id": 28027,
@@ -3923,8 +4127,8 @@
     "type": "section",
     "native": "Oberröblingen",
     "timezone": "Europe/Berlin",
-    "population": 1701,
-    "population_year": null
+    "population": 1425,
+    "population_year": 2026
   },
   {
     "id": 28058,
@@ -3961,6 +4165,23 @@
     "population_year": null
   },
   {
+    "id": 207020,
+    "name": "Oebisfelde-Weferlingen",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.43512400",
+    "longitude": "10.98696200",
+    "county_id": 3802,
+    "wikiDataId": "Q668316",
+    "type": "city",
+    "native": "Oebisfelde-Weferlingen",
+    "timezone": "Europe/Berlin",
+    "population": 12883,
+    "population_year": 2025
+  },
+  {
     "id": 28121,
     "name": "Oppin",
     "state_id": 3011,
@@ -3974,8 +4195,8 @@
     "type": "section",
     "native": "Oppin",
     "timezone": "Europe/Berlin",
-    "population": 1563,
-    "population_year": null
+    "population": 1337,
+    "population_year": 2026
   },
   {
     "id": 28123,
@@ -3986,13 +4207,30 @@
     "country_code": "DE",
     "latitude": "51.79860000",
     "longitude": "12.40583000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q32208345",
-    "type": "city",
+    "type": "section",
     "native": "Oranienbaum",
     "timezone": "Europe/Berlin",
     "population": 3476,
     "population_year": null
+  },
+  {
+    "id": 207134,
+    "name": "Oranienbaum-Wörlitz",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.79801000",
+    "longitude": "12.40473900",
+    "county_id": 3810,
+    "wikiDataId": "Q694755",
+    "type": "city",
+    "native": "Oranienbaum-Wörlitz",
+    "timezone": "Europe/Berlin",
+    "population": 7863,
+    "population_year": 2025
   },
   {
     "id": 28137,
@@ -4054,13 +4292,13 @@
     "country_code": "DE",
     "latitude": "51.45417000",
     "longitude": "11.50456000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q696085",
     "type": "section",
     "native": "Osterhausen",
     "timezone": "Europe/Berlin",
-    "population": 1087,
-    "population_year": null
+    "population": 866,
+    "population_year": 2026
   },
   {
     "id": 28154,
@@ -4076,8 +4314,8 @@
     "type": "section",
     "native": "Osternienburg",
     "timezone": "Europe/Berlin",
-    "population": 2179,
-    "population_year": null
+    "population": 1685,
+    "population_year": 2026
   },
   {
     "id": 28155,
@@ -4127,8 +4365,25 @@
     "type": "section",
     "native": "Peißen",
     "timezone": "Europe/Berlin",
-    "population": 1271,
-    "population_year": null
+    "population": 1074,
+    "population_year": 2026
+  },
+  {
+    "id": 207027,
+    "name": "Petersberg",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.59367700",
+    "longitude": "11.94968600",
+    "county_id": 3807,
+    "wikiDataId": "Q635001",
+    "type": "municipality",
+    "native": "Petersberg",
+    "timezone": "Europe/Berlin",
+    "population": 9221,
+    "population_year": 2025
   },
   {
     "id": 28301,
@@ -4173,13 +4428,13 @@
     "country_code": "DE",
     "latitude": "52.05207000",
     "longitude": "11.80202000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q703864",
     "type": "section",
     "native": "Plötzky",
     "timezone": "Europe/Berlin",
-    "population": 1040,
-    "population_year": null
+    "population": 832,
+    "population_year": 2026
   },
   {
     "id": 28344,
@@ -4190,13 +4445,13 @@
     "country_code": "DE",
     "latitude": "51.57966000",
     "longitude": "11.59931000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q1602039",
     "type": "section",
     "native": "Polleben",
     "timezone": "Europe/Berlin",
-    "population": 1088,
-    "population_year": null
+    "population": 794,
+    "population_year": 2026
   },
   {
     "id": 28365,
@@ -4207,13 +4462,13 @@
     "country_code": "DE",
     "latitude": "51.62324000",
     "longitude": "12.40133000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q595513",
     "type": "section",
     "native": "Pouch",
     "timezone": "Europe/Berlin",
-    "population": 1675,
-    "population_year": null
+    "population": 1548,
+    "population_year": 2026
   },
   {
     "id": 28369,
@@ -4229,8 +4484,8 @@
     "type": "section",
     "native": "Pratau",
     "timezone": "Europe/Berlin",
-    "population": 1861,
-    "population_year": null
+    "population": 1679,
+    "population_year": 2026
   },
   {
     "id": 28379,
@@ -4241,13 +4496,13 @@
     "country_code": "DE",
     "latitude": "51.66077000",
     "longitude": "12.92353000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q573500",
     "type": "section",
     "native": "Prettin",
     "timezone": "Europe/Berlin",
-    "population": 1889,
-    "population_year": null
+    "population": 1562,
+    "population_year": 2026
   },
   {
     "id": 28381,
@@ -4258,7 +4513,7 @@
     "country_code": "DE",
     "latitude": "52.83224000",
     "longitude": "11.26105000",
-    "county_id": null,
+    "county_id": 3800,
     "wikiDataId": "Q702944",
     "type": "section",
     "native": "Pretzier",
@@ -4297,8 +4552,8 @@
     "type": "section",
     "native": "Prittitz",
     "timezone": "Europe/Berlin",
-    "population": 1040,
-    "population_year": null
+    "population": 856,
+    "population_year": 2026
   },
   {
     "id": 28426,
@@ -4331,8 +4586,8 @@
     "type": "section",
     "native": "Queis",
     "timezone": "Europe/Berlin",
-    "population": 1518,
-    "population_year": null
+    "population": 1376,
+    "population_year": 2026
   },
   {
     "id": 28429,
@@ -4348,8 +4603,8 @@
     "type": "section",
     "native": "Quellendorf",
     "timezone": "Europe/Berlin",
-    "population": 1027,
-    "population_year": null
+    "population": 957,
+    "population_year": 2026
   },
   {
     "id": 28430,
@@ -4382,8 +4637,8 @@
     "type": "section",
     "native": "Radegast",
     "timezone": "Europe/Berlin",
-    "population": 1195,
-    "population_year": null
+    "population": 843,
+    "population_year": 2026
   },
   {
     "id": 28447,
@@ -4399,8 +4654,8 @@
     "type": "section",
     "native": "Radis",
     "timezone": "Europe/Berlin",
-    "population": 1342,
-    "population_year": null
+    "population": 1044,
+    "population_year": 2026
   },
   {
     "id": 28450,
@@ -4416,8 +4671,25 @@
     "type": "section",
     "native": "Raguhn",
     "timezone": "Europe/Berlin",
-    "population": 3696,
-    "population_year": null
+    "population": 3327,
+    "population_year": 2026
+  },
+  {
+    "id": 207015,
+    "name": "Raguhn-Jeßnitz",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.70826300",
+    "longitude": "12.26877300",
+    "county_id": 3801,
+    "wikiDataId": "Q701011",
+    "type": "city",
+    "native": "Raguhn-Jeßnitz",
+    "timezone": "Europe/Berlin",
+    "population": 8614,
+    "population_year": 2025
   },
   {
     "id": 28466,
@@ -4428,13 +4700,13 @@
     "country_code": "DE",
     "latitude": "51.61095000",
     "longitude": "12.23812000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q1572272",
     "type": "section",
     "native": "Ramsin",
     "timezone": "Europe/Berlin",
-    "population": 1006,
-    "population_year": null
+    "population": 876,
+    "population_year": 2026
   },
   {
     "id": 28499,
@@ -4450,8 +4722,8 @@
     "type": "section",
     "native": "Raßnitz",
     "timezone": "Europe/Berlin",
-    "population": 1097,
-    "population_year": null
+    "population": 1110,
+    "population_year": 2026
   },
   {
     "id": 28535,
@@ -4467,8 +4739,8 @@
     "type": "section",
     "native": "ReichardtsWerben",
     "timezone": "Europe/Berlin",
-    "population": 1298,
-    "population_year": null
+    "population": 1189,
+    "population_year": 2026
   },
   {
     "id": 28597,
@@ -4484,8 +4756,8 @@
     "type": "section",
     "native": "Reußen",
     "timezone": "Europe/Berlin",
-    "population": 1049,
-    "population_year": null
+    "population": 1000,
+    "population_year": 2026
   },
   {
     "id": 28633,
@@ -4501,8 +4773,8 @@
     "type": "adm4",
     "native": "Rieder",
     "timezone": "Europe/Berlin",
-    "population": 2026,
-    "population_year": null
+    "population": 1723,
+    "population_year": 2026
   },
   {
     "id": 28649,
@@ -4518,8 +4790,8 @@
     "type": "section",
     "native": "Riestedt",
     "timezone": "Europe/Berlin",
-    "population": 1526,
-    "population_year": null
+    "population": 1251,
+    "population_year": 2026
   },
   {
     "id": 28774,
@@ -4535,8 +4807,8 @@
     "type": "section",
     "native": "Röblingen am See",
     "timezone": "Europe/Berlin",
-    "population": 3092,
-    "population_year": null
+    "population": 2641,
+    "population_year": 2026
   },
   {
     "id": 28681,
@@ -4552,8 +4824,8 @@
     "type": "section",
     "native": "Rodleben",
     "timezone": "Europe/Berlin",
-    "population": 1673,
-    "population_year": null
+    "population": 1210,
+    "population_year": 2026
   },
   {
     "id": 28686,
@@ -4586,8 +4858,8 @@
     "type": "section",
     "native": "Roitzsch",
     "timezone": "Europe/Berlin",
-    "population": 2575,
-    "population_year": null
+    "population": 2304,
+    "population_year": 2026
   },
   {
     "id": 28743,
@@ -4598,13 +4870,13 @@
     "country_code": "DE",
     "latitude": "51.46331000",
     "longitude": "11.07576000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q699082",
     "type": "section",
     "native": "Roßla",
     "timezone": "Europe/Berlin",
-    "population": 2319,
-    "population_year": null
+    "population": 2015,
+    "population_year": 2026
   },
   {
     "id": 28744,
@@ -4632,13 +4904,13 @@
     "country_code": "DE",
     "latitude": "51.51636000",
     "longitude": "10.94658000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q699137",
     "type": "section",
     "native": "Rottleberode",
     "timezone": "Europe/Berlin",
-    "population": 1599,
-    "population_year": null
+    "population": 1442,
+    "population_year": 2026
   },
   {
     "id": 28797,
@@ -4654,8 +4926,25 @@
     "type": "section",
     "native": "Rübeland",
     "timezone": "Europe/Berlin",
-    "population": 1201,
-    "population_year": null
+    "population": 703,
+    "population_year": 2026
+  },
+  {
+    "id": 207028,
+    "name": "Salzatal",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.52599200",
+    "longitude": "11.82356800",
+    "county_id": 3807,
+    "wikiDataId": "Q690531",
+    "type": "municipality",
+    "native": "Salzatal",
+    "timezone": "Europe/Berlin",
+    "population": 11177,
+    "population_year": 2025
   },
   {
     "id": 28843,
@@ -4666,13 +4955,13 @@
     "country_code": "DE",
     "latitude": "51.52662000",
     "longitude": "11.82650000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q699133",
     "type": "section",
     "native": "Salzmünde",
     "timezone": "Europe/Berlin",
-    "population": 2536,
-    "population_year": null
+    "population": 2264,
+    "population_year": 2026
   },
   {
     "id": 28844,
@@ -4705,8 +4994,8 @@
     "type": "section",
     "native": "Samswegen",
     "timezone": "Europe/Berlin",
-    "population": 1939,
-    "population_year": null
+    "population": 1796,
+    "population_year": 2026
   },
   {
     "id": 28850,
@@ -4734,13 +5023,30 @@
     "country_code": "DE",
     "latitude": "51.62841000",
     "longitude": "12.26492000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q3187639",
     "type": "section",
     "native": "Sandersdorf",
     "timezone": "Europe/Berlin",
     "population": 6580,
     "population_year": null
+  },
+  {
+    "id": 207016,
+    "name": "Sandersdorf-Brehna",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.55731800",
+    "longitude": "12.21260100",
+    "county_id": 3801,
+    "wikiDataId": "Q2885796",
+    "type": "city",
+    "native": "Sandersdorf-Brehna",
+    "timezone": "Europe/Berlin",
+    "population": 14012,
+    "population_year": 2025
   },
   {
     "id": 28854,
@@ -4790,8 +5096,8 @@
     "type": "section",
     "native": "Schafstädt",
     "timezone": "Europe/Berlin",
-    "population": 2170,
-    "population_year": null
+    "population": 2007,
+    "population_year": 2026
   },
   {
     "id": 28933,
@@ -4807,8 +5113,8 @@
     "type": "section",
     "native": "Schermen",
     "timezone": "Europe/Berlin",
-    "population": 1575,
-    "population_year": null
+    "population": 1457,
+    "population_year": 2026
   },
   {
     "id": 28956,
@@ -4836,13 +5142,13 @@
     "country_code": "DE",
     "latitude": "51.65871000",
     "longitude": "12.42839000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q2091660",
     "type": "section",
     "native": "Schlaitz",
     "timezone": "Europe/Berlin",
-    "population": 1007,
-    "population_year": null
+    "population": 887,
+    "population_year": 2026
   },
   {
     "id": 29006,
@@ -4858,8 +5164,8 @@
     "type": "section",
     "native": "Schneidlingen",
     "timezone": "Europe/Berlin",
-    "population": 1169,
-    "population_year": null
+    "population": 939,
+    "population_year": 2026
   },
   {
     "id": 29012,
@@ -4875,8 +5181,8 @@
     "type": "section",
     "native": "Schochwitz",
     "timezone": "Europe/Berlin",
-    "population": 1295,
-    "population_year": null
+    "population": 1157,
+    "population_year": 2026
   },
   {
     "id": 29114,
@@ -4889,11 +5195,11 @@
     "longitude": "11.86667000",
     "county_id": 3803,
     "wikiDataId": "Q564347",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Schönburg",
     "timezone": "Europe/Berlin",
-    "population": 1029,
-    "population_year": null
+    "population": 953,
+    "population_year": 2025
   },
   {
     "id": 29115,
@@ -4964,6 +5270,23 @@
     "population_year": 2025
   },
   {
+    "id": 207023,
+    "name": "Seegebiet Mansfelder Land",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.46013900",
+    "longitude": "11.67131300",
+    "county_id": 3806,
+    "wikiDataId": "Q537196",
+    "type": "municipality",
+    "native": "Seegebiet Mansfelder Land",
+    "timezone": "Europe/Berlin",
+    "population": 8429,
+    "population_year": 2025
+  },
+  {
     "id": 29152,
     "name": "Seehausen",
     "state_id": 3011,
@@ -4981,6 +5304,40 @@
     "population_year": null
   },
   {
+    "id": 208421,
+    "name": "Seehausen, Börde",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.10056377",
+    "longitude": "11.29677157",
+    "county_id": 3802,
+    "wikiDataId": "Q699347",
+    "type": "section",
+    "native": "Seehausen",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 207029,
+    "name": "Seeland",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.80012700",
+    "longitude": "11.33310600",
+    "county_id": 3808,
+    "wikiDataId": "Q50856",
+    "type": "city",
+    "native": "Seeland",
+    "timezone": "Europe/Berlin",
+    "population": 7420,
+    "population_year": 2025
+  },
+  {
     "id": 29193,
     "name": "Sennewitz",
     "state_id": 3011,
@@ -4989,13 +5346,13 @@
     "country_code": "DE",
     "latitude": "51.54326000",
     "longitude": "11.95218000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q1243845",
     "type": "section",
     "native": "Sennewitz",
     "timezone": "Europe/Berlin",
-    "population": 1684,
-    "population_year": null
+    "population": 1478,
+    "population_year": 2026
   },
   {
     "id": 29203,
@@ -5006,13 +5363,13 @@
     "country_code": "DE",
     "latitude": "51.88163000",
     "longitude": "12.90812000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q1819107",
     "type": "section",
     "native": "Seyda",
     "timezone": "Europe/Berlin",
-    "population": 1043,
-    "population_year": null
+    "population": 919,
+    "population_year": 2026
   },
   {
     "id": 29222,
@@ -5028,8 +5385,8 @@
     "type": "section",
     "native": "Siersleben",
     "timezone": "Europe/Berlin",
-    "population": 1575,
-    "population_year": null
+    "population": 1122,
+    "population_year": 2026
   },
   {
     "id": 29267,
@@ -5062,8 +5419,8 @@
     "type": "section",
     "native": "Spergau",
     "timezone": "Europe/Berlin",
-    "population": 1095,
-    "population_year": null
+    "population": 1061,
+    "population_year": 2026
   },
   {
     "id": 29339,
@@ -5079,8 +5436,8 @@
     "type": "section",
     "native": "Stapelburg",
     "timezone": "Europe/Berlin",
-    "population": 1386,
-    "population_year": null
+    "population": 1515,
+    "population_year": 2026
   },
   {
     "id": 29347,
@@ -5113,8 +5470,8 @@
     "type": "section",
     "native": "Stedten",
     "timezone": "Europe/Berlin",
-    "population": 1115,
-    "population_year": null
+    "population": 784,
+    "population_year": 2026
   },
   {
     "id": 29398,
@@ -5185,6 +5542,40 @@
     "population_year": null
   },
   {
+    "id": 207024,
+    "name": "Südharz",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.46316600",
+    "longitude": "11.07713800",
+    "county_id": 3806,
+    "wikiDataId": "Q5014",
+    "type": "municipality",
+    "native": "Südharz",
+    "timezone": "Europe/Berlin",
+    "population": 8734,
+    "population_year": 2025
+  },
+  {
+    "id": 207017,
+    "name": "Südliches Anhalt",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.67209500",
+    "longitude": "12.07280800",
+    "county_id": 3801,
+    "wikiDataId": "Q703023",
+    "type": "city",
+    "native": "Südliches Anhalt",
+    "timezone": "Europe/Berlin",
+    "population": 12778,
+    "population_year": 2025
+  },
+  {
     "id": 29505,
     "name": "Süplingen",
     "state_id": 3011,
@@ -5193,13 +5584,13 @@
     "country_code": "DE",
     "latitude": "52.28759000",
     "longitude": "11.32450000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q663684",
     "type": "section",
     "native": "Süplingen",
     "timezone": "Europe/Berlin",
-    "population": 1065,
-    "population_year": null
+    "population": 846,
+    "population_year": 2026
   },
   {
     "id": 29517,
@@ -5244,13 +5635,13 @@
     "country_code": "DE",
     "latitude": "51.55887000",
     "longitude": "11.95482000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q1984932",
     "type": "section",
     "native": "Teicha",
     "timezone": "Europe/Berlin",
-    "population": 1479,
-    "population_year": null
+    "population": 1157,
+    "population_year": 2026
   },
   {
     "id": 29567,
@@ -5261,7 +5652,7 @@
     "country_code": "DE",
     "latitude": "51.88842000",
     "longitude": "12.64587000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q141158094",
     "type": "section",
     "native": "Teuchel",
@@ -5329,13 +5720,13 @@
     "country_code": "DE",
     "latitude": "51.65268000",
     "longitude": "12.22756000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q685220",
     "type": "section",
     "native": "Thalheim",
     "timezone": "Europe/Berlin",
-    "population": 1558,
-    "population_year": null
+    "population": 1571,
+    "population_year": 2026
   },
   {
     "id": 29589,
@@ -5351,8 +5742,8 @@
     "type": "section",
     "native": "Theißen",
     "timezone": "Europe/Berlin",
-    "population": 1977,
-    "population_year": null
+    "population": 1606,
+    "population_year": 2026
   },
   {
     "id": 29615,
@@ -5368,8 +5759,8 @@
     "type": "section",
     "native": "Timmenrode",
     "timezone": "Europe/Berlin",
-    "population": 1116,
-    "population_year": null
+    "population": 922,
+    "population_year": 2026
   },
   {
     "id": 29630,
@@ -5385,8 +5776,8 @@
     "type": "section",
     "native": "Tollwitz",
     "timezone": "Europe/Berlin",
-    "population": 1252,
-    "population_year": null
+    "population": 1116,
+    "population_year": 2026
   },
   {
     "id": 29651,
@@ -5414,13 +5805,13 @@
     "country_code": "DE",
     "latitude": "52.28923000",
     "longitude": "12.18423000",
-    "county_id": null,
+    "county_id": 3805,
     "wikiDataId": "Q706395",
     "type": "section",
     "native": "Tucheim",
     "timezone": "Europe/Berlin",
-    "population": 1377,
-    "population_year": null
+    "population": 1137,
+    "population_year": 2026
   },
   {
     "id": 29714,
@@ -5436,8 +5827,8 @@
     "type": "section",
     "native": "Uchtspringe",
     "timezone": "Europe/Berlin",
-    "population": 1385,
-    "population_year": null
+    "population": 1139,
+    "population_year": 2026
   },
   {
     "id": 29726,
@@ -5453,8 +5844,8 @@
     "type": "section",
     "native": "Uenglingen",
     "timezone": "Europe/Berlin",
-    "population": 1053,
-    "population_year": null
+    "population": 796,
+    "population_year": 2026
   },
   {
     "id": 29732,
@@ -5465,13 +5856,13 @@
     "country_code": "DE",
     "latitude": "51.49859000",
     "longitude": "10.98066000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q698213",
     "type": "section",
     "native": "Uftrungen",
     "timezone": "Europe/Berlin",
-    "population": 1122,
-    "population_year": null
+    "population": 865,
+    "population_year": 2026
   },
   {
     "id": 29736,
@@ -5487,8 +5878,8 @@
     "type": "section",
     "native": "Uichteritz",
     "timezone": "Europe/Berlin",
-    "population": 1455,
-    "population_year": null
+    "population": 1214,
+    "population_year": 2026
   },
   {
     "id": 29741,
@@ -5516,13 +5907,13 @@
     "country_code": "DE",
     "latitude": "51.93284000",
     "longitude": "11.51281000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q694968",
     "type": "section",
     "native": "Unseburg",
     "timezone": "Europe/Berlin",
-    "population": 1294,
-    "population_year": null
+    "population": 1048,
+    "population_year": 2026
   },
   {
     "id": 29818,
@@ -5538,8 +5929,8 @@
     "type": "section",
     "native": "Veckenstedt",
     "timezone": "Europe/Berlin",
-    "population": 1433,
-    "population_year": null
+    "population": 1201,
+    "population_year": 2026
   },
   {
     "id": 29864,
@@ -5550,13 +5941,13 @@
     "country_code": "DE",
     "latitude": "51.84698000",
     "longitude": "12.35208000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q631408",
     "type": "section",
     "native": "Vockerode",
     "timezone": "Europe/Berlin",
-    "population": 1741,
-    "population_year": null
+    "population": 1364,
+    "population_year": 2026
   },
   {
     "id": 29876,
@@ -5567,13 +5958,13 @@
     "country_code": "DE",
     "latitude": "51.56267000",
     "longitude": "11.55658000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q2532251",
     "type": "section",
     "native": "Volkstedt",
     "timezone": "Europe/Berlin",
-    "population": 1307,
-    "population_year": null
+    "population": 910,
+    "population_year": 2026
   },
   {
     "id": 29893,
@@ -5606,8 +5997,8 @@
     "type": "section",
     "native": "Wahlitz",
     "timezone": "Europe/Berlin",
-    "population": 1027,
-    "population_year": null
+    "population": 813,
+    "population_year": 2026
   },
   {
     "id": 29974,
@@ -5652,9 +6043,9 @@
     "country_code": "DE",
     "latitude": "51.58029000",
     "longitude": "11.92888000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q2160109",
-    "type": "city",
+    "type": "section",
     "native": "Wallwitz",
     "timezone": "Europe/Berlin",
     "population": 1124,
@@ -5674,8 +6065,8 @@
     "type": "section",
     "native": "Wansleben",
     "timezone": "Europe/Berlin",
-    "population": 1862,
-    "population_year": null
+    "population": 1433,
+    "population_year": 2026
   },
   {
     "id": 30011,
@@ -5686,13 +6077,30 @@
     "country_code": "DE",
     "latitude": "52.06087000",
     "longitude": "11.44080000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q706249",
     "type": "section",
     "native": "Wanzleben",
     "timezone": "Europe/Berlin",
-    "population": 5397,
-    "population_year": null
+    "population": 4779,
+    "population_year": 2026
+  },
+  {
+    "id": 208401,
+    "name": "Wanzleben-Börde",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.06059000",
+    "longitude": "11.44516600",
+    "county_id": 3802,
+    "wikiDataId": "Q700769",
+    "type": "city",
+    "native": "Wanzleben-Börde",
+    "timezone": "Europe/Berlin",
+    "population": 13641,
+    "population_year": 2025
   },
   {
     "id": 30034,
@@ -5708,8 +6116,8 @@
     "type": "section",
     "native": "Wasserleben",
     "timezone": "Europe/Berlin",
-    "population": 1509,
-    "population_year": null
+    "population": 1205,
+    "population_year": 2026
   },
   {
     "id": 30047,
@@ -5725,8 +6133,8 @@
     "type": "section",
     "native": "Weddersleben",
     "timezone": "Europe/Berlin",
-    "population": 1086,
-    "population_year": null
+    "population": 917,
+    "population_year": 2026
   },
   {
     "id": 30054,
@@ -5754,13 +6162,13 @@
     "country_code": "DE",
     "latitude": "52.31205000",
     "longitude": "11.05791000",
-    "county_id": null,
+    "county_id": 3802,
     "wikiDataId": "Q2554197",
     "type": "section",
     "native": "Weferlingen",
     "timezone": "Europe/Berlin",
-    "population": 2444,
-    "population_year": null
+    "population": 2127,
+    "population_year": 2026
   },
   {
     "id": 30057,
@@ -5827,8 +6235,8 @@
     "type": "section",
     "native": "Wellen",
     "timezone": "Europe/Berlin",
-    "population": 1328,
-    "population_year": null
+    "population": 1310,
+    "population_year": 2026
   },
   {
     "id": 30147,
@@ -5839,13 +6247,13 @@
     "country_code": "DE",
     "latitude": "52.00304000",
     "longitude": "11.63851000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q702137",
     "type": "section",
     "native": "Welsleben",
     "timezone": "Europe/Berlin",
-    "population": 1904,
-    "population_year": null
+    "population": 1487,
+    "population_year": 2026
   },
   {
     "id": 30184,
@@ -5873,13 +6281,13 @@
     "country_code": "DE",
     "latitude": "51.96328000",
     "longitude": "11.39265000",
-    "county_id": null,
+    "county_id": 3808,
     "wikiDataId": "Q687563",
     "type": "section",
     "native": "Westeregeln",
     "timezone": "Europe/Berlin",
-    "population": 2099,
-    "population_year": null
+    "population": 1599,
+    "population_year": 2026
   },
   {
     "id": 30207,
@@ -5895,8 +6303,8 @@
     "type": "section",
     "native": "Westerhausen",
     "timezone": "Europe/Berlin",
-    "population": 2169,
-    "population_year": null
+    "population": 1865,
+    "population_year": 2026
   },
   {
     "id": 30226,
@@ -5924,13 +6332,30 @@
     "country_code": "DE",
     "latitude": "51.58604000",
     "longitude": "11.80630000",
-    "county_id": null,
+    "county_id": 3807,
     "wikiDataId": "Q694558",
     "type": "section",
     "native": "Wettin",
     "timezone": "Europe/Berlin",
     "population": 2355,
     "population_year": null
+  },
+  {
+    "id": 207026,
+    "name": "Wettin-Löbejün",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.63741900",
+    "longitude": "11.90171900",
+    "county_id": 3807,
+    "wikiDataId": "Q703029",
+    "type": "city",
+    "native": "Wettin-Löbejün",
+    "timezone": "Europe/Berlin",
+    "population": 9447,
+    "population_year": 2025
   },
   {
     "id": 30242,
@@ -5941,13 +6366,13 @@
     "country_code": "DE",
     "latitude": "51.66526000",
     "longitude": "11.52723000",
-    "county_id": null,
+    "county_id": 3806,
     "wikiDataId": "Q819026",
     "type": "section",
     "native": "Wiederstedt",
     "timezone": "Europe/Berlin",
-    "population": 1159,
-    "population_year": null
+    "population": 909,
+    "population_year": 2026
   },
   {
     "id": 30307,
@@ -5980,8 +6405,8 @@
     "type": "section",
     "native": "Wippra",
     "timezone": "Europe/Berlin",
-    "population": 1621,
-    "population_year": null
+    "population": 1205,
+    "population_year": 2026
   },
   {
     "id": 30351,
@@ -6031,8 +6456,8 @@
     "type": "section",
     "native": "Wolper",
     "timezone": "Europe/Berlin",
-    "population": 1292,
-    "population_year": null
+    "population": 1049,
+    "population_year": 2026
   },
   {
     "id": 30394,
@@ -6077,13 +6502,13 @@
     "country_code": "DE",
     "latitude": "51.84172000",
     "longitude": "12.42116000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q518275",
     "type": "section",
     "native": "Wörlitz",
     "timezone": "Europe/Berlin",
-    "population": 1430,
-    "population_year": null
+    "population": 1291,
+    "population_year": 2026
   },
   {
     "id": 30413,
@@ -6099,8 +6524,8 @@
     "type": "section",
     "native": "Wulfen",
     "timezone": "Europe/Berlin",
-    "population": 1171,
-    "population_year": null
+    "population": 928,
+    "population_year": 2026
   },
   {
     "id": 30465,
@@ -6111,13 +6536,30 @@
     "country_code": "DE",
     "latitude": "51.91410000",
     "longitude": "12.78561000",
-    "county_id": null,
+    "county_id": 3810,
     "wikiDataId": "Q140926",
     "type": "section",
     "native": "Zahna",
     "timezone": "Europe/Berlin",
     "population": 3883,
     "population_year": null
+  },
+  {
+    "id": 207135,
+    "name": "Zahna-Elster",
+    "state_id": 3011,
+    "state_code": "ST",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.82956100",
+    "longitude": "12.82944200",
+    "county_id": 3810,
+    "wikiDataId": "Q143401",
+    "type": "city",
+    "native": "Zahna-Elster",
+    "timezone": "Europe/Berlin",
+    "population": 8910,
+    "population_year": 2025
   },
   {
     "id": 30470,
@@ -6133,8 +6575,8 @@
     "type": "section",
     "native": "Zappendorf",
     "timezone": "Europe/Berlin",
-    "population": 1592,
-    "population_year": null
+    "population": 1293,
+    "population_year": 2026
   },
   {
     "id": 30482,
@@ -6218,8 +6660,8 @@
     "type": "section",
     "native": "Zöschen",
     "timezone": "Europe/Berlin",
-    "population": 1074,
-    "population_year": null
+    "population": 937,
+    "population_year": 2026
   },
   {
     "id": 30520,
@@ -6235,8 +6677,8 @@
     "type": "section",
     "native": "Zscherben",
     "timezone": "Europe/Berlin",
-    "population": 1600,
-    "population_year": null
+    "population": 1306,
+    "population_year": 2026
   },
   {
     "id": 30521,
@@ -6247,13 +6689,13 @@
     "country_code": "DE",
     "latitude": "51.61087000",
     "longitude": "12.26755000",
-    "county_id": null,
+    "county_id": 3801,
     "wikiDataId": "Q227238",
     "type": "section",
     "native": "Zscherndorf",
     "timezone": "Europe/Berlin",
-    "population": 1852,
-    "population_year": null
+    "population": 1769,
+    "population_year": 2026
   },
   {
     "id": 30524,
@@ -6269,7 +6711,7 @@
     "type": "section",
     "native": "Zschornewitz",
     "timezone": "Europe/Berlin",
-    "population": 2936,
-    "population_year": null
+    "population": 2277,
+    "population_year": 2026
   }
 ]

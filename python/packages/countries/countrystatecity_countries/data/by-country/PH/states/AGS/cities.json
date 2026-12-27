@@ -1,5 +1,39 @@
 [
   {
+    "id": 221679,
+    "name": "Alegria",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.50667000",
+    "longitude": "126.01194000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Alegria",
+    "timezone": "Asia/Manila",
+    "population": 8012,
+    "population_year": 2024
+  },
+  {
+    "id": 221673,
+    "name": "Aurora",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.59306000",
+    "longitude": "125.83750000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Aurora",
+    "timezone": "Asia/Manila",
+    "population": 2976,
+    "population_year": 2024
+  },
+  {
     "id": 81415,
     "name": "Bah-Bah",
     "state_id": 1326,
@@ -85,6 +119,23 @@
     "population_year": null
   },
   {
+    "id": 221648,
+    "name": "Borbon",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.48417000",
+    "longitude": "125.89306000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Borbon",
+    "timezone": "Asia/Manila",
+    "population": 2962,
+    "population_year": 2024
+  },
+  {
     "id": 81892,
     "name": "Bunawan",
     "state_id": 1326,
@@ -149,7 +200,7 @@
     "type": "adm3",
     "native": "Concepcion",
     "timezone": "Asia/Manila",
-    "population": 45737,
+    "population": null,
     "population_year": null
   },
   {
@@ -187,6 +238,23 @@
     "population_year": null
   },
   {
+    "id": 230004,
+    "name": "Esperanza",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.67600000",
+    "longitude": "125.64540000",
+    "county_id": null,
+    "wikiDataId": "Q627077",
+    "type": "municipality",
+    "native": "Esperanza",
+    "timezone": "Asia/Manila",
+    "population": 59065,
+    "population_year": 2024
+  },
+  {
     "id": 82612,
     "name": "Guadalupe",
     "state_id": 1326,
@@ -200,8 +268,8 @@
     "type": "section",
     "native": "Guadalupe",
     "timezone": "Asia/Manila",
-    "population": 3381,
-    "population_year": null
+    "population": 4184,
+    "population_year": 2024
   },
   {
     "id": 144441,
@@ -235,6 +303,40 @@
     "native": "Lapinigan",
     "timezone": "Asia/Manila",
     "population": 4788,
+    "population_year": 2024
+  },
+  {
+    "id": 221583,
+    "name": "Libertad",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.10750000",
+    "longitude": "126.02639000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Libertad",
+    "timezone": "Asia/Manila",
+    "population": 7478,
+    "population_year": 2024
+  },
+  {
+    "id": 230005,
+    "name": "Loreto",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.18560000",
+    "longitude": "125.85380000",
+    "county_id": null,
+    "wikiDataId": "Q627120",
+    "type": "municipality",
+    "native": "Loreto",
+    "timezone": "Asia/Manila",
+    "population": 43761,
     "population_year": 2024
   },
   {
@@ -299,11 +401,28 @@
     "longitude": "125.91163380",
     "county_id": null,
     "wikiDataId": "Q627144",
-    "type": "adm2",
+    "type": "municipality",
     "native": "Prosperidad",
     "timezone": "Asia/Manila",
     "population": 90162,
-    "population_year": null
+    "population_year": 2024
+  },
+  {
+    "id": 230006,
+    "name": "Rosario",
+    "state_id": 1326,
+    "state_code": "AGS",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "8.38140000",
+    "longitude": "126.00150000",
+    "county_id": null,
+    "wikiDataId": "Q627167",
+    "type": "municipality",
+    "native": "Rosario",
+    "timezone": "Asia/Manila",
+    "population": 51207,
+    "population_year": 2024
   },
   {
     "id": 84421,
@@ -523,8 +642,8 @@
     "type": "municipality",
     "native": "Veruela",
     "timezone": "Asia/Manila",
-    "population": 18114,
-    "population_year": null
+    "population": 43085,
+    "population_year": 2024
   },
   {
     "id": 145783,

@@ -99,7 +99,7 @@
     "native": "जिरीबाम",
     "timezone": "Asia/Kolkata",
     "population": 7343,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 132341,
@@ -132,7 +132,7 @@
     "type": "adm2",
     "native": "कामजोंग",
     "timezone": "Asia/Kolkata",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -167,7 +167,7 @@
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 24239,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 165004,
@@ -178,13 +178,13 @@
     "country_code": "IN",
     "latitude": "24.49750000",
     "longitude": "93.77791000",
-    "county_id": null,
+    "county_id": 10860,
     "wikiDataId": "Q2625382",
-    "type": "city",
+    "type": "municipality",
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 19893,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 164974,
@@ -201,7 +201,7 @@
     "native": null,
     "timezone": "Asia/Kolkata",
     "population": 22512,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 153528,
@@ -217,7 +217,7 @@
     "type": "city",
     "native": "नोनी",
     "timezone": "Asia/Kolkata",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -234,7 +234,7 @@
     "type": "city",
     "native": "फ़ेरज़ावल",
     "timezone": "Asia/Kolkata",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -269,7 +269,7 @@
     "native": "तामेंगलांग",
     "timezone": "Asia/Kolkata",
     "population": 19363,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 153524,
@@ -285,7 +285,7 @@
     "type": "city",
     "native": "टेंग्नौपाल",
     "timezone": "Asia/Kolkata",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -303,7 +303,7 @@
     "native": "थौबल",
     "timezone": "Asia/Kolkata",
     "population": 45947,
-    "population_year": null
+    "population_year": 2011
   },
   {
     "id": 134264,
@@ -312,14 +312,14 @@
     "state_code": "MN",
     "country_id": 101,
     "country_code": "IN",
-    "latitude": "25.04828000",
-    "longitude": "94.35883000",
-    "county_id": null,
-    "wikiDataId": "Q735101",
-    "type": "city",
+    "latitude": "25.11957000",
+    "longitude": "94.36417000",
+    "county_id": 11789,
+    "wikiDataId": "Q1025291",
+    "type": "locality",
     "native": "उखरूल",
     "timezone": "Asia/Kolkata",
     "population": 27187,
-    "population_year": null
+    "population_year": 2011
   }
 ]

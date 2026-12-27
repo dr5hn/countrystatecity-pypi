@@ -51,6 +51,23 @@
     "population_year": 2020
   },
   {
+    "id": 204316,
+    "name": "Augusta",
+    "state_id": 1429,
+    "state_code": "WV",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.29537870",
+    "longitude": "-78.63779120",
+    "county_id": 1107,
+    "wikiDataId": "Q653523",
+    "type": "locality",
+    "native": "Augusta",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 111817,
     "name": "Barboursville",
     "state_id": 1429,
@@ -219,6 +236,23 @@
     "timezone": "America/New_York",
     "population": 2605,
     "population_year": null
+  },
+  {
+    "id": 204292,
+    "name": "Bethlehem",
+    "state_id": 1429,
+    "state_code": "WV",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "40.04650300",
+    "longitude": "-80.68089900",
+    "county_id": 1999,
+    "wikiDataId": "Q2524842",
+    "type": "village",
+    "native": "Bethlehem",
+    "timezone": "America/New_York",
+    "population": 2605,
+    "population_year": 2020
   },
   {
     "id": 112429,
@@ -1453,7 +1487,7 @@
     "country_code": "US",
     "latitude": "39.18119800",
     "longitude": "-81.51361600",
-    "county_id": null,
+    "county_id": 2922,
     "wikiDataId": "Q2795912",
     "type": "locality",
     "native": "Mineral Wells",
@@ -2495,8 +2529,8 @@
     "type": "locality",
     "native": "Washington",
     "timezone": "America/New_York",
-    "population": 1192,
-    "population_year": null
+    "population": 1151,
+    "population_year": 2020
   },
   {
     "id": 128681,

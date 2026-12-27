@@ -31,7 +31,7 @@
     "native": "Baildon",
     "timezone": "Europe/London",
     "population": 17053,
-    "population_year": null
+    "population_year": 2021
   },
   {
     "id": 48515,
@@ -167,7 +167,7 @@
     "native": "Keighley",
     "timezone": "Europe/London",
     "population": 57339,
-    "population_year": null
+    "population_year": 2021
   },
   {
     "id": 50547,
@@ -221,6 +221,23 @@
     "population_year": 2021
   },
   {
+    "id": 223133,
+    "name": "Saltaire",
+    "state_id": 2529,
+    "state_code": "BRD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.83333000",
+    "longitude": "-1.78333000",
+    "county_id": null,
+    "wikiDataId": "Q838920",
+    "type": "village",
+    "native": null,
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 51284,
     "name": "Shipley",
     "state_id": 2529,
@@ -234,8 +251,8 @@
     "type": "section",
     "native": "Shipley",
     "timezone": "Europe/London",
-    "population": 28544,
-    "population_year": null
+    "population": 28694,
+    "population_year": 2011
   },
   {
     "id": 51307,
@@ -269,6 +286,23 @@
     "native": "Steeton",
     "timezone": "Europe/London",
     "population": 5020,
+    "population_year": 2021
+  },
+  {
+    "id": 209012,
+    "name": "Thornton",
+    "state_id": 2529,
+    "state_code": "BRD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.78980000",
+    "longitude": "-1.85040000",
+    "county_id": null,
+    "wikiDataId": "Q2406502",
+    "type": "village",
+    "native": "Thornton",
+    "timezone": "Europe/London",
+    "population": 5410,
     "population_year": 2021
   },
   {

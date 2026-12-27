@@ -12,7 +12,7 @@ Example:
     >>> french_countries = get_translations_by_language("fr")
 """
 
-__version__ = "3.1.1"
+__version__ = "3.1.2"
 
 from .api import (
     get_all_translations,

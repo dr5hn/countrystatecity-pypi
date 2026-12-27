@@ -11,7 +11,7 @@
     "county_id": null,
     "wikiDataId": "Q378225",
     "type": "city",
-    "native": "萩",
+    "native": "萩市",
     "timezone": "Asia/Tokyo",
     "population": 44626,
     "population_year": 2020
@@ -26,16 +26,16 @@
     "latitude": "33.95500000",
     "longitude": "131.95000000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "adm2",
-    "native": "ひかり",
+    "wikiDataId": "Q823502",
+    "type": "city",
+    "native": "光市",
     "timezone": "Asia/Tokyo",
     "population": 49013,
     "population_year": null
   },
   {
     "id": 63474,
-    "name": "Hikari Shi",
+    "name": "Hikari, Yamaguchi",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -69,7 +69,7 @@
   },
   {
     "id": 63623,
-    "name": "Iwakuni Shi",
+    "name": "Iwakuni",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -82,6 +82,23 @@
     "native": "岩国市",
     "timezone": "Asia/Tokyo",
     "population": 129125,
+    "population_year": 2020
+  },
+  {
+    "id": 220259,
+    "name": "Kaminoseki",
+    "state_id": 835,
+    "state_code": "35",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "33.83338000",
+    "longitude": "132.10932000",
+    "county_id": null,
+    "wikiDataId": "Q1203220",
+    "type": "town",
+    "native": "上関町",
+    "timezone": "Asia/Tokyo",
+    "population": 2342,
     "population_year": 2020
   },
   {
@@ -103,7 +120,7 @@
   },
   {
     "id": 63975,
-    "name": "Mine Shi",
+    "name": "Mine",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -113,10 +130,10 @@
     "county_id": null,
     "wikiDataId": "Q749885",
     "type": "city",
-    "native": "峰市",
+    "native": "美祢市",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 23247,
+    "population_year": 2020
   },
   {
     "id": 64074,
@@ -145,12 +162,12 @@
     "latitude": "34.10000000",
     "longitude": "131.40000000",
     "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
+    "wikiDataId": "Q49358813",
+    "type": "section",
     "native": "小郡下郷",
     "timezone": "Asia/Tokyo",
-    "population": 23516,
-    "population_year": null
+    "population": 9932,
+    "population_year": 2020
   },
   {
     "id": 64211,
@@ -162,7 +179,7 @@
     "latitude": "34.00139000",
     "longitude": "131.18361000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q856023",
     "type": "city",
     "native": "小野田",
     "timezone": "Asia/Tokyo",
@@ -171,7 +188,7 @@
   },
   {
     "id": 64284,
-    "name": "Sanyōonoda Shi",
+    "name": "San'yō-Onoda",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -188,7 +205,7 @@
   },
   {
     "id": 64334,
-    "name": "Shimonoseki Shi",
+    "name": "Shimonoseki",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -205,7 +222,7 @@
   },
   {
     "id": 64371,
-    "name": "Shūnan Shi",
+    "name": "Shūnan",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -221,6 +238,23 @@
     "population_year": 2020
   },
   {
+    "id": 220245,
+    "name": "Tabuse",
+    "state_id": 835,
+    "state_code": "35",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "33.95469444",
+    "longitude": "132.04141667",
+    "county_id": null,
+    "wikiDataId": "Q1205014",
+    "type": "town",
+    "native": "田布施町",
+    "timezone": "Asia/Tokyo",
+    "population": 14483,
+    "population_year": 2020
+  },
+  {
     "id": 64499,
     "name": "Tokuyama",
     "state_id": 835,
@@ -230,7 +264,7 @@
     "latitude": "34.05000000",
     "longitude": "131.81667000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q1131980",
     "type": "city",
     "native": "徳山",
     "timezone": "Asia/Tokyo",
@@ -249,14 +283,31 @@
     "county_id": null,
     "wikiDataId": "Q468765",
     "type": "city",
-    "native": "宇部",
+    "native": "宇部市",
     "timezone": "Asia/Tokyo",
     "population": 162570,
     "population_year": 2020
   },
   {
+    "id": 213552,
+    "name": "Waki",
+    "state_id": 835,
+    "state_code": "35",
+    "country_id": 109,
+    "country_code": "JP",
+    "latitude": "34.20238889",
+    "longitude": "132.22019444",
+    "county_id": null,
+    "wikiDataId": "Q1354919",
+    "type": "town",
+    "native": "和木町",
+    "timezone": "Asia/Tokyo",
+    "population": 6034,
+    "population_year": 2020
+  },
+  {
     "id": 64641,
-    "name": "Yamaguchi Shi",
+    "name": "Yamaguchi",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -273,7 +324,7 @@
   },
   {
     "id": 64653,
-    "name": "Yanai Shi",
+    "name": "Yanai",
     "state_id": 835,
     "state_code": "35",
     "country_id": 109,
@@ -283,9 +334,9 @@
     "county_id": null,
     "wikiDataId": "Q819678",
     "type": "city",
-    "native": "柳井氏",
+    "native": "柳井市",
     "timezone": "Asia/Tokyo",
-    "population": null,
-    "population_year": null
+    "population": 30799,
+    "population_year": 2020
   }
 ]

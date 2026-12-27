@@ -14,7 +14,7 @@
     "native": "Bagamanoc",
     "timezone": "Asia/Manila",
     "population": 10403,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81566,
@@ -68,6 +68,23 @@
     "population_year": 2024
   },
   {
+    "id": 221632,
+    "name": "Cabugao",
+    "state_id": 1301,
+    "state_code": "CAT",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.59620000",
+    "longitude": "124.28040000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Cabugao",
+    "timezone": "Asia/Manila",
+    "population": 3221,
+    "population_year": 2024
+  },
+  {
     "id": 82151,
     "name": "Caramoran",
     "state_id": 1301,
@@ -82,7 +99,7 @@
     "native": "Caramoran",
     "timezone": "Asia/Manila",
     "population": 30124,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82592,
@@ -103,7 +120,7 @@
   },
   {
     "id": 83489,
-    "name": "Manamrag",
+    "name": "Manambrag",
     "state_id": 1301,
     "state_code": "CAT",
     "country_id": 174,
@@ -113,10 +130,10 @@
     "county_id": null,
     "wikiDataId": "Q31812223",
     "type": "section",
-    "native": "Manamrag",
+    "native": "Manambrag",
     "timezone": "Asia/Manila",
-    "population": 2920,
-    "population_year": null
+    "population": 2956,
+    "population_year": 2024
   },
   {
     "id": 83960,
@@ -146,11 +163,11 @@
     "longitude": "124.11271650",
     "county_id": null,
     "wikiDataId": "Q123163",
-    "type": "city",
+    "type": "municipality",
     "native": "Pandan",
     "timezone": "Asia/Manila",
-    "population": 37325,
-    "population_year": null
+    "population": 20796,
+    "population_year": 2024
   },
   {
     "id": 83970,
@@ -170,6 +187,23 @@
     "population_year": 2024
   },
   {
+    "id": 84443,
+    "name": "San Andres",
+    "state_id": 1301,
+    "state_code": "CAT",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "13.67121800",
+    "longitude": "124.01495530",
+    "county_id": null,
+    "wikiDataId": "Q840162",
+    "type": "municipality",
+    "native": "San Andres",
+    "timezone": "Asia/Manila",
+    "population": 37157,
+    "population_year": 2024
+  },
+  {
     "id": 82062,
     "name": "San Andres",
     "state_id": 1301,
@@ -184,23 +218,6 @@
     "native": "San Andres",
     "timezone": "Asia/Manila",
     "population": 5005,
-    "population_year": null
-  },
-  {
-    "id": 84443,
-    "name": "San Andres",
-    "state_id": 1301,
-    "state_code": "CAT",
-    "country_id": 174,
-    "country_code": "PH",
-    "latitude": "13.67121800",
-    "longitude": "124.01495530",
-    "county_id": null,
-    "wikiDataId": "Q840162",
-    "type": "city",
-    "native": "San Andres",
-    "timezone": "Asia/Manila",
-    "population": 16350,
     "population_year": null
   },
   {
@@ -269,6 +286,6 @@
     "native": "Virac",
     "timezone": "Asia/Manila",
     "population": 75135,
-    "population_year": null
+    "population_year": 2024
   }
 ]

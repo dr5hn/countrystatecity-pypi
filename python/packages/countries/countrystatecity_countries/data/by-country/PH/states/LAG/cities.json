@@ -34,6 +34,23 @@
     "population_year": null
   },
   {
+    "id": 221694,
+    "name": "Bagong Bayan II-A",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.06820000",
+    "longitude": "121.31920000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Bagong Bayan II-A",
+    "timezone": "Asia/Manila",
+    "population": 6623,
+    "population_year": 2024
+  },
+  {
     "id": 81647,
     "name": "Bautista",
     "state_id": 1328,
@@ -44,11 +61,11 @@
     "longitude": "121.27778000",
     "county_id": null,
     "wikiDataId": "Q31491641",
-    "type": "city",
+    "type": "section",
     "native": "Bautista",
     "timezone": "Asia/Manila",
-    "population": 2458,
-    "population_year": null
+    "population": 2589,
+    "population_year": 2024
   },
   {
     "id": 81650,
@@ -65,7 +82,7 @@
     "native": "Bay",
     "timezone": "Asia/Manila",
     "population": 69802,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 81749,
@@ -146,11 +163,11 @@
     "longitude": "121.30726000",
     "county_id": null,
     "wikiDataId": "Q69739",
-    "type": "section",
+    "type": "municipality",
     "native": "Calauan",
     "timezone": "Asia/Manila",
     "population": 89670,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82070,
@@ -217,8 +234,25 @@
     "type": "section",
     "native": "Dayap",
     "timezone": "Asia/Manila",
-    "population": 5092,
-    "population_year": null
+    "population": 22240,
+    "population_year": 2024
+  },
+  {
+    "id": 221608,
+    "name": "Del Remedio",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.08660000",
+    "longitude": "121.31180000",
+    "county_id": null,
+    "wikiDataId": "Q5252972",
+    "type": "section",
+    "native": "Del Remedio",
+    "timezone": "Asia/Manila",
+    "population": 19878,
+    "population_year": 2024
   },
   {
     "id": 82536,
@@ -278,15 +312,15 @@
     "state_code": "LAG",
     "country_id": 174,
     "country_code": "PH",
-    "latitude": "14.33572860",
-    "longitude": "121.46612730",
+    "latitude": "14.35000000",
+    "longitude": "121.56667000",
     "county_id": null,
     "wikiDataId": "Q69771",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Kalayaan",
     "timezone": "Asia/Manila",
     "population": 25243,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 82869,
@@ -358,7 +392,7 @@
   },
   {
     "id": 83217,
-    "name": "Lumbang",
+    "name": "Lumban",
     "state_id": 1328,
     "state_code": "LAG",
     "country_id": 174,
@@ -368,7 +402,7 @@
     "county_id": null,
     "wikiDataId": "Q69824",
     "type": "city",
-    "native": "Lumbang",
+    "native": "Lumban",
     "timezone": "Asia/Manila",
     "population": 30269,
     "population_year": null
@@ -387,8 +421,8 @@
     "type": "municipality",
     "native": "Mabitac",
     "timezone": "Asia/Manila",
-    "population": 12398,
-    "population_year": null
+    "population": 21748,
+    "population_year": 2024
   },
   {
     "id": 145231,
@@ -472,8 +506,8 @@
     "type": "section",
     "native": "Masaya",
     "timezone": "Asia/Manila",
-    "population": 7587,
-    "population_year": null
+    "population": 6150,
+    "population_year": 2024
   },
   {
     "id": 83639,
@@ -489,8 +523,8 @@
     "type": "section",
     "native": "Mapawin",
     "timezone": "Asia/Manila",
-    "population": 6822,
-    "population_year": null
+    "population": 4684,
+    "population_year": 2024
   },
   {
     "id": 83745,
@@ -503,11 +537,11 @@
     "longitude": "121.41480000",
     "county_id": null,
     "wikiDataId": "Q75895",
-    "type": "section",
+    "type": "municipality",
     "native": "Nagcarlan",
     "timezone": "Asia/Manila",
-    "population": 5092,
-    "population_year": null
+    "population": 66351,
+    "population_year": 2024
   },
   {
     "id": 83871,
@@ -523,8 +557,8 @@
     "type": "section",
     "native": "Paagahan",
     "timezone": "Asia/Manila",
-    "population": 3621,
-    "population_year": null
+    "population": 4050,
+    "population_year": 2024
   },
   {
     "id": 83885,
@@ -574,8 +608,8 @@
     "type": "municipality",
     "native": "On the parcel",
     "timezone": "Asia/Manila",
-    "population": 2984,
-    "population_year": null
+    "population": 23972,
+    "population_year": 2024
   },
   {
     "id": 83978,
@@ -592,7 +626,7 @@
     "native": "Pangil",
     "timezone": "Asia/Manila",
     "population": 25318,
-    "population_year": null
+    "population_year": 2024
   },
   {
     "id": 84088,
@@ -612,6 +646,23 @@
     "population_year": 2024
   },
   {
+    "id": 221536,
+    "name": "Prinza",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.19607000",
+    "longitude": "121.13696000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Prinza",
+    "timezone": "Asia/Manila",
+    "population": 5034,
+    "population_year": 2024
+  },
+  {
     "id": 84268,
     "name": "Pulong Santa Cruz",
     "state_id": 1328,
@@ -625,8 +676,8 @@
     "type": "section",
     "native": "Pulong Santa Cruz",
     "timezone": "Asia/Manila",
-    "population": 126844,
-    "population_year": null
+    "population": 31929,
+    "population_year": 2024
   },
   {
     "id": 84348,
@@ -639,10 +690,44 @@
     "longitude": "121.39360000",
     "county_id": null,
     "wikiDataId": "Q75928",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Rizal",
     "timezone": "Asia/Manila",
     "population": 18864,
+    "population_year": 2024
+  },
+  {
+    "id": 221515,
+    "name": "San Antonio",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.20000000",
+    "longitude": "121.50000000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Antonio",
+    "timezone": "Asia/Manila",
+    "population": 3736,
+    "population_year": 2024
+  },
+  {
+    "id": 221506,
+    "name": "San Diego",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.18720000",
+    "longitude": "121.48670000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Diego",
+    "timezone": "Asia/Manila",
+    "population": 2737,
     "population_year": 2024
   },
   {
@@ -659,8 +744,42 @@
     "type": "section",
     "native": "San Gregorio",
     "timezone": "Asia/Manila",
-    "population": 3068,
-    "population_year": null
+    "population": 3522,
+    "population_year": 2024
+  },
+  {
+    "id": 221482,
+    "name": "San Juan",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.05715000",
+    "longitude": "121.22931000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Juan",
+    "timezone": "Asia/Manila",
+    "population": 4870,
+    "population_year": 2024
+  },
+  {
+    "id": 221465,
+    "name": "San Miguel",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.20130000",
+    "longitude": "121.37320000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "San Miguel",
+    "timezone": "Asia/Manila",
+    "population": 2212,
+    "population_year": 2024
   },
   {
     "id": 84575,
@@ -690,11 +809,11 @@
     "longitude": "121.25300380",
     "county_id": null,
     "wikiDataId": "Q76001",
-    "type": "adm3",
+    "type": "city",
     "native": "Saint Paul",
     "timezone": "Asia/Manila",
-    "population": 26166,
-    "population_year": null
+    "population": 300166,
+    "population_year": 2024
   },
   {
     "id": 84586,
@@ -729,6 +848,23 @@
     "timezone": "Asia/Manila",
     "population": 3792,
     "population_year": null
+  },
+  {
+    "id": 221448,
+    "name": "Santa Catalina",
+    "state_id": 1328,
+    "state_code": "LAG",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "14.12130000",
+    "longitude": "121.34190000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Santa Catalina",
+    "timezone": "Asia/Manila",
+    "population": 2594,
+    "population_year": 2024
   },
   {
     "id": 84659,
@@ -829,8 +965,8 @@
     "type": "section",
     "native": "Santisimo Rosario",
     "timezone": "Asia/Manila",
-    "population": 4190,
-    "population_year": null
+    "population": 5518,
+    "population_year": 2024
   },
   {
     "id": 84816,
@@ -843,11 +979,11 @@
     "longitude": "121.44567840",
     "county_id": null,
     "wikiDataId": "Q75948",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Siniloan",
     "timezone": "Asia/Manila",
-    "population": 0,
-    "population_year": null
+    "population": 42533,
+    "population_year": 2024
   },
   {
     "id": 85284,
@@ -877,10 +1013,10 @@
     "longitude": "121.29481490",
     "county_id": null,
     "wikiDataId": "Q75953",
-    "type": "adm3",
+    "type": "municipality",
     "native": "Victoria",
     "timezone": "Asia/Manila",
-    "population": 0,
-    "population_year": null
+    "population": 45230,
+    "population_year": 2024
   }
 ]

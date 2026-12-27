@@ -43,12 +43,12 @@
     "latitude": "54.99810000",
     "longitude": "-7.30934000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q163584",
     "type": "city",
     "native": "Derry",
     "timezone": "Europe/London",
-    "population": 85016,
-    "population_year": null
+    "population": 84884,
+    "population_year": 2021
   },
   {
     "id": 49446,
@@ -61,7 +61,7 @@
     "longitude": "-7.18333000",
     "county_id": null,
     "wikiDataId": "Q853298",
-    "type": "city",
+    "type": "village",
     "native": "Eglinton",
     "timezone": "Europe/London",
     "population": 3818,
@@ -83,6 +83,23 @@
     "timezone": "Europe/London",
     "population": 87153,
     "population_year": null
+  },
+  {
+    "id": 209043,
+    "name": "Newbuildings",
+    "state_id": 2446,
+    "state_code": "DRS",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.95800000",
+    "longitude": "-7.35500000",
+    "county_id": null,
+    "wikiDataId": "Q619186",
+    "type": "village",
+    "native": "Newbuildings",
+    "timezone": "Europe/London",
+    "population": 2829,
+    "population_year": 2021
   },
   {
     "id": 50741,

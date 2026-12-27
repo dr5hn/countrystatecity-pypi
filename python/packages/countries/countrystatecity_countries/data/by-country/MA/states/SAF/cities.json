@@ -13,7 +13,7 @@
     "type": "municipality",
     "native": "عبادو",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -30,7 +30,7 @@
     "type": "municipality",
     "native": "أداسيل",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -64,7 +64,7 @@
     "type": "adm3",
     "native": "بوبوت",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -97,23 +97,6 @@
     "wikiDataId": "Q970179",
     "type": "city",
     "native": "قلعة السراغنة",
-    "timezone": "Africa/Casablanca",
-    "population": null,
-    "population_year": null
-  },
-  {
-    "id": 67158,
-    "name": "Marrakech",
-    "state_id": 3311,
-    "state_code": "SAF",
-    "country_id": 149,
-    "country_code": "MA",
-    "latitude": "31.63623000",
-    "longitude": "-8.01041000",
-    "county_id": null,
-    "wikiDataId": null,
-    "type": "city",
-    "native": "مراكش",
     "timezone": "Africa/Casablanca",
     "population": null,
     "population_year": null
@@ -183,7 +166,7 @@
     "type": "municipality",
     "native": "تاولوكولت",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -200,7 +183,7 @@
     "type": "municipality",
     "native": "تيديلي مسفيوة",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -217,7 +200,7 @@
     "type": "adm3",
     "native": "Timezgadiouine",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   },
   {
@@ -251,7 +234,7 @@
     "type": "adm3",
     "native": "زركتن",
     "timezone": "Africa/Casablanca",
-    "population": 0,
+    "population": null,
     "population_year": null
   }
 ]

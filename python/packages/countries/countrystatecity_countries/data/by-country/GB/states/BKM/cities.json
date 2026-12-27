@@ -13,8 +13,8 @@
     "type": "town",
     "native": "Amersham",
     "timezone": "Europe/London",
-    "population": 21731,
-    "population_year": null
+    "population": 15189,
+    "population_year": 2021
   },
   {
     "id": 48243,
@@ -65,7 +65,7 @@
     "native": "Aylesbury",
     "timezone": "Europe/London",
     "population": 63273,
-    "population_year": null
+    "population_year": 2021
   },
   {
     "id": 48436,
@@ -82,6 +82,23 @@
     "native": "Beaconsfield",
     "timezone": "Europe/London",
     "population": 14145,
+    "population_year": 2021
+  },
+  {
+    "id": 209088,
+    "name": "Bierton",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.83000000",
+    "longitude": "-0.78800000",
+    "county_id": null,
+    "wikiDataId": "Q2976308",
+    "type": "village",
+    "native": "Bierton",
+    "timezone": "Europe/London",
+    "population": 1983,
     "population_year": 2021
   },
   {
@@ -134,6 +151,23 @@
     "timezone": "Europe/London",
     "population": 14295,
     "population_year": 2021
+  },
+  {
+    "id": 223159,
+    "name": "Burnham",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.53534000",
+    "longitude": "-0.66579000",
+    "county_id": null,
+    "wikiDataId": "Q2259685",
+    "type": "village",
+    "native": "Burnham",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 48909,
@@ -204,6 +238,23 @@
     "population_year": 2021
   },
   {
+    "id": 209101,
+    "name": "Chesham Bois",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.68500000",
+    "longitude": "-0.60500000",
+    "county_id": null,
+    "wikiDataId": "Q637711",
+    "type": "village",
+    "native": "Chesham Bois",
+    "timezone": "Europe/London",
+    "population": 2947,
+    "population_year": 2021
+  },
+  {
     "id": 49262,
     "name": "Denham",
     "state_id": 2405,
@@ -236,6 +287,23 @@
     "timezone": "Europe/London",
     "population": 6346,
     "population_year": 2021
+  },
+  {
+    "id": 223012,
+    "name": "Flackwell Heath",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.59757000",
+    "longitude": "-0.70601000",
+    "county_id": null,
+    "wikiDataId": "Q747336",
+    "type": "village",
+    "native": "Flackwell Heath",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 49638,
@@ -332,7 +400,7 @@
     "latitude": "51.69336000",
     "longitude": "-0.65437000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q5953544",
     "type": "section",
     "native": "Hyde Heath",
     "timezone": "Europe/London",
@@ -391,6 +459,40 @@
     "population_year": 2021
   },
   {
+    "id": 209047,
+    "name": "Little Marlow",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.58500000",
+    "longitude": "-0.74100000",
+    "county_id": null,
+    "wikiDataId": "Q991253",
+    "type": "village",
+    "native": "Little Marlow",
+    "timezone": "Europe/London",
+    "population": 1462,
+    "population_year": 2021
+  },
+  {
+    "id": 216211,
+    "name": "Little Missenden",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.68200000",
+    "longitude": "-0.66800000",
+    "county_id": null,
+    "wikiDataId": "Q2868593",
+    "type": "village",
+    "native": "Little Missenden",
+    "timezone": "Europe/London",
+    "population": 6593,
+    "population_year": 2021
+  },
+  {
     "id": 50394,
     "name": "Long Crendon",
     "state_id": 2405,
@@ -425,6 +527,23 @@
     "population_year": 2021
   },
   {
+    "id": 223053,
+    "name": "Loudwater",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.61073000",
+    "longitude": "-0.70153000",
+    "county_id": null,
+    "wikiDataId": "Q2665397",
+    "type": null,
+    "native": "Loudwater",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 50512,
     "name": "Marlow",
     "state_id": 2405,
@@ -442,6 +561,23 @@
     "population_year": 2021
   },
   {
+    "id": 223164,
+    "name": "New Denham",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.55410000",
+    "longitude": "-0.48901000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": null,
+    "native": "New Denham",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 50730,
     "name": "Newton Longville",
     "state_id": 2405,
@@ -456,6 +592,23 @@
     "native": "Newton Longville",
     "timezone": "Europe/London",
     "population": 1874,
+    "population_year": 2021
+  },
+  {
+    "id": 209034,
+    "name": "Oakley",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.80400000",
+    "longitude": "-1.07200000",
+    "county_id": null,
+    "wikiDataId": "Q2741081",
+    "type": "village",
+    "native": "Oakley",
+    "timezone": "Europe/London",
+    "population": 1129,
     "population_year": 2021
   },
   {
@@ -578,6 +731,40 @@
     "population_year": 2021
   },
   {
+    "id": 209017,
+    "name": "Stone",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.80440000",
+    "longitude": "-0.86490000",
+    "county_id": null,
+    "wikiDataId": "Q1902612",
+    "type": "village",
+    "native": "Stone",
+    "timezone": "Europe/London",
+    "population": 2080,
+    "population_year": 2021
+  },
+  {
+    "id": 209013,
+    "name": "Taplow",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.53132778",
+    "longitude": "-0.68722778",
+    "county_id": null,
+    "wikiDataId": "Q992474",
+    "type": "village",
+    "native": "Taplow",
+    "timezone": "Europe/London",
+    "population": 2390,
+    "population_year": 2021
+  },
+  {
     "id": 51627,
     "name": "Tingewick",
     "state_id": 2405,
@@ -695,5 +882,39 @@
     "timezone": "Europe/London",
     "population": 5235,
     "population_year": 2021
+  },
+  {
+    "id": 215401,
+    "name": "Wooburn",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.58110487",
+    "longitude": "-0.68983740",
+    "county_id": null,
+    "wikiDataId": "Q2740404",
+    "type": "village",
+    "native": "Wooburn",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 223011,
+    "name": "Wooburn Green",
+    "state_id": 2405,
+    "state_code": "BKM",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.58776000",
+    "longitude": "-0.67935000",
+    "county_id": null,
+    "wikiDataId": "Q8032138",
+    "type": "village",
+    "native": "Wooburn Green",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   }
 ]

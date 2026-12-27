@@ -30,8 +30,8 @@
     "type": "adm3",
     "native": "Brynmawr",
     "timezone": "Europe/London",
-    "population": 14924,
-    "population_year": null
+    "population": 5245,
+    "population_year": 2021
   },
   {
     "id": 49215,
@@ -51,6 +51,23 @@
     "population_year": 2021
   },
   {
+    "id": 215420,
+    "name": "Cwmtillery",
+    "state_id": 2530,
+    "state_code": "BGW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.74386881",
+    "longitude": "-3.13646781",
+    "county_id": null,
+    "wikiDataId": "Q3405637",
+    "type": "section",
+    "native": "Cwmtillery",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 49431,
     "name": "Ebbw Vale",
     "state_id": 2530,
@@ -66,6 +83,23 @@
     "timezone": "Europe/London",
     "population": 19630,
     "population_year": 2021
+  },
+  {
+    "id": 215421,
+    "name": "Six Bells",
+    "state_id": 2530,
+    "state_code": "BGW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.72129225",
+    "longitude": "-3.12795364",
+    "county_id": null,
+    "wikiDataId": "Q55396062",
+    "type": "section",
+    "native": "Six Bells",
+    "timezone": "Europe/London",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 51661,

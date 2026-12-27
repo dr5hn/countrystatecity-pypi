@@ -30,8 +30,8 @@
     "type": "section",
     "native": "Brent",
     "timezone": "Europe/London",
-    "population": 329100,
-    "population_year": null
+    "population": 311260,
+    "population_year": 2011
   },
   {
     "id": 49742,
@@ -44,7 +44,7 @@
     "longitude": "-0.35508000",
     "county_id": null,
     "wikiDataId": "Q83475",
-    "type": "city",
+    "type": "section",
     "native": "Greenford",
     "timezone": "Europe/London",
     "population": 46787,
@@ -77,11 +77,28 @@
     "latitude": "51.50896000",
     "longitude": "-0.37130000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q83434",
     "type": "city",
     "native": "Southall",
     "timezone": "Europe/London",
     "population": 70000,
+    "population_year": null
+  },
+  {
+    "id": 223106,
+    "name": "West Ealing",
+    "state_id": 2532,
+    "state_code": "EAL",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "51.51355000",
+    "longitude": "-0.32290000",
+    "county_id": null,
+    "wikiDataId": "Q83295",
+    "type": "section",
+    "native": "West Ealing",
+    "timezone": "Europe/London",
+    "population": null,
     "population_year": null
   }
 ]

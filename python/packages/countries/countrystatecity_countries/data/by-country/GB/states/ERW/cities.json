@@ -47,8 +47,8 @@
     "type": "section",
     "native": "Clarkston",
     "timezone": "Europe/London",
-    "population": 9860,
-    "population_year": null
+    "population": 9497,
+    "population_year": 2022
   },
   {
     "id": 49374,
@@ -102,6 +102,23 @@
     "population_year": 2020
   },
   {
+    "id": 50681,
+    "name": "Netherlee",
+    "state_id": 2333,
+    "state_code": "ERW",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "55.80157000",
+    "longitude": "-4.27325000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Netherlee",
+    "timezone": "Europe/London",
+    "population": 4500,
+    "population_year": 2022
+  },
+  {
     "id": 50731,
     "name": "Newton Mearns",
     "state_id": 2333,
@@ -128,7 +145,7 @@
     "latitude": "55.80454000",
     "longitude": "-4.31746000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q7796469",
     "type": "section",
     "native": "Thornliebank",
     "timezone": "Europe/London",
@@ -145,7 +162,7 @@
     "latitude": "55.76938000",
     "longitude": "-4.28372000",
     "county_id": null,
-    "wikiDataId": null,
+    "wikiDataId": "Q7973987",
     "type": "village",
     "native": "Waterfoot",
     "timezone": "Europe/London",

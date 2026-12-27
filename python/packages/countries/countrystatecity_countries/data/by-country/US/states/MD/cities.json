@@ -34,6 +34,23 @@
     "population_year": 2020
   },
   {
+    "id": 204270,
+    "name": "Abingdon",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.46347200",
+    "longitude": "-76.27314000",
+    "county_id": 1135,
+    "wikiDataId": "Q4054750",
+    "type": "locality",
+    "native": "Abingdon",
+    "timezone": "America/New_York",
+    "population": 4826,
+    "population_year": 2020
+  },
+  {
     "id": 110993,
     "name": "Accokeek",
     "state_id": 1401,
@@ -187,6 +204,23 @@
     "population_year": null
   },
   {
+    "id": 212109,
+    "name": "Armistead Gardens",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.30177400",
+    "longitude": "-76.54940910",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 111485,
     "name": "Arnold",
     "state_id": 1401,
@@ -280,7 +314,7 @@
     "country_code": "US",
     "latitude": "39.29088160",
     "longitude": "-76.61075900",
-    "county_id": null,
+    "county_id": 14049,
     "wikiDataId": "Q5092",
     "type": "city",
     "native": "Baltimore",
@@ -321,6 +355,23 @@
     "timezone": "America/New_York",
     "population": 2753,
     "population_year": 2020
+  },
+  {
+    "id": 212110,
+    "name": "Beechfield",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.27177340",
+    "longitude": "-76.69274790",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 112046,
@@ -612,6 +663,23 @@
     "population_year": 2020
   },
   {
+    "id": 212004,
+    "name": "Brooklyn",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.23038540",
+    "longitude": "-76.60218830",
+    "county_id": 14049,
+    "wikiDataId": "Q4974708",
+    "type": "section",
+    "native": "Brooklyn",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 112876,
     "name": "Brooklyn Park",
     "state_id": 1401,
@@ -722,7 +790,7 @@
     "country_code": "US",
     "latitude": "39.28955000",
     "longitude": "-76.58830000",
-    "county_id": null,
+    "county_id": 14049,
     "wikiDataId": null,
     "type": "section",
     "native": "Butcher's Hill",
@@ -814,6 +882,23 @@
     "timezone": "America/New_York",
     "population": 22734,
     "population_year": 2020
+  },
+  {
+    "id": 212005,
+    "name": "Canton",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.28038510",
+    "longitude": "-76.56663170",
+    "county_id": 14049,
+    "wikiDataId": "Q5033858",
+    "type": "section",
+    "native": "Canton",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 113373,
@@ -926,7 +1011,7 @@
     "country_code": "US",
     "latitude": "39.32316000",
     "longitude": "-76.61330000",
-    "county_id": null,
+    "county_id": 14049,
     "wikiDataId": "Q5083136",
     "type": "section",
     "native": "Charles Village",
@@ -967,6 +1052,23 @@
     "timezone": "America/New_York",
     "population": 1388,
     "population_year": 2020
+  },
+  {
+    "id": 212111,
+    "name": "Cherry Hill",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.25482930",
+    "longitude": "-76.63441200",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 113875,
@@ -1037,6 +1139,23 @@
     "population_year": 2025
   },
   {
+    "id": 212112,
+    "name": "Cheswolde",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.36399530",
+    "longitude": "-76.68913780",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 113919,
     "name": "Cheverly",
     "state_id": 1401,
@@ -1069,6 +1188,23 @@
     "timezone": "America/New_York",
     "population": 9545,
     "population_year": null
+  },
+  {
+    "id": 204271,
+    "name": "Chevy Chase Village",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "38.96978100",
+    "longitude": "-77.07934000",
+    "county_id": 1871,
+    "wikiDataId": "Q753764",
+    "type": "town",
+    "native": "Chevy Chase Village",
+    "timezone": "America/New_York",
+    "population": 2049,
+    "population_year": 2020
   },
   {
     "id": 113955,
@@ -1411,6 +1547,23 @@
     "population_year": 2025
   },
   {
+    "id": 204356,
+    "name": "Curtis Bay",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.22677440",
+    "longitude": "-76.58802100",
+    "county_id": 14049,
+    "wikiDataId": "Q5195683",
+    "type": "section",
+    "native": "Curtis Bay",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 115009,
     "name": "Damascus",
     "state_id": 1401,
@@ -1683,6 +1836,23 @@
     "population_year": 2020
   },
   {
+    "id": 212113,
+    "name": "Edmondson Village",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.29510670",
+    "longitude": "-76.68163660",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 115880,
     "name": "Edmonston",
     "state_id": 1401,
@@ -1887,6 +2057,23 @@
     "population_year": 2020
   },
   {
+    "id": 212114,
+    "name": "Fells Point",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.28260720",
+    "longitude": "-76.59329950",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 116486,
     "name": "Ferndale",
     "state_id": 1401,
@@ -1936,6 +2123,23 @@
     "timezone": "America/New_York",
     "population": 2658,
     "population_year": 2020
+  },
+  {
+    "id": 212115,
+    "name": "Forest Park",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.32593990",
+    "longitude": "-76.68191480",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 116672,
@@ -2325,7 +2529,7 @@
     "type": "locality",
     "native": "Goddard",
     "timezone": "America/New_York",
-    "population": 5084,
+    "population": null,
     "population_year": null
   },
   {
@@ -2448,6 +2652,23 @@
     "population_year": 2020
   },
   {
+    "id": 212116,
+    "name": "Guilford",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.33482900",
+    "longitude": "-76.61802340",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 165682,
     "name": "Gwynn Oak",
     "state_id": 1401,
@@ -2497,6 +2718,23 @@
     "timezone": "America/New_York",
     "population": 11896,
     "population_year": 2020
+  },
+  {
+    "id": 212006,
+    "name": "Hampden",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.33094010",
+    "longitude": "-76.63496860",
+    "county_id": 14049,
+    "wikiDataId": "Q5645967",
+    "type": "section",
+    "native": "Hampden",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 117923,
@@ -2652,6 +2890,23 @@
     "population_year": 2020
   },
   {
+    "id": 212007,
+    "name": "Highlandtown",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.28649620",
+    "longitude": "-76.56885420",
+    "county_id": 14049,
+    "wikiDataId": "Q14691961",
+    "type": "section",
+    "native": "Highlandtown",
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 118438,
     "name": "Hillandale",
     "state_id": 1401,
@@ -2703,6 +2958,23 @@
     "population_year": null
   },
   {
+    "id": 212117,
+    "name": "Homeland",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.35816230",
+    "longitude": "-76.62441290",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 118762,
     "name": "Hughesville",
     "state_id": 1401,
@@ -2734,6 +3006,23 @@
     "native": "Hunt Valley",
     "timezone": "America/New_York",
     "population": 23915,
+    "population_year": null
+  },
+  {
+    "id": 212118,
+    "name": "Hunting Ridge",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.29260660",
+    "longitude": "-76.70191520",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
     "population_year": null
   },
   {
@@ -2803,6 +3092,23 @@
     "timezone": "America/New_York",
     "population": 21187,
     "population_year": 2020
+  },
+  {
+    "id": 212119,
+    "name": "Idlewood",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.37010680",
+    "longitude": "-76.58913380",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 118877,
@@ -3092,6 +3398,23 @@
     "timezone": "America/New_York",
     "population": 19551,
     "population_year": 2020
+  },
+  {
+    "id": 212120,
+    "name": "Lakeland",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.25816260",
+    "longitude": "-76.65080160",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 120102,
@@ -3723,6 +4046,23 @@
     "population_year": 2020
   },
   {
+    "id": 212121,
+    "name": "Morrell Park",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.26455130",
+    "longitude": "-76.66080210",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 122330,
     "name": "Mount Airy",
     "state_id": 1401,
@@ -3755,6 +4095,23 @@
     "timezone": "America/New_York",
     "population": 8333,
     "population_year": 2020
+  },
+  {
+    "id": 212122,
+    "name": "Mount Washington",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.36427310",
+    "longitude": "-76.67274830",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 122421,
@@ -3884,7 +4241,7 @@
     "country_code": "US",
     "latitude": "39.53983000",
     "longitude": "-76.35496000",
-    "county_id": null,
+    "county_id": 1135,
     "wikiDataId": "Q49005950",
     "type": "section",
     "native": "North Bel Air",
@@ -4909,8 +5266,8 @@
     "type": "locality",
     "native": "Seabrook",
     "timezone": "America/New_York",
-    "population": 8401,
-    "population_year": null
+    "population": 19627,
+    "population_year": 2020
   },
   {
     "id": 126103,
@@ -5108,7 +5465,7 @@
     "country_code": "US",
     "latitude": "39.53316000",
     "longitude": "-76.33746000",
-    "county_id": null,
+    "county_id": 1135,
     "wikiDataId": "Q49006054",
     "type": "section",
     "native": "South Bel Air",
@@ -5491,6 +5848,40 @@
     "population_year": 2020
   },
   {
+    "id": 212123,
+    "name": "Wakefield",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.31260650",
+    "longitude": "-76.69802640",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
+    "id": 212124,
+    "name": "Walbrook",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.30899560",
+    "longitude": "-76.67135870",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 128375,
     "name": "Waldorf",
     "state_id": 1401,
@@ -5540,6 +5931,23 @@
     "timezone": "America/New_York",
     "population": 6156,
     "population_year": 2020
+  },
+  {
+    "id": 212125,
+    "name": "Waltherson",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.34649590",
+    "longitude": "-76.56274360",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 128860,
@@ -5641,6 +6049,23 @@
     "native": "Westphalia",
     "timezone": "America/New_York",
     "population": 7266,
+    "population_year": null
+  },
+  {
+    "id": 212126,
+    "name": "Westport",
+    "state_id": 1401,
+    "state_code": "MD",
+    "country_id": 233,
+    "country_code": "US",
+    "latitude": "39.26205150",
+    "longitude": "-76.63552320",
+    "county_id": 14049,
+    "wikiDataId": null,
+    "type": "section",
+    "native": null,
+    "timezone": "America/New_York",
+    "population": null,
     "population_year": null
   },
   {

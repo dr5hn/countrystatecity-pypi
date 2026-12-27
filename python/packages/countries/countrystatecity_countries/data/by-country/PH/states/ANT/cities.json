@@ -45,10 +45,10 @@
     "county_id": null,
     "wikiDataId": "Q31470779",
     "type": "section",
-    "native": "Aurelliana",
+    "native": "Aureliana",
     "timezone": "Asia/Manila",
-    "population": 2172,
-    "population_year": null
+    "population": 2517,
+    "population_year": 2024
   },
   {
     "id": 81354,
@@ -132,8 +132,8 @@
     "type": "municipality",
     "native": "Bugasong",
     "timezone": "Asia/Manila",
-    "population": 2828,
-    "population_year": null
+    "population": 36060,
+    "population_year": 2024
   },
   {
     "id": 82074,
@@ -266,10 +266,44 @@
     "county_id": null,
     "wikiDataId": "Q31811544",
     "type": "section",
-    "native": "Jarigue",
+    "native": "Harigue",
     "timezone": "Asia/Manila",
-    "population": 2105,
-    "population_year": null
+    "population": 2888,
+    "population_year": 2024
+  },
+  {
+    "id": 230008,
+    "name": "Laua-an",
+    "state_id": 1336,
+    "state_code": "ANT",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "11.14294444",
+    "longitude": "122.04173333",
+    "county_id": null,
+    "wikiDataId": "Q492479",
+    "type": "municipality",
+    "native": "Laua-an",
+    "timezone": "Asia/Manila",
+    "population": 28177,
+    "population_year": 2024
+  },
+  {
+    "id": 230009,
+    "name": "Libertad",
+    "state_id": 1336,
+    "state_code": "ANT",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "11.76897222",
+    "longitude": "121.91886667",
+    "county_id": null,
+    "wikiDataId": "Q492516",
+    "type": "municipality",
+    "native": "Libertad",
+    "timezone": "Asia/Manila",
+    "population": 18685,
+    "population_year": 2024
   },
   {
     "id": 83332,
@@ -282,11 +316,11 @@
     "longitude": "121.97510000",
     "county_id": null,
     "wikiDataId": "Q31812085",
-    "type": "city",
+    "type": "section",
     "native": "Magdalena",
     "timezone": "Asia/Manila",
-    "population": 2419,
-    "population_year": null
+    "population": 2181,
+    "population_year": 2024
   },
   {
     "id": 83388,
@@ -336,8 +370,8 @@
     "type": "municipality",
     "native": "Patnongon",
     "timezone": "Asia/Manila",
-    "population": 5810,
-    "population_year": null
+    "population": 40070,
+    "population_year": 2024
   },
   {
     "id": 84052,
@@ -374,6 +408,23 @@
     "population_year": null
   },
   {
+    "id": 216304,
+    "name": "San Jose de Buenavista",
+    "state_id": 1336,
+    "state_code": "ANT",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "10.74333333",
+    "longitude": "121.94111111",
+    "county_id": null,
+    "wikiDataId": "Q492619",
+    "type": "municipality",
+    "native": "San Jose de Buenavista",
+    "timezone": "Asia/Manila",
+    "population": 69522,
+    "population_year": 2024
+  },
+  {
     "id": 84583,
     "name": "San Pedro",
     "state_id": 1336,
@@ -384,11 +435,11 @@
     "longitude": "121.94990000",
     "county_id": null,
     "wikiDataId": "Q31812878",
-    "type": "city",
+    "type": "section",
     "native": "San Pedro",
     "timezone": "Asia/Manila",
-    "population": 5026,
-    "population_year": null
+    "population": 5780,
+    "population_year": 2024
   },
   {
     "id": 84601,
@@ -506,8 +557,8 @@
     "type": "municipality",
     "native": "Tobias Fornier",
     "timezone": "Asia/Manila",
-    "population": 2893,
-    "population_year": null
+    "population": 34411,
+    "population_year": 2024
   },
   {
     "id": 85257,
@@ -523,8 +574,25 @@
     "type": "section",
     "native": "Union",
     "timezone": "Asia/Manila",
-    "population": 2285,
-    "population_year": null
+    "population": 3246,
+    "population_year": 2024
+  },
+  {
+    "id": 221405,
+    "name": "Valderama",
+    "state_id": 1336,
+    "state_code": "ANT",
+    "country_id": 174,
+    "country_code": "PH",
+    "latitude": "11.40591000",
+    "longitude": "122.08371000",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Valderama",
+    "timezone": "Asia/Manila",
+    "population": 1159,
+    "population_year": 2024
   },
   {
     "id": 85275,

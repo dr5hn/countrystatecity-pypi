@@ -51,6 +51,23 @@
     "population_year": 2025
   },
   {
+    "id": 207007,
+    "name": "Am Mellensee",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.15643200",
+    "longitude": "13.40553500",
+    "county_id": 3774,
+    "wikiDataId": "Q451382",
+    "type": "municipality",
+    "native": "Am Mellensee",
+    "timezone": "Europe/Berlin",
+    "population": 7269,
+    "population_year": 2025
+  },
+  {
     "id": 23655,
     "name": "Angermünde",
     "state_id": 3013,
@@ -299,11 +316,45 @@
     "longitude": "13.28333000",
     "county_id": 3767,
     "wikiDataId": "Q587077",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Birkenwerder",
     "timezone": "Europe/Berlin",
-    "population": 8135,
+    "population": 7958,
+    "population_year": 2025
+  },
+  {
+    "id": 208258,
+    "name": "Blankenfelde",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.33558273",
+    "longitude": "13.41195093",
+    "county_id": 3774,
+    "wikiDataId": "Q3640862",
+    "type": "section",
+    "native": "Blankenfelde",
+    "timezone": "Europe/Berlin",
+    "population": null,
     "population_year": null
+  },
+  {
+    "id": 208051,
+    "name": "Blankenfelde-Mahlow",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.33558300",
+    "longitude": "13.41195100",
+    "county_id": 3774,
+    "wikiDataId": "Q574128",
+    "type": "municipality",
+    "native": "Blankenfelde-Mahlow",
+    "timezone": "Europe/Berlin",
+    "population": 29280,
+    "population_year": 2025
   },
   {
     "id": 24181,
@@ -333,11 +384,11 @@
     "longitude": "12.85000000",
     "county_id": 3771,
     "wikiDataId": "Q624241",
-    "type": "adm4",
+    "type": "municipality",
     "native": "Borkheide",
     "timezone": "Europe/Berlin",
-    "population": 2214,
-    "population_year": null
+    "population": 2208,
+    "population_year": 2025
   },
   {
     "id": 24248,
@@ -629,6 +680,23 @@
     "population_year": 2025
   },
   {
+    "id": 208248,
+    "name": "Dahlewitz",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.32127703",
+    "longitude": "13.44100924",
+    "county_id": 3774,
+    "wikiDataId": "Q877383",
+    "type": "section",
+    "native": "Dahlewitz",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
+  },
+  {
     "id": 24583,
     "name": "Dahme",
     "state_id": 3013,
@@ -813,6 +881,23 @@
     "native": "Falkenberg",
     "timezone": "Europe/Berlin",
     "population": 6036,
+    "population_year": 2025
+  },
+  {
+    "id": 208090,
+    "name": "Falkenberg, Märkisch-Oderland",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.80509600",
+    "longitude": "13.95806200",
+    "county_id": 3766,
+    "wikiDataId": null,
+    "type": "municipality",
+    "native": "Falkenberg",
+    "timezone": "Europe/Berlin",
+    "population": 2191,
     "population_year": 2025
   },
   {
@@ -1666,6 +1751,23 @@
     "population_year": 2025
   },
   {
+    "id": 207006,
+    "name": "Küstriner Vorland",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.54991300",
+    "longitude": "14.55354000",
+    "county_id": 3766,
+    "wikiDataId": "Q258017",
+    "type": "municipality",
+    "native": "Küstriner Vorland",
+    "timezone": "Europe/Berlin",
+    "population": 2501,
+    "population_year": 2025
+  },
+  {
     "id": 26811,
     "name": "Kyritz",
     "state_id": 3013,
@@ -1919,6 +2021,23 @@
     "timezone": "Europe/Berlin",
     "population": 3147,
     "population_year": 2025
+  },
+  {
+    "id": 208300,
+    "name": "Mahlow",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "52.36014107",
+    "longitude": "13.41078041",
+    "county_id": 3774,
+    "wikiDataId": null,
+    "type": "section",
+    "native": "Mahlow",
+    "timezone": "Europe/Berlin",
+    "population": null,
+    "population_year": null
   },
   {
     "id": 27266,
@@ -2699,8 +2818,8 @@
     "type": "municipality",
     "native": "Rietz Neuendorf",
     "timezone": "Europe/Berlin",
-    "population": 4473,
-    "population_year": null
+    "population": 4143,
+    "population_year": 2025
   },
   {
     "id": 28712,
@@ -2954,8 +3073,8 @@
     "type": "city",
     "native": "Schwedt (Oder)",
     "timezone": "Europe/Berlin",
-    "population": 30189,
-    "population_year": null
+    "population": 33633,
+    "population_year": 2025
   },
   {
     "id": 29160,
@@ -3255,13 +3374,30 @@
     "country_code": "DE",
     "latitude": "51.59415000",
     "longitude": "13.29983000",
-    "county_id": null,
+    "county_id": 3764,
     "wikiDataId": "Q1289784",
     "type": "section",
     "native": "Uebigau",
     "timezone": "Europe/Berlin",
     "population": 2300,
     "population_year": null
+  },
+  {
+    "id": 207116,
+    "name": "Uebigau-Wahrenbrück",
+    "state_id": 3013,
+    "state_code": "BB",
+    "country_id": 82,
+    "country_code": "DE",
+    "latitude": "51.59403000",
+    "longitude": "13.29949700",
+    "county_id": 3764,
+    "wikiDataId": "Q516707",
+    "type": "city",
+    "native": "Uebigau-Wahrenbrück",
+    "timezone": "Europe/Berlin",
+    "population": 4847,
+    "population_year": 2025
   },
   {
     "id": 29831,

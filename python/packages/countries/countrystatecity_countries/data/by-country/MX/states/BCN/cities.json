@@ -166,7 +166,7 @@
     "type": "city",
     "native": "Colinas del Sol",
     "timezone": "America/Tijuana",
-    "population": 1145,
+    "population": null,
     "population_year": null
   },
   {
@@ -680,6 +680,23 @@
     "population_year": 2020
   },
   {
+    "id": 211207,
+    "name": "Ensenada",
+    "state_id": 3457,
+    "state_code": "BCN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "31.80894400",
+    "longitude": "-116.59513400",
+    "county_id": null,
+    "wikiDataId": null,
+    "type": "locality",
+    "native": "Ensenada",
+    "timezone": "America/Tijuana",
+    "population": 330652,
+    "population_year": 2020
+  },
+  {
     "id": 70305,
     "name": "Ensenada",
     "state_id": 3457,
@@ -1071,6 +1088,23 @@
     "population_year": 2020
   },
   {
+    "id": 205393,
+    "name": "Mexicali",
+    "state_id": 3457,
+    "state_code": "BCN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "32.64117600",
+    "longitude": "-115.47557800",
+    "county_id": null,
+    "wikiDataId": "Q199440",
+    "type": "locality",
+    "native": "Mexicali",
+    "timezone": "America/Tijuana",
+    "population": 854186,
+    "population_year": 2020
+  },
+  {
     "id": 69780,
     "name": "Nuevo León",
     "state_id": 3457,
@@ -1360,23 +1394,6 @@
     "population_year": null
   },
   {
-    "id": 168776,
-    "name": "San Quintín",
-    "state_id": 3457,
-    "state_code": "BCN",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "29.53333333",
-    "longitude": "-114.50000000",
-    "county_id": null,
-    "wikiDataId": "Q13912475",
-    "type": "municipality",
-    "native": "San Quintín",
-    "timezone": "America/Tijuana",
-    "population": 117568,
-    "population_year": 2020
-  },
-  {
     "id": 74421,
     "name": "San Quintín",
     "state_id": 3457,
@@ -1391,6 +1408,23 @@
     "native": "San Quintín",
     "timezone": "America/Tijuana",
     "population": 4754,
+    "population_year": 2020
+  },
+  {
+    "id": 168776,
+    "name": "San Quintín",
+    "state_id": 3457,
+    "state_code": "BCN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "29.53333333",
+    "longitude": "-114.50000000",
+    "county_id": null,
+    "wikiDataId": "Q13912475",
+    "type": "municipality",
+    "native": "San Quintín",
+    "timezone": "America/Tijuana",
+    "population": 117568,
     "population_year": 2020
   },
   {
@@ -1462,23 +1496,6 @@
     "population_year": null
   },
   {
-    "id": 75267,
-    "name": "Tecate",
-    "state_id": 3457,
-    "state_code": "BCN",
-    "country_id": 142,
-    "country_code": "MX",
-    "latitude": "32.55029000",
-    "longitude": "-116.63223000",
-    "county_id": null,
-    "wikiDataId": "Q1020773",
-    "type": "locality",
-    "native": "Tecate",
-    "timezone": "America/Tijuana",
-    "population": 81059,
-    "population_year": 2020
-  },
-  {
     "id": 168775,
     "name": "Tecate",
     "state_id": 3457,
@@ -1493,6 +1510,23 @@
     "native": "Tecate",
     "timezone": "America/Tijuana",
     "population": 108440,
+    "population_year": 2020
+  },
+  {
+    "id": 75267,
+    "name": "Tecate",
+    "state_id": 3457,
+    "state_code": "BCN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "32.55029000",
+    "longitude": "-116.63223000",
+    "county_id": null,
+    "wikiDataId": "Q1020773",
+    "type": "locality",
+    "native": "Tecate",
+    "timezone": "America/Tijuana",
+    "population": 81059,
     "population_year": 2020
   },
   {
@@ -1544,6 +1578,23 @@
     "native": "Tijuana",
     "timezone": "America/Tijuana",
     "population": 1922523,
+    "population_year": 2020
+  },
+  {
+    "id": 205348,
+    "name": "Tijuana",
+    "state_id": 3457,
+    "state_code": "BCN",
+    "country_id": 142,
+    "country_code": "MX",
+    "latitude": "32.53246000",
+    "longitude": "-117.01891300",
+    "county_id": null,
+    "wikiDataId": "Q124739",
+    "type": "locality",
+    "native": "Tijuana",
+    "timezone": "America/Tijuana",
+    "population": 1810645,
     "population_year": 2020
   },
   {

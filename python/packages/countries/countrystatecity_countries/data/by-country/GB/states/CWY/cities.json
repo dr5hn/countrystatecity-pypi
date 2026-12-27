@@ -13,8 +13,8 @@
     "type": "town",
     "native": "Abergele",
     "timezone": "Europe/London",
-    "population": 17769,
-    "population_year": null
+    "population": 11284,
+    "population_year": 2021
   },
   {
     "id": 48485,
@@ -48,6 +48,23 @@
     "native": "Colwyn Bay",
     "timezone": "Europe/London",
     "population": 29275,
+    "population_year": 2021
+  },
+  {
+    "id": 209077,
+    "name": "Conwy",
+    "state_id": 2352,
+    "state_code": "CWY",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "53.28000000",
+    "longitude": "-3.83000000",
+    "county_id": null,
+    "wikiDataId": "Q634054",
+    "type": "town",
+    "native": "Conwy",
+    "timezone": "Europe/London",
+    "population": 15715,
     "population_year": 2021
   },
   {
@@ -102,23 +119,6 @@
     "population_year": 2021
   },
   {
-    "id": 50357,
-    "name": "Llangoed",
-    "state_id": 2352,
-    "state_code": "CWY",
-    "country_id": 232,
-    "country_code": "GB",
-    "latitude": "53.29420000",
-    "longitude": "-4.08772000",
-    "county_id": null,
-    "wikiDataId": "Q3404757",
-    "type": "adm3",
-    "native": "Llangoed",
-    "timezone": "Europe/London",
-    "population": 849,
-    "population_year": null
-  },
-  {
     "id": 50368,
     "name": "Llanrwst",
     "state_id": 2352,
@@ -146,7 +146,7 @@
     "longitude": "-3.80000000",
     "county_id": null,
     "wikiDataId": "Q5566589",
-    "type": "city",
+    "type": "village",
     "native": "Llansantffraid Glan Conwy",
     "timezone": "Europe/London",
     "population": 1862,

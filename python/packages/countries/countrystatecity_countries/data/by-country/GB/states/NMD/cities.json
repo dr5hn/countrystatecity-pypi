@@ -17,6 +17,23 @@
     "population_year": 2021
   },
   {
+    "id": 48357,
+    "name": "Ballynahinch",
+    "state_id": 2534,
+    "state_code": "NMD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.40230000",
+    "longitude": "-5.89717000",
+    "county_id": null,
+    "wikiDataId": "Q58125",
+    "type": "town",
+    "native": "Ballynahinch",
+    "timezone": "Europe/London",
+    "population": 6335,
+    "population_year": 2021
+  },
+  {
     "id": 48887,
     "name": "Castlewellan",
     "state_id": 2534,
@@ -153,6 +170,23 @@
     "population_year": 2021
   },
   {
+    "id": 209038,
+    "name": "Newtownhamilton",
+    "state_id": 2534,
+    "state_code": "NMD",
+    "country_id": 232,
+    "country_code": "GB",
+    "latitude": "54.19060000",
+    "longitude": "-6.57644000",
+    "county_id": null,
+    "wikiDataId": "Q1249316",
+    "type": "village",
+    "native": "Newtownhamilton",
+    "timezone": "Europe/London",
+    "population": 845,
+    "population_year": 2021
+  },
+  {
     "id": 51113,
     "name": "Rostrevor",
     "state_id": 2534,
@@ -197,7 +231,7 @@
     "longitude": "-6.25731000",
     "county_id": null,
     "wikiDataId": "Q2224481",
-    "type": "city",
+    "type": "town",
     "native": "Warrenpoint",
     "timezone": "Europe/London",
     "population": 6441,
